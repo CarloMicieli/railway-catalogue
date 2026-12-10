@@ -15,13 +15,13 @@ models/{manufacturer-slug}/{product-code}.json
 For example:
 
 ```text
-models/roco/73241.json
+models/roco/{product-code}.json
 ```
 
 When published with GitHub Pages, a model is available at:
 
 ```text
-https://{github-username}.github.io/railway-catalogue/models/roco/73241.json
+https://{github-username}.github.io/railway-catalogue/models/roco/{product-code}.json
 ```
 
 Rusty Shed should use the `/models` directory as its catalogue base URL:
@@ -39,21 +39,21 @@ A catalogue record has a manufacturer reference, railway company references, and
 ```json
 {
   "manufacturer": {
-    "id": "trn:manufacturer:roco",
-    "name": "Roco"
+    "id": "trn:manufacturer:{manufacturer-slug}",
+    "name": "Manufacturer display name"
   },
   "railwayCompanies": [
     {
-      "id": "trn:railway-company:db",
-      "name": "Deutsche Bahn"
+      "id": "trn:railway-company:{company-slug}",
+      "name": "Railway company display name"
     }
   ],
   "railwayModel": {
-    "id": "trn:railway-model:roco:73241",
-    "manufacturerId": "trn:manufacturer:roco",
-    "productCode": "73241",
+    "id": "trn:railway-model:{manufacturer-slug}:{product-code}",
+    "manufacturerId": "trn:manufacturer:{manufacturer-slug}",
+    "productCode": "{product-code}",
     "description": {
-      "en": "Illustrative sample: electric locomotive BR 185"
+      "en": "Localized model description"
     },
     "scale": "H0",
     "epoch": "VI",
@@ -61,16 +61,14 @@ A catalogue record has a manufacturer reference, railway company references, and
     "powerMethod": "DC",
     "rollingStocks": [
       {
-        "railwayCompanyId": "trn:railway-company:db",
-        "seriesCode": "BR 185",
+        "railwayCompanyId": "trn:railway-company:{company-slug}",
+        "seriesCode": "Series code",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]
   }
 }
 ```
-
-The `models/roco/73241.json` record is illustrative sample data, not verified Roco manufacturer information.
 
 Product codes are JSON strings so that leading zeros and manufacturer-specific formatting are preserved. The format is versioned by `schemas/catalogue-model-v1.schema.json`; it does not add a version field to every record.
 
