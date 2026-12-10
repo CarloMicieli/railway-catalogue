@@ -1,0 +1,35 @@
+name: Validate catalogue
+
+on:
+  pull_request:
+    paths:
+      - "models/**/*.json"
+      - "schemas/**/*.json"
+      - "scripts/**"
+      - ".github/workflows/validate.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "models/**/*.json"
+      - "schemas/**/*.json"
+      - "scripts/**"
+      - ".github/workflows/validate.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install --requirement requirements.txt
+
+      - name: Validate catalogue
+        run: python scripts/validate-catalogue.py

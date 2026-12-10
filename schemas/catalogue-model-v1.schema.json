@@ -1,0 +1,306 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "catalogue-model-v1.schema.json",
+  "title": "Railway Catalogue Model v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "manufacturer",
+    "railwayCompanies",
+    "railwayModel"
+  ],
+  "properties": {
+    "manufacturer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^trn:manufacturer:[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "railwayCompanies": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^trn:railway-company:[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "railwayModel": {
+      "$ref": "#/$defs/railwayModel"
+    }
+  },
+  "$defs": {
+    "localizedText": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "it": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "minProperties": 1
+    },
+    "featureFlag": {
+      "type": "string",
+      "enum": ["YES", "NO", "NOT_APPLICABLE"]
+    },
+    "railwayModel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "manufacturerId",
+        "productCode",
+        "description",
+        "scale",
+        "epoch",
+        "category",
+        "powerMethod"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^trn:railway-model:[a-z0-9]+(?:-[a-z0-9]+)*:[^:\\s]+$"
+        },
+        "manufacturerId": {
+          "type": "string",
+          "pattern": "^trn:manufacturer:[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "productCode": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "details": {
+          "$ref": "#/$defs/localizedText"
+        },
+        "scale": {
+          "type": "string",
+          "enum": ["H0", "H0m", "H0e", "N", "TT", "Z", "G", "1", "0", "00"]
+        },
+        "epoch": {
+          "type": "string",
+          "pattern": "^(?:I{1,3}|IV|V|VI)(?:[aAbB])?$|^(?:I{1,3}|IV|V|VI)(?:[aAbB])?/(?:I{1,3}|IV|V|VI)$|^Vm$"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "LOCOMOTIVES",
+            "PASSENGER_CARS",
+            "FREIGHT_CARS",
+            "ELECTRIC_MULTIPLE_UNITS",
+            "RAILCARS",
+            "TRAIN_SETS",
+            "STARTER_SETS"
+          ]
+        },
+        "powerMethod": {
+          "type": "string",
+          "enum": ["AC", "DC", "TRIX_EXPRESS"]
+        },
+        "deliveryDate": {
+          "type": "string",
+          "pattern": "^(?:\\d{4}-\\d{2}-\\d{2}|[Qq][1-4]\\s\\d{4})$"
+        },
+        "availabilityStatus": {
+          "type": "string",
+          "enum": ["AVAILABLE", "ANNOUNCED", "CANCELLED", "DISCONTINUED"]
+        },
+        "image": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rollingStocks": {
+          "type": "array",
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/rollingStock"
+          }
+        }
+      }
+    },
+    "rollingStock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["railwayCompanyId", "seriesCode"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^trn:rolling-stock:[^\\s]+$"
+        },
+        "railwayCompanyId": {
+          "type": "string",
+          "pattern": "^trn:railway-company:[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "seriesCode": {
+          "type": "string",
+          "minLength": 1
+        },
+        "roadNumber": {
+          "type": "string"
+        },
+        "livery": {
+          "type": "string"
+        },
+        "friendlyName": {
+          "type": "string"
+        },
+        "series": {
+          "type": "string"
+        },
+        "depot": {
+          "type": "string"
+        },
+        "electricMultipleUnitType": {
+          "type": "string",
+          "enum": ["DRIVING_CAR", "HIGH_SPEED_TRAIN", "MOTOR_CAR", "POWER_CAR", "TRAILER_CAR", "TRAIN_SET"]
+        },
+        "emuType": {
+          "type": "string",
+          "enum": ["DRIVING_CAR", "HIGH_SPEED_TRAIN", "MOTOR_CAR", "POWER_CAR", "TRAILER_CAR", "TRAIN_SET"]
+        },
+        "freightCarType": {
+          "type": "string",
+          "enum": [
+            "AUTO_TRANSPORT_CARS",
+            "BRAKE_WAGON",
+            "CLOSED_CARGO_VEHICLE",
+            "CONTAINER_CARS",
+            "COVERED_FREIGHT_CARS",
+            "DEEP_WELL_FLAT_CARS",
+            "DUMP_CARS",
+            "FLAT_WAGON",
+            "GONDOLA",
+            "HEAVY_GOODS_WAGONS",
+            "HINGED_COVER_WAGONS",
+            "HOPPER_WAGON",
+            "REFRIGERATOR_CARS",
+            "SILO_CONTAINER_CARS",
+            "SLIDE_TARPAULIN_WAGON",
+            "SLIDING_WALL_BOXCARS",
+            "SPECIAL_TRANSPORT",
+            "STAKE_WAGONS",
+            "SWING_ROOF_WAGON",
+            "TANK_CARS",
+            "TELESCOPE_HOOD_WAGONS"
+          ]
+        },
+        "locomotiveType": {
+          "type": "string",
+          "enum": ["STEAM_LOCOMOTIVE", "DIESEL_LOCOMOTIVE", "ELECTRIC_LOCOMOTIVE"]
+        },
+        "passengerCarType": {
+          "type": "string",
+          "enum": [
+            "BAGGAGE_CAR",
+            "BUFFET_CAR",
+            "COMBINE_CAR",
+            "COMPARTMENT_COACH",
+            "DINING_CAR",
+            "DOUBLE_DECKER",
+            "DOME_CAR",
+            "DRIVING_TRAILER",
+            "LOUNGE",
+            "OBSERVATION",
+            "OPEN_COACH",
+            "RAILWAY_POST_OFFICE",
+            "SLEEPING_CAR",
+            "SLEEPERETTE"
+          ]
+        },
+        "railcarType": {
+          "type": "string",
+          "enum": ["POWER_CAR", "TRAILER_CAR", "TRAILER_BAGGAGE_CAR"]
+        },
+        "serviceLevel": {
+          "type": "string",
+          "enum": ["FIRST", "SECOND", "THIRD", "FIRST_SECOND", "SECOND_THIRD", "FIRST_SECOND_THIRD"]
+        },
+        "isDummy": {
+          "type": "boolean",
+          "default": false
+        },
+        "length": {
+          "type": "number",
+          "minimum": 0
+        },
+        "lengthInches": {
+          "type": "number",
+          "minimum": 0
+        },
+        "lengthMillimeters": {
+          "type": "number",
+          "minimum": 0
+        },
+        "technicalMinimumRadiusMm": {
+          "type": "number",
+          "minimum": 0
+        },
+        "technicalCouplingSocket": {
+          "type": "string",
+          "enum": ["NONE", "NEM_355", "NEM_356", "NEM_357", "NEM_359", "NEM_360", "NEM_362", "NEM_365"]
+        },
+        "technicalCouplingCloseCouplers": {
+          "$ref": "#/$defs/featureFlag"
+        },
+        "technicalCouplingDigitalShunting": {
+          "$ref": "#/$defs/featureFlag"
+        },
+        "technicalFlywheelFitted": {
+          "$ref": "#/$defs/featureFlag"
+        },
+        "technicalBodyShell": {
+          "type": "string",
+          "enum": ["PLASTIC", "METAL_DIE_CAST"]
+        },
+        "technicalChassis": {
+          "type": "string",
+          "enum": ["PLASTIC", "METAL_DIE_CAST"]
+        },
+        "technicalInteriorLights": {
+          "$ref": "#/$defs/featureFlag"
+        },
+        "technicalLights": {
+          "$ref": "#/$defs/featureFlag"
+        },
+        "technicalSprungBuffers": {
+          "$ref": "#/$defs/featureFlag"
+        },
+        "dccInterface": {
+          "type": "string",
+          "enum": ["NEM_651", "NEM_652", "NEM_654", "PLUX_8", "PLUX_12", "PLUX_16", "PLUX_22", "NEXT_18", "NEXT_18_S", "MTC_21"]
+        },
+        "control": {
+          "type": "string",
+          "enum": ["DCC_READY", "DCC_FITTED", "DCC_SOUND", "NO_DCC"]
+        }
+      }
+    }
+  }
+}
