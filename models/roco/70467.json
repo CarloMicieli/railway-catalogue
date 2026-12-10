@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:70467",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "70467",
+    "description": {
+      "it": "Locomotiva elettrica E 432 Trifase in livrea castano e isabella, ep.IV. Presa decoder PLUX22"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4da2c283-ed94-5a87-8549-cc9773069b6f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E 432",
+        "roadNumber": "E 432 040",
+        "livery": "castano/isabella",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 160.0,
+        "lengthInches": 6.299216,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/12",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

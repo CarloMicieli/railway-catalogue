@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70048",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70048",
+    "description": {
+      "it": "Set E402B 101 RFI livrea verde/bianco fasce rosse + carrozza X appoggio per “Aldebaran”"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5414a0a4-71d1-5ab0-970f-e79b709c4b4d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402 B",
+        "roadNumber": "E402 101",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2013",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

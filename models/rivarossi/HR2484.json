@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2484",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2484",
+    "description": {
+      "it": "Distribuzione Caprotti, tender a 3 assi, fanali elettrici, vomere rigido, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:05e0451c-5a68-538e-8957-a5fbf0ed467c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "740",
+        "roadNumber": "740 696",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2015",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

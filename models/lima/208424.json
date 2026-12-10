@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208424",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208424",
+    "description": {
+      "it": "Seconda serie, senza modanature, con smorzatori, portello G.S., dep. Firenze"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:36f3389f-e2a1-51c4-a5f9-bac69a7e0979",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444",
+        "roadNumber": "E444 102",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1993",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

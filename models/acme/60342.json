@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60342",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60342",
+    "description": {
+      "it": "Locomotiva diesel D442 401 nella livrea isabella/bianco/rosso, tetto blu con “mezzaluna”, fregio Ansaldo triangolare, carenature"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2c6c465a-ec10-5f5e-a4c1-a4b6d84e68dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D442",
+        "roadNumber": "D442 401",
+        "livery": "isabella/bianco/rosso",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Locomotiva diesel-idraulica D 442.401 nello stato di servizio dei primi anni Sessanta, con carenatura dei carrelli integrale e livrea originale con tetto blu, delle FS. Edizione limita a 500 pz. Telaio in metallo pressofuso, motore Mashima con 2 volani e trasmissione cardanica su tutti gli assi con sospensione isostatica, presa di corrente su tutte le ruote e luci a microled bianche e rosse a seconda del senso di marcia, connettore NEM per il collegamento del decoder a 21 poli. Epoca III"
+    },
+    "deliveryDate": "2013",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

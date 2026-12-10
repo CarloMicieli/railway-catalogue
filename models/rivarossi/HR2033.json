@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2033",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2033",
+    "description": {
+      "it": "E655 blu/grigio, condizionatori, antenne sul tetto, logo Trenitalia, OMR Bologna S. Donato"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:00668e97-52bc-5e16-ae0b-499b2b5cdd78",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E655 217",
+        "series": "seconda serie",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2007",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

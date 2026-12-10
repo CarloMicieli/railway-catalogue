@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1431",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1431",
+    "description": {
+      "it": "Castano/isabella con modanature, dep. Verona"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ebceef1d-5a69-5ae7-a177-5352c7a312c0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 048",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2000",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

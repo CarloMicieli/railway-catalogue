@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60106",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60106",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444 004 con frontale dopo la ricostruizione del 1986, vetri Triplex, senza modanature"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f8e34184-4fd3-5854-b19a-5394c4b2698a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444",
+        "roadNumber": "E444 004",
+        "livery": "blu/grigio",
+        "series": "PROTOTIPO",
+        "depot": "Roma San Lorenzo",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

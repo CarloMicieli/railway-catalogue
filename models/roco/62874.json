@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62874",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62874",
+    "description": {
+      "it": "FNM livrea arancio fascia gialla, telaio nero, griglia sul tetto tonda, vetri piani"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9d7ce0db-0488-58d6-997d-f66fd8e0d048",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D343",
+        "roadNumber": "D343 1034",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2009",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

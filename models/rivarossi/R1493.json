@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R1493",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R1493",
+    "description": {
+      "it": "XMPR2 pantografi 52, reostato Fusani, comando multiplo, dep. Torino Orbassano"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f18256f2-ebc0-5ab7-baa5-be7e21eff605",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E633",
+        "roadNumber": "E633 228",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2003",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

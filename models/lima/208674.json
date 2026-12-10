@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208674",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208674",
+    "description": {
+      "it": "XMPR2, loghi FS verdi, deposito Milano C.le"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b9065094-049f-5cc4-8c72-5208cad27bba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444",
+        "roadNumber": "E444 075",
+        "series": "PROTOTIPO",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2000",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

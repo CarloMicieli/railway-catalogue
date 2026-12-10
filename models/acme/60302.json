@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60302",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60302",
+    "description": {
+      "it": "Locomotiva elettrica FS E444 014 \"Tartaruga\" (1a serie) nella livrea di origine blu/grigio con modanature, carrelli neri, baffo rosso invertito, dep. Bologna"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8d09633c-120c-5984-af75-f3f8aae20d3e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444",
+        "roadNumber": "E444 014",
+        "series": "PRIMA SERIE",
+        "depot": "Bologna",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Telaio in metallo pressofuso, motore Mashima a cinque poli con due volani e trasmissione cardanica su tutti gli assi con sospensione isostatica - presa di corrente su tutte le ruote. Luci a microled bianche/rosse con inversione a seconda della direzione di marcia."
+    },
+    "deliveryDate": "2014",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:5206",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "5206",
+    "description": {
+      "it": "E434 castano/isabella, scalette e corrimani su bagagliaio, sabbiere grandi, serie Galletto"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c93a77b8-b83b-5769-bc1e-5e698f029318",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E424",
+        "roadNumber": "E434 068",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1994",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

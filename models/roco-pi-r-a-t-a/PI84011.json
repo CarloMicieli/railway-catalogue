@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco-pi-r-a-t-a",
+    "name": "Roco/Pi.r.a.t.a."
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco-pi-r-a-t-a:PI84011",
+    "manufacturerId": "trn:manufacturer:roco-pi-r-a-t-a",
+    "productCode": "PI84011",
+    "description": {
+      "it": "FNM livrea verde/bianco/blu con griglia sul tetto tonda e vetri piani, nuova PCB"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9e04711f-507a-5915-8b54-3d34897543b7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D343",
+        "roadNumber": "D343 1034 FM",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

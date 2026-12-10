@@ -1,0 +1,60 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208165L",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208165L",
+    "description": {
+      "it": "Verde/grigio con riga rossa, finestrini frontali piccoli"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1d66dccd-9482-5e03-9b42-204c5dee512f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 052",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:996c0d43-1655-5846-8303-83f7c921f551",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 601",
+        "roadNumber": "Le 601 025",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "1991",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4153",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4153",
+    "description": {
+      "it": "Rimorchiate Le 601 + Le 481 con bagagliaio, verde/grigio, finestrini frontali grandi"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:59e5f3fb-18b5-501d-a1e5-609825cfe7d0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 021",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:de871de4-e6cc-5f4b-b4e0-fd545b32c57f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 481",
+        "roadNumber": "Le 481 004",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2012",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60505",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60505",
+    "description": {
+      "it": "Fanali a petrolio, carboniera alta, respingenti moderni, telaio lungo (69505 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b6aebacb-613d-52ee-b4ff-6e413ad3951c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "685",
+        "roadNumber": "685 226",
+        "series": "QUARTA SERIE",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

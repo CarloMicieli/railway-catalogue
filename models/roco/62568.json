@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62568",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62568",
+    "description": {
+      "it": "Verde/grigio nebbia senza modanature, finestrini laterali, gocciolatoio, fregio rosso, dep. Bologna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5a8d1202-eba4-5939-9ea6-e9033cd2667b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 067",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2009",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

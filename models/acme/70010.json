@@ -1,0 +1,78 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70010",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70010",
+    "description": {
+      "it": "Confezione con intermedia 1a classe speciale + 2 intermedie 2a classe"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ca6b2d2b-327b-5f07-aeed-14fa4b9a4873",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "livery": "livrea AV grigio/argento",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:89161ac0-6899-5fbc-b148-575719aafec9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "livery": "livrea AV grigio/argento",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:f61308df-e7b3-57ba-8148-90bf10d4efc2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "livery": "livrea AV grigio/argento",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

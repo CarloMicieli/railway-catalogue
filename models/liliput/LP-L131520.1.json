@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:LP-L131520.1",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "LP-L131520.1",
+    "description": {
+      "it": "BR 52 livrea nera, panconi rossi, scritte Deposito Firenze"
+    },
+    "scale": "H0",
+    "epoch": "IIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5464b430-7fb6-5bf9-af8e-9f5d37f07922",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BR 52",
+        "roadNumber": "52 7592",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

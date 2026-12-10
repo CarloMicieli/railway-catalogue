@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:0470.7",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "0470.7",
+    "description": {
+      "it": "FS livrea verde vagone, panconi rossi, mancorrenti gialli"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1d7891c0-5228-5c22-9667-75c2b36c5a20",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "213",
+        "roadNumber": "213 917",
+        "series": "Köf II ex DB",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1989",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

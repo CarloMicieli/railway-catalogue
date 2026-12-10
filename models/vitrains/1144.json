@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1144",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1144",
+    "description": {
+      "it": "FS Set di tre elementi del \"Minuetto\" elettrico ME-088 nella nuova livrea regionale delle FS ep. VI. Illuminazione interna di serie, articolo predisposto per il Sound."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:716d46ff-7827-5ceb-8eac-c234f695e737",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Minuetto",
+        "roadNumber": "ME-008",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": false,
+        "length": 601.0,
+        "technicalMinimumRadiusMm": 360,
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023/12",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60168",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60168",
+    "description": {
+      "it": "Locomotiva elettrica FS E646 040 nella livrea verde magnolia/grigio nebbia senza modanature, finestrini laterali, con \"pezzatura\" marrone all'altezza dei pantografi, con scalette larghe e banda verde uniforme stretta, del Deposito Locomotive di Torino"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:06a9aa3c-6baf-5902-a6b5-ac3e2fd14330",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 040",
+        "livery": "verde magnolia/grigio nebbia",
+        "series": "SECONDA SERIE",
+        "depot": "Torino",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2017",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

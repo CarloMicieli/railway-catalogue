@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60489",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60489",
+    "description": {
+      "it": "Locomotiva elettrica E 645 008 nella livrea XMPR, assegnata al O.M.R. di Marcianise, delle FS ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:06a9ea3a-27fb-5b4c-a78b-61b8a15f4f1d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 008",
+        "livery": "XMPR",
+        "series": "PRIMA SERIE (ex E646)",
+        "depot": "O.M.R. di Marcianise",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2022",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

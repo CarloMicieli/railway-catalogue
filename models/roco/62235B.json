@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62235B",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62235B",
+    "description": {
+      "it": "Cabina chiusa, fanali a petrolio, telaio rosso chiaro, finestrone parzialmente chiuso, targhe"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e4bb9c7f-9e7c-5544-a58b-b59b64291114",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "875",
+        "roadNumber": "875 039",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2014",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2012",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2012",
+    "description": {
+      "it": "XMPR tetto verde con condizionatori respingenti tondi, OML Napoli Smistamento"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0f34ed51-73ff-580b-a53a-0108d6d993e8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 554",
+        "series": "sesta serie Navetta",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2005",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

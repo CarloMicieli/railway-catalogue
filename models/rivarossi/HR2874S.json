@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2874S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2874S",
+    "description": {
+      "it": "FS, locomotiva elettrica E.424, livrea isabella, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:91903496-1993-5c0b-9d5a-411affd46d76",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.424",
+        "roadNumber": "E.424 015",
+        "livery": "isabella",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 178.0,
+        "lengthInches": 7.007878,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

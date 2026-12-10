@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69454",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69454",
+    "description": {
+      "it": "Locomotive elettrica FS E636 119 nella castano/isabella, moderabile, condotta 13 poli, pantografi 52, dep. La Spezia"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e94d1a1-ce33-587e-a626-0b4d77ce4cf2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E636",
+        "roadNumber": "E636 119",
+        "livery": "castano/isabella",
+        "series": "SECONDA SERIE",
+        "depot": "La Spezia",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

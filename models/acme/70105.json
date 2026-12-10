@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70105",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70105",
+    "description": {
+      "it": "“Frecciarossa” Treno 14 4 livelli, intermedia Business (carrozza 4), nuovo logo “Frecciarossa”"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aae88442-f0b7-55f1-9c2b-df0a319c9ea2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "90 83 5199 015-9",
+        "livery": "“Frecciarossa” Alta Velocità",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

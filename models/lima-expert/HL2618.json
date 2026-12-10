@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2618",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2618",
+    "description": {
+      "it": "Castano/isabella, carrelli neri, telaio lungo, griglie lato AT, pantografi 42LR, dep. Trieste"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ba709c54-28e8-599d-92b8-53127cf17166",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E636",
+        "roadNumber": "E636 030",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2015",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

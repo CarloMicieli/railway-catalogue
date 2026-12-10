@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1409",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1409",
+    "description": {
+      "it": "Carrelli Ap 1110, ruote con tamponi in gomma, dep. Alessandria"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:565d0003-087d-5c9d-b740-4aa3da1d0b53",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E428",
+        "roadNumber": "E428 143",
+        "series": "TERZA SERIE semiaerodinamica",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1998",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70051",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70051",
+    "description": {
+      "it": "Set ALe 801/940 (motorizzata + folle) + 2 rimorchiate Le 108, porte frontali di origine, respingenti, vano frontale aperto, livrea XMPR1"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e64b3035-b548-5bb6-97cc-bf10b56bdc06",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 801",
+        "roadNumber": "ALe 801 005",
+        "livery": "XMPR1",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:ab841269-8388-5834-8eae-5f1c60311c04",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 108",
+        "roadNumber": "Le 108 014",
+        "livery": "XMPR1",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:d0c77d8b-b554-596a-9ed3-50942bd09c94",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 108",
+        "roadNumber": "Le 108 005",
+        "livery": "XMPR1",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:a1b0037f-225f-5c6b-a43a-a18a0f28c74f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 940",
+        "roadNumber": "ALe 940 017",
+        "livery": "XMPR1",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2012",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

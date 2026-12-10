@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309227",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309227",
+    "description": {
+      "it": "Rimorchiata con cucina/ristorante, verde/grigio, finestrini frontali grandi"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d535fa25-deb4-5870-9c0a-381fcf9e46eb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 480",
+        "roadNumber": "Le 480 003",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "1988",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

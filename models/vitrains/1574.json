@@ -1,0 +1,63 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1574",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1574",
+    "description": {
+      "it": "Costruz. OM, castano/isabella, panto. 42 strisc. curvo, motrice + rimorchiata, DCC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:89bc373a-ff48-566e-a80c-8c7a6bad93ab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 045",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_FITTED"
+      },
+      {
+        "id": "trn:rolling-stock:e918a278-4eb6-59c7-b637-855c09234e49",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 030",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2012",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

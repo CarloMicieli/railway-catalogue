@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:43604.2",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "43604.2",
+    "description": {
+      "it": "Isabella, coprigiunto basso, boccole a strisciamento, pantografi 42, dep. Livorno"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:46577965-e793-5bfd-be6f-76077b40e778",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E636",
+        "roadNumber": "E636 036",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1998",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

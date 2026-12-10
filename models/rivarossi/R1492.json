@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R1492",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R1492",
+    "description": {
+      "it": "XMPR tetto alluminio, respingenti rettangolari, antenne sul tetto, OML Ancona"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b74a2d5d-cfc8-589d-b225-6182c752db42",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 581",
+        "series": "SESTA SERIE NAVETTA",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2002",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

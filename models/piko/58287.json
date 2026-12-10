@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58287",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58287",
+    "description": {
+      "it": "Set di due carri merci aperti tipo Eaos FS in Epoca V con un carico di carbone"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:376d3f0e-b06a-5025-8c3e-c7d91ed4bc26",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Eaos",
+        "length": 161.0,
+        "technicalMinimumRadiusMm": 358.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:6f15b0ae-84e8-5fbd-a970-9b55f3c4e693",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Eaos",
+        "length": 161.0,
+        "technicalMinimumRadiusMm": 358.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

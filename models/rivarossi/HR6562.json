@@ -1,0 +1,56 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6562",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6562",
+    "description": {
+      "it": "Set di 2 carri refrigerati a 2 assi Ifms, cassa metallica, sagoma inglese, livrea argento con striscia rossa, ep. IIIb"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a432606b-d950-550d-a30b-ebb7d24767bf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hgb",
+        "livery": "argento",
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:7f23c6bb-bc0a-56af-8c50-9b1d37937a30",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hgb",
+        "livery": "argento",
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

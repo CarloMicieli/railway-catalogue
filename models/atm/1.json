@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:1",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "1",
+    "description": {
+      "it": "Castano/isabella, telaio rosso, livrea semplificata"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:375322a9-68da-51af-ae89-0ded5be6d21c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D342",
+        "roadNumber": "D342 3001",
+        "series": "OM PROTOTIPO",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2012",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

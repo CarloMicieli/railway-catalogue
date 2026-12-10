@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2870S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2870S",
+    "description": {
+      "it": "Locomotiva elettrica E.645 di 2a serie, livrea castano/isabella con modanature in alluminio e carrelli neri, scalette grandi"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:998f2a34-3d31-5355-a12b-1579b48db8d2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 051",
+        "livery": "castano/isabella",
+        "series": "SECONDA SERIE",
+        "depot": "Verona",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2022",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

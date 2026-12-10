@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1408",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1408",
+    "description": {
+      "it": "Con compressore meccanico, cornici finestrini castano, REC"
+    },
+    "scale": "H0",
+    "epoch": "IIb/IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:06ea03bb-ccb3-5691-ad64-40de50721a91",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E428",
+        "roadNumber": "E428 107",
+        "series": "SECONDA SERIE con avancorpi",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1994",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4361",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4361",
+    "description": {
+      "en": "FS, 3-unit pack of coaches “Alpen-Express”, including 1 restaurant coach CIWL WR 1925T, 1 x 1st class coach UIC-X in red/grey livery and 1 x 2nd class coach UIC-X in grey livery, ep. IV-V",
+      "it": "FS, set di 3 carrozze “Alpen-Express”, composto da 1 ristorante ex CIWL 1925T “Pistoiesi”, 1 UIC-X di 1a cl. rosso fegato e 1 UIC-X di 2a cl. grigio ardesia, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8f9889f4-59a5-59ab-ba96-e74553dc92a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "livery": "rosso fegato",
+        "serviceLevel": "FIRST",
+        "length": 303.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:0564467a-ca8b-5e42-99db-c08aee9b297f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "livery": "grigio ardesia",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:a315c0ab-1fc0-5362-baa4-eab82e9bd69b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ristorante CIWL 1925T",
+        "livery": "CIWL",
+        "length": 267.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

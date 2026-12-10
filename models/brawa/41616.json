@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:41616",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "41616",
+    "description": {
+      "it": "FS livrea verde, fasce gialle, telaio nero"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:30618a4f-8759-5e7d-89bf-8354563bdcdb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D236",
+        "roadNumber": "236 003",
+        "series": "ex V36 DB",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208195",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208195",
+    "description": {
+      "it": "Verde/grigio con riga rossa, finestrini frontali piccoli, non motorizzata"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:38622c5e-0a46-53e5-9c5c-3d521d6cde3a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 055",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "1988",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

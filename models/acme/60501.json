@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60501",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60501",
+    "description": {
+      "it": "Stato anni Trenta, respingenti a bovolo, fanali a petrolio, carboniera alta"
+    },
+    "scale": "H0",
+    "epoch": "II/IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dc63bba0-4bed-5e32-842a-0ba8e485f97d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "685",
+        "roadNumber": "685 172",
+        "series": "TERZA SERIE",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2012",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

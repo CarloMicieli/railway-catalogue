@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60082",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60082",
+    "description": {
+      "it": "Locomotiva elettrica FS E656 063 nella livrea XMPR Trenitalia, vomeri giallo/nero, smorzatori, condizionatori, antenne sul tetto, respingenti tondi"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8f31d7b7-07b9-59f0-990a-3667d3a63822",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 063",
+        "livery": "XMPR",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2007",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

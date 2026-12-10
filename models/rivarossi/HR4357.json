@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4357",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4357",
+    "description": {
+      "it": "Set di due carrozze di 2° KL. tipo UIC-Z1 \"Progetto 901\" nella livrea \"Intercity notte Basic\" ep. VI."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:522bc1b6-a8d6-5906-b149-7bb4b7dcd73b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "livery": "intercity notte basic",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:9ba065b3-ad7a-5947-9b61-3aac5b810b32",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "livery": "intercity notte basic",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

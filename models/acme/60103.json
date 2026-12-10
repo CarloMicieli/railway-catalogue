@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60103",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60103",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444 004 con modanature, griglie su vetri frontali, logo tartaruga, carrelli castano"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3b9bea86-c2e8-5ca0-9389-863d92af83ba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444",
+        "roadNumber": "E444 004",
+        "livery": "blu/grigio",
+        "series": "PROTOTIPO",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2012",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

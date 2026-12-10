@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:72322",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "72322",
+    "description": {
+      "it": "Cast./isa., fregio alato isabella, vomeri giallo/nero, vetri di origine, dep. BO C.le"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ca2bedd2-b2c1-5a28-85ab-a6c0f2b3e456",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 102",
+        "series": "serie 100 (ex E646 prototipo)",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2014",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

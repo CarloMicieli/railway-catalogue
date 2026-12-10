@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208597",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208597",
+    "description": {
+      "it": "Blu/grigio, smorzatori, respingenti rettangolari, dep. Ancona"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4264374a-8a92-51b4-8e7d-9d69f9843d35",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 588",
+        "series": "SESTA SERIE NAVETTA",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1998",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2773S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2773S",
+    "description": {
+      "it": "Locomotiva E646 170 \"NAVETTA\" in livrea verde magnolia/grigio perla, vetri di origine, griglie laterali, senza gocciolatoio, deposito Milano Centrale"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:126a0a7b-8060-58df-9427-fb49ecd77c49",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 170",
+        "livery": "verde magnolia/grigio perla",
+        "series": "SECONDA SERIE Trasformate Navetta",
+        "depot": "Milano Centrale",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

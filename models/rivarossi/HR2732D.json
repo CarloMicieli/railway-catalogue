@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2732D",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2732D",
+    "description": {
+      "it": "Livrea isabella, fregio FS a scudo dipinto, vetri Triplex, dep. Milano Sm.to"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d50f11fa-e38a-5e25-bde7-e54539567354",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 075",
+        "livery": "isabella",
+        "series": "seconda serie",
+        "depot": "Milano Smistamento",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_FITTED"
+      }
+    ],
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

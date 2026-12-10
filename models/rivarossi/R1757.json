@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R1757",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R1757",
+    "description": {
+      "it": "MDVC navetta 3a serie, 4 fanali, vomere, costruzione Casertane-Ansaldo, dep. Torino"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:23226565-423b-515e-86ee-56ef305b76f2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D445",
+        "roadNumber": "D445 1082",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2002",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

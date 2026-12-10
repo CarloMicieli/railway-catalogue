@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2672",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2672",
+    "description": {
+      "it": "Fanali a petrolio, retro cabina chiodato, fascio littorio (HL2672D DCC)"
+    },
+    "scale": "H0",
+    "epoch": "IIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:85bf65ad-9fea-52ca-a8d2-5c1469ea1f3f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "851",
+        "roadNumber": "851 072",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2017",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

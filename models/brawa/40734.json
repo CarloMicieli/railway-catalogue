@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:40734",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "40734",
+    "description": {
+      "it": "Nero/rosso vagone, marcatura a biacca, sabbiera davanti a duomo, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:61322e62-1f87-527e-b4b8-d5cd0b8f9b44",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "421",
+        "roadNumber": "421 035",
+        "series": "(ex BR 55 DB / G7.1 KPEV)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2013",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1102",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1102",
+    "description": {
+      "it": "Casse d'acqua rivettate, fanali elettrici"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e8e7f90e-12c3-5f70-bff5-05939055a498",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "835",
+        "roadNumber": "835 257",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1996",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

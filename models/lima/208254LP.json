@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208254LP",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208254LP",
+    "description": {
+      "it": "Verde magnolia/grigio nebbia, navetta, baffo verde frontale, dep. Alessandria, dettagli migliorati"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7f3dcd22-4dad-5ddf-a843-8f6d6a0b0921",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 185",
+        "series": "SECONDA SERIE Trasformate Navetta",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1991",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

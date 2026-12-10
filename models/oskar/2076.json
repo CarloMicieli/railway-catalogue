@@ -1,0 +1,66 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2076",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2076",
+    "description": {
+      "it": "Set Automotrici elettriche Ale 582 082 (motorizzata) + intermedia Le 764 144 + Le 764 145 + rimorchiata semipilota Le 682 018 per servizi regionali di Trenitalia in livrea e con logo XMPR, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7dbbfceb-a25b-51ec-8ed0-e5e07c1374f3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 582",
+        "roadNumber": "ALe 582 082",
+        "livery": "XMPR",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:69e54fa7-2a61-5b5f-9567-2fd63a2aec15",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 764",
+        "roadNumber": "Le 764 144",
+        "livery": "XMPR",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true
+      },
+      {
+        "id": "trn:rolling-stock:67544e5f-6310-5172-a742-4e85b14aa0c9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 764",
+        "roadNumber": "Le 764 145",
+        "livery": "XMPR",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true
+      },
+      {
+        "id": "trn:rolling-stock:27fa4c94-e8cf-56c7-927e-da6b726403c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 682",
+        "roadNumber": "Le 682 018",
+        "livery": "XMPR",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true
+      }
+    ],
+    "deliveryDate": "2023/12",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

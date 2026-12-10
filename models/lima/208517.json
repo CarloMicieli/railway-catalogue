@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208517",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208517",
+    "description": {
+      "it": "Blu/grigio pantografi 52, reostato Fusani, dep. Bologna"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:840bfee8-771a-5911-832b-5e5695ec032a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E632",
+        "roadNumber": "E632 056",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1996",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

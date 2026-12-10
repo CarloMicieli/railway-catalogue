@@ -1,0 +1,113 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70070",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70070",
+    "description": {
+      "it": "ETR500 Y1 RFI livrea blu/bianco, set 2 motrici E404 politensione (motorizzata + folle) + 3 carrozze intermedie (2+3+4)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c721317e-ecab-5249-be81-2c1ca36f2ac5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "93 83 7 404 649-9",
+        "series": "Diagnostici",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:5ded336a-20c1-5003-a147-47e1c6433c8c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "70 83 2 998 503-2",
+        "series": "Diagnostici",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:2247a4ac-c5dd-5cfa-a6cf-29be23de7af8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "70 83 2 998 502-0",
+        "series": "Diagnostici",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:1e2a1167-ff22-57ff-911a-136f65573eb6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "70 83 2 998 508-7",
+        "series": "Diagnostici",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:72cd2a27-857f-59a0-867d-307fb89df78f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "93 83 7 404 652-3",
+        "series": "Diagnostici",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

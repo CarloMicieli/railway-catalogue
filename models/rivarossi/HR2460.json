@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2460",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2460",
+    "description": {
+      "it": "Distribuzione Caprotti, fanali elettrici, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2e880503-b87c-5db2-b5b5-e42228d929ea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "744",
+        "roadNumber": "744 119",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2015",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

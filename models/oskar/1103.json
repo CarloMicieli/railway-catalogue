@@ -1,0 +1,43 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1103",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1103",
+    "description": {
+      "it": "XMPR FS Trenitalia, vetri piani, costruzione Reggiane"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:361582cc-a49c-505a-99d2-62eb6a0bb6b3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D443",
+        "roadNumber": "D443 2013",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:LP-L131520",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "LP-L131520",
+    "description": {
+      "it": "BR 52 livrea nera, panconi rossi, scritte Deposito Verona"
+    },
+    "scale": "H0",
+    "epoch": "IIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5039e134-f966-5d86-b284-a546753be342",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BR 52",
+        "roadNumber": "52 3281",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

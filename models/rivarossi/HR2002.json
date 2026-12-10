@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2002",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2002",
+    "description": {
+      "it": "XMPR tetto verde, fascia blu alta, pantografi 52, vomere giallo/nero, dep. Cremona"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fbd84569-6fa0-5551-9e71-de452fc37105",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E424",
+        "roadNumber": "E424 314",
+        "series": "Navetta Ricostruite",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2006",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:43279",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "43279",
+    "description": {
+      "it": "Chemins de Fer du Brevenne LY11-130T, nera, casse acqua e cilindri verdi, ruote rosse, museale"
+    },
+    "scale": "H0",
+    "epoch": "Vm",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4494b153-3a5c-54d9-9a97-39c5d33b5c07",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "880",
+        "roadNumber": "880 157",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2001",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69257",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69257",
+    "description": {
+      "it": "USATC immatricolata FS, stato anni Quaranta, livrea beige, un fanale centrale, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IIb/IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:92b2faea-18ac-5ee3-8672-c22453e59143",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ne 120",
+        "roadNumber": "U.S.A. 1256",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

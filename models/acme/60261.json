@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60261",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60261",
+    "description": {
+      "it": "Locomotiva elettrica FS E 656 185 \"Caimano\" nella livrea blu/grigio con respingenti tondi, senza smorzatori, senza condizionatori, striscianti curvi, deposito locomotive Torino"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5c0f1557-a47f-575f-8cc0-a737a4c63448",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 185",
+        "livery": "blu/grigio",
+        "series": "QUARTA SERIE",
+        "depot": "Torino",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2017",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55276",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55276",
+    "description": {
+      "it": "Set “Treno Notte” in livrea attuale di Trenitalia, formato da due carrozze Tipo UIC-Z ristrutturate."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9354edf3-e43c-5ac4-b76a-cb3c22329b3a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "livery": "Treno Notte",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:18ef0cc3-58bc-5bd9-9e60-41417b51af4e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "livery": "Treno Notte",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q2",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

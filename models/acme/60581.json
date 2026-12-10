@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60581",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60581",
+    "description": {
+      "it": "Cast./isa., porte met., finestrini est., avancorpi IV s., pant. 42LR, dep. NA Sm. (69581 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8d185eb3-7c26-5cc9-8ebe-882e31b3ef81",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E626",
+        "roadNumber": "E626 362",
+        "series": "TERZA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2022",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

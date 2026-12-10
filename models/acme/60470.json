@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60470",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60470",
+    "description": {
+      "it": "Locomotiva elettrica FS E633 002 nella livrea blu/grigio, logo \"tigre\", senza vomeri, pantografi Faiveley, allo stato di origine"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f29ab772-eef2-558b-b9b8-731eff816f7e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E633",
+        "roadNumber": "E633 002",
+        "livery": "blu/grigio",
+        "series": "PROTOTIPO",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2015",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

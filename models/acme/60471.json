@@ -1,0 +1,68 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60471",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60471",
+    "description": {
+      "it": "Set formato dalla locomotiva elettrica E.633.003 in livrea provvisoria grigia con respingenti arancioni e la locomotiva elettrica E.444.051 (non motorizzata), come in servizio da Marzo a Giugno del 1980. Edizione Limitata 250 pezzi, con certificato numerato."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ca29d503-dc32-5de5-9e9b-336420ecd557",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E633",
+        "roadNumber": "E633 003",
+        "livery": "provvisoria grigia",
+        "series": "PROTOTIPO",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:bf254426-83ca-5679-be73-88e5ec6be600",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444",
+        "roadNumber": "E444 051",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Pantografi: E 633 Faiveley, E444 FS 52, Motore centrale con volani e trasmissione cardanica su entrambi i carrelli (E633), presa per decoder a 21 pin con predisposizione sound, fari illuminati bianco/rosso anche il terzo faro con micro led."
+    },
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

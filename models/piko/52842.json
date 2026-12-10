@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52842",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52842",
+    "description": {
+      "it": "FS, Locomotiva diesel D145 2018 nella livrea arancio fasce gialle, logo TV, D.L. Milano Sm.to"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:918646ff-f8d3-59b2-9455-a6e7f68bb48f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D145",
+        "roadNumber": "D145 2018",
+        "livery": "arancio/fasce gialle",
+        "series": "Serie 2000 TIBB",
+        "depot": "Milano Smistamento",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 175.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalBodyShell": "PLASTIC",
+        "technicalChassis": "METAL_DIE_CAST",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

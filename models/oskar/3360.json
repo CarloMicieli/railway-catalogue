@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:3360",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "3360",
+    "description": {
+      "it": "Carrozza Tipo 1951R mista 1-2 classe (ABz 69184, ambientazione post 1956), livrea castano e Isabella, marcatura FS gialla ombreggiata, con cifre di classe alluminio, ep. III-IV"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9ded7afb-2708-558e-a5af-c9a19af82eef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1951R",
+        "livery": "castano/isabella",
+        "serviceLevel": "FIRST_SECOND",
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/11",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

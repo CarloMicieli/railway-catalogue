@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2454",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2454",
+    "description": {
+      "it": "Distribuzione Caprotti, tender a carrelli, fanali a petrolio, vomere ripiegabile"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bea1c690-7fe9-51f5-8509-dfca64a9a4c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "740",
+        "roadNumber": "740 697",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2015",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

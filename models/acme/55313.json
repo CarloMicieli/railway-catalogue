@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55313",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55313",
+    "description": {
+      "it": "Set di due carrozze \"Centoporte\" delle FS, di cui una BZ 39000 ed una mista ABz 67500, nell'originale livrea castano/isabella, ep. III."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:553671bb-b2c1-5c1a-9b8a-b613ac0d1ca1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BZ 39000",
+        "livery": "castano/isabella",
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:481a1b8f-0df1-50b5-a804-1f327711fbd0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ABz 67500",
+        "livery": "castano/isabella",
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/11",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

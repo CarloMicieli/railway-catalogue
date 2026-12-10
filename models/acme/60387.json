@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60387",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60387",
+    "description": {
+      "it": "Locomotiva elettrica FS E 402B nella nuova livrea Sun per Intercity Day bianco fasce grigio/rosso, carenature grigio scuro"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:acdbf86f-4fa3-5de3-a5cc-a2af35d7e5b8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402 B",
+        "roadNumber": "E402 130",
+        "livery": "Intercity Sun",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

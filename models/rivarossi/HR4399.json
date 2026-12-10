@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4399",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4399",
+    "description": {
+      "en": "FS, sleeping coach MU ‘73 in TEN livery, aluminium roof, rounded FS logo + “Railtour” logo, ep. IV",
+      "it": "FS, carrozza letti MU ‘73 in livrea TEN, tetto color alluminio, logo FS a “televisore” + logo “Railtour”, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:75e08ba5-6e4b-5a5c-809f-d0587248d240",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MU Tipo 73",
+        "livery": "TEN",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

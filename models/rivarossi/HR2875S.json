@@ -1,0 +1,61 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2875S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2875S",
+    "description": {
+      "it": "Set di due Locomotive elettrice E 633 serie \"200\" nella livrea d'origine con pantografi tipo 52FS, articoli con numerazione di servizio diverse, entrambe motorizzate."
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c3bc2c94-52a3-5643-b831-006eb8e2f9c0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E633",
+        "livery": "blu/grigio",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:29862efb-c653-5315-b044-5d2fb5291d31",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E633",
+        "livery": "blu/grigio",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

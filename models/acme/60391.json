@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60391",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60391",
+    "description": {
+      "it": "Locomotiva elettrica FS E656 082 \"Caimano\" (1a serie) nella livrea XMPR Trenitalia con logo verde/rosso, lateralizzata, vomere, smorzatori, condizionatore, antenne, respingenti rettangolari. Serie limitata con certificato"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d16822b5-1750-5016-859f-a80b79f41cf9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 082",
+        "livery": "XMPR",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

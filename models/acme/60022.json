@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60022",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60022",
+    "description": {
+      "it": "Locomotiva elettrica E402A 012 nella livrea XMPR Trenitalia logo verde/rosso, pantografi 52/92, OML Mestre"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2d54144e-a618-5b8b-b52d-ee179f64495c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402 A",
+        "roadNumber": "E402 012",
+        "livery": "XMPR",
+        "depot": "Mestre",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2013",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

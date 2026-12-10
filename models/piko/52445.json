@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52445",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52445",
+    "description": {
+      "it": "Locomotiva Diesel da manovra D 141 1004 del Deposito Locomotive di Mestre nella livrea verde fasce gialle, corrimani gialli con battipiede, telo griglie, dep. Mestre"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1fa1052e-786a-55a3-9269-31816eda17e4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D141",
+        "roadNumber": "D141 1004",
+        "livery": "verde/fasce gialle",
+        "depot": "Mestre",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 152.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalBodyShell": "PLASTIC",
+        "technicalChassis": "METAL_DIE_CAST",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

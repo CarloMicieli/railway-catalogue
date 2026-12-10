@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6600",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6600",
+    "description": {
+      "en": "FS, 3-axle tarpaulin wagon Lails, “Ausiliare Milano », ep. IV-V",
+      "it": "FS, carro articolato a 3 assi telonato tipo Lails, “Ausiliare Milano”, ep. IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:87c4c89c-38ec-5d08-9cf0-da64430c9d8c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Lails",
+        "livery": "Ausiliare Milano",
+        "length": 304.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trix",
+    "name": "Trix"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trix:22767",
+    "manufacturerId": "trn:manufacturer:trix",
+    "productCode": "22767",
+    "description": {
+      "it": "T3 Museo Ferroviario Piemontese"
+    },
+    "scale": "H0",
+    "epoch": "Vm",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:76cfdb26-9a6c-5fb5-9a2d-fb6b5527ee4a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "T3",
+        "roadNumber": "N. 3",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2007",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

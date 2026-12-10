@@ -1,0 +1,82 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70101",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70101",
+    "description": {
+      "it": "“Frecciarossa” Treno 14, FS Trenitalia 4 livelli di servizio, set intermedia Business (carrozza 2) + intermedia Premium (carrozza 6) + intermedia Standard (carrozza 8), nuovo logo “Frecciarossa”"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fb6bb34e-8deb-5f00-bfb5-30d50b238e63",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "90 83 5199 062-1",
+        "livery": "“Frecciarossa” Alta Velocità",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:b9b41412-5abd-552f-9fc9-6a0072d6d6a2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "90 83 5299 437-4",
+        "livery": "“Frecciarossa” Alta Velocità",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:06857c38-68b8-5e7d-8726-dedb9e166413",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "90 83 5299 221-2",
+        "livery": "“Frecciarossa” Alta Velocità",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60162",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60162",
+    "description": {
+      "it": "Locomotiva elettrica FS E646 062 nella livrea verde/grigio, modanature, scalette larghe, prese aria origine, vomere nero"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:65e73eed-97aa-5de2-abef-f0092dfff518",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 062",
+        "livery": "verde/grigio",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Locomotiva elettrica E 646 062 nella livrea verde magnolia grigio nebbia, con scalette larghe e tientibene lunghi; unica ad aver mantenuto la configurazione delle prese d'aria originali su entrambi i lati sino alla trasformazione in navetta dei primi anni 80'. Edizione limitata"
+    },
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

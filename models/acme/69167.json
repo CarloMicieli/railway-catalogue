@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69167",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69167",
+    "description": {
+      "it": "Locomotiva elettrica E.646.041 nella livrea castano/isabella con modanature in rilievo, carrelli castano, scalette piccole, mancorrenti corti e prese d'aria ad orecchia su entrambi i lati, con calzini"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:deac0136-7cf9-5577-b38b-7e364771911b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 041",
+        "livery": "castano/isabella",
+        "series": "SECONDA SERIE",
+        "depot": "Ancona",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2017",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

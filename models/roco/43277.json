@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:43277",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "43277",
+    "description": {
+      "it": "Ruotino a razze, fanali elettrici, carboniera bassa"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:75b1c2bb-ab65-590e-8007-d13066940c6b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "880",
+        "roadNumber": "880 001",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1993",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

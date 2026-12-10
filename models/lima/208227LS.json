@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208227LS",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208227LS",
+    "description": {
+      "it": "Castano/isabella/rosso, 2 fanali, corrimani sul tetto, vomere nero, dep. Siena, cardano singolo"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:22d49e75-f088-5a7d-b619-584cf164478f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D342",
+        "roadNumber": "D342 4008",
+        "series": "ANSALDO",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1990",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

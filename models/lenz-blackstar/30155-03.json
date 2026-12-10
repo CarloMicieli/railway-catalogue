@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lenz-blackstar",
+    "name": "Lenz / Blackstar"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lenz-blackstar:30155-03",
+    "manufacturerId": "trn:manufacturer:lenz-blackstar",
+    "productCode": "30155-03",
+    "description": {
+      "it": "FS livrea verde vagone, panconi rossi, cabina aperta, DCC, ganci digitali"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e78f981-bd56-583d-85f3-065ce56c2369",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "213",
+        "roadNumber": "213 904",
+        "series": "Köf II ex DB",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2017",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

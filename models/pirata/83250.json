@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:83250",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "83250",
+    "description": {
+      "it": "FS Ln 882.1515 livrea FER, senza logo Trenitalia, ep.V-VI. Con illuminazione e decoder funzioni integrata"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2a45bf5d-690d-5a88-86a9-fb44c90aa359",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 882",
+        "roadNumber": "Ln 882 1515",
+        "livery": "FER",
+        "railcarType": "TRAILER_CAR",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

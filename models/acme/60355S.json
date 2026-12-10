@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60355S",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60355S",
+    "description": {
+      "it": "Locomotiva Diesel D.342. 015 sovralimentata nella livrea castano/isabella/rosso, 2 fanali, stato di origine, porta frontale, modanature, deposito locomotive di Torino"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:47cbb062-51a5-5b2d-a1d3-f161b22a09d1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D342",
+        "roadNumber": "D342 4015",
+        "livery": "castano/isabella/rosso",
+        "series": "ANSALDO",
+        "depot": "Torino",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "details": {
+      "it": "Predisposto per il sound. Motore a 5 poli con volano; trasmissione con doppio cardano"
+    },
+    "deliveryDate": "2015",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

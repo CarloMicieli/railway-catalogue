@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:401005",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "401005",
+    "description": {
+      "it": "SV Società Veneta, nero telaio rosso"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0efc5b32-a541-5fb4-a758-0c8e71572d5f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "T3",
+        "roadNumber": "302",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2010",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

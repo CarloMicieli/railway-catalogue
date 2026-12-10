@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2797D",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2797D",
+    "description": {
+      "it": "Locomotiva elettrica classe E652 108, livrea grigio/alluminio/rosso \"FS Mercitalia Rail\""
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a402df5e-505b-5987-a850-5ea04ecbbae9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E652",
+        "roadNumber": "E652 108",
+        "livery": "grigio/alluminio/rosso",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_FITTED"
+      }
+    ],
+    "deliveryDate": "2022",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

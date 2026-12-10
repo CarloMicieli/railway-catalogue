@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2352",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2352",
+    "description": {
+      "it": "Verde magnolia/grigio nebbia, navetta, senza modanature, con griglie laterali, dep. Genova Br."
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:948b50be-4652-5c33-a310-ea2dcc8fc4bd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 136",
+        "livery": "verde magnolia/grigio nebbia",
+        "series": "seconda serie trasformate Navetta",
+        "depot": "Genova Brignole",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2011",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1117",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1117",
+    "description": {
+      "it": "FS \"Minuetto\" MD (Diesel) in livrea regionale DTR, con illuminazione interna, ep. VI. Presa decoder PluX22"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a764283f-e2d2-5e18-a30e-d16b2e752b97",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1117",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": false,
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023/12",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

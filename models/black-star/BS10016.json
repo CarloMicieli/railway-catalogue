@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS10016",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS10016",
+    "description": {
+      "it": "Set di 2 carri tramoggia da 101m3 tipo Tagnpps \"NACCO-VERONESI\" in livrea gialla. Carri prodotti da NME in esclusiva per Black Star. Epoca VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9fc7fa6f-7906-536b-b132-2933f403c0ed",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tagnpps",
+        "roadNumber": "3783 0764 002-9",
+        "livery": "VERONESI",
+        "length": 185.0,
+        "lengthInches": 7.2834687,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:5abb55d7-f65c-5176-ae4f-c977224f6897",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tagnpps",
+        "roadNumber": "3783 0764 022-7",
+        "livery": "VERONESI",
+        "length": 185.0,
+        "lengthInches": 7.2834687,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

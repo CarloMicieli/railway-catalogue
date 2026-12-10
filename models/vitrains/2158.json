@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2158",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2158",
+    "description": {
+      "it": "ALe 840 costruz. OTO castano/isabella, pantografi 42 strisc. curvo, non motorizzata"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d141b2b7-2f14-5a70-a940-a86787560c75",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 054",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2011",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

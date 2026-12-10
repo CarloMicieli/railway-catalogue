@@ -1,0 +1,58 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45124",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45124",
+    "description": {
+      "it": "Set di due carri FS tipo P caricati con i caratteristici contenitori per il trasporto birra, (Pilsen Padova e Moretti), così come in servizio nell'epoca III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0daf0330-6861-5986-9b95-657a15e7848b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo P",
+        "length": 112.0,
+        "lengthInches": 4.409451,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:8a076c44-1480-58e7-b66b-615d4c1cec17",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo P",
+        "length": 112.0,
+        "lengthInches": 4.409451,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

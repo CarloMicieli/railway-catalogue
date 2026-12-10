@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:OS-101.3",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "OS-101.3",
+    "description": {
+      "it": "Set D443 con modanature + 4 carrozze Corbellini 1951R livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:936adeac-4d5b-5668-88e4-dea6e2ee90f4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D443",
+        "roadNumber": "D443 1001",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2013",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

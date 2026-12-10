@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:11",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "11",
+    "description": {
+      "it": "Livrea isabella/bianco/rosso, “mezzaluna” blu, fregio Ansaldo rettangolare, carenature, dep. Torino"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:012540d1-9d5d-50a4-aa6c-f5c82793a03d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D442",
+        "roadNumber": "D442 401",
+        "depot": "Torino",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

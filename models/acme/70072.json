@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70072",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70072",
+    "description": {
+      "it": "Carrozza intermedia per ETR500 Y1 RFI, in livrea blu/bianco, decal per carrozze 1 e 8"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5b00a148-c8cf-5f37-9049-520c9a941a8e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "70 83 17-98 500-8",
+        "series": "Diagnostici",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:5d6e68f2-b23a-5464-ab0a-3d6a1c0365e7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "70 83 17-98 504-0",
+        "series": "Diagnostici",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

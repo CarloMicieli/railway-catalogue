@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60383",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60383",
+    "description": {
+      "it": "Locomotiva elettrica FS E 402B 176 nella livrea XMPR completa, logo FS Trenitalia verde/rosso, SCMT, OML Napoli"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:87d03edb-6c39-533c-92aa-3f806d435bfd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402 B",
+        "roadNumber": "E402 176",
+        "livery": "XMPR",
+        "depot": "Napoli",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2014",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

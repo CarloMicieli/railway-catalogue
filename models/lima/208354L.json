@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208354L",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208354L",
+    "description": {
+      "it": "Livrea Alitalia bianca fascia verde, non motorizzata"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:75b87164-8d1a-5b1a-a918-03611ce3b8c4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 055",
+        "livery": "Alitalia",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "1993",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

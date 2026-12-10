@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60032",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60032",
+    "description": {
+      "it": "Locomotiva elettrica E402 003 prototipo nella livrea di origine rosso/grigio, pantografi 52 Sommerfeldt striscianti piatti, ed. speciale"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:92df353e-c16b-50b4-8e87-145f89b18723",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402 A",
+        "roadNumber": "E402 003",
+        "livery": "rosso/grigio",
+        "series": "PROTOTIPO",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2009",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

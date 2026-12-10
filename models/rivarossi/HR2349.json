@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2349",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2349",
+    "description": {
+      "it": "Locomotiva elettrica E428 184 con carrelli Ap 1110, ruote con tamponi in gomma, dep. Ancona"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6578c30c-e28e-50a5-b249-80c0befb1631",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E428",
+        "roadNumber": "E428 184",
+        "livery": "castano/isabella",
+        "series": "terza serie semiaerodinamica",
+        "depot": "Ancona",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "YES",
+        "dccInterface": "NEM_652",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2011",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

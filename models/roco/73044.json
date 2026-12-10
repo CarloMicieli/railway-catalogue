@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:73044",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "73044",
+    "description": {
+      "it": "Nero/rosso, cerchioni bianchi, marcatura a biacca, 1 fanale alto, carbone"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:79405f97-0849-5d95-bfe3-38440268d344",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "736",
+        "roadNumber": "736.210",
+        "series": "(ex S160 USATC)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

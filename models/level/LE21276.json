@@ -1,0 +1,43 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE21276",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE21276",
+    "description": {
+      "it": "Fanali a petrolio, serbatoi nafta, respingenti a bovolo, sopralzo carboniera basso"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ea9a27b8-695e-506c-b9d7-361020fbc225",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "851",
+        "roadNumber": "851 160",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60089",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60089",
+    "description": {
+      "it": "Locomotiva elettrica FS E655 089 nella livrea XMPR Trenitalia Cargo, nuovo logo FS, condiz., tubi blu, resp. tondi, marc. UIC, IMC MI Sm."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:07d454cb-d5b2-5dc7-a1c5-beb70e23c6af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E655 089",
+        "livery": "livrea",
+        "series": "PRIMA SERIE",
+        "depot": "Milano Smistamento",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Modello con motore 5 poli centrale e trasmissione a doppio cardano con volani per la distribuzione a tutti gli assi, luci a led bianche e rosse con inversione automatica più terzo faro, bellissimi pantografi ACME FS 52, predisposta per decoder DCC 8pin"
+    },
+    "deliveryDate": "2013",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

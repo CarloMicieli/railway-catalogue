@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4127",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4127",
+    "description": {
+      "it": "Carro tipo Gabs 31 RIV 83 I-TI 181 5 654-0 con logo FS Trenitalia Cargo XMPR, porte in lega, terrazzino e tetto alluminio, ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:90b93d27-3def-5786-8712-b38ae3c86226",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gabs",
+        "length": 247.0,
+        "lengthInches": 9.724415,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/10",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

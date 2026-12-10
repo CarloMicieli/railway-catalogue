@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2931S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2931S",
+    "description": {
+      "en": "FS, diesel shunting locomotive class 245, without side handrails, green livery with yellow stripes, period IV",
+      "it": "FS, locomotiva diesel da manovra gruppo 245, senza corrimani laterali, livrea verde con strisce gialle, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c0eb5a52-3e30-5093-98fc-f15f82445cfb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D 245",
+        "roadNumber": "D 245 ???",
+        "livery": "verde con strisce gialle",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 106.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

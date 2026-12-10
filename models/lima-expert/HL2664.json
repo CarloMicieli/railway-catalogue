@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2664",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2664",
+    "description": {
+      "en": "FS Trenitalia, electric locomotive E.464 464, “Quattroseiquattro” livery, period VI",
+      "it": "FS Trenitalia, locomotiva elettrica E.464 464, livrea “Quattroseiquattro”, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dbc07b62-f8fe-5e35-ab83-339e01812710",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.464",
+        "roadNumber": "E.464 464",
+        "livery": "Quattroseiquattro",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 179.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

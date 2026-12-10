@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2565",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2565",
+    "description": {
+      "it": "Locomotiva elettrica E428 109 nella livrea castano/isabella, prese d'aria basse e su avancorpo posteriore, tamponi in gomma, dep. Foggia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:91dd2c1f-2674-5be0-be3a-bd1cc035c27c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E428",
+        "roadNumber": "E428 109",
+        "livery": "castano/isabella",
+        "series": "seconda serie con avancorpi",
+        "depot": "Foggia",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "YES",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

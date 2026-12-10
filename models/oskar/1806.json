@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1806",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1806",
+    "description": {
+      "it": "Nera telaio rosso, valvole FS, targhe, stato definitivo"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d441df25-5ff4-5def-a912-5a7dbe2b782c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "675",
+        "roadNumber": "675 017",
+        "series": "(ex BR 38 DB / P8 KPEV)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2015",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

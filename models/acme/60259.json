@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60259",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60259",
+    "description": {
+      "it": "Locomotiva diesel elettrica da manovra Ne 120 011 con cabina corazzata e doppia marmitta, ex USATC, nella livrea verde fasce gialle e telaio rosso, carrelli e sottocassa castano, cabina corazzata, 2 marmitte"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b7e6d819-3d21-5c3d-a877-c416f2d74834",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ne 120",
+        "roadNumber": "Ne 120 011",
+        "livery": "verde con fasce gialle",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

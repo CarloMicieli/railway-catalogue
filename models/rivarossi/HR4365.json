@@ -1,0 +1,78 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4365",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4365",
+    "description": {
+      "en": "FS, 3-unit pack of coaches, castano livery, including 1 x luggage van Dz 83000, 1 x 1st class coach Az 13010 Type 1946 and 1 x 2nd class coach Bz33010 Type 1946, ep. III",
+      "it": "FS, set di 3 carrozze Tipo 1946, composto da 1 bagagliaio Dz 83000, 1 carrozza di 1a classe Az 13010 e 1 carrozza di 2a classe Bz 33010, livrea castano, ep. III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5b59a405-99c1-5035-aca3-9262245e3ac3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "bagagliaio Dz 83000",
+        "livery": "castano",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:e1ea9752-fbf4-5028-a7f3-3ab6817c222b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Az 13010",
+        "livery": "castano",
+        "serviceLevel": "FIRST",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:e59738bd-255d-5962-b0a7-24a31a19b0c7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Bz 33010",
+        "livery": "castano",
+        "serviceLevel": "SECOND",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

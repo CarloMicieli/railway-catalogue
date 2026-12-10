@@ -1,0 +1,58 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1740",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1740",
+    "description": {
+      "it": "Set elettromotrice ALe 840 027 + Le 840 026 rimorchiata (non motorizzata) con vetri di origine, delle FS ep. III. Illuminazione interna, rimorchiata con decoder funzioni integrato."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:81232de4-37e2-5453-8bfe-6349c998d3f3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 027",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "length": 322.0,
+        "lengthInches": 12.677173,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:ae7c1f78-e419-5375-8704-5cc3029ccb60",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 026",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true,
+        "length": 322.0,
+        "lengthInches": 12.677173,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/07",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

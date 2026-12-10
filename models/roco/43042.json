@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:43042",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "43042",
+    "description": {
+      "it": "Set E626 livrea grigio pietra/castano 2a serie + 3 carrozze Tipo '21 castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dca9fac4-5bb4-53ca-91ff-422de5ff974c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E626",
+        "roadNumber": "E626 057",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1990",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:pkp",
+      "name": "PKP"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60172",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60172",
+    "description": {
+      "it": "Locomotiva elettrica EU 11 007 livrea PKP, versione di origine"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:09eb1876-a6a5-5ea0-beee-f56c1857d47a",
+        "railwayCompanyId": "trn:railway-company:pkp",
+        "seriesCode": "EU11",
+        "roadNumber": "EU11-007",
+        "livery": "PKP",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2009",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

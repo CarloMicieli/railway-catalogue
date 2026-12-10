@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2767",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2767",
+    "description": {
+      "it": "Grigio/verde, fascia rossa frontale, FS Trenitalia, antenne e captatori"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fa4e21ca-3980-502c-89e0-ddd6e6197f88",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402 B",
+        "roadNumber": "E402 177",
+        "livery": "grigio/verde",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

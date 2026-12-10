@@ -1,0 +1,43 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2799",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2799",
+    "description": {
+      "it": "Livrea grigio pietra/castano, compressore meccanico, cassa di origine, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:654dfcca-b4e0-5c6a-af53-b9abe9a25e64",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E326",
+        "roadNumber": "E326 012",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lenz-blackstar",
+    "name": "Lenz / Blackstar"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lenz-blackstar:30155-02",
+    "manufacturerId": "trn:manufacturer:lenz-blackstar",
+    "productCode": "30155-02",
+    "description": {
+      "it": "FS livrea castano/isabella, panconi rossi, cabina aperta, DCC, ganci digitali"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a4438dff-2801-58f2-abe6-39d7f66af65d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "213",
+        "roadNumber": "213 907",
+        "series": "Köf II ex DB",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

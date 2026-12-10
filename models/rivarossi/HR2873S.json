@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2873S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2873S",
+    "description": {
+      "it": "FS, locomotiva elettrica E.424, livrea castano/isabella, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bf2c14da-232e-5eed-be0c-23d742d47262",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.424",
+        "roadNumber": "E.424 110",
+        "livery": "castano/isabella",
+        "depot": "Cremona",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 178.0,
+        "lengthInches": 7.007878,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

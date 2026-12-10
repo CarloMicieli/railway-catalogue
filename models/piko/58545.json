@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58545",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58545",
+    "description": {
+      "it": "Carrozza di 2 KL. Eurofima in livrea XMPR ep. V."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:55fa6e09-a087-5f9e-a31e-1b19e59752a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Eurofima",
+        "livery": "XPMR",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

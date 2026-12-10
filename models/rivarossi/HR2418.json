@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2418",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2418",
+    "description": {
+      "it": "Castano/isabella, serranda alluminio, porte frontali, separatore D'Arbela, scalette larghe"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c54dab9e-864f-5e63-b7d6-0e169ac89eeb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E424",
+        "roadNumber": "E424 047",
+        "livery": "castano/isabella",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2013",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60458",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60458",
+    "description": {
+      "it": "Locomotiva elettrica FS E636 117 nella livrea storica blu/grigio, vomere giallo, logo Trenitalia, pantografi 52 strisciante piano"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fed6e334-f506-5e2d-9159-6d4b5e803f70",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E636",
+        "roadNumber": "E636 117",
+        "livery": "blu/grigio",
+        "series": "SECONDA SERIE",
+        "depot": "Roma San Lorenzo",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62225",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62225",
+    "description": {
+      "it": "Nero telaio rosso vagone, nuova edizione, interfaccia DCC"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:668793ed-4c9a-5244-938a-3a4c8030c70c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "473",
+        "roadNumber": "473 008",
+        "series": "(ex BR 57 DB / G10 KPEV)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2007",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

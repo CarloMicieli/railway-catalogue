@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6645",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6645",
+    "description": {
+      "en": "FS, 2-unit pack Gs wagons (walls made from wooden planks), one with red rear lights, ep. IV",
+      "it": "FS, set di 2 carri Gs, cassa a doghe in legno, uno con luci di coda, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1e659414-6255-5a60-829a-cc348ebf3bdd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gs",
+        "livery": "rosso vagone",
+        "length": 121.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:1b0c79a2-83c1-5d76-8378-73c627f642c0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gs",
+        "livery": "rosso vagone",
+        "length": 121.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "details": {
+      "it": "Luci di coda\n* Esatta riproduzione delle lanterne di coda di tipo FS.\n* Le luci rosse sono funzionanti, con un realistico lampeggio asincrono tra le due lanterne.\n* L’alimentazione è garantita da una pila a bottone all’interno del carro (non fornita).\n* Il funzionamento delle luci di coda è controllato da un magnete (incluso nella confezione). Sulla testata del carro equipaggiato con luci di coda vi è un contatto reed nascosto subito sotto il tetto del carro. Avvicinando il magnete vicino alla fine del tetto di questo carro, il contatto reed viene attivato e le luci di coda vengono accese o spente."
+    },
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

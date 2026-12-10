@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PIV-81511",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PIV-81511",
+    "description": {
+      "it": "Set di 2 Carrozze composto da una vettura di 2 KL. MDVC in livrea d'origine + una vettura di 2 KL. MDVE in livrea d' origine, ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:87d20635-cd59-5c51-b480-4cd9011a3187",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC",
+        "livery": "MDVC",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:92d8aca0-0779-5e4f-b9a5-a59257cc8c59",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVE",
+        "livery": "MDVE",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q2",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52852",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52852",
+    "description": {
+      "it": "Arancio fasce gialle, logo XMPR, battipiede, O.M.R. Messina (52853 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:65b7403f-4a13-5a36-a0a2-03dd3474d4ba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D145",
+        "roadNumber": "D145 2046",
+        "livery": "arancio/fasce gialle",
+        "series": "Serie 2000 TIBB",
+        "depot": "Messina",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2021",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

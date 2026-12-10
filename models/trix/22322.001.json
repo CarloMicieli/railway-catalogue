@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trix",
+    "name": "Trix"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trix:22322.001",
+    "manufacturerId": "trn:manufacturer:trix",
+    "productCode": "22322.001",
+    "description": {
+      "it": "Versione invecchiata, con vomere frontale"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1449e050-0d93-5797-9912-c9b7e3844cf1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "460",
+        "roadNumber": "460 017",
+        "series": "(ex BR 55 DB / G8.1 KPEV)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2007",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

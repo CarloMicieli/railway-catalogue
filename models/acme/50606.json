@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50606",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50606",
+    "description": {
+      "it": "Carrozza ex UIC-Z di 2 KL. in livrea \"Frecciabianca\" ma senza iscrizioni Frecciabianca, attualmente in uso presso Trenitalia, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:02b9d814-9d0b-5783-8266-168222933580",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "livery": "frecciabianca",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

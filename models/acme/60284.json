@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60284",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60284",
+    "description": {
+      "it": "Locomotiva elettrica FS E 656 551 \"Caimano\" (6a serie) \"Navetta\" nella livrea blu/grigio con dispositivo per telecomando e comando multiplo, respingenti rettangolari, smorzatori, striscianti curvi, deposito di Firenze"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fab82f02-cda5-5acf-bce5-d99e22fcb970",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 551",
+        "livery": "blu/grigio",
+        "series": "SESTA SERIE navetta",
+        "depot": "Firenze",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2021",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

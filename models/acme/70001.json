@@ -1,0 +1,101 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70001",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70001",
+    "description": {
+      "it": "Treno 48 livrea bianco/verde, logo FS Trenitalia, confezione con 2 E404 (motorizzata + folle) con 2 pantografi monobraccio ATR95 + intermedia 1a classe (carrozza 1) + intermedia 2a classe (carrozza 7).Illuminazione interna montata di serie. Disponibile anche AC70002. Articolo con Decoder DCC già installato."
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:13805f2a-55dc-5844-b121-ab10d0f1c11f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "93 83 7 404 524-4",
+        "livery": "livrea di origine bianco/verde",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_FITTED"
+      },
+      {
+        "id": "trn:rolling-stock:5933c1ee-b0a9-5080-bd24-5fba18856ce8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "90 83 5 199 221-3",
+        "livery": "livrea di origine bianco/verde",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:71d8750a-baaa-5602-8797-52dd464cdfc3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "90 83 5 299 312-9",
+        "livery": "livrea di origine bianco/verde",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:02b4fb96-0730-5707-8730-6ca6ad95297e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "roadNumber": "93 83 7 404 527-7",
+        "livery": "livrea di origine bianco/verde",
+        "series": "POLITENSIONE",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2008",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

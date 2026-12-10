@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60174",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60174",
+    "description": {
+      "it": "Livrea XMPR FS Trenitalia, logo verde/rosso, non motorizzata"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:27e654a2-9daa-5c40-bdd0-ea46186af23b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E405",
+        "roadNumber": "E405 ???",
+        "livery": "XMPR",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

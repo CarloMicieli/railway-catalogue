@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60123",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60123",
+    "description": {
+      "it": "Locomotiva elettrica 645 335, in livrea XMPR, con fanaleria modificata, logo \"Cargo\" e portelli laterali alti, assegnata all'O.M.R. Marcianise, ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6c229591-4b35-5885-9935-74e85c73bb05",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 335",
+        "livery": "XMPR",
+        "series": "SECONDA SERIE",
+        "depot": "Marcianise",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 210.0,
+        "lengthInches": 8.267721,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70008",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70008",
+    "description": {
+      "it": "Set EuroStarCity, bigrigio/rosso, griglie e finestrini mod., pant. 52/92 Sommerfeldt + 3 carrozze"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b0ea9740-28e3-5ef1-a329-0df133cde289",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444R",
+        "roadNumber": "E444 081",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2009",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

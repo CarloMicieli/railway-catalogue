@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:privat",
+      "name": "Private railway"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40390",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40390",
+    "description": {
+      "it": "Carro complementare al treno “Nothegger” Tipo Sggmrss da 90’ AAE articolato caricato con una cassa furgonata “Nothegger” ed una cassa furgonata “TAL International”, ep. V-VI."
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d65d22f6-d66e-523a-bff5-ce875c0bafa2",
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Tipo Sggmrss",
+        "length": 340.0,
+        "lengthInches": 13.385834,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/08",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60061",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60061",
+    "description": {
+      "it": "Locomotiva diesel D 461 1001 nella livrea castano/isabella/verde"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b27002a8-46b6-58e4-b35c-060b509eec8d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D461",
+        "roadNumber": "D461 1001",
+        "livery": "castano/isabella/verde",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2005",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

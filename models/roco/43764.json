@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:43764",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "43764",
+    "description": {
+      "it": "Grigio pietra/castano 2a serie, con compressore meccanico, Museo Trieste Campo Marzio"
+    },
+    "scale": "H0",
+    "epoch": "Vm",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e5fac5ad-c5de-57af-bade-b2496d6071fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E626",
+        "roadNumber": "E626 059",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2001",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149716",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149716",
+    "description": {
+      "it": "Set 4 elementi, livrea verde/grigio, 1a serie, finestrini frontali lunghi (art. 208421 + 309659 + 208356)"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:96359208-7656-5fad-96f2-12c959e5fd43",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 032",
+        "livery": "verde/grigio",
+        "series": "prima serie",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:e1c6521e-86d6-535f-a7b5-9746bf790cc4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 601",
+        "roadNumber": "Le 601 007",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:863f9310-adaf-5b00-b526-0a5f821965d2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 481",
+        "roadNumber": "Le 481 004",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:15e75cef-43be-5dfa-a59f-1d3f3b76b95b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 007",
+        "livery": "verde/grigio",
+        "series": "prima serie",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

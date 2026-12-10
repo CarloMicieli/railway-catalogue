@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2197",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2197",
+    "description": {
+      "it": "Rimorchiata Le 840 costruzione Pozzuoli, castano/isabella "
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c6e8dede-3fbd-586f-ab6e-1a98a34b32d4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 011",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2010",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

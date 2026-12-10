@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:43614.1-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "43614.1-(1)",
+    "description": {
+      "it": "Verde/isabella, vetri tondi, costruzione Fiat Ferr. Savigliano, deposito Alessandria"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:32e02b2a-7527-5ab0-bfdc-db642ddf496c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D345",
+        "roadNumber": "D345 1088",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1992",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

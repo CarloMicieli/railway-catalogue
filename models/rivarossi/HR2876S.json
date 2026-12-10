@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2876S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2876S",
+    "description": {
+      "it": "Locomotiva elettrica E632 con pantografi 52, livrea blu/grigia con logo FS aa losanga, reostato Fusani"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:df5f2e2e-c24a-5774-aa2b-f894067e538c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E632",
+        "livery": "blu/grigio",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

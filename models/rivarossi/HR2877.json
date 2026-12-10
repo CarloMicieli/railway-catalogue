@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2877",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2877",
+    "description": {
+      "it": "Set automotore ABL “Sogliola” Agip livrea gialla + 2 carri cisterna a 2 assi (D DCC)"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e15da42e-ddd5-5dee-8df3-c201a38f6a86",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "206 / 207 / 208 Sogliola",
+        "roadNumber": "-",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2021",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

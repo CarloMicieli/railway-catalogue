@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2708-S",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2708-S",
+    "description": {
+      "it": "Trenitalia nuova livrea DTR grigio/blu/arancio, logo biciclette, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2a5ec465-ea53-5389-9ca8-2934b11ddc30",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E464",
+        "roadNumber": "E464 699",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

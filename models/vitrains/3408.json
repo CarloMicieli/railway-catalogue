@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3408",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3408",
+    "description": {
+      "it": "Automotrice elettrica (non motorizzata) Le 840 019 con vetri in origine,  illuminazione interna di serie e Decoder funzioni installato di serie, delle FS ep. III."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:15696210-ca06-5fdd-b1a1-940a4b5c4677",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 019",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true,
+        "length": 322.0,
+        "lengthInches": 12.677173,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/07",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

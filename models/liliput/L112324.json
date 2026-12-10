@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L112324",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L112324",
+    "description": {
+      "it": "Livrea verde, telaio verde, corrimani gialli, doppia griglia frontale"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5ad2c3d8-ec0a-5650-9af3-b1926521a9dc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "215 / 218 Badoni",
+        "roadNumber": "215 008",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2010",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

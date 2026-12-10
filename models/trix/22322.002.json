@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trix",
+    "name": "Trix"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trix:22322.002",
+    "manufacturerId": "trn:manufacturer:trix",
+    "productCode": "22322.002",
+    "description": {
+      "it": "Versione invecchiata, marcatura a biacca, ex G8 5220 KPEV"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:367905b0-c7dd-5f4c-928e-3731c7763ec7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "460",
+        "roadNumber": "460 025",
+        "series": "(ex BR 55 DB / G8.1 KPEV)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2007",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

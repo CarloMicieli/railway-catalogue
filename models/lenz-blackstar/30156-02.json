@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lenz-blackstar",
+    "name": "Lenz / Blackstar"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lenz-blackstar:30156-02",
+    "manufacturerId": "trn:manufacturer:lenz-blackstar",
+    "productCode": "30156-02",
+    "description": {
+      "it": "SERFER giallo cantiere, telaio nero, cabina chiusa, tetto marrone, 3 fanali, DCC, ganci dig."
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7d5cfefd-2011-5f84-ac03-8551db278ec9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "213",
+        "series": "Köf II ex DB",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

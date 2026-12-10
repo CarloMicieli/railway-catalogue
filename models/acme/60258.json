@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60258",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60258",
+    "description": {
+      "it": "Locomotiva Diesel elettrica da manovra pesante \"Truman\" Ne 120 036 delle Ferrovie dello Stato con cabina corazzata e quattro marmitte, ex USATC, nella livrea castano adottata negli anni Cinquanta, 4 marmitte, fanali su pancone"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9ff5b5c0-07f6-505e-ae4d-48f3cfafdc84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ne 120",
+        "roadNumber": "Ne 120 036",
+        "livery": "castano",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

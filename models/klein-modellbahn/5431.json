@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:5431",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "5431",
+    "description": {
+      "it": "Nera telaio rosso, cerchioni bianchi, Museo ferroviario di Trieste"
+    },
+    "scale": "H0",
+    "epoch": "Vm",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b0523d59-3116-51d9-bc00-b8587ad4062c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "728",
+        "roadNumber": "728 022",
+        "series": "(ex BR 156 ÖBB / 270 K.k.St.B.)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2007",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

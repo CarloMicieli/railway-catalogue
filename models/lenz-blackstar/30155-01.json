@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lenz-blackstar",
+    "name": "Lenz / Blackstar"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lenz-blackstar:30155-01",
+    "manufacturerId": "trn:manufacturer:lenz-blackstar",
+    "productCode": "30155-01",
+    "description": {
+      "it": "FS livrea grigio Delta, telaio nero, panconi rossi, cabina aperta, DCC, ganci digitali"
+    },
+    "scale": "H0",
+    "epoch": "IIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b11f213d-4155-5e65-8f2a-b82a14bd9fed",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "213",
+        "roadNumber": "4082",
+        "series": "Köf II ex DB",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2017",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

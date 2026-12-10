@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:L208684",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "L208684",
+    "description": {
+      "it": "MDVC navetta 3a serie, 4 fanali, vomere, costruzione FIAT-Ansaldo, dep. Verona"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:729b5ac5-695d-5ed2-bb2c-91821152b42c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D445",
+        "roadNumber": "D445 1089",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2001",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

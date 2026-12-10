@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4356",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4356",
+    "description": {
+      "it": "Set di due carrozze di 2° KL. tipo UIC-Z \"Progetto 901\"nella livrea \"Intercity Giorno\" con fascia grigia, delle FS ep. VI."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cae5574f-07bd-57f6-bf9e-58aba579ded2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "livery": "intercity giorno",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:f4f4fba8-6033-5dc6-bafb-59c11a8bfc1d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "livery": "intercity giorno",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

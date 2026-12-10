@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63278",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63278",
+    "description": {
+      "it": "Cabina aperta, stato di origine, marcatura posteriore su pancone"
+    },
+    "scale": "H0",
+    "epoch": "I",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f3e46b35-dc4f-5816-a295-7f269fde40b9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "875",
+        "roadNumber": "87530",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2008",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55124",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55124",
+    "description": {
+      "it": "Set di due carrozze a tre assi del Tipo 1931R formato da una carrozza Ciy 34.000 ed una CDiy 67.000, entrambe di terza classe ed in livrea castano/Isabella."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0e9a87e5-b480-5dfd-a3bc-df3552a73993",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1931R",
+        "roadNumber": "Ciy 34.000",
+        "livery": "castano/Isabella",
+        "serviceLevel": "THIRD",
+        "length": 150.0,
+        "lengthInches": 5.905515,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:de1d27c0-d191-5d5c-861a-7957f2e2c1a1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1931R",
+        "roadNumber": "CDiy 67.000",
+        "livery": "castano/Isabella",
+        "serviceLevel": "THIRD",
+        "length": 150.0,
+        "lengthInches": 5.905515,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q2",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

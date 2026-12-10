@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52845",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52845",
+    "description": {
+      "it": "FS, Locomotiva diesel D145 2016 nella livrea arancio fasce gialle, logo TV, corrimani con battipiede, dep. Catania"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b4d8f15f-d5ea-50b6-9836-b1eeab527d30",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D145",
+        "roadNumber": "D145 2016",
+        "livery": "arancio/fasce gialle",
+        "series": "Serie 2000 TIBB",
+        "depot": "Catania",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 175.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalBodyShell": "PLASTIC",
+        "technicalChassis": "METAL_DIE_CAST",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

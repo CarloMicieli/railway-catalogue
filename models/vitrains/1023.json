@@ -1,0 +1,63 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1023",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1023",
+    "description": {
+      "it": "Elettromotrice ALe 840.059 - Lebc 840.217 delle Ferrovie dello Stato.Il treno è composto da due elementi: la motrice Ale 840 059 II serie e la Lebc 840 217 rimorchiata convertitrice trifase nella livrea castano e isabella.Il modello è caratterizzato da respingenti molleggiati, illuminazione interna a Led, fari illuminati con led bianchi o rossi a seconda del senso di marcia, presa corrente su tutte le ruote, predisposizione per decoder, motore a 5 poli, trasmissione cardanica sui due carrelli, assali d'ottone torniti e nichelato, telaio in metallo, carrelli particolareggiato e perfettamente in scala, estrema finezza nella verniciatura e tampografia, particolari aggiuntivi molto realistici  montati in fabbrica."
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ee0093c0-eec4-59c0-a68a-8d83cc5d9c11",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 059",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:46be9d0f-2b9c-5afd-bc02-dcdef19e9ecd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Lebc 840",
+        "roadNumber": "Lebc 840 217",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2011",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

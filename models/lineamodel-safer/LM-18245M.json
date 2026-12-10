@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel-safer",
+    "name": "Lineamodel/Safer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel-safer:LM-18245M",
+    "manufacturerId": "trn:manufacturer:lineamodel-safer",
+    "productCode": "LM-18245M",
+    "description": {
+      "it": "Kit 245 verde mancorrenti con battipiede, telaio e assi in metallo, motore Faulhaber"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:15ae902d-43ce-5b3e-9ddb-2b50dee1b3a0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "245",
+        "series": "serie 0000 Badoni",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2010",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

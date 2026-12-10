@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60257",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60257",
+    "description": {
+      "it": "Locomotiva diesel elettrica da manovra pesante \"Truman\" USATC 1256, immatricolata dalle FS nello stato degli anni quaranta dopo lo sbarco alleato in Sicilia, livrea beige, un fanale centrale"
+    },
+    "scale": "H0",
+    "epoch": "IIb/IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9e23d457-25fe-552e-9b43-e11fdae880e2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ne 120",
+        "roadNumber": "U.S.A. 1256",
+        "livery": "beige",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

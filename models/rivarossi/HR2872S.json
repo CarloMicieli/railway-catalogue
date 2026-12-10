@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2872S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2872S",
+    "description": {
+      "it": "Locomotiva elettrica E.645 di 2a serie nella livrea castano/isabella senza modanature, vetri di origine, fregio castano, 12 sabbiere"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c9ee6e15-16a1-5222-8c03-6a7883a7eec6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "livery": "castano/isabella",
+        "series": "SECONDA SERIE",
+        "depot": "Reggio Calabria",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2022",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

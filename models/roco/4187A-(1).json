@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:4187A-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "4187A-(1)",
+    "description": {
+      "it": "Castano/isabella 3a serie, dep. Roma Smistamento"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c47a196e-5a2f-5998-93c8-0c4fae2390a3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E626",
+        "roadNumber": "E626 407",
+        "series": "TERZA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1980",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69602",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69602",
+    "description": {
+      "it": "Locomotiva elettrica E 652 004 prototipo, con fanali aggettanti, in livrea XMPR con logo Trenitalia a 3 colori, con le antenne come in servizio durante gli anni 2020, ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5002a26a-0c79-5cbc-b41c-205865dbfdc3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E652",
+        "roadNumber": "E652 004",
+        "livery": "XMPR",
+        "series": "PROTOTIPO",
+        "depot": "Verona",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 206.0,
+        "lengthInches": 8.110241,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2935S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2935S",
+    "description": {
+      "en": "FS, electric locomotive E.645, 1st series, Isabella livery with simplified red FS logo, pantographs 52, period V",
+      "it": "FS, locomotiva elettrica E.645, 1a serie, livrea Isabella con logo FS rosso semplificato, pantografi 52, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:31ed0b01-d4d7-500a-b1fe-5aecf7edfe1c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.645",
+        "roadNumber": "E.645 ???",
+        "livery": "Isabella",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 211.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "details": {
+      "it": "* Nuovi stampi per le carrozzerie, con riproduzione accurata di tutte le caratteristiche tipiche delle macchine di prima serie nell’ambientazione da fine anni ’80, con modifiche ai gocciolatoi delle cabine, pannelli laterali, fregio FS frontale in diverse posizioni a seconda dell’unità riprodotta, serpentina sul ricasco del tetto, scalette e corrimani coerenti con l’epoca\n* Collaudata ed affidabile meccanica con telaio articolato e scatole ingranaggi in metallo, potente motore centrale a 5 poli con trasmissione a doppio albero cardanico su entrambi gli assi dei carrelli di estremità, due ruote con anello di aderenza\n* Nuovo impianto elettrico con presa 21 poli NEM 660/21MTC per decoder DCC e DCC Sound, con predisposizione per altoparlante circolare da 23 mm oppure di tipo “sugar cube” da 11x15 mm\n* Versioni “S” con decoder sonoro ESU Loksound V5 ed altoparlante installati di serie, con suoni specifici per il modello\n* Luci bianche di testa e rosse di coda con commutazione automatica in base al senso di marcia e con possibilità di esclusione indipendente tra le due cabine, sia in analogico (tramite DIP SWITCH sulla PCB principale) che in      digitale (tramite decoder)\n* Possibilità di installazione del pattino centrale per funzionamento su sistemi a 3 rotaie, con commutazione del sistema tramite jumper sul circuito stampato\n* Portagancio NEM 362 con timone di allontanamento per aggancio corto su entrambe le testate, con possibilità di smontaggio del portagancio per allestire i frontali con tutti i particolari realistici\n* Riproduzione accurata dei pantografi Tipo 52 o 42U FS (a seconda dell’unità riprodotta) interamente in metallo con possibilità di captazione di corrente; posizione di riposo estremamente piatta e realistica\n* Carrelli U1250 con 4 o 12 sabbiere, a seconda del periodo di ambientazione; riproduzione dei cacciapietre di origine oppure dotati di captatori della Ripetizione Segnali, a seconda della versione riprodotta\n* Numerosi particolari riportati in metallo o plastica per il massimo realismo, tra cui nuovi supporti reggitabella sui panconi in fotoincisione installati in fabbrica\n\n* Livrea isabella con carrelli neri\n* Fregio FS a scudo senza baffi in posizione bassa, con sfondo rosso\n* Cabine con gocciolatoio lato macchinista ridotto e senza gocciolatoio frontale\n* Epoca V (anni ‘90/2000)\n* 4 sabbiere sui carrelli\n* Serpentina su ricasco tetto semicassa B\n* Sportellino dispositivo “Willy Vogel” su semicassa B\n* Cacciapietre con captatori della Ripetizione Segnali\n* Pantografi Tipo 52 FS con strisciante piano\n* Vomeri a lame curve con strisce gialle/nere"
+    },
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

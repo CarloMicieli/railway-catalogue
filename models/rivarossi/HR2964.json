@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2964",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2964",
+    "description": {
+      "en": "SBB, tilting high-speed train type ETR 470 silver livery with blue stripe, 4-unit base set, ep. V",
+      "it": "FFS, set di 4 unità, treno ad alta velocità ad assetto variabile ETR 470, livrea argento con strisce blu, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:364be801-15e1-5484-8474-5e04793ff2fa",
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Etr 470",
+        "roadNumber": "Etr 470 ???",
+        "livery": "livrea argento con strisce blu",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": false,
+        "length": 1228.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

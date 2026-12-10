@@ -1,0 +1,68 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69569",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69569",
+    "description": {
+      "it": "FS Set di due locomotive prodotte a Vado Ligure formato dalle E 652 172 (1000 locomotiva) e 494 039 (2000 locomotiva), entrambe motorizzate, nelle livree attuali di Mercitalia Rail, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2ecd7154-edcb-510b-b879-21684370b04e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E652",
+        "roadNumber": "E652 172",
+        "livery": "XPMR",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 206.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "YES",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:1d4b5653-bc18-5cd5-b5b2-46ff753ab653",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E494",
+        "roadNumber": "E494 039",
+        "livery": "Mercitalia",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 217.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "YES",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/12",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

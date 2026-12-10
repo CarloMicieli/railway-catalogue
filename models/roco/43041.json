@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:43041",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "43041",
+    "description": {
+      "it": "Set E626 livrea nero/rosso 2a serie + 3 carrozze Tipo '21 verdi"
+    },
+    "scale": "H0",
+    "epoch": "IIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1b72b356-4a2f-556f-a01d-e7d61a1dd4d2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E626",
+        "roadNumber": "E626 050",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1990",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

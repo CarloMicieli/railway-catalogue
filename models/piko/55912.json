@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:55912",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "55912",
+    "description": {
+      "it": "Locomotiva Diesel da manovra D 141 1023 nella livrea verde fasce gialle, corrimani gialli senza battipiede, senza griglie, DCC Sound, ganci digit."
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1aeef221-b6a1-5701-80ff-5ab874f0379d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D141",
+        "roadNumber": "D141 1023",
+        "livery": "arancio/fasce gialle",
+        "depot": "Savona",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "YES",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2021",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

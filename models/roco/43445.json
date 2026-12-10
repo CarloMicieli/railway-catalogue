@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:43445",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "43445",
+    "description": {
+      "it": "Verde/isabella, vetri tondi, costruzione Fiat Ferr. Savigliano, deposito Fortezza"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:52442d06-de85-5fc4-be83-da5134d1d8c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D345",
+        "roadNumber": "D345 1085",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1985",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

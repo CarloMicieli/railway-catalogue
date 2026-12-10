@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR3026",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR3026",
+    "description": {
+      "en": "SBB, 5-tlg. Set Zwischenwagen für Hochgeschwindigkeitszug mit Neigetechnik der Reihe ETR 470, Ep. V",
+      "it": "FFS, set di 5 carrozze intermedie per il treno ad alta velocità ad assetto variabile ETR 470, livrea argento con striscia blu, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ef424d07-588e-53d8-97ad-e3e9a6e40af5",
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Etr 470",
+        "roadNumber": "Etr 470 ???",
+        "livery": "livrea argento con striscia blu",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": true,
+        "length": 1490.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

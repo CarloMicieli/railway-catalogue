@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2968S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2968S",
+    "description": {
+      "en": "FS, six-axle electric locomotive E.656, 4th series original livery, without gutter, with dampers, ep. V",
+      "it": "FS, locomotiva elettrica E.656, 4a serie, livrea di origine, senza gocciolatoio, con smorzatori, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ac0b586e-fd8c-5a7f-993c-862be6b1154b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.656",
+        "roadNumber": "E.656 ???",
+        "livery": "grigio perla/blu orientale",
+        "series": "QUARTA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 210.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

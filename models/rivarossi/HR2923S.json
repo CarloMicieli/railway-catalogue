@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:dinazzano-po-tper",
+      "name": "DINAZZANO PO/TPER"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2923S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2923S",
+    "description": {
+      "en": "Dinazzano Po/TPER, diesel shunting locomotive EffiShunter 1000, orange/grey livery, ep. VI",
+      "it": "Dinazzano Po/TPER, locomotiva diesel da manovra EffiShunter 1000, livrea arancio/grigia, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c29ab327-3065-5f4e-a183-df15f01766e3",
+        "railwayCompanyId": "trn:railway-company:dinazzano-po-tper",
+        "seriesCode": "EffiShunter 1000",
+        "roadNumber": "EffiShunter 1000 ???",
+        "livery": "arancio/grigia",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 189.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

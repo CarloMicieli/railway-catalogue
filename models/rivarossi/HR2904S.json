@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2904S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2904S",
+    "description": {
+      "it": "FS, locomotiva elettrica E.402B, nuova livrea “Frecciabianca”, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c465604c-c623-5a82-a751-f897d27c18f5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.402B",
+        "roadNumber": "E.402B 164",
+        "livery": "Frecciabianca",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 223.0,
+        "lengthInches": 8.779532,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

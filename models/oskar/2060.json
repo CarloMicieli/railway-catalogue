@@ -1,0 +1,64 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2060",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2060",
+    "description": {
+      "it": "Elettromotrice Ale 540 012 FS, pantografi 42 strisciante curvo e rimorchiata Le 540 001 attrezzata con cucina e comparto ristoro, nella livrea isabella telaio castano con fascia rossa.Automotrice FS ALe 540.012 + rimorchiata pilota Le 540.001 con comparto cucina Ep. IVa Telaio in metallo, illuminazione interna di serie, carrelli entrambi motorizzati, arredo interno completo, fanali illuminati selezionabili. Presa per decoder PluX22 con predisposizione sound, con altoparlante montato di serie. "
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f722eeb4-e55f-5f6f-a2d6-52f5f8a9da5b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 012",
+        "livery": "castano/isabella",
+        "series": "seconda serie",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:88a52b0d-fa15-54be-932e-87597e1f9958",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 540",
+        "roadNumber": "Le 540 001",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3187",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3187",
+    "description": {
+      "it": "Rimorchiata Le 840 per elettromotrici ALe 840 nella livrea castano/isabella, finestrini Klein con ghiere dei fari in alluminio.Respingenti molleggiati, illuminazione interna a Led, fari illuminati con led bianchi o rossi secondo il senso di marcia con decoder funzioni DCC integrato, presa corrente su tutte le ruote, assali d'ottone torniti e nichelato, telaio in metallo, carrelli particolareggiati e perfettamente in scala. "
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2cb80037-e7f9-51da-b31b-ca14feadb4c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 045",
+        "livery": "castano/isabella",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

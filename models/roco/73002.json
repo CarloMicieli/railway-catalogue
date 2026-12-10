@@ -1,0 +1,43 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:73002",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "73002",
+    "description": {
+      "it": "Locomotiva Diesel D 343 2015, in livrea verde isabella, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:72b0508b-a2fc-5686-bef1-7f12694e8c4c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D 343",
+        "roadNumber": "D 343 2015",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 153.0,
+        "lengthInches": 6.0236254,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023/08",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

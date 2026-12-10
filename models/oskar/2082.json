@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:trenord",
+      "name": "Trenord"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2082",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2082",
+    "description": {
+      "it": "Elettromotrice ALe 582 039 mista di 1° e 2° KL. con rimorchiata semipilota con comparto bagagli e ritirate Le 582 012, nei colori della società Trenord per il servizio sulle linee della Lombardia, ep. VI.Illuminazione interna di serie, fanali funzionanti con inversione."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:011f24aa-bdc4-56a4-b4d7-03b20693078b",
+        "railwayCompanyId": "trn:railway-company:trenord",
+        "seriesCode": "ALe 582",
+        "roadNumber": "ALe 582 039",
+        "livery": "TRENORD",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:e9e24720-6bff-5ca2-8ee5-a83f643be688",
+        "railwayCompanyId": "trn:railway-company:trenord",
+        "seriesCode": "Le 582",
+        "roadNumber": "Le 582 012",
+        "livery": "TRENORD",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q2",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

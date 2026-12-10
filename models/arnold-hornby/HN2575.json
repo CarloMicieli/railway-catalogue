@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:arnold-hornby",
+    "name": "Arnold/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:arnold-hornby:HN2575",
+    "manufacturerId": "trn:manufacturer:arnold-hornby",
+    "productCode": "HN2575",
+    "description": {
+      "en": "FS, diesel locomotive D.445, 3rd series, 4 low lamps, XMPR livery, ep. VI",
+      "it": "FS, locomotiva diesel D.445, 3a serie, 4 luci basse, livrea XMPR, ep. VI"
+    },
+    "scale": "N",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6545e6b7-3254-5e7f-821a-106f188702ac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.445",
+        "roadNumber": "E.445 ???",
+        "livery": "XMPR",
+        "series": "TERZA SERIE",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 88.0,
+        "technicalMinimumRadiusMm": 192.0,
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

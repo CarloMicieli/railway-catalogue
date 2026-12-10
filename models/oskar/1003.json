@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1003",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1003",
+    "description": {
+      "it": "Isabella/verde, 2 fanali, costruzione FIAT, dep. Taranto"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:10bd250b-93b8-5813-b21f-20863a4db33f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D341",
+        "roadNumber": "D341 1062",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2010",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

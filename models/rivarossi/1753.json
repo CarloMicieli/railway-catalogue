@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1753",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1753",
+    "description": {
+      "it": "250 ex 245 2014, livrea arancio con fasce gialle"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:afcea6e1-97da-577f-8040-be24150f4f58",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "245",
+        "roadNumber": "250 2001",
+        "series": "unificate serie 1000-2000-6000",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1996",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

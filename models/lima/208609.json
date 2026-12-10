@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208609",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208609",
+    "description": {
+      "it": "XMPR1 sperimentale, telaio blu, pantografi 52, reostato Fusani, dep. Milano C.le"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fd7f7e0d-044a-511b-a112-0bbb6bcdb0c9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E632",
+        "roadNumber": "E632 034",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1997",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

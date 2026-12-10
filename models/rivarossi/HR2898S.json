@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:rtc",
+      "name": "Rail Traction Company"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2898S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2898S",
+    "description": {
+      "it": "Locomotiva diesel da manovra tipo Effi Shunter 1000 della Rail Traction Company, livrea bianca/nera, ep. VI."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3d166807-5901-5a89-a48b-f09a91449eb6",
+        "railwayCompanyId": "trn:railway-company:rtc",
+        "seriesCode": "EffiShunter 1000",
+        "roadNumber": "744 008",
+        "livery": "bianca/nera",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 189.0,
+        "lengthInches": 7.440949,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalInteriorLights": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

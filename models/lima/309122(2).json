@@ -1,0 +1,43 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309122(2)",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309122(2)",
+    "description": {
+      "it": "Rimorchiata, verde/grigio, finestrini frontali grandi"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4e9bc3a1-18c0-58eb-950b-ecbb86f1987a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 601",
+        "roadNumber": "Le 601 011",
+        "livery": "verde/grigio",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

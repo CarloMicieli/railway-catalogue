@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51181",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51181",
+    "description": {
+      "it": "FS Carrozza bagagliaio-posta tipo DUI 97038, in livrea castano per treni diretti e locali, ep. III."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2950f476-787e-5cef-87f0-5038808e5928",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DUI 97038",
+        "roadNumber": "DUI 97038",
+        "livery": "castano",
+        "isDummy": true,
+        "length": 144.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalBodyShell": "PLASTIC",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:3359",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "3359",
+    "description": {
+      "it": "Carrozza Tipo 1951R mista 1-2 classe (38-18 550-4 AB), livrea grigio ardesia, marcatura uniforme UIC e logo FS, con contrassegni fumatori, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:904e849e-bf44-566b-a50b-c4a4036f1711",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1951R",
+        "livery": "grigio ardesia",
+        "serviceLevel": "FIRST_SECOND",
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/11",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

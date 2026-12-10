@@ -1,0 +1,70 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6561",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6561",
+    "description": {
+      "it": "Set di 3 carri refrigerati a 2 assi Hgb di cui 2 senza garitta ed 1 con garitta, a sagoma inglese, in livrea bianca con striscia rossa, ep. III."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8779c64d-31d6-5789-984c-f3a6879e3e00",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hgb",
+        "livery": "bianca",
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:682e28c3-83cc-5b54-a478-adafa1f44fb3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hgb",
+        "livery": "bianca",
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:3caf653e-d858-59c7-b8bb-7a6334e8cb5f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hgb",
+        "livery": "bianca",
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

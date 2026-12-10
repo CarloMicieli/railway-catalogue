@@ -1,0 +1,61 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4367",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4367",
+    "description": {
+      "en": "FS, 2-unit pack of coaches, Castano/Isabella livery, including 1 x 2nd class coach Bz 33010 Type 1946 with “ristoro” compartment and 1 x 2nd class coach Bz 33010, ep. II",
+      "it": "FS, set di 2 carrozze Tipo 1946, composto da 2 carrozze di 2a classe Bz 33010, una con comparto ristoro, livrea castano/Isabella, ep. III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b9ac01f6-95fc-5dc6-989c-df3143e0a69c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 46",
+        "livery": "castano/Isabella",
+        "serviceLevel": "SECOND",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:36e5e7d2-15ca-5647-bbd9-e6a525a66097",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 46",
+        "livery": "castano/Isabella",
+        "serviceLevel": "SECOND",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

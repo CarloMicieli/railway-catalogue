@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6555",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6555",
+    "description": {
+      "en": "FS, flat wagon Rgs, loaded with 2 x 20’ coil containers “Gruppo Bernardini”, ep. V",
+      "it": "FS, carro pianale a 4 assi Rgs, caricato con 2 coil container “Gruppo Bernardini” da 20 piedi, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7a5baaa7-b399-56a1-b7d5-0e5c265923f8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rgs",
+        "livery": "rosso vagone",
+        "length": 229.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

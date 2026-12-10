@@ -1,0 +1,58 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45123",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45123",
+    "description": {
+      "it": "Set di due carri FS Tipo P di cui uno con garitta entrambi con carico di casse mobili FS di varie dimensioni, così come in servizio in epoca III."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ef32b723-f7d4-553a-ab8f-0397a22944f8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo P",
+        "length": 112.0,
+        "lengthInches": 4.409451,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:6516dbfe-4425-5014-8e45-fc4a3438e8b4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo P",
+        "length": 112.0,
+        "lengthInches": 4.409451,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

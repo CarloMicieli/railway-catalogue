@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:LLFS105200UD",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "LLFS105200UD",
+    "description": {
+      "it": "BR 52 livrea grigio scuro deposito Udine, serie speciale DOC Models 25 pezzi"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a7229a22-4365-5636-a75a-c009d9f23a01",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BR 52",
+        "roadNumber": "52 3523",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2009",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

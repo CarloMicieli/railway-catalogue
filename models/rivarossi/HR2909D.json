@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2909D",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2909D",
+    "description": {
+      "en": "FS, maintenance vehicle type KLV 53, yellow “RFI” livery, period V-VI",
+      "it": "FS, draisina KLV 53, livrea gialla RFI, ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8e49daf0-3e98-5ed3-afcd-bbb9833faffa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "KLV 53",
+        "roadNumber": "KLV 53 ???",
+        "livery": "gialla",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 155.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_FITTED"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69388",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69388",
+    "description": {
+      "it": "Locomotiva elettrica E 402 147 nella livrea attuale \"Intercity Day\" e con logo a tre colori, ep. VI. Presa decoder 21 MTC"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e3228888-e1d9-5d80-9f11-643d082efb99",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402B",
+        "roadNumber": "E 402 147",
+        "livery": "Intercity Day",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 223.0,
+        "lengthInches": 8.779532,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/10",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

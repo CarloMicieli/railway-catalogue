@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60329",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60329",
+    "description": {
+      "it": "Locomotiva elettrica FS E 434 068 nella livrea castano/isabella, porte frontali, separatore D'Arbela, scalette strette, sabbiere grandi, deposito locomotive Firenze"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1a8eeb63-6d4a-559d-bbe4-2755ac937a86",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E434",
+        "roadNumber": "E434 068",
+        "livery": "castano/isabella",
+        "depot": "Firenze",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Modello in edizione limitata: 350 pezzi numerati con certificato."
+    },
+    "deliveryDate": "2014",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

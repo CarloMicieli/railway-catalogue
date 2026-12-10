@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2937S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2937S",
+    "description": {
+      "en": "FS, electric locomotive E.636, 3rd series, without gutters, Isabella livery, period V",
+      "it": "FS, locomotiva elettrica E.636, 3a serie, senza gocciolatoi frontali, livrea Isabella, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0b302daa-4249-5297-b211-3eb43f0f8287",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.636",
+        "roadNumber": "E.636 ???",
+        "livery": "Isabella",
+        "series": "TERZA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 211.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

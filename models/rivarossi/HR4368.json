@@ -1,0 +1,61 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4368",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4368",
+    "description": {
+      "en": "FS, 2-unit pack Bz 33010 Type 1946 2nd class, one with “ristoro” compartment, FS markings, grey livery, ep. III-IV",
+      "it": "FS, set di 2 carrozze Tipo 1946, composto da 2 carrozze di 2a classe Bz 33010, una con comparto ristoro, livrea grigio ardesia, marcatura FS, ep. III-IV"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0630d363-d8bf-5144-a514-46b0ce9a5017",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 46",
+        "livery": "grigio ardesia",
+        "serviceLevel": "SECOND",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:30a7c7a1-f504-5e32-98b8-755beb2992a8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 46",
+        "livery": "grigio ardesia",
+        "serviceLevel": "SECOND",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60165",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60165",
+    "description": {
+      "it": "Locomotiva elettrica FS E646 073 nella livrea verde magnolia/grigio nebbia, modanature, griglie sperimentali su un lato, dep. Milano Sm."
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:117f1454-925b-5866-a219-54ce80ea1bc8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 073",
+        "livery": "verde magnolia/grigio nebbia",
+        "series": "SECONDA SERIE",
+        "depot": "Milano Smistamento",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Locomotiva elettrica E 646.073 nella livrea verde/grigio con prese d'aria a persiana su una sola fiancata e senza prese d'aria sul tetto, ancora dotata di modanature, Dep. loc. Milano S.M. delle FS. Telaio in metallo pressofuso, motore Mashima a cinque poli con due volani e trasmissione cardanica con sospensione isostatica, scatole ingranaggi in metallo. Luci bianche/rosse con inversione a seconda della direzione di marcia, presa NEM (8 poli) per decoder digitale"
+    },
+    "deliveryDate": "2013",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

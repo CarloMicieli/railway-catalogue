@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fnm",
+      "name": "Ferrovie Nord Milano"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2924",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2924",
+    "description": {
+      "en": "FNM/Trenord, diesel locomotive EffiShunter 1000, grey/blue/green livery, ep. VI",
+      "it": "FNM/Trenord, locomotiva diesel da manovra EffiShunter 1000, livrea grigia/blu/verde, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:28ddb1af-6f5c-5f53-84da-fc01ab751fa2",
+        "railwayCompanyId": "trn:railway-company:fnm",
+        "seriesCode": "EffiShunter 1000",
+        "roadNumber": "EffiShunter 1000 ???",
+        "livery": "grigia/blu/verde",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 189.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:comofer",
+    "name": "Comofer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:comofer:200805",
+    "manufacturerId": "trn:manufacturer:comofer",
+    "productCode": "200805",
+    "description": {
+      "it": "Verde mancorrenti senza battipiede, cerchioni bianchi, costr. IMER, dep. Milano Sm."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5fddbd0d-b535-5fa7-864e-566ea74cdbc3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "245",
+        "roadNumber": "245 2145",
+        "series": "serie 2100 a bielle",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2010",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

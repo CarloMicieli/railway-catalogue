@@ -106,7 +106,7 @@
         },
         "epoch": {
           "type": "string",
-          "pattern": "^(?:I{1,3}|IV|V|VI)(?:[aAbB])?$|^(?:I{1,3}|IV|V|VI)(?:[aAbB])?/(?:I{1,3}|IV|V|VI)$|^Vm$"
+          "pattern": "^(?:I{1,3}|IV|V|VI)(?:[aAbBcC])?(?:/(?:I{1,3}|IV|V|VI)(?:[aAbBcC])?)?$|^Vm$"
         },
         "category": {
           "type": "string",
@@ -126,7 +126,7 @@
         },
         "deliveryDate": {
           "type": "string",
-          "pattern": "^(?:\\d{4}-\\d{2}-\\d{2}|[Qq][1-4]\\s\\d{4})$"
+          "pattern": "^(?:\\d{4}|\\d{4}[-/]\\d{2}|\\d{4}/[Qq][1-4]|\\d{4}-\\d{2}-\\d{2}|[Qq][1-4]\\s\\d{4})$"
         },
         "availabilityStatus": {
           "type": "string",

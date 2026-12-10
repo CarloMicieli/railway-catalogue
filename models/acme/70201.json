@@ -1,0 +1,96 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70201",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70201",
+    "description": {
+      "it": "Set Frecciarossa 1000 treno 03, carrozza 1 Executive di testa + carrozza 3 Business/Bistro (motorizzata) + carrozza 7 Standard con pantografo + carrozza 8 Standard di coda (70201D DCC, 79201 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aeea7fba-9ebf-54f8-afe5-ae71bfc14f88",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 3400 103-0 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:796d0520-6bbe-59e2-b3b0-89c781ec5fa8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 5400 303-1 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:9c50ce13-1db7-5704-87ee-5623ecf8c36d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 0400 703-3 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:cc53210c-1f87-51cd-bc1f-6650b90ec4aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 4400 803-3 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

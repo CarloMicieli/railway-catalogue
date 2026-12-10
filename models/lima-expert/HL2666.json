@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2666",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2666",
+    "description": {
+      "it": "FS, automotrice diesel ALn 668 3314, livrea pubblicitatia \"KIMBO\" bianca, vetri piani, epoca V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:57e35fab-0a4a-5e79-993b-2acabd82683a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3314",
+        "livery": "bianca KIMBO",
+        "railcarType": "POWER_CAR",
+        "isDummy": false,
+        "length": 265.0,
+        "lengthInches": 10.433077,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2811S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2811S",
+    "description": {
+      "it": "Locomotiva a vapore GR 460 con caldaia a tre duomi e marcatura a biaca, fari di tipo a petrolio illuminati a micro Led, ep. III.  Presa decoder 21MTC."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:432c185e-bf46-59d0-b3a3-5994c6601ed2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr. 460",
+        "roadNumber": "Gr. 460 030",
+        "livery": "nera",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 210.0,
+        "lengthInches": 8.267721,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

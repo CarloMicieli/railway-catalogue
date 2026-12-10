@@ -1,0 +1,158 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70204",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70204",
+    "description": {
+      "it": "Set Frecciarossa 1000 treno 28, loghi “10 anni di FRECCIAROSSA” composto da otto elementi (DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:11dad642-b256-5d32-86a4-8ea8d861f622",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 3400 128-7 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:2e8b9a42-03f3-5fe3-b6fa-cd3032e5db4b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 0400 228-1 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:0ca0f275-c6d2-5090-a332-ca8f9a602929",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 5400 328-8 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:e33a80bf-3bf1-5458-86a2-dbaa41ca5294",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 0400 428-7 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:39a2a8fd-96a6-51ab-a5e9-1375cc775299",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 0400 528-4 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:540ac4de-ec88-5c7b-867f-deb06b919ebc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 6400 628-9 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:1900bdd3-b3e3-5943-81d3-5bdd69c43732",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 0400 728-0 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:1bda446f-a3e7-5629-8e50-4036d51db009",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 4400 828-0 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

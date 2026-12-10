@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fer",
+      "name": "FER"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60042",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60042",
+    "description": {
+      "it": "Locomotiva elettrica FS E464 902 FER bianco/rosso/verde, pantografi Sommerfeldt"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:09a601ac-fb55-5f4b-843c-5bfa4f0a5af3",
+        "railwayCompanyId": "trn:railway-company:fer",
+        "seriesCode": "E464",
+        "roadNumber": "E464 902 ER",
+        "livery": "bianco/rosso/verde",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2006",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

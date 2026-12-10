@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45117",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45117",
+    "description": {
+      "it": "FS Set di due carri Poz Tipo 1920 di cui uno con sostegni per gruette ed uno con respingenti originali a bovolo, ep. III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cbd9b62f-3468-5bdd-8bdc-973b61e160cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1920",
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:3f00edf2-3413-51c8-a99a-a7f73da79069",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1920",
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/11",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

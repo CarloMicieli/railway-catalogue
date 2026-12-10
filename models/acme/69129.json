@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69129",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69129",
+    "description": {
+      "it": "Locomotiva elettrica FS E645 064 nella livrea castano/isabella, modanature, scalette larghe, tientibene corti, prese aria origine"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8e030988-8026-5c85-a3b9-3c0f290883d0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 064",
+        "livery": "castano/isabella",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "details": {
+      "it": "Locomotiva elettrica E 645.064 di seconda serie con modanature in EDIZIONE LIMITATA, modello mai realizzato in precedenza con scalette larghe e tientibene corti, verniciatura in castano esclusivamente al di sotto dei pantografi, vomeri monocolore e prese d'aria ad orecchio su entambi i lati, modello di pregiatissima fattura, luci in cabina in base al senso di marcia, predisposizione al sistema digitale tramite decoder a 21 poli, predisposizione al sound, luci bianco/rosse ad inversione automatica in base al senso di marcia, sistema Nem, Lunghezza <21,0> Cm. , Ep. IV, scala H0."
+    },
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

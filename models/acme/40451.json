@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40451",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40451",
+    "description": {
+      "it": "Carro per trasporto auto al seguito tipo DDm nella livrea grigio/ardesia con logo a losanga e ambientato in epoca V, per il periodo nel decennio 1985-1995."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:58169e29-bde3-5a78-84b7-95b84c9ebaa0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo DDm",
+        "livery": "grigio ardesia",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/07",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

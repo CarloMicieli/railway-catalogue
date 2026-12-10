@@ -1,0 +1,79 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4326",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4326",
+    "description": {
+      "it": "FS, set di 3 carrozze, composto da 1 carrozza di 1a classe tipo 1946 Az13010 e 2 carrozze di 2a classe tipo 1946 Bz33010, livrea grigia, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2ba97566-6b1d-5759-8a57-f9799469ca87",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Az13010",
+        "livery": "castano/isabella",
+        "serviceLevel": "FIRST",
+        "length": 263.0,
+        "lengthInches": 10.354337,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:12bf9b0e-e1bc-5b8e-85f2-cc705aab073a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Cz33010",
+        "livery": "castano/isabella",
+        "serviceLevel": "THIRD",
+        "length": 263.0,
+        "lengthInches": 10.354337,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:55a09575-5668-5085-8510-838eae74df3e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Cz33010",
+        "livery": "castano/isabella",
+        "serviceLevel": "THIRD",
+        "length": 263.0,
+        "lengthInches": 10.354337,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55289L",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55289L",
+    "description": {
+      "it": "Set formato da una carrozza Az23000, una cazzozza Bz33000 e una carrozza Bz33000 con comparto ristoro, in livrea grigio ardesia, senza pittogrammi, così come in servizio negli anni Settanta."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e2e6aa6-5d7a-59ea-bb05-44cca2aa1fae",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Az 13000",
+        "livery": "grigio ardesia",
+        "serviceLevel": "FIRST",
+        "length": 262.0,
+        "lengthInches": 10.314966,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:86621b3b-caca-511c-aecd-1925190104b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Bz 33000",
+        "livery": "grigio ardesia",
+        "serviceLevel": "SECOND",
+        "length": 262.0,
+        "lengthInches": 10.314966,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:e08caa5e-f9bf-5dff-a052-e24e91ca4b1b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Bz 33000",
+        "livery": "grigio ardesia",
+        "serviceLevel": "SECOND",
+        "length": 262.0,
+        "lengthInches": 10.314966,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

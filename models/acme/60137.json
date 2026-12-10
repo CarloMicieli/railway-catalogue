@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60137",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60137",
+    "description": {
+      "it": "Locomotiva elettrica FS E646 178 nella livrea verde/grigio nebbia, baffo verde frontale, imperiale marrone nella parte dei pantografi, con griglie"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:584469a5-b23d-527e-bf0b-a99ac3cc4972",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 178",
+        "livery": "verde magnolia/grigio nebbia",
+        "series": "SECONDA SERIE Trasformate Navetta",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Motore a 5 poli con volano, doppia trasmissione cardanica; fari illuminati a LED bianchi e rossi, funzionanti a seconda del senso di marcia."
+    },
+    "deliveryDate": "2017",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69392",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69392",
+    "description": {
+      "it": "Locomotiva elettrica FS E656 291 \"Caimano\" (3a serie) nella livrea blu/grigio, smorzatori antiserpeggio, striscianti piani, deposito Milano Sm."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:14f0853f-9cc6-5745-a2bd-4cbe39544872",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 291",
+        "livery": "blu/grigio",
+        "series": "TERZA SERIE",
+        "depot": "Milano Smistamento",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "details": {
+      "it": "Locomotiva elettrica E 656 291 di 3^ serie \"Caimano\" Dep. Milano SM in livrea di origine con smorzatori antiserpeggio, modelli di nuova costruzione con meccanica rinnovata, luci indipendenti bianco/rosso in testa e coda anche nella versione analogica e in base al senso di marcia, terzo faro attivo, illuminazione cabine, illuminazione corridoio AT, numerosi i dettagli riportati, tra cui portafanali, tuberie, ammortizzatori e riproduzione dei motori sui carrelli, predisposizione al sistema digitale tramite decoder a 21 poli, predisposizione al sonoro"
+    },
+    "deliveryDate": "2021",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

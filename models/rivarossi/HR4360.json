@@ -1,0 +1,79 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4360",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4360",
+    "description": {
+      "en": "FS, 3-unit pack of coaches “Rapido 904-905” including 1 CIWL restaurant coach WR 1925T, 1 x 1st class coach UIC-X ‘68 and 1 x 2nd class coach in grey livery with red stripe, ep. IV",
+      "it": "FS, set di 3 carrozze “Rapido 904-905”, composto da 1 ristorante CIWL 1925T “Pistoiesi”, 1 UIC-X ‘68 di 1a cl. e 1 UIC-X ‘68 di 2a cl. livrea grigia, fascia rossa, ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1f7ed61c-da1e-550f-922e-732ed70afbfe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "livery": "grigio ardesia",
+        "serviceLevel": "FIRST",
+        "length": 303.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:dd16d4e2-0e0b-5ada-b3c3-3f32753985b4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "livery": "grigio ardesia",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:76dc261d-1f93-5f8f-867e-859ed526bea1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ristorante CIWL 1925T",
+        "livery": "CIWL",
+        "length": 267.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "details": {
+      "it": "Carrozza ristorante WR 1925T “Pistoiesi” ex CIWL\n* Nuovi stampi per cassa, vetri e telaio della ristorante WR 1925T “Pistoiesi”, tipologia di carrozza mai prodotta in precedenza da Rivarossi.\n* Riproduzione dettagliata delle nuove apparecchiature sottocassa, del tetto, delle testate ricostruite e dei dettagli sulle fiancate.\n* Interni coerentemente modificati.\n* Versione con testate ricostruite ed intercomunicanti tubolari.\n* Carrelli M4p.\n* Livrea CIWL con emblema a centro cassa e fascia rossa “alta velocità” indicante l’abilitazione ai 180 km/h.\n* Cinematismo di aggancio corto a norma NEM 362.\n* Targhe di percorrenza specifiche in fotoincisione fornite in bustina\n\nCarrozze UIC-X\n* Carrozze tipo 1968 con carrelli MDfd di 1ª o 2ª classe.\n* Livrea grigio ardesia con fascia rossa “alta velocità” indicante l’abilitazione ai 180 km/h.\n* Nuovi predellini sulle porte di salita.\n* Nuova riproduzione dei freni a disco sui carrelli.\n* Numerazioni inedite.\n* Cinematismo di aggancio corto a norma NEM 362.\n* Targhe di percorrenza specifiche in fotoincisione fornite in bustina."
+    },
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

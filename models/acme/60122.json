@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60122",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60122",
+    "description": {
+      "it": "Locomotiva elettrica 645 047, livrea Isabella con vomere rosso, deposito locomotive di Milano smistamento, ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4b6aaadb-fb0b-53c1-aad9-c2a84f8d9d0b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E 645",
+        "roadNumber": "E 645 047",
+        "livery": "isabella",
+        "series": "SECONDA SERIE",
+        "depot": "Milano Smistamento",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 210.0,
+        "lengthInches": 8.267721,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

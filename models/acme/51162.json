@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51162",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51162",
+    "description": {
+      "it": "Bagagliaio postale a due assi con cassa in legno Tipo DUI 1909 in livrea grigio ardesia, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d5963088-091e-5581-8907-2e53590e630e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DUI 1909",
+        "roadNumber": "DUI 96704",
+        "livery": "grigio ardesia",
+        "length": 144.0,
+        "lengthInches": 5.6692944,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/08",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

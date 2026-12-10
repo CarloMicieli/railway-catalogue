@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60493",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60493",
+    "description": {
+      "it": "Locomotiva elettrica FS E652 123 nella livrea XMPR2, logo FS Trenitalia, vomere rosso, condotte alte, deposito Cervignano"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f34067b2-cb25-5a32-a283-6f3d14bd66e3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E652",
+        "roadNumber": "E652 123",
+        "livery": "XMPR2",
+        "depot": "Cervignano",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Pantografi FS 52, Motore centrale con volani e trasmissione cardanica su entrambi i carrelli, presa per decoder a 21 pin con predisposizione sound Loudspeaker da 23mm, fari illuminati bianco/rosso anche il terzo faro con micro led."
+    },
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

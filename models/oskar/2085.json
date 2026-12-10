@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:trenord",
+      "name": "Trenord"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2085",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2085",
+    "description": {
+      "it": "Rimorchiata intermedia Le 763 128 di 2° KL. in livrea TRENORD, ep. VI. Illuminazione interna di serie."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6573aa80-2e72-507d-96c6-ea3bc3bed194",
+        "railwayCompanyId": "trn:railway-company:trenord",
+        "seriesCode": "Le 763",
+        "roadNumber": "Le 763 128",
+        "livery": "TRENORD",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES"
+      }
+    ]
+  }
+}

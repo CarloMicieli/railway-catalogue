@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:db-italia",
+      "name": "DB Italia"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:21683",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "21683",
+    "description": {
+      "it": "Locomotiva Elettrica E.191 DB Italia"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "AC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f6c467f2-65c3-50bf-af9e-8d949b390e3b",
+        "railwayCompanyId": "trn:railway-company:db-italia",
+        "seriesCode": "E191",
+        "roadNumber": "E191 ???",
+        "livery": "rossa",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 218.0,
+        "technicalMinimumRadiusMm": 358.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalBodyShell": "PLASTIC",
+        "technicalChassis": "METAL_DIE_CAST",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

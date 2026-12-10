@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:arnold-hornby",
+    "name": "Arnold/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:arnold-hornby:HN2625S",
+    "manufacturerId": "trn:manufacturer:arnold-hornby",
+    "productCode": "HN2625S",
+    "description": {
+      "en": "FS, heavy articulated six-axle electric locomotive class E.645 in castano/isabella livery with aluminium embellishments, black bogies and big steps, ep. IV",
+      "it": "FS, locomotiva elettrica gruppo E.645, livrea “Castano/Isabella” con modanature, carrelli neri, scalette grandi, ep. IV"
+    },
+    "scale": "N",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:13f2d646-451a-536c-8d29-aed26f2908a5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.645",
+        "roadNumber": "E.645 ???",
+        "livery": "castano/Isabella",
+        "series": "SECONDA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 114.0,
+        "technicalMinimumRadiusMm": 192.0,
+        "technicalCouplingSocket": "NEM_355",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

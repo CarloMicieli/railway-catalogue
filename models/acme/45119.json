@@ -1,0 +1,60 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45119",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45119",
+    "description": {
+      "it": "Set di due carri FS Poz Tipo 1920 in epoca III, della Società Dalmine Spa caricati con tubi di acciaio."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:be0956c8-20f5-577a-97da-05e34fd7ad0b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Poz Tipo 1920",
+        "isDummy": true,
+        "length": 182.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalBodyShell": "PLASTIC",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:ec57be62-5dde-5a61-9132-788f0ba04c6a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Poz Tipo 1920",
+        "isDummy": true,
+        "length": 182.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalBodyShell": "PLASTIC",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55278",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55278",
+    "description": {
+      "it": "Set di due carrozze letti di cui una Tipo Ub 3830 con riscaldamento a gasolio ed una Tipo MU 4858, entrambe del parco italiano, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:62a9fa28-a155-5298-af97-55fef43f15e8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Ub 3830"
+      },
+      {
+        "id": "trn:rolling-stock:01ffc3db-c86d-5951-bee1-4c12014f52e6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo MU 4858"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

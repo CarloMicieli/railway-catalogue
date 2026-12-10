@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2055",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2055",
+    "description": {
+      "it": "FS Automotrice Diesel Breda ALn 56 2037 livrea blu cobalto grigio e bianco ANTINFORTUNISTICA, ep.IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:158bda98-1d03-56a4-a25c-e615ef8be90b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2037",
+        "livery": "blu cobalto grigio e bianco",
+        "railcarType": "POWER_CAR",
+        "isDummy": false,
+        "length": 255.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalFlywheelFitted": "NO",
+        "technicalBodyShell": "PLASTIC",
+        "technicalChassis": "METAL_DIE_CAST",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "EDIZIONE LIMITATA E NUMERATA 500 PEZZI CON LIBRO (libretto fotografico con immagini e dati tecnici dell'automotrice)"
+    },
+    "deliveryDate": "2024/01",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

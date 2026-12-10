@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sirti",
+      "name": "SIRTI"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2910",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2910",
+    "description": {
+      "en": "Maintenance vehicle type KLV 53, yellow livery, “Sirti”, period V",
+      "it": "Draisina KLV 53, livrea gialla, “Sirti”, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d4d380b2-591e-5e98-8ed7-9234ba3c8c9b",
+        "railwayCompanyId": "trn:railway-company:sirti",
+        "seriesCode": "KLV 53",
+        "roadNumber": "KLV 53 ???",
+        "livery": "gialla",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 155.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

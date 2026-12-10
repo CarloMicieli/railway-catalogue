@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51172",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51172",
+    "description": {
+      "it": "Carrozza cellulare per detenuti, tipo 1953R in livrea grigio ardesia, ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:29f8c6a1-7406-5fe8-b978-dc5d81610363",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1953R",
+        "roadNumber": "Kz 48603",
+        "livery": "grigio ardesia",
+        "length": 220.0,
+        "lengthInches": 8.661422,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/07",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4359",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4359",
+    "description": {
+      "it": "FS, set di 3 carrozze IC 507/530 “Sila”, Torino - Reggio Calabria, livrea “Intercity Plus”, composto da 2 carrozze salone Gran Confort 1985 e 1 carrozza ristorante Gran Confort WR83 con tetto liscio, ep. Vb"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e6d08d25-1c5b-56e3-ae83-36cc19871f1b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 1985",
+        "livery": "Intercity Plus",
+        "serviceLevel": "FIRST",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:79b1c4d7-858a-5432-8769-22f3f5721235",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 1985",
+        "livery": "Intercity Plus",
+        "serviceLevel": "FIRST",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:49afd8cc-0c6f-55db-a166-db5f16452832",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort WR83",
+        "livery": "Intercity Plus",
+        "serviceLevel": "FIRST",
+        "length": 303.0,
+        "lengthInches": 11.92914,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

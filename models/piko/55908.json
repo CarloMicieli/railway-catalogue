@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:55908",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "55908",
+    "description": {
+      "it": "Arancio fasce gialle, logo TV, corrimani con battipiede, dep. Catania, DCC Sound, ganci dig."
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:282a3dc5-cbd2-564d-8883-d3894beb18ce",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D145",
+        "roadNumber": "D145 2016",
+        "livery": "arancio/fasce gialle",
+        "series": "Serie 2000 TIBB",
+        "depot": "Catania",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

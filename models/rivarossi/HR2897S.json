@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:mercitalia",
+      "name": "Mercitalia"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2897S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2897S",
+    "description": {
+      "it": "Mercitalia Shunting & Terminal, locomotiva diesel da manovra EffiShunter 1000, livrea rossa/grigia con strisce bianche, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:51f46bbd-b83f-5b41-9563-2912ec5ccd30",
+        "railwayCompanyId": "trn:railway-company:mercitalia",
+        "seriesCode": "EffiShunter 1000",
+        "roadNumber": "744 002",
+        "livery": "rossa/grigia con strisce bianche",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 189.0,
+        "lengthInches": 7.440949,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalInteriorLights": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

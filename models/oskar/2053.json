@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2053",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2053",
+    "description": {
+      "it": "Automotrice diesel Breda \"PULCINAIA\" ALdn 32.2060 in livrea castano isabella, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cdd539e1-f9e2-5ea4-a649-cfdac15c2557",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALdn 32",
+        "roadNumber": "ALdn 32.2060",
+        "livery": "castano/isabella",
+        "railcarType": "POWER_CAR",
+        "isDummy": false,
+        "length": 255.0,
+        "lengthInches": 10.039375,
+        "technicalMinimumRadiusMm": 420.0,
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

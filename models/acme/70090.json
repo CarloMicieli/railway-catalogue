@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70090",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70090",
+    "description": {
+      "it": "Elettrotreno ETR 250 “Arlecchino”. Set di quattro elementi, stato anni settanta con terzo faro sul frontale."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:18c6dddc-1f2f-5272-8c20-0f220460608c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Etr 250",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": false,
+        "length": 1120.0,
+        "lengthInches": 44.094513,
+        "technicalMinimumRadiusMm": 450.0,
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2023/12",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

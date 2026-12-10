@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:mercitalia",
+      "name": "Mercitalia"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2932S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2932S",
+    "description": {
+      "en": "Mercitalia Shunting & Terminal, diesel shunting locomotive class 245, red/dark grey livery with white stripes, period VI",
+      "it": "Mercitalia Shunting & Terminal, locomotiva diesel da manovra gruppo 245, livrea rossa/grigio scura con strisce bianche, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d5b8f832-acca-5b59-9d3f-d129465b8e1c",
+        "railwayCompanyId": "trn:railway-company:mercitalia",
+        "seriesCode": "D 245",
+        "roadNumber": "D 245 ???",
+        "livery": "rossa/grigio scura con strisce bianche",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 106.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star-ree-modeles",
+    "name": "Black Star/REE Modeles"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star-ree-modeles:BS00012",
+    "manufacturerId": "trn:manufacturer:black-star-ree-modeles",
+    "productCode": "BS00012",
+    "description": {
+      "it": "FS livrea nera, marcatura a biacca (S DCC Sound, fumogeno)"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3b037423-f8d3-5ec5-90ff-09786f00c0d7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "831",
+        "roadNumber": "831 001",
+        "series": "(ex S100 USATC)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2021",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

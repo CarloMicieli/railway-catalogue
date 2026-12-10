@@ -1,0 +1,63 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70016",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70016",
+    "description": {
+      "it": "Coppia di elettromotrici tipo ALe 880 070 + Le 880 071 in livrea grigio rosso esposizione New York 1939. Illuminazione interna di serie. Articolo in Edizione limitata."
+    },
+    "scale": "H0",
+    "epoch": "IIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f66a2aa4-81dc-5e6a-b3ea-da68bcdc523c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 88",
+        "roadNumber": "ALe 88 0070",
+        "livery": "grigio/rosso",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:00fae364-3944-5d08-9419-8851453b6352",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 88",
+        "roadNumber": "ALe 88 0071",
+        "livery": "grigio/rosso",
+        "electricMultipleUnitType": "POWER_CAR",
+        "isDummy": true,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2011",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

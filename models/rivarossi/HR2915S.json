@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2915S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2915S",
+    "description": {
+      "en": "FS, steam locomotive Gr. 685, 1st series, with short boiler and electric lamps, period III",
+      "it": "FS, locomotiva a vapore Gr. 685, 1a serie, con caldaia corta e fanali elettrici, ep. III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:26071de2-6a52-50dd-9e44-fab7a1c0bf84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 685",
+        "roadNumber": "Gr 685 ???",
+        "livery": "nera",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 210.0,
+        "technicalMinimumRadiusMm": 420.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

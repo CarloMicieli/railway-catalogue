@@ -1,0 +1,96 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4324",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4324",
+    "description": {
+      "it": "FS, set di 4 carrozze “Treno Azzurro”, composto da 2 carrozze di 1a classe tipo 1946 Az13010 e 2 carrozze di 2a classe tipo 1946 Bz33010, una con scompartimento ristoro, ep. IIIb"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:71b4ee7c-fc78-54c0-8c1e-41433458afa8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Az13010",
+        "livery": "Treno Azzurro",
+        "serviceLevel": "FIRST",
+        "length": 263.0,
+        "lengthInches": 10.354337,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:f9836b6a-592f-5ad3-b01c-c136e1e31877",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Az13010",
+        "livery": "Treno Azzurro",
+        "serviceLevel": "FIRST",
+        "length": 263.0,
+        "lengthInches": 10.354337,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:e384d4d6-907f-5089-9c6f-5c489efec37b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Bz33010",
+        "livery": "Treno Azzurro",
+        "serviceLevel": "SECOND",
+        "length": 263.0,
+        "lengthInches": 10.354337,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:dccc65b4-9b34-550e-ac69-ddb6db2ae7a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Bz33010",
+        "livery": "Treno Azzurro",
+        "serviceLevel": "SECOND",
+        "length": 263.0,
+        "lengthInches": 10.354337,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

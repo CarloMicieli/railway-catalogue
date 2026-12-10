@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2956S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2956S",
+    "description": {
+      "en": "FS, steam tender locomotive Gr. 940, with oil lamps, ep. III",
+      "it": "FS, locomotiva a vapore Gr. 940, con fanali a petrolio, ep. III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:152312c1-cc43-5c86-944c-c2b9f490cef1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 940",
+        "roadNumber": "Gr 940 ???",
+        "livery": "nera",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 152.0,
+        "technicalMinimumRadiusMm": 420.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "details": {
+      "it": "* Nuovo impianto elettrico con interfaccia per decoder (NEM 662)\n* Nuovo impianto sonoro, con altoparlante “sugar cube” 11 x 15 mm\n* Versioni DCC Sound di fabbrica, mai prodotte in precedenza\n* Nuova riproduzione della traversa completa del carrello anteriore\n* Nuovi dettagli su caldaia, cabina e sottocassa differenziati in base all’epoca\n* Numerazioni inedite"
+    },
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

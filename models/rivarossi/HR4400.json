@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4400",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4400",
+    "description": {
+      "en": "FS, sleeping coach type MU ‘73 in CIWL livery with emblem, ep. IV",
+      "it": "FS, carrozza letti tipo MU ‘73 in livrea CIWL con emblema, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5011983c-6591-5ce4-b5e4-68eb4ae4e6a5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MU Tipo 73",
+        "livery": "CIWL",
+        "length": 262.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60265",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60265",
+    "description": {
+      "it": "Locomotiva elettrica FS E 655 528 \"Caimano\" nella livrea di origine blu/grigio con logo Trenitalia Cargo, fregio bianco su un solo frontale, condizionatori, striscianti piatti"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b69d9c96-185d-5ead-8606-78989afffa16",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E655 528",
+        "livery": "blu/grigio",
+        "series": "QUINTA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Tre fari illuminati in testa e due luci in coda, seguono la direzione di marcia. Modello predisposto per l'inserimento di sistema sonoro."
+    },
+    "deliveryDate": "2018",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

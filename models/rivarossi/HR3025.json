@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:cisalpino",
+      "name": "Cisalpino"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR3025",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR3025",
+    "description": {
+      "en": "Cisalpino, tilting high-speed train type ETR 470 in original livery, 5-unit pack additional intermediate coaches, ep. V",
+      "it": "Cisalpino, set di 5 carrozze intermedie per il treno ad alta velocità ad assetto variabile ETR 470, livrea originale, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:23914e84-1197-53f9-a288-5b15596af044",
+        "railwayCompanyId": "trn:railway-company:cisalpino",
+        "seriesCode": "Etr 470",
+        "roadNumber": "Etr 470 ???",
+        "livery": "livrea d'origine con fascia anteriore rossa",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": true,
+        "length": 1490.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

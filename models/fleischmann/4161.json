@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:4161",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "4161",
+    "description": {
+      "it": "BR 38 (ex P8 prussiana) versione “neutrale” livrea nera, decals per versione FS"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b3e260db-cced-5cc4-9b15-eabcc81313ad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "675",
+        "roadNumber": "675 022",
+        "series": "(ex BR 38 DB / P8 KPEV)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "1982",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

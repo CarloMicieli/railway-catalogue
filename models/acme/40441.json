@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40441",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40441",
+    "description": {
+      "it": "Carro a sei assi Tipo Sa di proprietà della Società ITALSIDER S.p.A. per trasporto di lamiere in rotoli ed in bramme"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:407d01b0-70c8-5eac-9c71-232a2d79d281",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Sa",
+        "livery": "grigio",
+        "length": 192.0,
+        "lengthInches": 7.559059,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6552",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6552",
+    "description": {
+      "en": "FS, 2-unit set of sliding walls wagon Habillss, XMPR livery, ep. V-VI",
+      "it": "FS, 4-axle stake wagon Res, green livery, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:447d9eef-1ddb-5b43-8b1a-57dac9f245b8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Res",
+        "livery": "verde",
+        "length": 229.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

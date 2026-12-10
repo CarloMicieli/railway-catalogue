@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69309",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69309",
+    "description": {
+      "it": "Locomotiva elettrica FS E 447 074 in livrea di origine blu orientale/grigio perla senza modanature, strisciante curvo, dopo la modifica del rapporto di trasmissione avvenuta nel 1986."
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:66f16bec-89e6-519a-8b80-45a29a61e816",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E447",
+        "roadNumber": "E447 074",
+        "livery": "blu/grigio",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

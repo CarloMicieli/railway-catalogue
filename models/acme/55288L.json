@@ -1,0 +1,63 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55288L",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55288L",
+    "description": {
+      "it": "Set formato da una carrozza Az13000 e Bz 33000 con aeratori sul tetto, in livrea grigio ardesia, entrambe con pittogrammi, nello stato di servizio degli anni Ottanta."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9b800e18-0291-5a3c-8b60-412a1ea84571",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Az 13000",
+        "livery": "grigio ardesia",
+        "serviceLevel": "FIRST",
+        "length": 262.0,
+        "lengthInches": 10.314966,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:aa6717e2-0f7e-5913-8340-4c82c76b73da",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "roadNumber": "Bz 33000",
+        "livery": "grigio ardesia",
+        "serviceLevel": "SECOND",
+        "length": 262.0,
+        "lengthInches": 10.314966,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "availabilityStatus": "AVAILABLE"
+  }
+}

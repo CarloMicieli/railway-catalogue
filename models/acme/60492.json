@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60492",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60492",
+    "description": {
+      "it": "Locomotiva elettrica FS E652 088 nella livrea XMPR2, logo FS XMPR, vomere rosso, condotte alte, deposito Verona"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c5fdf0c3-d566-5df2-a366-133f812da104",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E652",
+        "roadNumber": "E652 088",
+        "livery": "XMPR2",
+        "depot": "Verona",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Accensione luci B/R, terzo faro e luci cabine indipendenti sia in analogico che in digitale. Motore a 5 poli \"Canon\" predisposta per Lok-sound, decoder a 21 poli."
+    },
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

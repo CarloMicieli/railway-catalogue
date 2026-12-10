@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6621",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6621",
+    "description": {
+      "en": "FS, 2-unit set of 2-axle gas tank wagons, silver livery, “Pibigas”, ep. IV",
+      "it": "FS, set di 2 carri cisterna a 2 assi per trasporto gas, livrea argento, “Pibigas”, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:241869ac-37e3-5416-ae62-85ec96e5a181",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Zgkk",
+        "livery": "argento",
+        "length": 121.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:ce4f59e3-99f4-5a54-b757-e95fc310a01e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Zgkk",
+        "livery": "argento",
+        "length": 121.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2962",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2962",
+    "description": {
+      "en": "FS, tilting high-speed train type ETR 460 “Frecciabianca”, 4-unit base set, ep. VI",
+      "it": "FS, set di 4 unità, treno ad alta velocità ad assetto variabile ETR 460, livrea “Frecciabianca”, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:070340c0-e718-5747-ad3c-cad01dd8290f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Etr 460",
+        "roadNumber": "Etr 460 ???",
+        "livery": "Frecciabianca",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": false,
+        "length": 1228.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

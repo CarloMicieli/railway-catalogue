@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2965",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2965",
+    "description": {
+      "en": "FS, six-axle electric locomotive E.656, 1st series in experimental TEE livery, ep. IV",
+      "it": "FS, locomotiva elettrica E.656, 1a serie, livrea sperimentale TEE, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bd198972-9482-5c27-8155-84daebb8d770",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E 656",
+        "roadNumber": "E 656 ???",
+        "livery": "TEE",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 210.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "* Nuovi stampi per cassa, carrelli e relative parti riportate, con riproduzione accurata di tutte le caratteristiche tipiche delle diverse serie costruttive su frontali, fiancate e tetto.\n* Affidabile meccanica con telaio articolato e scatole ingranaggi in metallo, potente motore centrale a 5 poli con trasmissione a doppio albero cardanico su entrambi gli assi dei carrelli di estremità, due ruote con anello di aderenza.\n* Impianto elettrico interamente nuovo, con presa 21 poli NEM 660/21MTC per decoder DCC e DCC Sound, con predisposizione per altoparlante “sugar cube” 11 x 15 mm.\n* Versioni “S” con decoder sonoro Hornby HM7000 ed altoparlante installati di serie, con suoni specifici per il modello.\n* Luci bianche di testa e rosse di coda con commutazione automatica in base al senso di marcia e con possibilità di esclusione indipendente tra le due cabine. Posizione dei fanali rossi coerentemente differenziata in base all’unità riprodotta.\n* Terzo faro con comando indipendente dai fanali bassi.\n* Illuminazione interna di entrambe le cabine e del corridoio laterale con comando indipendente.\n* Possibilità di installazione del pattino centrale per funzionamento su sistemi a 3 rotaie, con commutazione del sistema tramite jumper sul circuito stampato."
+    },
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

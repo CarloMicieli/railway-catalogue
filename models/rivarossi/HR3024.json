@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR3024",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR3024",
+    "description": {
+      "en": "FS, tilting high-speed train type ETR 460 “Frecciabianca”, 5-unit pack intermediate coaches, ep. VI",
+      "it": "FS, set di 5 carrozze intermedie per il treno ad alta velocità ad assetto variabile ETR 460, livrea “Frecciabianca”, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8ade571a-e884-5a87-a3b5-cf2cdc78ebc9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Etr 460",
+        "roadNumber": "Etr 460 ???",
+        "livery": "Frecciabianca",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": true,
+        "length": 1490.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

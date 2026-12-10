@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6553",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6553",
+    "description": {
+      "en": "FS, 4-axle stake wagon Res, green livery, loaded with wire coils, ep. VI",
+      "it": "FS, carro pianale a stanti a 4 assi Res, livrea verde, caricato con bobine di filo, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:02445254-c969-5c61-bff8-8c368082c161",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Res",
+        "livery": "verde",
+        "length": 229.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:73177",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "73177",
+    "description": {
+      "it": "Coppia di automotrici Diesel tipo Aln 442/448 nella livrea \"TEE\" di costruzione \"Breda\" delle FS ep. IV. Illuminazione interna di serie."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:46fd1557-a016-5cca-ba1e-793b62535a00",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 442",
+        "livery": "TEE",
+        "railcarType": "POWER_CAR",
+        "isDummy": false,
+        "length": 323.0,
+        "lengthInches": 12.716542,
+        "dccInterface": "PLUX_22",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:df920f80-e1de-5af2-841a-34814702f19b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 448",
+        "livery": "TEE",
+        "railcarType": "TRAILER_CAR",
+        "isDummy": true,
+        "length": 323.0,
+        "lengthInches": 12.716542,
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2023/09",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

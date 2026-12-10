@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star-ree-modeles",
+    "name": "Black Star/REE Modeles"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star-ree-modeles:BS00013",
+    "manufacturerId": "trn:manufacturer:black-star-ree-modeles",
+    "productCode": "BS00013",
+    "description": {
+      "it": "FS livrea nera, telaio rosso vagone, dep. Livorno (S DCC Sound, fumogeno)"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:628cb100-fd3f-5fc6-a2ea-cc6b78fb035e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "831",
+        "roadNumber": "831 004",
+        "series": "(ex S100 USATC)",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2021",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

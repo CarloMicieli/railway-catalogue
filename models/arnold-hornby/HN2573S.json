@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:arnold-hornby",
+    "name": "Arnold/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:arnold-hornby:HN2573S",
+    "manufacturerId": "trn:manufacturer:arnold-hornby",
+    "productCode": "HN2573S",
+    "description": {
+      "en": "FS, diesel locomotive D.445, 1st series, original green “Isabella” livery, flat glasses, ep. IV-V",
+      "it": "FS, locomotiva diesel D.445, 1a serie, con vetri piani, livrea d’origine verde e Isabella, ep. IV-V"
+    },
+    "scale": "N",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:797020d4-97c6-58c6-8920-60527e6c2490",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.445",
+        "roadNumber": "E.445 ???",
+        "livery": "verde/Isabella",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 88.0,
+        "technicalMinimumRadiusMm": 192.0,
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

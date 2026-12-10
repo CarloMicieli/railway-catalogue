@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60490",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60490",
+    "description": {
+      "it": "Locomotiva elettrica E.652 062 delle FS con logo \"tigre\" e pantografi FS 52, in livrea grigio perla e blu orientale, stato d'origine."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cf02eaca-a825-5fe5-8cdb-bd538d159cff",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E652",
+        "roadNumber": "E652 062",
+        "livery": "grigio/blu",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Accensione luci B/R, terzo faro con micro led e luci cabine indipendenti sia in analogico che in digitale.\nMotore a 5 poli \"Canon\" predisposta per Lok-sound, decoder a 21 poli."
+    },
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

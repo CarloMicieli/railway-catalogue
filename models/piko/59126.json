@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fnm",
+      "name": "Ferrovie Nord Milano"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:59126",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "59126",
+    "description": {
+      "it": "GTW 2/6 „Stadler” ATR 115 Ferrovia Nord Milano Ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:279a55e2-9bbf-5224-9a33-455e396880fa",
+        "railwayCompanyId": "trn:railway-company:fnm",
+        "seriesCode": "ATR 115",
+        "roadNumber": "ATR 115 ???",
+        "isDummy": false,
+        "length": 444.0,
+        "technicalMinimumRadiusMm": 358.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalBodyShell": "PLASTIC",
+        "technicalChassis": "METAL_DIE_CAST",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

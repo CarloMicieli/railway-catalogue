@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:cisalpino",
+      "name": "Cisalpino"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2963",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2963",
+    "description": {
+      "en": "Cisalpino, tilting high-speed train type ETR 470 in original livery with red front stripe, 4-unit base set, ep. V",
+      "it": "Cisalpino, set base di 4 unità, treno ad alta velocità ad assetto variabile ETR 470, livrea d’origine con fascia anteriore rossa, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2fc1a2eb-168e-5da6-8736-c3944e77915f",
+        "railwayCompanyId": "trn:railway-company:cisalpino",
+        "seriesCode": "Etr 470",
+        "roadNumber": "Etr 470 ???",
+        "livery": "livrea d'origine con fascia anteriore rossa",
+        "electricMultipleUnitType": "TRAIN_SET",
+        "isDummy": false,
+        "length": 1228.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

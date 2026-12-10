@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS10021",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS10021",
+    "description": {
+      "it": "Carro tramoggia da 101m3 tipo Tagnpps \"NACCO-VERONESI\" in livrea gialla. Carro prodotto da NME in esclusiva per Black Star. Epoca VI. Equipaggiato Con lanterne di coda lampeggianti FS, DC-DCC"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eb9627f2-d8e9-55a0-a88b-b3781b07f682",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tagnpps",
+        "roadNumber": "3783 0764 001-1",
+        "livery": "VERONESI",
+        "length": 185.0,
+        "lengthInches": 7.2834687,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

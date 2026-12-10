@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6612",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6612",
+    "description": {
+      "en": "FS, 2-unit pack of flat wagons, including 1 x Rgs wagon loaded with 2 x 20’ containers and 1 x Rgmms wagon loaded with two military vehicles M113, ep. IV-V",
+      "it": "FS, set di 2 carri pianale a 4 assi composto da 1 carro Rgs caricato con 2 container da 20 piedi e 1 carro Rgmms caricato con 2 veicoli militari M113, ep. IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:28872e41-682e-5efe-8bd9-92e367d494f2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rgs",
+        "livery": "rosso vagone",
+        "length": 229.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:c05e7854-f409-51de-aee5-c8364c8ff54c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rgmms",
+        "livery": "rosso vagone",
+        "length": 121.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

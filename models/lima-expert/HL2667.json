@@ -1,0 +1,61 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fer",
+      "name": "FER"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2667",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2667",
+    "description": {
+      "it": "FER Coppia di due Automotrici Diesel ALn 668 013 + ALn 668 018 nella livrea FER Ferrovie Emilia Romagna ep. VI."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b895da58-9e2a-5c27-920a-0559287f4650",
+        "railwayCompanyId": "trn:railway-company:fer",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 013",
+        "livery": "FER",
+        "railcarType": "POWER_CAR",
+        "isDummy": false,
+        "length": 265.0,
+        "lengthInches": 10.433077,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "dccInterface": "NEM_652",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:fc9d9462-db7a-5d93-9d9b-ba5edbbd47bd",
+        "railwayCompanyId": "trn:railway-company:fer",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 018",
+        "livery": "FER",
+        "railcarType": "POWER_CAR",
+        "isDummy": true,
+        "length": 265.0,
+        "lengthInches": 10.433077,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

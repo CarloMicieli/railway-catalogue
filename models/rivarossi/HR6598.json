@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6598",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6598",
+    "description": {
+      "en": "FS, 2-unit set of sliding walls wagon Habillss, XMPR livery, ep. V-VI",
+      "it": "FS, set di 2 carri a pareti scorrevoli Habillss, livrea XMPR, ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:989b302a-cce8-5efc-bdb4-300ea0eaa52d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Habillss",
+        "livery": "XMPR",
+        "length": 267.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:f2dfba9a-5588-5097-b02a-45b8378a55d0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Habillss",
+        "livery": "XMPR",
+        "length": 267.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

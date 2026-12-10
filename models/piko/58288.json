@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58288",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58288",
+    "description": {
+      "it": "Set di carri composto da due carri FS a telone scorrevole in epoca VI."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f912d5b0-78ea-5fc1-9491-8f7c4b51dc64",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Telonato",
+        "length": 140.0,
+        "technicalMinimumRadiusMm": 358.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:dfaec9a3-5d0c-5cff-9eea-b8aa3e8a511f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Telonato",
+        "length": 140.0,
+        "technicalMinimumRadiusMm": 358.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

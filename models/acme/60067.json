@@ -1,0 +1,63 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60067",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60067",
+    "description": {
+      "it": "Set D342 castano/isabella/rosso, stato di origine, 2 fanali, porta frontale, modanature, dep. Padova + carro riscaldo Vrz livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:644c8ba4-d49b-5430-98e1-ebb65ae4f036",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D342",
+        "roadNumber": "D342 4011",
+        "livery": "castano/isabella/rosso",
+        "series": "ANSALDO",
+        "depot": "Padova",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:33b57d0d-fe77-59c7-b32a-a8d7a04dedd8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Vrz",
+        "roadNumber": "Vrz 808 914",
+        "livery": "castano",
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "NO"
+      }
+    ],
+    "deliveryDate": "2012",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sncb",
+      "name": "Société nationale des chemins de fer belges"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51077",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51077",
+    "description": {
+      "it": "Carrozza ristorante CIWL ex 2764 “Pistoiesi” immatricolata presso le SNCB, ep.IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7c3e28c6-0615-51bf-a8d8-8eb29e268f53",
+        "railwayCompanyId": "trn:railway-company:sncb",
+        "seriesCode": "WR 2970",
+        "livery": "CIWL",
+        "passengerCarType": "DINING_CAR",
+        "length": 270.0,
+        "lengthInches": 10.629927,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:mercitalia",
+      "name": "Mercitalia"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:21680",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "21680",
+    "description": {
+      "it": "Locomotiva Elettrica E.483 Mercitalia"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "AC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e2b801c0-95af-56f6-ab98-64e4e3691da4",
+        "railwayCompanyId": "trn:railway-company:mercitalia",
+        "seriesCode": "E191",
+        "roadNumber": "E191 ???",
+        "livery": "rossa",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 217.0,
+        "technicalMinimumRadiusMm": 358.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalBodyShell": "PLASTIC",
+        "technicalChassis": "METAL_DIE_CAST",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEM_652",
+        "control": "DCC_SOUND"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

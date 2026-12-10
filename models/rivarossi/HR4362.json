@@ -1,0 +1,79 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4362",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4362",
+    "description": {
+      "en": "FS, 3-unit pack of coaches “Alpen-Express”, including 2 x 2nd coaches UIC-X in red/grey livery and 1 x luggage van UIC-X ‘70 in grey livery, ep. IV",
+      "it": "FS, set di 3 carrozze “Alpen-Express”, composto da 2 carrozze UIC-X di 2a classe in livrea rosso fegato e 1 bagagliaio UIC-X ‘70 in livrea grigio ardesia, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3d8ff822-971b-5cf3-b072-de63cf939b4a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "livery": "rosso fegato",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:566b66bc-5d7f-5bd5-a706-ea63aab4eaab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "livery": "rosso fegato",
+        "serviceLevel": "SECOND",
+        "length": 303.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:13d662c2-f178-5cc3-b31f-da0004a0f1fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 70",
+        "livery": "grigio ardesia",
+        "length": 303.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NOT_APPLICABLE",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "details": {
+      "it": "Carrozze UIC-X FS\n* Carrozze di 1ª o 2ª classe dei tipi 1968, 1975 o 1982 e bagagliaio Tipo 1970 senza carenature in livrea rosso fegato o grigio ardesia in base alla versione riprodotta, in numerazioni e varianti inedite• Nuovi predellini sulle porte di salita\n* Nuova riproduzione dei freni a disco sui carrelli\n* Targhe di percorrenza specifiche in fotoincisione fornite in bustina"
+    },
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

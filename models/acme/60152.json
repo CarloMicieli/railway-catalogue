@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60152",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60152",
+    "description": {
+      "it": "Locomotiva elettrica FS E646 022 nella livrea castano/isabella, rapporto 21/68, scalette strette, pantografi 42LR"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:996104c4-90b6-55e3-9925-62295deceb38",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 022",
+        "livery": "castano/isabella",
+        "series": "PRIMA SERIE",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Locomotiva elettrica E.646.022, con rapporto di trasmissione 21/68 e livrea originale castano/isabella. Questa locomotiva come le altre unità del gruppo 021-037 erano utilizzate sulla linea Tirrenica al traino dei pesanti Direttissimi \"Freccia del Sud\" e \"Treno del Sole\" tra il Nord Italia e la Sicilia. EDIZIONE LIMITATA. EP. III. Due fari illuminati di testa e due luci di coda, seguono la direzione di marcia. Modello predisposto per l'inserimento di sistema sonoro."
+    },
+    "deliveryDate": "2019",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

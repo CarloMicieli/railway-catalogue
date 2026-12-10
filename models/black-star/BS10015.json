@@ -1,0 +1,79 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS10015",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS10015",
+    "description": {
+      "it": "Set di 3 carri tramoggia da 101m3 tipo Tagnpps \"NACCO-VERONESI\" in livrea gialla. Carri prodotti da NME in esclusiva per Black Star. Epoca VI - Edizione limitata 120 pezzi"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5bd1dbe8-2026-58c1-9cda-a73a9d14e4da",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tagnpps",
+        "roadNumber": "3783 0764 001-1",
+        "livery": "VERONESI",
+        "length": 185.0,
+        "lengthInches": 7.2834687,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:d797e57d-d7a8-5708-b1e9-9c6f0d6f1bf0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tagnpps",
+        "roadNumber": "3783 0764 009-4",
+        "livery": "VERONESI",
+        "length": 185.0,
+        "lengthInches": 7.2834687,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      },
+      {
+        "id": "trn:rolling-stock:c842982e-75ad-5614-a03b-5fd421e2aae3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tagnpps",
+        "roadNumber": "3783 0764 018-5",
+        "livery": "VERONESI",
+        "length": 185.0,
+        "lengthInches": 7.2834687,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "NO",
+        "technicalSprungBuffers": "YES"
+      }
+    ],
+    "deliveryDate": "2023/Q1",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

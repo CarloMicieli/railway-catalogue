@@ -1,0 +1,49 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:arnold-hornby",
+    "name": "Arnold/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:arnold-hornby:HN2576",
+    "manufacturerId": "trn:manufacturer:arnold-hornby",
+    "productCode": "HN2576",
+    "description": {
+      "en": "FS, diesel locomotive D.445, 3rd series, 4 low lamps, “Intercity” livery, ep. VI",
+      "it": "FS, locomotiva diesel D.445, 3a serie, 4 luci basse, livrea “Intercity”, ep. VI"
+    },
+    "scale": "N",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:07f8e0d8-c0e6-5686-b46b-211c00c6eaad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.445",
+        "roadNumber": "E.445 ???",
+        "livery": "Intercity",
+        "series": "TERZA SERIE",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": false,
+        "length": 88.0,
+        "technicalMinimumRadiusMm": 192.0,
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalInteriorLights": "YES",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "NEXT_18",
+        "control": "DCC_READY"
+      }
+    ],
+    "deliveryDate": "2024",
+    "availabilityStatus": "ANNOUNCED"
+  }
+}

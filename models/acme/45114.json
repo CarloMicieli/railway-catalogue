@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:privat",
+      "name": "Private railway"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45114",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45114",
+    "description": {
+      "it": "Set di due carri intermodali articolati Tipo Sggmrss da 90’ di cui uno VTG caricato con una cassa furgonata “Greenlog  intermodal/Nothegger” ed una cassa telonata “Nothegger” ed uno AAE caricato con una cassa telonata ed una cassa furgonata “Nothegger”, ep. V-VI."
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d469946b-f9ec-5585-a28f-a5b68e054c80",
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Tipo Sggmrss",
+        "length": 340.0,
+        "lengthInches": 13.385834,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      },
+      {
+        "id": "trn:rolling-stock:57385dd0-596c-5526-bdbc-3dfcd04fba37",
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Tipo Sggmrss",
+        "length": 340.0,
+        "lengthInches": 13.385834,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO"
+      }
+    ],
+    "deliveryDate": "2023/08",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60472",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60472",
+    "description": {
+      "it": "Locomotiva elettrica FS E633 001 nella livrea blu/grigio senza logo \"Tigre\", senza vomeri, pantografi 52, reostato ridotto, nello stato di servizio del 1982"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:089e8cbc-4630-5054-8162-ff1050ad7106",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E633",
+        "roadNumber": "E633 001",
+        "livery": "blu/grigio",
+        "series": "PROTOTIPO",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "YES",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ],
+    "details": {
+      "it": "Accensione luci B/R, terzo faro e luci cabine indipendenti sia in analogico che in digitale. Motore a 5 poli \"Canon\" predisposta per Lok-sound, decoder a 21 poli. Edizione Limitata."
+    },
+    "deliveryDate": "2016",
+    "availabilityStatus": "AVAILABLE"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70202",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70202",
+    "description": {
+      "it": "Set Frecciarossa 1000 treno 03, carrozza 4 Premium con pantografo + carrozza 6 Standard"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6910c8bf-5357-5cf5-a2ab-21773e1130f0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 0400 403-0 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      },
+      {
+        "id": "trn:rolling-stock:7f9a209b-d3a3-5931-af41-80f0f7cabc92",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 400",
+        "roadNumber": "93 83 6400 603-2 I-TI",
+        "series": "Frecciarossa 1000",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": false,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "NO",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "control": "NO_DCC"
+      }
+    ],
+    "deliveryDate": "2020",
+    "availabilityStatus": "AVAILABLE"
+  }
+}
