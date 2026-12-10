@@ -17,5 +17,6 @@ src/railway_model.egg-info/top_level.txt
 tests/test_catalogue.py
 tests/test_identifiers.py
 tests/test_main.py
+tests/test_prompts.py
 tests/test_repository.py
 tests/test_schema.py

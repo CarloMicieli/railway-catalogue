@@ -49,7 +49,7 @@ Install the validator dependencies and run:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python3 -m pip install --requirement requirements.txt
+python3 -m pip install --editable .
 python3 scripts/validate-catalogue.py
 ```
 

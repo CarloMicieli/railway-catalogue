@@ -106,6 +106,12 @@ To skip selection for a manufacturer that already exists in the catalogue:
 railway-model create --manufacturer bigmodels
 ```
 
+Run the CLI test suite with:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
 The command derives existing manufacturers and railway companies from the JSON
 records. It can create new references during the wizard, validates the result
 against `schemas/catalogue-model-v1.schema.json`, shows the complete document
@@ -124,10 +130,9 @@ Python 3.9 or later is recommended.
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python3 -m pip install --requirement requirements.txt
+python3 -m pip install --editable .
 python3 scripts/format-catalogue.py --check
 python3 scripts/validate-catalogue.py
-python3 -m unittest discover -s tests -v
 ```
 
 The validator discovers every JSON file under `models/`, checks it against the JSON Schema, and runs cross-record checks for paths, identifiers, filenames, and references.

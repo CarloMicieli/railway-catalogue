@@ -119,7 +119,7 @@ Python 3.9 or later is recommended.
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python3 -m pip install --requirement requirements.txt
+python3 -m pip install --editable .
 python3 scripts/format-catalogue.py --check
 python3 scripts/validate-catalogue.py
 ```

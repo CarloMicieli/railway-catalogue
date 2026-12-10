@@ -9,7 +9,6 @@ on:
       - "src/**"
       - "tests/**"
       - "pyproject.toml"
-      - "requirements.txt"
       - ".githooks/**"
       - ".github/workflows/validate.yml"
   push:
@@ -22,7 +21,6 @@ on:
       - "src/**"
       - "tests/**"
       - "pyproject.toml"
-      - "requirements.txt"
       - ".githooks/**"
       - ".github/workflows/validate.yml"
 
