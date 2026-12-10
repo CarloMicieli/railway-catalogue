@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+root="$(git rev-parse --show-toplevel)"
+cd "$root"
+
+paths=()
+while IFS= read -r -d '' path; do
+    paths+=("$path")
+done < <(
+    git diff --cached --name-only --diff-filter=ACMR -z -- \
+        "models/**/*.json"
+)
+
+if ((${#paths[@]} > 0)); then
+    python3 scripts/format-catalogue.py --check "${paths[@]}"
+fi

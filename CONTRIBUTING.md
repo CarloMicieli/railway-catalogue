@@ -53,4 +53,21 @@ python3 -m pip install --requirement requirements.txt
 python3 scripts/validate-catalogue.py
 ```
 
+Format model records before committing:
+
+```bash
+python3 scripts/format-catalogue.py
+python3 scripts/format-catalogue.py --check
+```
+
+The formatter uses UTF-8, two-space indentation, and a final newline while
+preserving the existing JSON key order.
+
+To validate formatting automatically before each commit, enable the repository's
+tracked Git hooks:
+
+```bash
+git config core.hooksPath .githooks
+```
+
 Pull requests must pass the GitHub Actions validation workflow.

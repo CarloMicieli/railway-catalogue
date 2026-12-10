@@ -80,10 +80,20 @@ Python 3.9 or later is recommended.
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install --requirement requirements.txt
+python3 scripts/format-catalogue.py --check
 python3 scripts/validate-catalogue.py
 ```
 
 The validator discovers every JSON file under `models/`, checks it against the JSON Schema, and runs cross-record checks for paths, identifiers, filenames, and references.
+The formatting check enforces two-space-indented UTF-8 JSON with a final newline
+without changing key order. To apply that format, run
+`python3 scripts/format-catalogue.py`.
+
+Enable the tracked pre-commit hook to check staged model files automatically:
+
+```bash
+git config core.hooksPath .githooks
+```
 
 ## Enable GitHub Pages
 
@@ -110,4 +120,6 @@ https://someone.github.io/railway-catalogue/models
 
 ## Validation workflow
 
-GitHub Actions runs `scripts/validate-catalogue.py` for pushes to `main` and pull requests that change models, schemas, validation scripts, or the workflow.
+GitHub Actions runs `scripts/format-catalogue.py --check` and
+`scripts/validate-catalogue.py` for pushes to `main` and pull requests that
+change models, schemas, validation scripts, Git hooks, or the workflow.
