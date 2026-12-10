@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR9009",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR9009",
+    "description": {
+      "it": "FS Locomotiva elettrica E 424 323 \"Navetta\" in livrea MDVE con pantografo 42LR e 5 finestrini laterali, ep. IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "availabilityStatus": "AVAILABLE",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e99df7e4-e5ed-45ae-a577-cfa9ec0ebadc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E424",
+        "roadNumber": "E424 323",
+        "livery": "MDVE",
+        "depot": "Cremona",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": false,
+        "lengthMillimeters": 178.0,
+        "technicalMinimumRadiusMm": 360.0,
+        "technicalCouplingSocket": "NEM_362",
+        "technicalCouplingCloseCouplers": "NO",
+        "technicalCouplingDigitalShunting": "NO",
+        "technicalFlywheelFitted": "YES",
+        "technicalBodyShell": "PLASTIC",
+        "technicalChassis": "METAL_DIE_CAST",
+        "technicalInteriorLights": "NO",
+        "technicalLights": "YES",
+        "technicalSprungBuffers": "NO",
+        "dccInterface": "MTC_21",
+        "control": "DCC_READY"
+      }
+    ]
+  }
+}

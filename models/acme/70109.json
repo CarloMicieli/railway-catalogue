@@ -1,0 +1,64 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70109",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70109",
+    "description": {
+      "it": "FS Set dell'ETR 104 \"Pop\" di Trenitalia nella versione a quattro elementi utilizzato per servizi Regionali ed Interregionali in tutta Italia, ep. VI",
+      "en": "FS Set of the Trenitalia ETR 104 \"Pop\" in the four-element version used for regional and interregional services throughout Italy, ep. VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Illuminazione interna montata di serie. Disponibile anche con Sound-Decoder AC79109."
+    },
+    "deliveryDate": "2026/12",
+    "availabilityStatus": "AVAILABLE",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:899fa4cc-e2fa-48ed-86c9-1074e5c7fc73",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Etr 104",
+        "livery": "trenitalia",
+        "friendlyName": "Pop",
+        "electricMultipleUnitType": "DRIVING_CAR",
+        "isDummy": false,
+        "dccInterface": "PLUX_22",
+        "control": "DCC_READY"
+      },
+      {
+        "id": "trn:rolling-stock:f88d47fd-2d5d-4d10-9785-07a093263434",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Etr 104",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true
+      },
+      {
+        "id": "trn:rolling-stock:99ea8985-fd83-4d28-9b9e-a5b54ea8db3a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Etr 104",
+        "electricMultipleUnitType": "TRAILER_CAR",
+        "isDummy": true
+      },
+      {
+        "id": "trn:rolling-stock:c523f7fa-d39f-450a-999f-7c900d2ed712",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Etr 104",
+        "electricMultipleUnitType": "DRIVING_CAR",
+        "isDummy": true
+      }
+    ]
+  }
+}
