@@ -27,7 +27,7 @@
         "railwayCompanyId": "trn:railway-company:fs",
         "seriesCode": "Lails",
         "livery": "Ausiliare Milano",
-        "length": 304.0,
+        "lengthMillimeters": 304.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

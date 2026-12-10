@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:17095f95-a84f-4011-bae9-f5588bf8d72f",
         "livery": "bandiera",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:256c4a46-84cc-4a47-8a3c-b5693b4d2e16",
         "livery": "bandiera",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

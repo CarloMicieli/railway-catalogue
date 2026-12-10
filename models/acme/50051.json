@@ -28,7 +28,7 @@
         "roadNumber": "50 83 22-39 618-7 nB",
         "livery": "MDVC",
         "series": "Tipo 1973",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "50 83 22-39 621-1 nB",
         "livery": "MDVC",
         "series": "Tipo 1973",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -50,7 +50,7 @@
         "roadNumber": "50 83 22-39 623-7 nB",
         "livery": "MDVC",
         "series": "Tipo 1973",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -61,7 +61,7 @@
         "roadNumber": "50 83 82-39 092-4 npBD",
         "livery": "MDVC",
         "series": "Tipo 1973",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

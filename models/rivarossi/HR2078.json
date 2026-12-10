@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:46c3a64c-e082-4c12-a30c-0c26ce6f146a",
         "roadNumber": "Gr.743 301",
         "series": "Gr.743",
-        "length": 211,
+        "lengthMillimeters": 211,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

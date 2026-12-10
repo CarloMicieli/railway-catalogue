@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "series": "3a serie",
         "depot": "Ancona",
-        "length": 219,
+        "lengthMillimeters": 219,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

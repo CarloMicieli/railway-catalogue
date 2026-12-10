@@ -28,7 +28,7 @@
         "roadNumber": "50 83 91-48 132-4 DU",
         "livery": "grigio ardesia",
         "series": "Tipo 1946",
-        "length": 260,
+        "lengthMillimeters": 260,
         "isDummy": true,
         "passengerCarType": "RAILWAY_POST_OFFICE"
       }

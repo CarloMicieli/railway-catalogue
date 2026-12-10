@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "series": "E.626",
         "depot": "Napoli Smistamento",
-        "length": 172,
+        "lengthMillimeters": 172,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

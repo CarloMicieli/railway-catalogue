@@ -29,7 +29,7 @@
         "livery": "MDVC",
         "series": "2a serie",
         "depot": "Siena",
-        "length": 165,
+        "lengthMillimeters": 165,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

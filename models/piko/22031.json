@@ -26,7 +26,7 @@
         "seriesCode": "FS locomotiva diesel D 445 1009 di prima serie in livrea verde e isabella, ep. IV",
         "id": "trn:rolling-stock:282fd86c-56a7-4140-87ef-680ae35a967a",
         "series": "FS locomotiva diesel D 445 1009 di prima serie in livrea verde e isabella, ep. IV",
-        "length": 162,
+        "lengthMillimeters": 162,
         "isDummy": false
       }
     ]

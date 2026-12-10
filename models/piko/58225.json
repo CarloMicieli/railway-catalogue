@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:7fa96eae-033c-43fc-88e5-55d835314296",
         "roadNumber": "61 81 19-71 022-5 Amz",
         "series": "Eurofima",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:27f8f459-679d-4a9f-8822-57c567a3d075",
         "roadNumber": "61 81 21-71 035-3 Bmz",
         "series": "Eurofima",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -47,7 +47,7 @@
         "id": "trn:rolling-stock:899979ea-a045-4346-9594-ccec82c43f3b",
         "roadNumber": "61 81 21-71 040-3 Bmz",
         "series": "Eurofima",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:d134826b-0039-4db2-9af3-254ff47820b8",
         "roadNumber": "11 83 530 1 538-1 Eaos",
         "series": "Eaos",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:449236af-cae5-48af-a8ba-0036249a3b56",
         "roadNumber": "11 83 530 1 614-0 Eaos",
         "series": "Eaos",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       }
     ]

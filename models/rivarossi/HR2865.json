@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:c5e5d8e6-abf6-4d63-91ff-38ad1ed6b079",
         "roadNumber": "D.520 002",
         "series": "D.520",
-        "length": 190,
+        "lengthMillimeters": 190,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

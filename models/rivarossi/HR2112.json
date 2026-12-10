@@ -28,7 +28,7 @@
         "roadNumber": "E.646.028",
         "livery": "verde magnolia/grigio nebbia con modanature",
         "series": "2a serie",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

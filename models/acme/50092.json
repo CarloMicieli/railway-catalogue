@@ -28,7 +28,7 @@
         "roadNumber": "50 83 22-38 109-8 nBz",
         "livery": "grigio ardesia",
         "series": "Tipo 1965",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

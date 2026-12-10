@@ -28,7 +28,7 @@
         "roadNumber": "D.443 1001",
         "livery": "verde magnolia/isabella",
         "series": "D.443",
-        "length": 163,
+        "lengthMillimeters": 163,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

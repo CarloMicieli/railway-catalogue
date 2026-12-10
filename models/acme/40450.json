@@ -26,7 +26,7 @@
         "seriesCode": "DDm",
         "id": "trn:rolling-stock:9c492af8-22d3-436a-b3fc-a398f61d8acb",
         "series": "DDm",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

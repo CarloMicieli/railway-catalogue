@@ -26,7 +26,7 @@
         "seriesCode": "Tipo 1957R",
         "id": "trn:rolling-stock:4ca77811-0e23-4ff9-9218-a829d0af7698",
         "series": "Tipo 1957R",
-        "length": 262,
+        "lengthMillimeters": 262,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

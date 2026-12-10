@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:15a04e73-776a-44b3-bf52-107e05ef5163",
         "roadNumber": "31 83 181 4 549-1",
         "series": "Gabs",
-        "length": 252,
+        "lengthMillimeters": 252,
         "isDummy": true
       }
     ]

@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:fb208baf-2aca-44f1-9cbb-25f6c63c0821",
         "roadNumber": "Le 600 006",
         "series": "Le 600",
-        "length": 300,
+        "lengthMillimeters": 300,
         "isDummy": true
       }
     ]

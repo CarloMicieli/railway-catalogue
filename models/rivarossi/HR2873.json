@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "series": "E.424",
         "depot": "Cremona",
-        "length": 178,
+        "lengthMillimeters": 178,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

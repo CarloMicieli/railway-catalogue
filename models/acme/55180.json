@@ -28,7 +28,7 @@
         "roadNumber": "51 81 21-70 535-5 Bmoz",
         "livery": "eurofima C1",
         "series": "Bmoz/Bmz",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "51 81 21-70 521-5 Bmz",
         "livery": "arancio sanguigno/grigio ombra",
         "series": "Bmoz/Bmz",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

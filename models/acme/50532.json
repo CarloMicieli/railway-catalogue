@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:9e5fc070-02a8-4eb6-966d-377ded616b8c",
         "livery": "grigio ardesia",
         "series": "Tipo 1959",
-        "length": 282,
+        "lengthMillimeters": 282,
         "isDummy": true
       }
     ]

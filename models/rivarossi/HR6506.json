@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:84488904-a6ee-4c3a-9736-dac30b83494f",
         "livery": "rosso vagone",
         "series": "Tipo Gs",
-        "length": 230,
+        "lengthMillimeters": 230,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:64ad5028-ecc6-4fcb-982b-34dfc9115e39",
         "livery": "rosso vagone",
         "series": "Tipo Gs",
-        "length": 230,
+        "lengthMillimeters": 230,
         "isDummy": true
       }
     ]

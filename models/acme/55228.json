@@ -26,7 +26,7 @@
         "seriesCode": "UIC-Y",
         "id": "trn:rolling-stock:c71d49aa-49d3-4d50-bc6a-96853ba9cd38",
         "series": "UIC-Y",
-        "length": 288,
+        "lengthMillimeters": 288,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -35,7 +35,7 @@
         "seriesCode": "UIC-X",
         "id": "trn:rolling-stock:57fcb8f5-ec03-40af-846f-f76ceb053bd0",
         "series": "UIC-X",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {

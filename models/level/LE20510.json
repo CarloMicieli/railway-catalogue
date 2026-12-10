@@ -29,7 +29,7 @@
         "livery": "castano-isabella",
         "series": "2a serie ricostruita",
         "depot": "Bologna San Donato",
-        "length": 172,
+        "lengthMillimeters": 172,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

@@ -25,7 +25,7 @@
         "id": "trn:rolling-stock:90b93d27-3def-5786-8712-b38ae3c86226",
         "railwayCompanyId": "trn:railway-company:fs",
         "seriesCode": "Gabs",
-        "length": 247.0,
+        "lengthMillimeters": 247.0,
         "lengthInches": 9.724415,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

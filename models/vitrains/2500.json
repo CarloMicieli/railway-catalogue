@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "series": "E.326",
         "depot": "Bologna Centrale",
-        "length": 188,
+        "lengthMillimeters": 188,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

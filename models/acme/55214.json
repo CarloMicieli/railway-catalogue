@@ -28,7 +28,7 @@
         "roadNumber": "50 83 18-98 150-5 A",
         "livery": "bandiera",
         "series": "Gran Confort 1986",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "passengerCarType": "RAILWAY_POST_OFFICE"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "50 83 95-98 000-8 D",
         "livery": "bandiera",
         "series": "Gran Confort 85",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -50,7 +50,7 @@
         "roadNumber": "61 83 21-90 387-3 B",
         "livery": "bandiera",
         "series": "UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

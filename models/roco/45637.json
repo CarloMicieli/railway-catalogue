@@ -28,7 +28,7 @@
         "roadNumber": "61 83 18-90 908-1 Az",
         "livery": "TEE",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

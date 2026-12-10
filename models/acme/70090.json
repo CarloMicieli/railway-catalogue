@@ -27,7 +27,7 @@
         "seriesCode": "Etr 250",
         "electricMultipleUnitType": "TRAIN_SET",
         "isDummy": false,
-        "length": 1120.0,
+        "lengthMillimeters": 1120.0,
         "lengthInches": 44.094513,
         "technicalMinimumRadiusMm": 450.0,
         "dccInterface": "MTC_21",

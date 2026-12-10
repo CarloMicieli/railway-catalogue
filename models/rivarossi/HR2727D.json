@@ -28,7 +28,7 @@
         "roadNumber": "E.424 010",
         "livery": "castano/isabella",
         "series": "E.424",
-        "length": 178,
+        "lengthMillimeters": 178,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

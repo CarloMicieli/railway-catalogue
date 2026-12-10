@@ -28,7 +28,7 @@
         "roadNumber": "50 83 10-78 001-2 Az",
         "livery": "grigio ardesia con filetto rosso",
         "series": "UIC-X 68",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "50 83 10-70 177-8 Az",
         "livery": "grigio ardesia con filetto rosso",
         "series": "UIC-X 86",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -50,7 +50,7 @@
         "roadNumber": "50 83 85-88 210-7 BRz",
         "livery": "grigio ardesia con filetto rosso",
         "series": "UIC-X 68",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

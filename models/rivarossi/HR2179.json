@@ -29,7 +29,7 @@
         "livery": "MDVE",
         "series": "Navetta Ricostruite",
         "depot": "Bolzano",
-        "length": 175,
+        "lengthMillimeters": 175,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

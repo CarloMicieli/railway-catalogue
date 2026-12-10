@@ -26,7 +26,7 @@
         "railwayCompanyId": "trn:railway-company:fs",
         "seriesCode": "Tipo Sa",
         "livery": "grigio",
-        "length": 192.0,
+        "lengthMillimeters": 192.0,
         "lengthInches": 7.559059,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

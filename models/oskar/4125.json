@@ -26,7 +26,7 @@
         "seriesCode": "Gabs",
         "id": "trn:rolling-stock:3414e530-6d94-4102-8ef8-21ff3ef95f8d",
         "series": "Gabs",
-        "length": 252,
+        "lengthMillimeters": 252,
         "isDummy": true,
         "freightCarType": "CLOSED_CARGO_VEHICLE"
       }

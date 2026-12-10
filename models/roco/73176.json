@@ -28,7 +28,7 @@
         "livery": "TEE",
         "railcarType": "POWER_CAR",
         "isDummy": false,
-        "length": 323.0,
+        "lengthMillimeters": 323.0,
         "lengthInches": 12.716542,
         "dccInterface": "PLUX_22",
         "control": "DCC_READY"
@@ -40,7 +40,7 @@
         "livery": "TEE",
         "railcarType": "TRAILER_CAR",
         "isDummy": true,
-        "length": 323.0,
+        "lengthMillimeters": 323.0,
         "lengthInches": 12.716542
       }
     ],

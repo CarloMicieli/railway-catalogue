@@ -28,7 +28,7 @@
         "roadNumber": "50 83 26 39 248-9",
         "livery": "MDVC",
         "series": "Due piani",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

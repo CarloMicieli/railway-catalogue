@@ -28,7 +28,7 @@
         "roadNumber": "51 83 95-70 047-0 Dz",
         "livery": "eurofima",
         "series": "UIC-X 1975",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

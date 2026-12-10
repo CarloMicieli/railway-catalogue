@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:8c91d9db-3c7f-46db-b6ae-1b31a93d91ff",
         "roadNumber": "Gr.740 144",
         "series": "Gr.740",
-        "length": 211,
+        "lengthMillimeters": 211,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

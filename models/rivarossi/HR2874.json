@@ -29,7 +29,7 @@
         "livery": "isabella",
         "series": "E.424",
         "depot": "Saline Joniche",
-        "length": 178,
+        "lengthMillimeters": 178,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

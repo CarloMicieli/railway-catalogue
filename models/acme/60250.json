@@ -29,7 +29,7 @@
         "livery": "verde",
         "series": "D.143",
         "depot": "Roma Trastevere",
-        "length": 149,
+        "lengthMillimeters": 149,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

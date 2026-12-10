@@ -30,7 +30,7 @@
         "friendlyName": "Tigre",
         "series": "E.633",
         "depot": "Verona",
-        "length": 206,
+        "lengthMillimeters": 206,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

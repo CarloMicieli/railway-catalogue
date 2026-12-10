@@ -26,7 +26,7 @@
         "seriesCode": "FS carrozza letti Tipo T2s in livrea TEN, ep. IV",
         "id": "trn:rolling-stock:08c68014-5ccb-42e0-b4c3-a3df57c1166b",
         "series": "FS carrozza letti Tipo T2s in livrea TEN, ep. IV",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": false
       }
     ]

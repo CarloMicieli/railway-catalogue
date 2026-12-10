@@ -28,7 +28,7 @@
         "roadNumber": "61 83 90 000-1 Vcs",
         "livery": "rossa con fasce oro",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

@@ -26,7 +26,7 @@
         "seriesCode": "Set di tre carrozze TUI Ferien Express: due Tipo Bcvmh e una WRtm, ep. IV-V",
         "id": "trn:rolling-stock:20ca2626-5058-4ed2-b7d7-4a70f1c55706",
         "series": "Set di tre carrozze TUI Ferien Express: due Tipo Bcvmh e una WRtm, ep. IV-V",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": false
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Set di tre carrozze TUI Ferien Express: due Tipo Bcvmh e una WRtm, ep. IV-V",
         "id": "trn:rolling-stock:b5bcb2f0-5724-4850-89ff-d3253e154688",
         "series": "Set di tre carrozze TUI Ferien Express: due Tipo Bcvmh e una WRtm, ep. IV-V",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -42,7 +42,7 @@
         "seriesCode": "Set di tre carrozze TUI Ferien Express: due Tipo Bcvmh e una WRtm, ep. IV-V",
         "id": "trn:rolling-stock:f1f1c348-25dd-44a2-b86e-8720d75f81bb",
         "series": "Set di tre carrozze TUI Ferien Express: due Tipo Bcvmh e una WRtm, ep. IV-V",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

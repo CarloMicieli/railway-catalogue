@@ -28,7 +28,7 @@
         "roadNumber": "50 83 18-98 041-6 A",
         "livery": "bandiera",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

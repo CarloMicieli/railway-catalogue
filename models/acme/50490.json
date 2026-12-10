@@ -28,7 +28,7 @@
         "roadNumber": "51 83 59-70 119-1 Bc",
         "livery": "rosso fegato",
         "series": "Tipo 1985R",
-        "length": 282,
+        "lengthMillimeters": 282,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

@@ -26,7 +26,7 @@
         "seriesCode": "Tipo 1920",
         "id": "trn:rolling-stock:b6bb466f-bb03-4d1d-84b8-0a703ad0112f",
         "series": "Tipo 1920",
-        "length": 182,
+        "lengthMillimeters": 182,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Tipo 1920",
         "id": "trn:rolling-stock:ed595102-439c-449d-a1d0-7c3b1101aed6",
         "series": "Tipo 1920",
-        "length": 182,
+        "lengthMillimeters": 182,
         "isDummy": true
       }
     ]

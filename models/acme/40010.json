@@ -26,7 +26,7 @@
         "seriesCode": "Tipo Uai",
         "id": "trn:rolling-stock:a1a4c37d-8c5a-42ef-a1cb-044978115d1a",
         "series": "Tipo Uai",
-        "length": 295,
+        "lengthMillimeters": 295,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Tipo Uai",
         "id": "trn:rolling-stock:cb35aa63-74b5-4985-b5ce-b4780f70bd2e",
         "series": "Tipo Uai",
-        "length": 295,
+        "lengthMillimeters": 295,
         "isDummy": true
       }
     ]

@@ -506,7 +506,6 @@ def add_technical_fields(
     schema: CatalogueSchema, stock: dict[str, Any]
 ) -> None:
     for field, prompt in (
-        ("length", "Length (optional):"),
         ("lengthInches", "Length in inches (optional):"),
         ("lengthMillimeters", "Length in millimeters (optional):"),
         ("technicalMinimumRadiusMm", "Minimum radius in mm (optional):"),

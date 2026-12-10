@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:1ac7653b-d018-4f16-9c72-504af128d733",
         "livery": "grigio ardesia",
         "series": "Az13000",
-        "length": 262,
+        "lengthMillimeters": 262,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:d7b456e9-8a9b-464b-9d09-cb95b1b277d4",
         "livery": "grigio ardesia",
         "series": "Bz33000",
-        "length": 262,
+        "lengthMillimeters": 262,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

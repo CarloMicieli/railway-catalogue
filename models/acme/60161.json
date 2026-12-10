@@ -29,7 +29,7 @@
         "livery": "verde/grigio con modanature",
         "series": "2a serie",
         "depot": "Napoli Smistamento",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

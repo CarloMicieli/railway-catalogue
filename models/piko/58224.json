@@ -28,7 +28,7 @@
         "roadNumber": "61 83 19-90 015-4 A",
         "livery": "arancio",
         "series": "UIC-Z Eurofima",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "61 83 21-90 063-0 B",
         "livery": "arancio",
         "series": "UIC-Z Eurofima",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -50,7 +50,7 @@
         "roadNumber": "61 83 21-90 052-3 B",
         "livery": "arancio",
         "series": "UIC-Z Eurofima",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

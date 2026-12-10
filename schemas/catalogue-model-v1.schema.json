@@ -246,10 +246,6 @@
           "type": "boolean",
           "default": false
         },
-        "length": {
-          "type": "number",
-          "minimum": 0
-        },
         "lengthInches": {
           "type": "number",
           "minimum": 0

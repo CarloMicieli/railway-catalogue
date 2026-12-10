@@ -26,7 +26,7 @@
         "seriesCode": "Tipo 1959",
         "id": "trn:rolling-stock:83c69971-5f5b-4226-9d84-81764b83f953",
         "series": "Tipo 1959",
-        "length": 282,
+        "lengthMillimeters": 282,
         "isDummy": true,
         "serviceLevel": "FIRST_SECOND"
       }

@@ -28,7 +28,7 @@
         "roadNumber": "E.454 002",
         "livery": "grigio polvere/rosso",
         "series": "E.454",
-        "length": 189,
+        "lengthMillimeters": 189,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

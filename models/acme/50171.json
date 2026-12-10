@@ -28,7 +28,7 @@
         "roadNumber": "ARz 601",
         "livery": "verde e grigia",
         "series": "Tipo 1951R",
-        "length": 242,
+        "lengthMillimeters": 242,
         "isDummy": true
       }
     ]

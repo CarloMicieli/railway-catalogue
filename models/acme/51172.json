@@ -27,7 +27,7 @@
         "seriesCode": "Tipo 1953R",
         "roadNumber": "Kz 48603",
         "livery": "grigio ardesia",
-        "length": 220.0,
+        "lengthMillimeters": 220.0,
         "lengthInches": 8.661422,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

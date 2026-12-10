@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:d81d5361-8ad4-4be4-9a9e-5194b54d9ccb",
         "livery": "grigio ardesia",
         "series": "UIC-X",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

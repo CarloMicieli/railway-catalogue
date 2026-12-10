@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:7da64b7d-a014-444e-ae21-1d6fa932c6da",
         "livery": "blu/bianco/rosso",
         "series": "~",
-        "length": 202,
+        "lengthMillimeters": 202,
         "isDummy": true
       }
     ]

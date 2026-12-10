@@ -28,7 +28,7 @@
         "roadNumber": "51 83 10-70 068-8 A",
         "livery": "rosso fegato/grigio beige",
         "series": "UIC-X 68",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

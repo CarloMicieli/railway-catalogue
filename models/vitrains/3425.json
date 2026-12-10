@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:2a3e5fff-6064-47eb-9e53-daaa481d03ba",
         "livery": "MDVC",
         "series": "Casaralta",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

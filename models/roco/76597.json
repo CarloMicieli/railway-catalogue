@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:33424aeb-c873-4035-958a-9a66a2b7c9b5",
         "roadNumber": "21 83 166 5 678-2 Ghks-w",
         "series": "Tipo FF",
-        "length": 133,
+        "lengthMillimeters": 133,
         "isDummy": true
       }
     ]

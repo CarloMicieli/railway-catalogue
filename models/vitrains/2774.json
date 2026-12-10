@@ -29,7 +29,7 @@
         "livery": "XMPR",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE",
         "isDummy": false,
-        "length": 180.0,
+        "lengthMillimeters": 180.0,
         "lengthInches": 7.086618,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",

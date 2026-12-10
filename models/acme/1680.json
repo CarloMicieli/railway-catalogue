@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:66406326-c42f-4419-a744-25d6b5deb62e",
         "roadNumber": "Ale 601 001",
         "series": "Ale 601",
-        "length": 315,
+        "lengthMillimeters": 315,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:6c7433ff-0abf-4c64-a778-81f131c0b51e",
         "roadNumber": "Le 700",
         "series": "Le 700 006",
-        "length": 315,
+        "lengthMillimeters": 315,
         "isDummy": true,
         "electricMultipleUnitType": "TRAILER_CAR"
       },
@@ -46,7 +46,7 @@
         "id": "trn:rolling-stock:1ff3c355-5edc-421a-b774-3fe2f1f87394",
         "roadNumber": "Le 780 012",
         "series": "Le 780",
-        "length": 315,
+        "lengthMillimeters": 315,
         "isDummy": true,
         "electricMultipleUnitType": "TRAILER_CAR"
       },
@@ -56,7 +56,7 @@
         "id": "trn:rolling-stock:21ebafac-7e26-47e7-b4c6-72080f79aa9f",
         "roadNumber": "Gr 601 012",
         "series": "Ale 601",
-        "length": 315,
+        "lengthMillimeters": 315,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

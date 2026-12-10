@@ -28,7 +28,7 @@
         "roadNumber": "Bz 44 324",
         "livery": "castano",
         "series": "Bz 44000 Centoporte",
-        "length": 210,
+        "lengthMillimeters": 210,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "Bz 44 098",
         "livery": "castano",
         "series": "Bz 44000 Centoporte",
-        "length": 210,
+        "lengthMillimeters": 210,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

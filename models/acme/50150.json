@@ -28,7 +28,7 @@
         "roadNumber": "Az 20540",
         "livery": "castano-isabella",
         "series": "20500",
-        "length": 242,
+        "lengthMillimeters": 242,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

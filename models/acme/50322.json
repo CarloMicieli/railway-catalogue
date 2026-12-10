@@ -28,7 +28,7 @@
         "roadNumber": "61 83 21-90 536-5 B",
         "livery": "bandiera",
         "series": "UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

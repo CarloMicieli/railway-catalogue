@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:c772209d-fe9d-4331-89e4-22a7b8993d4d",
         "livery": "rosso vagone",
         "series": "Tamns895",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:ca7f8579-8faf-4cd1-904a-57e954a7d839",
         "livery": "rosso vagone",
         "series": "Tamns895",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       },
       {
@@ -45,7 +45,7 @@
         "id": "trn:rolling-stock:d31a9482-050f-43bc-b65c-35aab95e9d89",
         "livery": "rosso vagone",
         "series": "Tamns895",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       }
     ]

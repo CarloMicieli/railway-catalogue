@@ -30,7 +30,7 @@
         "livery": "Intercity",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE",
         "isDummy": false,
-        "length": 179.0,
+        "lengthMillimeters": 179.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

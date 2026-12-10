@@ -28,7 +28,7 @@
         "roadNumber": "50 83 22-39 056-0 nB",
         "livery": "MDVC",
         "series": "Tipo 1973",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -38,7 +38,7 @@
         "roadNumber": "50 83 22-39 055-2 nB",
         "livery": "MDVC",
         "series": "Tipo 1973",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -48,7 +48,7 @@
         "roadNumber": "50 83 82-39138-3 npBD",
         "livery": "MDVC",
         "series": "Tipo 1973 Pilota",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

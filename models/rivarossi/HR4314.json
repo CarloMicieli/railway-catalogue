@@ -28,7 +28,7 @@
         "roadNumber": "61 83 88-90 810-4 WR",
         "livery": "bandiera",
         "series": "Gran Confort 87",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "passengerCarType": "DINING_CAR"
       }

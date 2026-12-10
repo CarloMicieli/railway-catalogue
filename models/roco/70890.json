@@ -29,7 +29,7 @@
         "livery": "blu/grigio",
         "friendlyName": "Tartaruga",
         "series": "E.444",
-        "length": 195,
+        "lengthMillimeters": 195,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

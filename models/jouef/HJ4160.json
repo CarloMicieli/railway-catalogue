@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:d48c8f5e-ee31-462e-a230-98b40b51d9f1",
         "livery": "Railtour",
         "series": "T2 Ten",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

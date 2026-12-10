@@ -31,7 +31,7 @@
         "series": "SECONDA SERIE",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE",
         "isDummy": false,
-        "length": 114.0,
+        "lengthMillimeters": 114.0,
         "technicalMinimumRadiusMm": 192.0,
         "technicalCouplingSocket": "NEM_355",
         "technicalCouplingCloseCouplers": "YES",

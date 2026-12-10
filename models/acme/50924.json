@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:7d72b527-34fe-4789-bb11-01dab0657862",
         "livery": "TEN",
         "series": "Tipo T2s",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

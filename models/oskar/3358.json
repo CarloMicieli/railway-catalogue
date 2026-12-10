@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:c09a94c6-5416-4050-b6d9-768e3d76f39b",
         "livery": "grigio ardesia",
         "series": "Tipo 1951R",
-        "length": 215,
+        "lengthMillimeters": 215,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

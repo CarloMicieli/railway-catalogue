@@ -28,7 +28,7 @@
         "roadNumber": "61 81 30-70 039-5 ABmz",
         "livery": "eurofima",
         "series": "Tipo ABmoz",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST_SECOND"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "51 81 21-70 533-0 Bmoz",
         "livery": "eurofima",
         "series": "Tipo Bmz",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -50,7 +50,7 @@
         "roadNumber": "51 81 21-70 557-9 Bmoz",
         "livery": "eurofima",
         "series": "Tipo Bmz",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -61,7 +61,7 @@
         "roadNumber": "71 81 72-70 602-7 / 4788",
         "livery": "TEN",
         "series": "letti MU",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

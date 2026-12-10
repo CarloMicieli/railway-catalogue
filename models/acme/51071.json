@@ -27,7 +27,7 @@
         "seriesCode": "WR 2970",
         "livery": "CIWL",
         "passengerCarType": "DINING_CAR",
-        "length": 270.0,
+        "lengthMillimeters": 270.0,
         "lengthInches": 10.629927,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

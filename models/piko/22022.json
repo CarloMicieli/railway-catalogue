@@ -26,7 +26,7 @@
         "seriesCode": "Locomotiva diesel D.445 delle FS, epoca V con suono",
         "id": "trn:rolling-stock:d0a169b6-6fe0-4456-a24e-b049103f5ed5",
         "series": "Locomotiva diesel D.445 delle FS, epoca V con suono",
-        "length": 162,
+        "lengthMillimeters": 162,
         "isDummy": false
       }
     ]

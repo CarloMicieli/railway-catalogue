@@ -29,7 +29,7 @@
         "livery": "MDVC",
         "series": "4a serie",
         "depot": "Bologna San Donato",
-        "length": 222,
+        "lengthMillimeters": 222,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:7f3e6849-ba01-4250-954e-abcd00901b6d",
         "livery": "marrone",
         "series": "Tipo Eas",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:2def8e1d-6269-4f28-a984-ae19605b8995",
         "livery": "marrone",
         "series": "Tipo Eas",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       },
       {
@@ -45,7 +45,7 @@
         "id": "trn:rolling-stock:ebae87a7-365a-45e6-8d06-7724a31a2ff7",
         "livery": "marrone",
         "series": "Tipo Eas",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       }
     ]

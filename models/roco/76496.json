@@ -26,7 +26,7 @@
         "seriesCode": "Gabs",
         "id": "trn:rolling-stock:5961261e-0935-427e-b7c3-a4586e692a98",
         "series": "Gabs",
-        "length": 249,
+        "lengthMillimeters": 249,
         "isDummy": true
       }
     ]

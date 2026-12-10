@@ -29,7 +29,7 @@
         "livery": "verde magnolia/isabella",
         "series": "1a serie",
         "depot": "Taranto",
-        "length": 165,
+        "lengthMillimeters": 165,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

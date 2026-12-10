@@ -28,7 +28,7 @@
         "roadNumber": "50 83 22-30 159-1 Bz",
         "livery": "grigio ardesia",
         "series": "UIC-X 68",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

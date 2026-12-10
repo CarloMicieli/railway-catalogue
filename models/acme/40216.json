@@ -26,7 +26,7 @@
         "seriesCode": "Taems",
         "id": "trn:rolling-stock:03b45ea8-40e3-4f35-a2df-9e46f1c5a30c",
         "series": "Taems",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       }
     ]

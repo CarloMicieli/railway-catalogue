@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:11bc2fdc-518e-4ded-acb4-75314588dc85",
         "livery": "argento/marrone",
         "series": "Tipo Habillss",
-        "length": 267,
+        "lengthMillimeters": 267,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:51797cf1-043e-44ed-9bc2-b12adf7564dd",
         "livery": "argento/marrone",
         "series": "Tipo Habillss",
-        "length": 267,
+        "lengthMillimeters": 267,
         "isDummy": true
       }
     ]

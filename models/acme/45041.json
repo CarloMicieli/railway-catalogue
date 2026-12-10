@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:4407942c-5f0c-48f5-a3ce-555a24b4a377",
         "roadNumber": "03 83 823 6 170-7",
         "series": "Tipo Ibbehs / Ibbghps",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true,
         "freightCarType": "REFRIGERATOR_CARS"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:451b00b0-c40d-4970-ab00-3599981526d8",
         "roadNumber": "03 83 823 6 206-9",
         "series": "Tipo Ibbehs / Ibbghps",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true,
         "freightCarType": "REFRIGERATOR_CARS"
       },
@@ -47,7 +47,7 @@
         "id": "trn:rolling-stock:9d14b615-3ec5-4a99-896a-78e8ff2088a7",
         "roadNumber": "03 83 823 6 066-7",
         "series": "Tipo Ibbehs / Ibbghps",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true,
         "freightCarType": "REFRIGERATOR_CARS"
       }

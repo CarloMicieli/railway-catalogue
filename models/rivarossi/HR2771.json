@@ -29,7 +29,7 @@
         "livery": "MDVC con tetto argento",
         "series": "2a serie navetta",
         "depot": "Milano Smistamento",
-        "length": 211,
+        "lengthMillimeters": 211,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

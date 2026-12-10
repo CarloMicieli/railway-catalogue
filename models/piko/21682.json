@@ -29,7 +29,7 @@
         "livery": "rossa",
         "friendlyName": "Vectron",
         "series": "191",
-        "length": 219,
+        "lengthMillimeters": 219,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

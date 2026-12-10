@@ -30,7 +30,7 @@
         "friendlyName": "Caimano",
         "series": "4a serie",
         "depot": "Ancona",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

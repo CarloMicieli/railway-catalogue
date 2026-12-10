@@ -28,7 +28,7 @@
         "roadNumber": "DUI 97100",
         "livery": "grigio ardesia",
         "series": "Tipo 1964",
-        "length": 142,
+        "lengthMillimeters": 142,
         "isDummy": true
       }
     ]

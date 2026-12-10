@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:cc4fac47-f1aa-45e3-9624-550031b43304",
         "livery": "Frecciabianca",
         "series": "Tipo UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:eabd5bc4-bedd-4fb3-a259-df5703d6edd9",
         "livery": "Frecciabianca",
         "series": "Tipo UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -47,7 +47,7 @@
         "id": "trn:rolling-stock:4e54b0e4-a9c7-4f62-b623-e9cc7d39e5b0",
         "livery": "Frecciabianca",
         "series": "Tipo UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -57,7 +57,7 @@
         "id": "trn:rolling-stock:96aef140-e55f-4c2d-bb8d-ed79f6b333fa",
         "livery": "Frecciabianca",
         "series": "Tipo UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

@@ -28,7 +28,7 @@
         "roadNumber": "61 83 75-71 434-1 WLABm",
         "livery": "blu con logo TEN",
         "series": "T2s",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

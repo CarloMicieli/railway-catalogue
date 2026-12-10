@@ -28,7 +28,7 @@
         "roadNumber": "Gr.680 037",
         "livery": "nero",
         "series": "Gr.680",
-        "length": 240,
+        "lengthMillimeters": 240,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

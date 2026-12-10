@@ -35,7 +35,7 @@
         "id": "trn:rolling-stock:bba6fe6a-8c25-46b4-a94f-72b958423f78",
         "livery": "TEN",
         "series": "Carrozza letti WLABm MU",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -44,7 +44,7 @@
         "id": "trn:rolling-stock:115d3508-018d-47b9-821a-9523696a8e31",
         "livery": "blu e avorio",
         "series": "Carrozza a cuccette Bcm 243",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -53,7 +53,7 @@
         "id": "trn:rolling-stock:76c0c9dc-e4fc-41ec-a907-cb04b90f4405",
         "livery": "rosso fegato/grigio",
         "series": "Tipo UIC-X",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -62,7 +62,7 @@
         "id": "trn:rolling-stock:36a67daa-acf3-452f-a366-5377caa8799e",
         "livery": "rosso fegato/grigio",
         "series": "Carrozza a cuccette UIC-X '68",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

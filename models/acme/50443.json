@@ -28,7 +28,7 @@
         "roadNumber": "61 83 88-90 112-5 WR",
         "livery": "grigio",
         "series": "Snack bar",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "passengerCarType": "DINING_CAR"
       }

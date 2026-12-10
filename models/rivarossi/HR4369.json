@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:995993b5-0086-450f-916d-5111cbce862e",
         "livery": "castano/isabella",
         "series": "Tipo 1947",
-        "length": 214,
+        "lengthMillimeters": 214,
         "isDummy": true,
         "serviceLevel": "THIRD"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:706301a6-14af-46b0-84d8-a6d90a1234da",
         "livery": "castano/isabella",
         "series": "Tipo 1947",
-        "length": 214,
+        "lengthMillimeters": 214,
         "isDummy": true,
         "serviceLevel": "THIRD"
       },
@@ -47,7 +47,7 @@
         "id": "trn:rolling-stock:82fe9b73-75c8-4ae7-990e-35013de18dc4",
         "livery": "castano/isabella",
         "series": "Tipo 1947",
-        "length": 214,
+        "lengthMillimeters": 214,
         "isDummy": true,
         "serviceLevel": "THIRD"
       }

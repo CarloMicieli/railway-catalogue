@@ -28,7 +28,7 @@
         "roadNumber": "Az 54.368",
         "livery": "castano",
         "series": "Tipo 1910 Centoporte",
-        "length": 213,
+        "lengthMillimeters": 213,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

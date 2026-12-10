@@ -28,7 +28,7 @@
         "roadNumber": "193 139-3",
         "friendlyName": "Monte Rosa",
         "series": "193",
-        "length": 218,
+        "lengthMillimeters": 218,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

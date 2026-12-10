@@ -27,7 +27,7 @@
         "seriesCode": "Eurofima",
         "livery": "bigrigia",
         "serviceLevel": "SECOND",
-        "length": 303.0,
+        "lengthMillimeters": 303.0,
         "lengthInches": 11.92914,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",

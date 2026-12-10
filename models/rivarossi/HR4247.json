@@ -28,7 +28,7 @@
         "roadNumber": "50 83 91-78 094-9 nDU",
         "livery": "MDVE",
         "series": "UIC-X 70T",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

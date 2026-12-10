@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "railcarType": "POWER_CAR",
         "isDummy": false,
-        "length": 255.0,
+        "lengthMillimeters": 255.0,
         "lengthInches": 10.039375,
         "technicalMinimumRadiusMm": 420.0,
         "technicalFlywheelFitted": "NO",

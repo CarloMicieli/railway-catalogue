@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:d1bb6e35-34fd-4352-b172-9390c15ad68e",
         "livery": "livrea d'origine",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:2d81e27d-5ee5-4317-8c49-c71ee78edbea",
         "livery": "livrea d'origine",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

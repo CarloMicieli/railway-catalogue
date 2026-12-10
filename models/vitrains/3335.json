@@ -28,7 +28,7 @@
         "roadNumber": "31 83 391 2 049-1",
         "livery": "rosso vagone",
         "series": "Tipo Rs",
-        "length": 230,
+        "lengthMillimeters": 230,
         "isDummy": true
       }
     ]

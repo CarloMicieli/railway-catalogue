@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "series": "PRIMA SERIE",
         "depot": "Bussoleno",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

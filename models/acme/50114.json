@@ -28,7 +28,7 @@
         "roadNumber": "51 83 29-40 007-2 B",
         "livery": "beige/rosso fegato",
         "series": "Tipo 1957",
-        "length": 272,
+        "lengthMillimeters": 272,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

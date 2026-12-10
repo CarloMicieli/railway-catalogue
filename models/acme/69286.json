@@ -26,7 +26,7 @@
         "seriesCode": "FS locomotiva E 656 558, sesta serie, livrea d'origine, deposito Napoli Smistamento, ep. V",
         "id": "trn:rolling-stock:95d80f86-5341-4d9c-ae07-42ccaf0b2617",
         "series": "FS locomotiva E 656 558, sesta serie, livrea d'origine, deposito Napoli Smistamento, ep. V",
-        "length": 210,
+        "lengthMillimeters": 210,
         "isDummy": false
       }
     ]

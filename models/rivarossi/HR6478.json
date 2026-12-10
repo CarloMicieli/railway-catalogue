@@ -26,7 +26,7 @@
         "seriesCode": "Rgmms",
         "id": "trn:rolling-stock:069c86e5-4cda-47fa-a3d1-ea7592031c6a",
         "series": "Rgmms",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Rgmms",
         "id": "trn:rolling-stock:3fcd18a0-cb1c-49c9-91f8-4636c2a785fa",
         "series": "Rgmms",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       }
     ]

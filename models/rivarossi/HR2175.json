@@ -28,7 +28,7 @@
         "roadNumber": "E.428 102",
         "livery": "castano/isabella",
         "series": "2a serie",
-        "length": 222,
+        "lengthMillimeters": 222,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

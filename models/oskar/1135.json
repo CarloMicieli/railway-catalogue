@@ -28,7 +28,7 @@
         "roadNumber": "D.345 1088",
         "series": "D.345",
         "depot": "Alessandria",
-        "length": 155,
+        "lengthMillimeters": 155,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

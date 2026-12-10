@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:0a8dc460-9e92-456c-be15-e9c780b41250",
         "livery": "rosso/bianca",
         "series": "Tipo Vru Gril",
-        "length": 282,
+        "lengthMillimeters": 282,
         "isDummy": true
       }
     ]

@@ -26,7 +26,7 @@
         "seriesCode": "Tipo MU",
         "id": "trn:rolling-stock:c549fdb2-7b31-4c55-8a82-059b3aced759",
         "series": "Tipo MU",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

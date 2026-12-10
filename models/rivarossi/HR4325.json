@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:698453d9-2e7b-4c61-bcec-91b040ae6247",
         "livery": "grigio ardesia",
         "series": "Tipo Az 13010",
-        "length": 261,
+        "lengthMillimeters": 261,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:cd9d3d57-2708-4957-bdf6-d212b0c7cf8b",
         "livery": "grigio ardesia",
         "series": "Tipo Bz 33010",
-        "length": 261,
+        "lengthMillimeters": 261,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -47,7 +47,7 @@
         "id": "trn:rolling-stock:7a1089ab-618a-4929-badc-a098c95fd739",
         "livery": "grigio ardesia",
         "series": "Tipo Bz 33010",
-        "length": 261,
+        "lengthMillimeters": 261,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

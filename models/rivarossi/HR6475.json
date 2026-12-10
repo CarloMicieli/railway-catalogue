@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:0c4d1e4f-2cbd-4da1-8a9a-d47d10a86d40",
         "roadNumber": "???",
         "series": "Uagppps",
-        "length": 176,
+        "lengthMillimeters": 176,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:485b47fa-94ba-4e78-9dda-f522775f77c1",
         "roadNumber": "???",
         "series": "Uagppps",
-        "length": 176,
+        "lengthMillimeters": 176,
         "isDummy": true
       }
     ]

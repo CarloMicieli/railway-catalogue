@@ -28,7 +28,7 @@
         "roadNumber": "51 83 95-80 239-1 D",
         "livery": "bandiera",
         "series": "UIC-X 70",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

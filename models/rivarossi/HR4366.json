@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:6f24e89c-ee3d-4be4-bdd0-0920afd31391",
         "livery": "grigia",
         "series": "Tipo 1946",
-        "length": 262,
+        "lengthMillimeters": 262,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:3ba3b030-4133-4473-85d5-65c377129adf",
         "livery": "grigia",
         "series": "Tipo Dz 83000",
-        "length": 262,
+        "lengthMillimeters": 262,
         "isDummy": true
       }
     ]

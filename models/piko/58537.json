@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:0e8e3bc4-faf3-4cc1-8512-2ed1e4ff48f1",
         "roadNumber": "Amz 61 85 19-90 513-6",
         "series": "UIC-Z Eurofima",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

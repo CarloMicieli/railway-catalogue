@@ -28,7 +28,7 @@
         "roadNumber": "E.447 074",
         "livery": "blu/grigio",
         "series": "E.447",
-        "length": 195,
+        "lengthMillimeters": 195,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

@@ -26,7 +26,7 @@
         "seriesCode": "FS locomotiva elettrica E 656 001 con trattore FIAT 619 T1P e carrello trasporti ferroviari Capperi, ep. IV",
         "id": "trn:rolling-stock:0144adb4-a42a-484c-8b81-c02fc2956d4e",
         "series": "FS locomotiva elettrica E 656 001 con trattore FIAT 619 T1P e carrello trasporti ferroviari Capperi, ep. IV",
-        "length": 245,
+        "lengthMillimeters": 245,
         "isDummy": false
       }
     ]

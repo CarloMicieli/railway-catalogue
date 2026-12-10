@@ -26,7 +26,7 @@
         "seriesCode": "FS carro a pareti scorrevoli Tipo Hbbillns con logo inclinato FS rosso e marcatura I-MIR, ep. V-VI",
         "id": "trn:rolling-stock:cded398b-c458-4043-aad1-e0cb704cf012",
         "series": "FS carro a pareti scorrevoli Tipo Hbbillns con logo inclinato FS rosso e marcatura I-MIR, ep. V-VI",
-        "length": 179,
+        "lengthMillimeters": 179,
         "isDummy": false
       }
     ]

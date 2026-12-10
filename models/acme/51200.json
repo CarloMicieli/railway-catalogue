@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:1b247033-9892-4197-81f6-73b8e01ffe38",
         "livery": "grigio ardesia",
         "series": "Tipo 1964T",
-        "length": 144,
+        "lengthMillimeters": 144,
         "isDummy": true
       }
     ]

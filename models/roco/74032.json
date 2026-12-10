@@ -26,7 +26,7 @@
         "seriesCode": "B10tu",
         "id": "trn:rolling-stock:415a7eb9-b00d-4b51-b0e8-02b1b721058f",
         "series": "B10tu",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -35,7 +35,7 @@
         "seriesCode": "B10tu",
         "id": "trn:rolling-stock:27bb8d78-391a-4762-91c6-75f4eacc9ca4",
         "series": "B10tu",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -44,7 +44,7 @@
         "seriesCode": "B10tu",
         "id": "trn:rolling-stock:7e5f1bd9-a71d-4428-a6dc-a0af06cc831a",
         "series": "B10tu",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

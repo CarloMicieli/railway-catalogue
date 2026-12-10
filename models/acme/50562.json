@@ -28,7 +28,7 @@
         "roadNumber": "61 83 72-71 847-7 WLABm",
         "livery": "blu con fascia bianca",
         "series": "Tipo MU",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

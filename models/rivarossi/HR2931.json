@@ -30,7 +30,7 @@
         "livery": "verde con strisce gialle",
         "locomotiveType": "DIESEL_LOCOMOTIVE",
         "isDummy": false,
-        "length": 106.0,
+        "lengthMillimeters": 106.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "NO",

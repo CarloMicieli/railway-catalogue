@@ -26,7 +26,7 @@
         "seriesCode": "FS locomotiva diesel D 345.1084 con frontale modificato, deposito Verona, ep. V",
         "id": "trn:rolling-stock:231e3e59-dcbf-4b2f-a6d3-6d669253b721",
         "series": "FS locomotiva diesel D 345.1084 con frontale modificato, deposito Verona, ep. V",
-        "length": 155,
+        "lengthMillimeters": 155,
         "isDummy": false
       }
     ]

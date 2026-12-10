@@ -28,7 +28,7 @@
         "roadNumber": "50 83 21-79 602-3 nB",
         "livery": "beige fasce arancio/viola",
         "series": "MDVC",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST_SECOND"
       }

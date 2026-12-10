@@ -28,7 +28,7 @@
         "roadNumber": "E.464 393",
         "livery": "Frecciabianca",
         "series": "E.464",
-        "length": 179,
+        "lengthMillimeters": 179,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       },
       {
@@ -38,7 +38,7 @@
         "roadNumber": "E.464 335",
         "livery": "Frecciabianca",
         "series": "E.464",
-        "length": 179,
+        "lengthMillimeters": 179,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

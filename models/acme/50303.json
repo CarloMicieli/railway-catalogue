@@ -28,7 +28,7 @@
         "roadNumber": "61 83 28-90 045-0 BH",
         "livery": "bigrigio",
         "series": "UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

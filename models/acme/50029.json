@@ -28,7 +28,7 @@
         "roadNumber": "61 83 88-90 113-3 WR",
         "livery": "bigrigio",
         "series": "Self Service",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

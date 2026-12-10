@@ -28,7 +28,7 @@
         "roadNumber": "50 83 29-08 193-1 Bz",
         "livery": "grigio ardesia",
         "series": "Corbellini",
-        "length": 209,
+        "lengthMillimeters": 209,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "50 83 29-20 018-4 Bz",
         "livery": "grigio ardesia",
         "series": "Corbellini",
-        "length": 209,
+        "lengthMillimeters": 209,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

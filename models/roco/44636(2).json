@@ -28,7 +28,7 @@
         "roadNumber": "61 83 19-90 002-2 A",
         "livery": "eurofima",
         "series": "UIC-Z",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

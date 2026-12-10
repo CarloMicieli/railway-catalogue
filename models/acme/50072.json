@@ -28,7 +28,7 @@
         "roadNumber": "50 83 22-39 496-8 nB",
         "livery": "MDVC",
         "series": "Tipo 73",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

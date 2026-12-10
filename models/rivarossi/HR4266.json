@@ -28,7 +28,7 @@
         "roadNumber": "51 83 10-70 381-5 A",
         "livery": "rosso fegato/grigio beige",
         "series": "UIC-X 75",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "51 83 22-71 148-3 B",
         "livery": "rosso fegato/grigio beige",
         "series": "UIC-X 79",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

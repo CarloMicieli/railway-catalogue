@@ -28,7 +28,7 @@
         "roadNumber": "50 83 18-38 101-1 A",
         "livery": "beige/rosso fegato",
         "series": "20500",
-        "length": 242,
+        "lengthMillimeters": 242,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

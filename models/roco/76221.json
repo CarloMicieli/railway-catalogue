@@ -26,7 +26,7 @@
         "seriesCode": "T3",
         "id": "trn:rolling-stock:28cac8c1-9322-4afe-bfc3-e366c909609e",
         "series": "T3",
-        "length": 211,
+        "lengthMillimeters": 211,
         "isDummy": true
       }
     ]

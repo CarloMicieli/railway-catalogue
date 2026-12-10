@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:fdde80cf-931c-4b91-b42c-248f6283a515",
         "livery": "FRECCIABIANCA",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:93cf8186-afd6-493d-aa45-186bb6635408",
         "livery": "FRECCIABIANCA",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

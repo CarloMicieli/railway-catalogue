@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "series": "TERZA SERIE",
         "depot": "Bologna Smistamento",
-        "length": 222,
+        "lengthMillimeters": 222,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

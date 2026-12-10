@@ -30,7 +30,7 @@
         "friendlyName": "Tartaruga",
         "series": "prototipo",
         "depot": "Roma S. Lorenzo",
-        "length": 195,
+        "lengthMillimeters": 195,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

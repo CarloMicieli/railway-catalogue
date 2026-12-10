@@ -26,7 +26,7 @@
         "seriesCode": "FS locomotiva elettrica E.428 103 di seconda serie, deposito Mestre, ep. IV - DCC Sound",
         "id": "trn:rolling-stock:2d84e778-6a8a-4535-8f17-ef07d602eaa6",
         "series": "FS locomotiva elettrica E.428 103 di seconda serie, deposito Mestre, ep. IV - DCC Sound",
-        "length": 245,
+        "lengthMillimeters": 245,
         "isDummy": false
       }
     ]

@@ -30,7 +30,7 @@
         "friendlyName": "Tigre",
         "series": "1a serie",
         "depot": "Milano Centrale",
-        "length": 206,
+        "lengthMillimeters": 206,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

@@ -26,7 +26,7 @@
         "seriesCode": "Eaos",
         "id": "trn:rolling-stock:17dd4fc6-5c9f-4f60-9e93-5e7d77f00fd0",
         "series": "Eaos",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Eaos",
         "id": "trn:rolling-stock:4985bc5c-a76c-4b43-b49c-a7a85bccec1f",
         "series": "Eaos",
-        "length": 161,
+        "lengthMillimeters": 161,
         "isDummy": true
       }
     ]

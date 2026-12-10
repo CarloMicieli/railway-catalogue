@@ -29,7 +29,7 @@
         "livery": "blu cobalto grigio e bianco",
         "railcarType": "POWER_CAR",
         "isDummy": false,
-        "length": 255.0,
+        "lengthMillimeters": 255.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalFlywheelFitted": "NO",
         "technicalBodyShell": "PLASTIC",

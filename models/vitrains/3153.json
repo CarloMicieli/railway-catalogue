@@ -28,7 +28,7 @@
         "roadNumber": "50 83 21-78 090-2 nB",
         "livery": "grigio/rosso fegato",
         "series": "MDVE",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

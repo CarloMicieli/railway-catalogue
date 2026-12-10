@@ -29,7 +29,7 @@
         "livery": "verde magnolia/isabella",
         "series": "1a serie",
         "depot": "Palermo",
-        "length": 162,
+        "lengthMillimeters": 162,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE",
         "isDummy": false,
-        "length": 160.0,
+        "lengthMillimeters": 160.0,
         "lengthInches": 6.299216,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

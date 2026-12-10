@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:1ffe808a-0633-461e-9432-968910ab442b",
         "livery": "bandiera",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

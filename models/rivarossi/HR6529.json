@@ -26,7 +26,7 @@
         "seriesCode": "Habils",
         "id": "trn:rolling-stock:94208a46-1ba8-4191-ac8d-c772f348d43f",
         "series": "Habils",
-        "length": 211,
+        "lengthMillimeters": 211,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Habils",
         "id": "trn:rolling-stock:1e37afd1-ff7f-42c8-8071-9d3cbb375b15",
         "series": "Habils",
-        "length": 211,
+        "lengthMillimeters": 211,
         "isDummy": true
       }
     ]

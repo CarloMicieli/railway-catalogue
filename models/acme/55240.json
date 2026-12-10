@@ -28,7 +28,7 @@
         "roadNumber": "Biy 34 000",
         "livery": "grigio ardesia",
         "series": "Biy 34400",
-        "length": 141,
+        "lengthMillimeters": 141,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "Biy 34 000",
         "livery": "grigio ardesia",
         "series": "BDiy 67000",
-        "length": 141,
+        "lengthMillimeters": 141,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

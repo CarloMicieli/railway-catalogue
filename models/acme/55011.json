@@ -28,7 +28,7 @@
         "roadNumber": "50 83 18-98 194-1 A",
         "livery": "bandiera",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "50 83 18-98 607-4 AH",
         "livery": "bandiera",
         "series": "Gran Confort",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -50,7 +50,7 @@
         "roadNumber": "61 83 21-90 076-2 B",
         "livery": "bandiera",
         "series": "UIC-Z",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -61,7 +61,7 @@
         "roadNumber": "61 83 21-90 078-8 B",
         "livery": "bandiera",
         "series": "UIC-Z",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

@@ -29,7 +29,7 @@
         "livery": "MDVC",
         "series": "QUARTA SERIE aerodinamica",
         "depot": "Bologna Centrale",
-        "length": 222,
+        "lengthMillimeters": 222,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

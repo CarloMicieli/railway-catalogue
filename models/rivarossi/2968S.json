@@ -29,7 +29,7 @@
         "livery": "livrea di origine",
         "friendlyName": "Caimano",
         "series": "QUARTA SERIE",
-        "length": 220,
+        "lengthMillimeters": 220,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

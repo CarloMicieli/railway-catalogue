@@ -28,7 +28,7 @@
         "roadNumber": "51 83 10-70 181-9 Az",
         "livery": "grigio ardesia",
         "series": "UIC-X 1970",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "51 83 22-70 393-6 Bz",
         "livery": "grigio ardesia",
         "series": "UIC-X 1970",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -50,7 +50,7 @@
         "roadNumber": "51 83 22-70 404-1 Bz",
         "livery": "grigio ardesia",
         "series": "UIC-X 1970",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

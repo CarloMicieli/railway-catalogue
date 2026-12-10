@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:de356ce1-7411-4447-8086-b0e3e987af4e",
         "roadNumber": "Gr.640 008",
         "series": "Gr.640",
-        "length": 195,
+        "lengthMillimeters": 195,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

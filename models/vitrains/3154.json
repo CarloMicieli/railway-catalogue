@@ -28,7 +28,7 @@
         "roadNumber": "50 83 82-78 106-2 npBD",
         "livery": "grigio/rosso fegato",
         "series": "MDVE pilota",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

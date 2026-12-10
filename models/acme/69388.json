@@ -29,7 +29,7 @@
         "livery": "Intercity Day",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE",
         "isDummy": false,
-        "length": 223.0,
+        "lengthMillimeters": 223.0,
         "lengthInches": 8.779532,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

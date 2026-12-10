@@ -28,7 +28,7 @@
         "roadNumber": "51 83 22-71 618-5 B",
         "livery": "rosso fegato",
         "series": "UIC-X 82",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

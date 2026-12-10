@@ -28,7 +28,7 @@
         "roadNumber": "50 83 26-39 249-7 nB",
         "livery": "beige fasce arancio/viola",
         "series": "Due piani Casaralta",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

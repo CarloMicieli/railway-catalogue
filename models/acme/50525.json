@@ -28,7 +28,7 @@
         "roadNumber": "51 83 95-90 053-4 D",
         "livery": "bigrigio",
         "series": "UIC-X 75",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "passengerCarType": "RAILWAY_POST_OFFICE"
       }

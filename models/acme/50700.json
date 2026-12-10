@@ -28,7 +28,7 @@
         "roadNumber": "51 83 85-70 006-8 BRz",
         "livery": "grigio ardesia",
         "series": "UIC-X 1970",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

@@ -26,7 +26,7 @@
         "seriesCode": "Corail",
         "id": "trn:rolling-stock:937ba44d-3f3d-400d-b244-30d9c613b59b",
         "series": "Corail",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:b84083a8-e321-4485-be3e-f51b90e8e205",
         "roadNumber": "34 74 278 2 251-0",
         "series": "Tipo Habins",
-        "length": 267,
+        "lengthMillimeters": 267,
         "isDummy": true
       }
     ]

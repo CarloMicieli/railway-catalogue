@@ -29,7 +29,7 @@
         "livery": "giallo RFI",
         "locomotiveType": "DIESEL_LOCOMOTIVE",
         "isDummy": false,
-        "length": 175.0,
+        "lengthMillimeters": 175.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "NO",

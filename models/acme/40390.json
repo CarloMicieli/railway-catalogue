@@ -25,7 +25,7 @@
         "id": "trn:rolling-stock:d65d22f6-d66e-523a-bff5-ce875c0bafa2",
         "railwayCompanyId": "trn:railway-company:privat",
         "seriesCode": "Tipo Sggmrss",
-        "length": 340.0,
+        "lengthMillimeters": 340.0,
         "lengthInches": 13.385834,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

@@ -27,7 +27,7 @@
         "seriesCode": "DUI 1909",
         "roadNumber": "DUI 96704",
         "livery": "grigio ardesia",
-        "length": 144.0,
+        "lengthMillimeters": 144.0,
         "lengthInches": 5.6692944,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

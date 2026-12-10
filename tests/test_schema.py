@@ -98,6 +98,33 @@ class CatalogueSchemaTests(unittest.TestCase):
             ),
         )
 
+    def test_rolling_stock_length_accepts_only_explicit_units(self) -> None:
+        self.assertEqual(
+            self.schema.validate_value(
+                {
+                    "railwayCompanyId": "trn:railway-company:fs",
+                    "seriesCode": "E.646",
+                    "lengthMillimeters": 303,
+                },
+                "railwayModel",
+                "rollingStocks",
+                "items",
+            ),
+            [],
+        )
+        issues = self.schema.validate_value(
+            {
+                "railwayCompanyId": "trn:railway-company:fs",
+                "seriesCode": "E.646",
+                "length": 303,
+            },
+            "railwayModel",
+            "rollingStocks",
+            "items",
+        )
+        self.assertTrue(issues)
+        self.assertIn("Additional properties are not allowed", issues[0].message)
+
 
 if __name__ == "__main__":
     unittest.main()

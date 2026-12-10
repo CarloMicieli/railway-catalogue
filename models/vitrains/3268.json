@@ -28,7 +28,7 @@
         "roadNumber": "50 83 19-78 510-3",
         "livery": "SLEEPERETTE",
         "series": "SLEEPERETTE",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

@@ -29,7 +29,7 @@
         "livery": "grigio ardesia",
         "series": "DM 98",
         "depot": "Cuneo",
-        "length": 115,
+        "lengthMillimeters": 115,
         "isDummy": true
       }
     ]

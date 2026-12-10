@@ -27,7 +27,7 @@
         "railwayCompanyId": "trn:railway-company:fs",
         "seriesCode": "Rgs",
         "livery": "rosso vagone",
-        "length": 229.0,
+        "lengthMillimeters": 229.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

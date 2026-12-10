@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:59a4dec6-c415-4cbf-b3a4-2e1022f6f313",
         "livery": "grigio ardesia",
         "series": "Centoporte",
-        "length": 282,
+        "lengthMillimeters": 282,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:de93f06b-bc58-4311-830c-240289559659",
         "livery": "grigio ardesia",
         "series": "Centoporte",
-        "length": 282,
+        "lengthMillimeters": 282,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

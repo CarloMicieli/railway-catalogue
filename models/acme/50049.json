@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:ccfcc94f-7667-4414-96c1-18a1b30b9f58",
         "livery": "grigio ardesia",
         "series": "Tipo UIC-Y",
-        "length": 288,
+        "lengthMillimeters": 288,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

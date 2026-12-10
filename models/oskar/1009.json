@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "series": "D.341",
         "depot": "Bari",
-        "length": 170,
+        "lengthMillimeters": 170,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

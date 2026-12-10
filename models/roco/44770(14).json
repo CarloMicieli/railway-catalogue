@@ -28,7 +28,7 @@
         "roadNumber": "Bpm 61 85 20-90 329-4",
         "livery": "eurofima",
         "series": "Eurocity",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

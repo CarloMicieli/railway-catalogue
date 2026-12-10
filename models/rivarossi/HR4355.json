@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:5528dd73-05f3-4e5a-bf51-5c9c0e017859",
         "livery": "Frecciabianca",
         "series": "Tipo UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:ce216ead-aef1-4482-a91c-f0e14517d5ff",
         "livery": "Frecciabianca",
         "series": "Tipo UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

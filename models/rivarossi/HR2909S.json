@@ -30,7 +30,7 @@
         "livery": "gialla",
         "locomotiveType": "DIESEL_LOCOMOTIVE",
         "isDummy": false,
-        "length": 155.0,
+        "lengthMillimeters": 155.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "NO",

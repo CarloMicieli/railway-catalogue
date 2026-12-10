@@ -29,7 +29,7 @@
         "livery": "rossa",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE",
         "isDummy": false,
-        "length": 218.0,
+        "lengthMillimeters": 218.0,
         "technicalMinimumRadiusMm": 358.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "NO",

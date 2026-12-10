@@ -28,7 +28,7 @@
         "roadNumber": "61 83 19-90 013-9 Az",
         "livery": "arancio",
         "series": "UIC-Z Eurofima",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       }

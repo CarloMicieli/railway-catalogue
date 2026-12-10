@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:f3b3323d-cd6b-41fd-9dca-c1353d5205f7",
         "livery": "verde",
         "series": "Tipo Sgns",
-        "length": 227,
+        "lengthMillimeters": 227,
         "isDummy": true
       }
     ]

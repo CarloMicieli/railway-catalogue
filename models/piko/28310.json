@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:97a2dedc-f19a-46ef-aba8-ca59f4261d0d",
         "livery": "rosso vagone",
         "series": "Elo",
-        "length": 52,
+        "lengthMillimeters": 52,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:fde66b7e-cdae-4f80-bc92-d1617f0ff0b5",
         "livery": "rosso vagone",
         "series": "Elo",
-        "length": 52,
+        "lengthMillimeters": 52,
         "isDummy": true
       }
     ]

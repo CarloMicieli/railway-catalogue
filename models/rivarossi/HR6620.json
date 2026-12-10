@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:76a71669-c3d4-4b62-afa3-9db20e985dda",
         "livery": "Agipgas",
         "series": "Tipo Zgkk",
-        "length": 121,
+        "lengthMillimeters": 121,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:4bc8a7a6-d59b-49bb-bfb8-80fe26706ea8",
         "livery": "Agipgas",
         "series": "Tipo Zgkk",
-        "length": 121,
+        "lengthMillimeters": 121,
         "isDummy": true
       }
     ]

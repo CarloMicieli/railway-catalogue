@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:44dc6261-59f3-4284-8305-fa83d22a9c6c",
         "roadNumber": "ALe 582 008",
         "series": "ALe 582",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": false,
         "electricMultipleUnitType": "POWER_CAR"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:8dcff614-777e-4cb1-889f-0c4b7c527af4",
         "roadNumber": "ALe 582 030",
         "series": "ALe 582",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": false,
         "electricMultipleUnitType": "POWER_CAR"
       }

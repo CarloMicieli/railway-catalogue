@@ -30,7 +30,7 @@
         "livery": "livrea argento con strisce blu",
         "electricMultipleUnitType": "TRAIN_SET",
         "isDummy": false,
-        "length": 1228.0,
+        "lengthMillimeters": 1228.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "NO",

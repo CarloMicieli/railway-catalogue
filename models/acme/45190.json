@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:c265c790-cbdd-48a7-a828-140a552e6fb2",
         "livery": "rosso vagone",
         "series": "Kgps",
-        "length": 82,
+        "lengthMillimeters": 82,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:cfbe8eb2-d242-4d3e-99ce-76cc46ee3bda",
         "livery": "rosso vagone",
         "series": "Kgps",
-        "length": 82,
+        "lengthMillimeters": 82,
         "isDummy": true
       }
     ]

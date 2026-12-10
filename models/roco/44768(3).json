@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:55f0aeb7-11cc-4051-9c63-4b1ae0243dc0",
         "roadNumber": "Apm 61 85 19-90 100-2",
         "series": "Eurocity",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

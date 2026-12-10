@@ -28,7 +28,7 @@
         "roadNumber": "E.453 001",
         "livery": "grigio polvere/rosso",
         "series": "E.453",
-        "length": 189,
+        "lengthMillimeters": 189,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

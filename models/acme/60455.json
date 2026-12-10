@@ -29,7 +29,7 @@
         "livery": "castano/isabella",
         "series": "E.636",
         "depot": "Genova Brignole",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

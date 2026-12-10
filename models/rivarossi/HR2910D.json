@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:17559d92-a207-4349-b0e3-88c5a2005fed",
         "livery": "gialla",
         "series": "KLV 53",
-        "length": 155,
+        "lengthMillimeters": 155,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

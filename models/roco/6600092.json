@@ -26,7 +26,7 @@
         "seriesCode": "Set Hupach di tre carri ultraribassati, ep. V-VI",
         "id": "trn:rolling-stock:be03125f-83ef-46c6-af5b-f5efb61a8d39",
         "series": "Set Hupach di tre carri ultraribassati, ep. V-VI",
-        "length": 664,
+        "lengthMillimeters": 664,
         "isDummy": false
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Set Hupach di tre carri ultraribassati, ep. V-VI",
         "id": "trn:rolling-stock:21450979-9b9b-45eb-ba14-778e2b55264e",
         "series": "Set Hupach di tre carri ultraribassati, ep. V-VI",
-        "length": 664,
+        "lengthMillimeters": 664,
         "isDummy": true
       },
       {
@@ -42,7 +42,7 @@
         "seriesCode": "Set Hupach di tre carri ultraribassati, ep. V-VI",
         "id": "trn:rolling-stock:eca53c00-4eea-49d0-8c3e-8749bb6b75f9",
         "series": "Set Hupach di tre carri ultraribassati, ep. V-VI",
-        "length": 664,
+        "lengthMillimeters": 664,
         "isDummy": true
       }
     ]

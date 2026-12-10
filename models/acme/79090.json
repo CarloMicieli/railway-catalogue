@@ -28,7 +28,7 @@
         "roadNumber": "Etr 252",
         "livery": "verde/grigio",
         "series": "Etr 250",
-        "length": 1120,
+        "lengthMillimeters": 1120,
         "isDummy": true
       }
     ]

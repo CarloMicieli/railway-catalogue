@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:46b5c4a8-e281-4e9a-b423-3a4b015e8b0b",
         "roadNumber": "Aln.556 2117",
         "series": "Aln.556",
-        "length": 255,
+        "lengthMillimeters": 255,
         "isDummy": false
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:5200fdac-8bed-43f0-9f7d-71f2f033637a",
         "roadNumber": "Aln. 556 2225",
         "series": "Aln.556",
-        "length": 255,
+        "lengthMillimeters": 255,
         "isDummy": false
       }
     ]

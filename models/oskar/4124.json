@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:dab41d75-ae40-455b-a231-73592b492f04",
         "roadNumber": "31 RIV 83 I-FS 181 2 250-0",
         "series": "Tipo Gabs",
-        "length": 252,
+        "lengthMillimeters": 252,
         "isDummy": true
       }
     ]

@@ -31,7 +31,7 @@
         "id": "trn:rolling-stock:0fca78db-1e60-41a6-a39f-598b45a20365",
         "livery": "grigio ardesia",
         "series": "UIC-X",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -41,7 +41,7 @@
         "id": "trn:rolling-stock:3a10ad3f-c754-4950-a7f9-dea1926628a5",
         "livery": "blu e avorio",
         "series": "Carrozza a cuccette Bcm 243",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -50,7 +50,7 @@
         "id": "trn:rolling-stock:3cee9271-54bd-4272-b731-2c2c349b1099",
         "livery": "rosso fegato/grigio",
         "series": "Tipo UIC-X",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -59,7 +59,7 @@
         "id": "trn:rolling-stock:a2c59613-acc2-46b7-ad93-c9e26729de3d",
         "livery": "rosso fegato/grigio",
         "series": "Carrozza a cuccette UIC-X '68",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

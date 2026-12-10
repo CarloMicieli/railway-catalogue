@@ -29,7 +29,7 @@
         "livery": "verde magnolia/grigio perla",
         "series": "prototipo",
         "depot": "Bologna Centrale",
-        "length": 211,
+        "lengthMillimeters": 211,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

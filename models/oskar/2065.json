@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:cd835a62-d279-4f0b-977c-4a720a43022d",
         "roadNumber": "ALe 540 003",
         "series": "ALe 540",
-        "length": 300,
+        "lengthMillimeters": 300,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

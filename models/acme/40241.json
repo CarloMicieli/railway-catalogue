@@ -28,7 +28,7 @@
         "roadNumber": "21 83 166 5 155-1 Ghks-w",
         "livery": "rosso vagone",
         "series": "Ghkrs",
-        "length": 133,
+        "lengthMillimeters": 133,
         "isDummy": true
       }
     ]

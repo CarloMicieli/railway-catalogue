@@ -29,7 +29,7 @@
         "livery": "Isabella e rosso segnale con fasce castano",
         "series": "PRIMA SERIE",
         "depot": "Taranto",
-        "length": 167,
+        "lengthMillimeters": 167,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

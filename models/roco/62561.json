@@ -30,7 +30,7 @@
         "friendlyName": "Caimano",
         "series": "1a serie",
         "depot": "Roma S. Lorenzo",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

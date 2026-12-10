@@ -28,7 +28,7 @@
         "roadNumber": "E.646 147",
         "livery": "verde magnolia/grigio perla",
         "series": "2a serie navetta",
-        "length": 211,
+        "lengthMillimeters": 211,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

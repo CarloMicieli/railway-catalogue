@@ -28,7 +28,7 @@
         "roadNumber": "E.464 497",
         "livery": "trenord",
         "series": "E.464",
-        "length": 179,
+        "lengthMillimeters": 179,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

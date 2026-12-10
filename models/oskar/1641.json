@@ -28,7 +28,7 @@
         "roadNumber": "Gr.640 019",
         "series": "Gr.640",
         "depot": "Alessandria",
-        "length": 195,
+        "lengthMillimeters": 195,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

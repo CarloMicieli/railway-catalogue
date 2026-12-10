@@ -26,7 +26,7 @@
         "seriesCode": "Tipo Gabs",
         "id": "trn:rolling-stock:c31845a0-3f95-48bf-8819-2dc4c1e66ef9",
         "series": "Tipo Gabs",
-        "length": 247,
+        "lengthMillimeters": 247,
         "isDummy": true
       }
     ]

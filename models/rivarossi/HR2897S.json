@@ -29,7 +29,7 @@
         "livery": "rossa/grigia con strisce bianche",
         "locomotiveType": "DIESEL_LOCOMOTIVE",
         "isDummy": false,
-        "length": 189.0,
+        "lengthMillimeters": 189.0,
         "lengthInches": 7.440949,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",

@@ -26,7 +26,7 @@
         "seriesCode": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
         "id": "trn:rolling-stock:c1f6cccd-2a33-43f7-9c7f-c22026a7816c",
         "series": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": false
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
         "id": "trn:rolling-stock:b0065acd-83c8-4c5a-9920-eca82b84c108",
         "series": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -42,7 +42,7 @@
         "seriesCode": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
         "id": "trn:rolling-stock:1b33dddd-ca9c-412c-bc32-ab9ffb88bd3c",
         "series": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

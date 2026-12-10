@@ -27,7 +27,7 @@
         "seriesCode": "ATR 115",
         "roadNumber": "ATR 115 ???",
         "isDummy": false,
-        "length": 444.0,
+        "lengthMillimeters": 444.0,
         "technicalMinimumRadiusMm": 358.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "NO",

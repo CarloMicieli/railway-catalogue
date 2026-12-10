@@ -30,7 +30,7 @@
         "friendlyName": "Tigre",
         "series": "E.652",
         "depot": "Verona",
-        "length": 206,
+        "lengthMillimeters": 206,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       },
       {
@@ -42,7 +42,7 @@
         "friendlyName": "Tigre",
         "series": "E.652",
         "depot": "Verona",
-        "length": 206,
+        "lengthMillimeters": 206,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

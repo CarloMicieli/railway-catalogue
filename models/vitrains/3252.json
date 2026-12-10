@@ -28,7 +28,7 @@
         "roadNumber": "50 83 21-78 657-8 nB",
         "livery": "rosso/arancio",
         "series": "MDVE",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

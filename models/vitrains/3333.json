@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:880a7066-f4b7-403e-a520-a3d78e5330f9",
         "livery": "rosso vagone",
         "series": "Tipo RS",
-        "length": 230,
+        "lengthMillimeters": 230,
         "isDummy": true
       }
     ]

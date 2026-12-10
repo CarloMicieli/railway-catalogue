@@ -28,7 +28,7 @@
         "roadNumber": "50 83 18-98 159-6 A",
         "livery": "bandiera",
         "series": "Gran Confort 85",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "61 83 21-90 148-9 B",
         "livery": "bandiera",
         "series": "UIC-Z1",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

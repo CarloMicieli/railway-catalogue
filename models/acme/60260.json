@@ -30,7 +30,7 @@
         "friendlyName": "Caimano",
         "series": "5a serie",
         "depot": "Genova Rivarolo",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

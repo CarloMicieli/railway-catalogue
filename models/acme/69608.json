@@ -30,7 +30,7 @@
         "friendlyName": "Tigre",
         "series": "E.652",
         "depot": "Torino Orbassano",
-        "length": 206,
+        "lengthMillimeters": 206,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

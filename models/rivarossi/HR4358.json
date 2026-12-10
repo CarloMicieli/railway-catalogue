@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:1a35c9e0-6354-42a7-a5fb-75c0d37bfb94",
         "livery": "bandiera",
         "series": "Gran Confort 1985",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:8ef369f2-4f71-4950-bf0b-1e07dbdc6dec",
         "livery": "bandiera",
         "series": "Gran Confort 1985",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -47,7 +47,7 @@
         "id": "trn:rolling-stock:2a5dd77d-358a-4d06-a7ce-0d58b5930cc5",
         "livery": "bandiera",
         "series": "Gran Confort WR83",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND",
         "passengerCarType": "DINING_CAR"

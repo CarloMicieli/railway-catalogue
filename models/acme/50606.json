@@ -27,7 +27,7 @@
         "seriesCode": "UIC-Z",
         "livery": "frecciabianca",
         "serviceLevel": "SECOND",
-        "length": 303.0,
+        "lengthMillimeters": 303.0,
         "lengthInches": 11.92914,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

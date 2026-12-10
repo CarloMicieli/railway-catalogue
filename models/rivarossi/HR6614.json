@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:4f2785c4-42eb-47c5-87bf-4cad912efdff",
         "livery": "blu",
         "series": "Tipo Sgnss",
-        "length": 227,
+        "lengthMillimeters": 227,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:e5861f10-08ed-4511-a949-a82e075ad06f",
         "livery": "blu",
         "series": "Tipo Sgnss",
-        "length": 227,
+        "lengthMillimeters": 227,
         "isDummy": true
       }
     ]

@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:d0525bc8-6480-4a68-998a-f5a7fbdbb685",
         "roadNumber": "31 83 466 8 069-3 Shimmns",
         "series": "Shimmns",
-        "length": 138,
+        "lengthMillimeters": 138,
         "isDummy": true
       }
     ]

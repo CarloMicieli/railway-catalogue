@@ -28,7 +28,7 @@
         "roadNumber": "Gr.740 108",
         "series": "Gr.740",
         "depot": "Trieste",
-        "length": 211,
+        "lengthMillimeters": 211,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

@@ -30,7 +30,7 @@
         "friendlyName": "Tartaruga",
         "series": "E.444R",
         "depot": "Milano C.le",
-        "length": 195,
+        "lengthMillimeters": 195,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

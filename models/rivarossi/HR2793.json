@@ -28,7 +28,7 @@
         "roadNumber": "D.245",
         "livery": "verde",
         "series": "D.245",
-        "length": 106,
+        "lengthMillimeters": 106,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

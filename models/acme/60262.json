@@ -30,7 +30,7 @@
         "friendlyName": "Caimano",
         "series": "3a serie",
         "depot": "Milano C.le.",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

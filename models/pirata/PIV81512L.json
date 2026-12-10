@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:58ca511c-3b47-466b-97af-4818eee227b8",
         "livery": "rosso scuro",
         "series": "MDVE",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:28a93a85-e4cd-4856-ab4d-06627c1e1462",
         "livery": "rosso scuro",
         "series": "MDVE",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

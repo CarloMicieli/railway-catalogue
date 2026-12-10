@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:6a36b410-0cac-4a27-9bfa-5ca0f863bc77",
         "livery": "TEN",
         "series": "MU '73",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

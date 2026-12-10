@@ -27,7 +27,7 @@
         "railwayCompanyId": "trn:railway-company:fs",
         "seriesCode": "MU Tipo 73",
         "livery": "CIWL",
-        "length": 262.0,
+        "lengthMillimeters": 262.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

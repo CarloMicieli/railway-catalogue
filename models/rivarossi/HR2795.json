@@ -28,7 +28,7 @@
         "roadNumber": "D.250 2001",
         "livery": "arancio",
         "series": "D.250",
-        "length": 106,
+        "lengthMillimeters": 106,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]

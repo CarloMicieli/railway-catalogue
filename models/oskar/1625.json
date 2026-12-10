@@ -28,7 +28,7 @@
         "roadNumber": "Gr.625 100",
         "series": "Gr.625",
         "depot": "Bologna",
-        "length": 195,
+        "lengthMillimeters": 195,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

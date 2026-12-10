@@ -26,7 +26,7 @@
         "seriesCode": "Kgps",
         "id": "trn:rolling-stock:ffb68c8f-4dc2-46c6-8943-37cff730a388",
         "series": "Kgps",
-        "length": 160,
+        "lengthMillimeters": 160,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Kgps",
         "id": "trn:rolling-stock:56351e8c-71aa-46bf-9d99-2c1956505d2f",
         "series": "Kgps",
-        "length": 160,
+        "lengthMillimeters": 160,
         "isDummy": true
       }
     ]

@@ -28,7 +28,7 @@
         "roadNumber": "Bz 44 782",
         "livery": "grigio ardesia",
         "series": "centoporte",
-        "length": 210,
+        "lengthMillimeters": 210,
         "isDummy": true,
         "serviceLevel": "SECOND"
       },
@@ -39,7 +39,7 @@
         "roadNumber": "Bz 44 708",
         "livery": "grigio ardesia",
         "series": "centoporte",
-        "length": 210,
+        "lengthMillimeters": 210,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

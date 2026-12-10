@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:c9f528d8-ddf2-43c3-ae44-81d61066a215",
         "livery": "rosso vagone",
         "series": "Tipo Taems",
-        "length": 163,
+        "lengthMillimeters": 163,
         "isDummy": true
       }
     ]

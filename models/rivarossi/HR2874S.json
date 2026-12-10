@@ -29,7 +29,7 @@
         "livery": "isabella",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE",
         "isDummy": false,
-        "length": 178.0,
+        "lengthMillimeters": 178.0,
         "lengthInches": 7.007878,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",

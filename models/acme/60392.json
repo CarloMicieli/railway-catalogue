@@ -29,7 +29,7 @@
         "livery": "blu/grigio",
         "friendlyName": "Caimano",
         "series": "3a serie",
-        "length": 210,
+        "lengthMillimeters": 210,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

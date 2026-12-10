@@ -26,7 +26,7 @@
         "seriesCode": "Zaes",
         "id": "trn:rolling-stock:e9280b67-b7b3-4775-88b1-f4bb9028639d",
         "series": "Zaes",
-        "length": 170,
+        "lengthMillimeters": 170,
         "isDummy": true
       }
     ]

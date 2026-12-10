@@ -26,7 +26,7 @@
         "seriesCode": "Rlmmp-t",
         "id": "trn:rolling-stock:e3926a9f-e446-4fb5-9fa5-aa866ea9249a",
         "series": "Rlmmp-t",
-        "length": 144,
+        "lengthMillimeters": 144,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Rlmmp-t",
         "id": "trn:rolling-stock:cfbab017-da23-469f-ba89-73633e2c72e4",
         "series": "Rlmmp-t",
-        "length": 144,
+        "lengthMillimeters": 144,
         "isDummy": true
       }
     ]

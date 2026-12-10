@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:d4793fbc-11e2-424d-b305-df25e85b6e57",
         "livery": "grigio",
         "series": "Tipo Lails",
-        "length": 304,
+        "lengthMillimeters": 304,
         "isDummy": true
       }
     ]

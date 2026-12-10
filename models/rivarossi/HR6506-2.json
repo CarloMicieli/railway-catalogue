@@ -26,7 +26,7 @@
         "seriesCode": "Gs",
         "id": "trn:rolling-stock:780788c0-8be9-49bf-9a0f-014f41aae1fb",
         "series": "Gs",
-        "length": 121,
+        "lengthMillimeters": 121,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Gs",
         "id": "trn:rolling-stock:d6c45b15-b99e-44ef-a866-780211509806",
         "series": "Gs",
-        "length": 121,
+        "lengthMillimeters": 121,
         "isDummy": true
       }
     ]

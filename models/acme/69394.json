@@ -30,7 +30,7 @@
         "friendlyName": "Caimano",
         "series": "5a serie",
         "depot": "Napoli",
-        "length": 206,
+        "lengthMillimeters": 206,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

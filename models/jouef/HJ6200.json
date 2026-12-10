@@ -26,7 +26,7 @@
         "seriesCode": "Rils",
         "id": "trn:rolling-stock:dc88b203-1a01-4918-8606-87b2af3b9298",
         "series": "Rils",
-        "length": 227,
+        "lengthMillimeters": 227,
         "isDummy": true
       }
     ]

@@ -26,7 +26,7 @@
         "seriesCode": "Tipo Ghks",
         "id": "trn:rolling-stock:154de923-9447-4050-bc31-22807e9f9389",
         "series": "Tipo Ghks",
-        "length": 133,
+        "lengthMillimeters": 133,
         "isDummy": true
       }
     ]

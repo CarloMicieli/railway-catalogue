@@ -28,7 +28,7 @@
         "roadNumber": "UI 1050",
         "livery": "grigio ardesia",
         "series": "Tipo UI (1913) 1050",
-        "length": 212,
+        "lengthMillimeters": 212,
         "isDummy": true
       }
     ]

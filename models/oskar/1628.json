@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:6ce3fb5a-282f-46f5-84bd-8002e334da73",
         "roadNumber": "Gr.625 091",
         "series": "Gr.625",
-        "length": 195,
+        "lengthMillimeters": 195,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

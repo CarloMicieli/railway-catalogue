@@ -28,7 +28,7 @@
         "roadNumber": "61 83 95-90 118-3 D",
         "livery": "bigrigio",
         "series": "UIC-Z",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:292dd321-5308-4748-991b-a64ca392c72d",
         "roadNumber": "???",
         "series": "Habins",
-        "length": 267,
+        "lengthMillimeters": 267,
         "isDummy": true
       }
     ]

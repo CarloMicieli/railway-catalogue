@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:b0298808-6aaa-4583-9983-6946920bd576",
         "livery": "grigio ardesia",
         "series": "Tipo 1952R",
-        "length": 144,
+        "lengthMillimeters": 144,
         "isDummy": true
       }
     ]

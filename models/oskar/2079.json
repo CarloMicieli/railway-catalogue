@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:b13a9033-b694-41e6-9206-4066d74d0538",
         "roadNumber": "Le.763 123",
         "series": "Le.123",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

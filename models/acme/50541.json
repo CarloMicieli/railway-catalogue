@@ -28,7 +28,7 @@
         "roadNumber": "50 83 40-78 006-5 AcBc",
         "livery": "rosso fegato/grigio beige",
         "series": "UIC-X",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "FIRST_SECOND"
       }

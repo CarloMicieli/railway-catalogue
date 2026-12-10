@@ -26,7 +26,7 @@
         "seriesCode": "Gbs",
         "id": "trn:rolling-stock:d1bc1ed1-7a43-4e62-89ab-19ed4191c496",
         "series": "Gbs",
-        "length": 160,
+        "lengthMillimeters": 160,
         "isDummy": true
       }
     ]

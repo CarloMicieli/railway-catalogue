@@ -28,7 +28,7 @@
         "roadNumber": "61 83 50-70 319-4 Bc",
         "livery": "beige/rosso fegato",
         "series": "UIC-X 1975",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

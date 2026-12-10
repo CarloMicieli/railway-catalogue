@@ -28,7 +28,7 @@
         "roadNumber": "DI 90186",
         "livery": "castano-isabella",
         "series": "DI 90000",
-        "length": 145,
+        "lengthMillimeters": 145,
         "isDummy": true
       }
     ]

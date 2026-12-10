@@ -28,7 +28,7 @@
         "roadNumber": "DUI 97038",
         "livery": "castano",
         "isDummy": true,
-        "length": 144.0,
+        "lengthMillimeters": 144.0,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

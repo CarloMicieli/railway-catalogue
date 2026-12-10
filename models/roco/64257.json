@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:763218e8-d399-4562-8379-0543b56335ef",
         "roadNumber": "Bpm 61 85 20-90 207-2",
         "series": "Eurocity",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

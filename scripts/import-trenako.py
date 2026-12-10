@@ -262,7 +262,7 @@ def rolling_stock(
 
     dimensions = source.get("length_over_buffers") or {}
     if isinstance(dimensions.get("millimeters"), (int, float)):
-        result["length"] = dimensions["millimeters"]
+        result["lengthMillimeters"] = dimensions["millimeters"]
     if isinstance(dimensions.get("inches"), (int, float)):
         result["lengthInches"] = dimensions["inches"]
 

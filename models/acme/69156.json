@@ -26,7 +26,7 @@
         "seriesCode": "FS locomotiva elettrica E 646 003 in livrea semplificata, deposito Firenze, ep. IV",
         "id": "trn:rolling-stock:ac50f532-b885-4c1d-9a33-dfc444ad5246",
         "series": "FS locomotiva elettrica E 646 003 in livrea semplificata, deposito Firenze, ep. IV",
-        "length": 210,
+        "lengthMillimeters": 210,
         "isDummy": false
       }
     ]

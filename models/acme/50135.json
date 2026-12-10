@@ -28,7 +28,7 @@
         "roadNumber": "50 83 39-48 104-8 AB",
         "livery": "beige/rosso fegato",
         "series": "Tipo 1957",
-        "length": 272,
+        "lengthMillimeters": 272,
         "isDummy": true,
         "serviceLevel": "FIRST_SECOND"
       }

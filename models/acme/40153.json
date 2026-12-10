@@ -28,7 +28,7 @@
         "roadNumber": "DM 99517",
         "livery": "grigio ardesia",
         "series": "DM 99",
-        "length": 125,
+        "lengthMillimeters": 125,
         "isDummy": true
       }
     ]

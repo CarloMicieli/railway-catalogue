@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:f3a2aea5-8ead-4c48-86e5-7991b0fdd22e",
         "roadNumber": "Gr.835 283",
         "series": "Gr.835",
-        "length": 108,
+        "lengthMillimeters": 108,
         "locomotiveType": "STEAM_LOCOMOTIVE"
       }
     ]

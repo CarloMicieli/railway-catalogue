@@ -31,7 +31,7 @@
         "series": "TERZA SERIE",
         "locomotiveType": "DIESEL_LOCOMOTIVE",
         "isDummy": false,
-        "length": 88.0,
+        "lengthMillimeters": 88.0,
         "technicalMinimumRadiusMm": 192.0,
         "technicalCouplingCloseCouplers": "YES",
         "technicalCouplingDigitalShunting": "NO",

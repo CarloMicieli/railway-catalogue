@@ -26,7 +26,7 @@
         "railwayCompanyId": "trn:railway-company:fs",
         "seriesCode": "UIC-X",
         "livery": "bandiera",
-        "length": 303.0,
+        "lengthMillimeters": 303.0,
         "lengthInches": 11.92914,
         "technicalMinimumRadiusMm": 360.0,
         "technicalCouplingSocket": "NEM_362",

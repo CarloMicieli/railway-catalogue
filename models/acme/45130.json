@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:132d8555-19c4-44fa-977d-27dd2778ed19",
         "livery": "grigio",
         "series": "Tipo Sa",
-        "length": 192,
+        "lengthMillimeters": 192,
         "isDummy": true
       },
       {
@@ -36,7 +36,7 @@
         "id": "trn:rolling-stock:7f7e8824-4455-4d82-a57f-a99eae4236e4",
         "livery": "grigio",
         "series": "Tipo Sa",
-        "length": 192,
+        "lengthMillimeters": 192,
         "isDummy": true
       },
       {
@@ -45,7 +45,7 @@
         "id": "trn:rolling-stock:69877db6-ac5e-4749-a1eb-5b11ea4a18b0",
         "livery": "grigio",
         "series": "Tipo Sa",
-        "length": 192,
+        "lengthMillimeters": 192,
         "isDummy": true
       }
     ]

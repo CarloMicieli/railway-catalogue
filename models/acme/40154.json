@@ -28,7 +28,7 @@
         "roadNumber": "Dm 99682",
         "livery": "grigio",
         "series": "Dm",
-        "length": 125,
+        "lengthMillimeters": 125,
         "isDummy": true
       }
     ]

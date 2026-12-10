@@ -28,7 +28,7 @@
         "roadNumber": "50 83 20-08 993-3 B",
         "livery": "beige/rosso fegato",
         "series": "30800",
-        "length": 242,
+        "lengthMillimeters": 242,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

@@ -30,7 +30,7 @@
         "depot": "Torino Orbassano",
         "locomotiveType": "ELECTRIC_LOCOMOTIVE",
         "isDummy": false,
-        "length": 206.0,
+        "lengthMillimeters": 206.0,
         "lengthInches": 8.110241,
         "technicalCouplingSocket": "NEM_362",
         "technicalCouplingCloseCouplers": "YES",

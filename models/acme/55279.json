@@ -31,7 +31,7 @@
         "id": "trn:rolling-stock:0141cf89-1225-4a1c-8b6c-b34b55064df9",
         "livery": "Ten Railtour",
         "series": "MU",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       },
       {
@@ -40,7 +40,7 @@
         "id": "trn:rolling-stock:705acec2-3b3d-401d-88e2-54cd01ec04db",
         "livery": "Ten Railtour",
         "series": "MU",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

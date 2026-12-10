@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:00d2d4b4-f587-47a5-8c4a-d58676747307",
         "roadNumber": "ALe 642 030",
         "series": "ALe 642",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": false,
         "electricMultipleUnitType": "POWER_CAR"
       },
@@ -37,7 +37,7 @@
         "id": "trn:rolling-stock:ccd6c448-3572-4792-9ed7-1f0e583ce37f",
         "roadNumber": "ALe 642 024",
         "series": "ALe 642",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": false,
         "electricMultipleUnitType": "POWER_CAR"
       }

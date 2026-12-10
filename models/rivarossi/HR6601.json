@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:c8e29a01-6880-4a99-a35c-a1ec08f9ac85",
         "livery": "azzurra",
         "series": "Tipo Lails",
-        "length": 304,
+        "lengthMillimeters": 304,
         "isDummy": true
       }
     ]

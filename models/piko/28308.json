@@ -26,7 +26,7 @@
         "seriesCode": "Shimmns",
         "id": "trn:rolling-stock:63383b5f-3d19-468d-a266-7e2cf9dc388e",
         "series": "Shimmns",
-        "length": 138,
+        "lengthMillimeters": 138,
         "isDummy": true
       },
       {
@@ -34,7 +34,7 @@
         "seriesCode": "Shimmns",
         "id": "trn:rolling-stock:b8e5e75b-f0ed-4d3a-a282-8b555d247607",
         "series": "Shimmns",
-        "length": 138,
+        "lengthMillimeters": 138,
         "isDummy": true
       }
     ]

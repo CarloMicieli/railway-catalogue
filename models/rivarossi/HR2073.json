@@ -30,7 +30,7 @@
         "friendlyName": "Tigre",
         "series": "E.632",
         "depot": "Bologna C.le",
-        "length": 206,
+        "lengthMillimeters": 206,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

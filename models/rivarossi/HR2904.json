@@ -29,7 +29,7 @@
         "livery": "Frecciabianca",
         "series": "E.402B",
         "depot": "Roma S. Lorenzo",
-        "length": 223,
+        "lengthMillimeters": 223,
         "locomotiveType": "ELECTRIC_LOCOMOTIVE"
       }
     ]

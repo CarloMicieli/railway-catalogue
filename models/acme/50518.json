@@ -26,7 +26,7 @@
         "seriesCode": "FS carrozza a cuccette Tipo UIC-X 1980 per treni internazionali, livrea rosso fegato, ep. V",
         "id": "trn:rolling-stock:172d0732-b42b-4d5c-85ee-45393522cb3e",
         "series": "FS carrozza a cuccette Tipo UIC-X 1980 per treni internazionali, livrea rosso fegato, ep. V",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": false
       }
     ]

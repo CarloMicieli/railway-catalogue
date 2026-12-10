@@ -28,7 +28,7 @@
         "roadNumber": "50 83 82-79 362-0 npBD",
         "livery": "MDVC",
         "series": "Pilota TD",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true
       }
     ]

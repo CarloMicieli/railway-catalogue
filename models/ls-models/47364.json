@@ -27,7 +27,7 @@
         "id": "trn:rolling-stock:61f05306-18f6-4509-a988-553762f48527",
         "livery": "grigio chiaro/scuro con righe bianche",
         "series": "Tipo Bpm EC",
-        "length": 303,
+        "lengthMillimeters": 303,
         "isDummy": true,
         "serviceLevel": "SECOND"
       }

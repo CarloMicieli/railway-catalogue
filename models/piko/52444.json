@@ -29,7 +29,7 @@
         "livery": "verde/giallo",
         "series": "D.141",
         "depot": "Mestre",
-        "length": 152,
+        "lengthMillimeters": 152,
         "locomotiveType": "DIESEL_LOCOMOTIVE"
       }
     ]
