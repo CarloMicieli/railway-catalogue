@@ -1,0 +1,2 @@
+jsonschema<5,>=4.23
+questionary<3,>=2.0

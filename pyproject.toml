@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "railway-model"
+version = "0.1.0"
+description = "Interactive CLI for creating railway catalogue JSON documents"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "jsonschema>=4.23,<5",
+  "questionary>=2.0,<3",
+]
+
+[project.scripts]
+railway-model = "railway_cli.main:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]

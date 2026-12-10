@@ -72,6 +72,46 @@ A catalogue record has a manufacturer reference, railway company references, and
 
 Product codes are JSON strings so that leading zeros and manufacturer-specific formatting are preserved. The format is versioned by `schemas/catalogue-model-v1.schema.json`; it does not add a version field to every record.
 
+## Create a record interactively
+
+The catalogue CLI requires Python 3.11 or newer. Install it from the repository
+root:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install --editable .
+```
+
+Run the creation wizard:
+
+```bash
+railway-model create
+```
+
+To skip selection for a manufacturer that already exists in the catalogue:
+
+```bash
+railway-model create --manufacturer bigmodels
+```
+
+Run the CLI test suite with:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+The command derives existing manufacturers and railway companies from the JSON
+records. It can create new references during the wizard, validates the result
+against `schemas/catalogue-model-v1.schema.json`, shows the complete document
+for review, and only writes it after confirmation. New records are saved under
+`models/{manufacturer-slug}/{product-code}.json`; an existing file is never
+overwritten.
+
+Run the CLI from this repository (or a subdirectory of it), because it creates
+records in the checkout that contains `models/` and the schema. Press
+<kbd>Ctrl+C</kbd> at a prompt to cancel without saving.
+
 ## Local validation
 
 Python 3.9 or later is recommended.
