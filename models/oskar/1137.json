@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1137",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1137",
+    "description": {
+      "it": "FS locomotiva diesel D 345.1084 con frontale modificato, deposito Verona, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS locomotiva diesel D 345.1084 con frontale modificato, deposito Verona, ep. V",
+        "id": "trn:rolling-stock:231e3e59-dcbf-4b2f-a6d3-6d669253b721",
+        "series": "FS locomotiva diesel D 345.1084 con frontale modificato, deposito Verona, ep. V",
+        "length": 155,
+        "isDummy": false
+      }
+    ]
+  }
+}

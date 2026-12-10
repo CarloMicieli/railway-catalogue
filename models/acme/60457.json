@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60457",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60457",
+    "description": {
+      "it": "Locomotiva elettrica FS E.636 251 nella livrea isabella"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:cb182c39-4a23-4c56-9234-16b8c4a5f7e6",
+        "roadNumber": "E.636 251",
+        "livery": "isabella",
+        "series": "2a serie",
+        "depot": "Roma San Lorenzo",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

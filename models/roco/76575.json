@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:db",
+      "name": "Deutsche Bahn"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76575",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76575",
+    "description": {
+      "it": "Set composto da 3 carri a tetto basculante tipo Tdgs della Deutsche Bahn AG."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "Tdgs",
+        "id": "trn:rolling-stock:9832cc8d-2f6b-40b5-bfdd-b5f594c37261",
+        "series": "Tdgs",
+        "length": 111,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "Tdgs",
+        "id": "trn:rolling-stock:a52c85c1-35ca-4328-88e9-f8041166cf6c",
+        "series": "Tdgs",
+        "length": 111,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "Tdgs",
+        "id": "trn:rolling-stock:54e4a36c-e0ef-4330-bb4e-41b0d4c69131",
+        "series": "Tdgs",
+        "length": 111,
+        "isDummy": true
+      }
+    ]
+  }
+}

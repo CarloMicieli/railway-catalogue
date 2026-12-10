@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1010",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1010",
+    "description": {
+      "it": "Locomotiva diesel D 341.2009 di seconda serie, costruzione Breda-Reggiane, delle Ferrovie dello Stato Italiane (FS) con \nterzo fanale alto e corrimani frontali, in livrea Isabella/verde vagone con modanatura alluminio filettata di rosso, epoca IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SECONDA SERIE",
+        "id": "trn:rolling-stock:04f52bac-58f5-49c4-ac13-df0641d5e5c2",
+        "roadNumber": "D.341 2009",
+        "livery": "Isabella e verde vagone",
+        "series": "SECONDA SERIE",
+        "depot": "Bologna Centrale",
+        "length": 167,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

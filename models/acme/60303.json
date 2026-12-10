@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60303",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60303",
+    "description": {
+      "it": "Locomotiva elettrica FS E 444 093 di 2a serie, con \"Baffo Blu\" e con modanature nella livrea di origine"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:542c1c7a-e4c4-42f7-a07a-316749c2d7f7",
+        "roadNumber": "E.444 093",
+        "livery": "blu/grigio, baffo blu",
+        "friendlyName": "Tartaruga",
+        "series": "2a serie",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

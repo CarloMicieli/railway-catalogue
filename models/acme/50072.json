@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50072",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50072",
+    "description": {
+      "it": "Carrozza FS a piano ribassato tipo 1973 nella livrea MDVC beige fasce arancio/viola"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 73",
+        "id": "trn:rolling-stock:28f35f24-4d89-4ad0-8fc1-5af4d8e94650",
+        "roadNumber": "50 83 22-39 496-8 nB",
+        "livery": "MDVC",
+        "series": "Tipo 73",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

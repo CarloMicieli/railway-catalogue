@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50092",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50092",
+    "description": {
+      "it": "Carrozza FS a piano ribassato tipo 1965 di 2cl nella livrea grigio/ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1965",
+        "id": "trn:rolling-stock:4f414599-75dc-44e6-84b4-cb674f04639d",
+        "roadNumber": "50 83 22-38 109-8 nBz",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1965",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

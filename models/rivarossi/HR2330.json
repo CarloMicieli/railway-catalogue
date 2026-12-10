@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2330",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2330",
+    "description": {
+      "it": "Locomotiva elettrica FS E.428 239 (4a serie aerodinamica) nella livrea castano/isabella, ruote con tamponi in gomma, carrelli Ap 1110, dep. Bologna S. D."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "4a serie",
+        "id": "trn:rolling-stock:9a02d516-f422-4718-a4ab-0d024dc74650",
+        "roadNumber": "E.428 239",
+        "livery": "castano/isabella",
+        "series": "4a serie",
+        "depot": "Bologna San Donato",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

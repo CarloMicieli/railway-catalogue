@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1013",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1013",
+    "description": {
+      "it": "D 341.5001 1° serie con terzo faro FS livrea castano/isabella ep. IV FIAT-REGGIANE Nuovo telaio in metallo, \ntimone di allontanamento su entrambe le testate con porta gancio a norma NEM. Inversione delle luci bianco/rosse \nin base al senso di marcia, terzo faro funzionante e cabina illuminata. \n\nPresa decoder plux22 e speaker installato e cablato di serie, illuminazioni comandabili separatamente in analogico \ntramite micro interruttori. Potente motore a 5 poli con demoltiplica su entrambi i carrelli e su tutti gli assi.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "PRIMA SERIE",
+        "id": "trn:rolling-stock:4d482431-de6a-4fb4-bd66-f999df781efd",
+        "roadNumber": "D.341 5001",
+        "livery": "Isabella e rosso segnale con fasce castano",
+        "series": "PRIMA SERIE",
+        "depot": "Taranto",
+        "length": 167,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

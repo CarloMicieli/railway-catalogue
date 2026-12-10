@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2065",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2065",
+    "description": {
+      "it": "FS Automotrice elettrica ALe 540 003 di 1° serie con RS motorizzata in livrea castano isabella e rosso, \ncon illuminazione interna e luci in cabina, ep. IV. Presa decoder PluX22 (NEM658). Serie Limitata 200pz. \nVano per inserimento Decoder nel sotto cassa senza dover aprire il modello.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "id": "trn:rolling-stock:cd835a62-d279-4f0b-977c-4a720a43022d",
+        "roadNumber": "ALe 540 003",
+        "series": "ALe 540",
+        "length": 300,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45131",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45131",
+    "description": {
+      "it": "FS Set di tre carri privati a sei assi tipo Sa \"Treno Italsider\" per il trasporto coils in diverse livree e numerazioni, \ncosì come in servizio negli anni 80' tra i principali centri siderurgici (Genova, Taranto, Piombino, Pozzuoli) e le \nprincipali industrie italiane. I carri sono caricati con coils di diverse dimensioni, ep. IV-V.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Sa",
+        "id": "trn:rolling-stock:e364a900-ca65-4cd0-9d70-72de21b4c908",
+        "livery": "grigio",
+        "series": "Tipo Sa",
+        "length": 192,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Sa",
+        "id": "trn:rolling-stock:01b621c5-12ac-45b7-a544-6157858f07fc",
+        "livery": "grigio",
+        "series": "Tipo Sa",
+        "length": 192,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Sa",
+        "id": "trn:rolling-stock:ad7eaa42-d21b-4279-a71c-7850dfb88b2c",
+        "livery": "grigio",
+        "series": "Tipo Sa",
+        "length": 192,
+        "isDummy": true
+      }
+    ]
+  }
+}

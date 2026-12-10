@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50782",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50782",
+    "description": {
+      "it": "Carrozza FS di 2cl tipo UIC-X 1982 nella livrea rosso fegato, tetto cannellato, carenature, griglia centrale, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 82",
+        "id": "trn:rolling-stock:617b0456-32b6-4424-9c1e-1d5ac400c8f9",
+        "roadNumber": "51 83 22-71 618-5 B",
+        "livery": "rosso fegato",
+        "series": "UIC-X 82",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

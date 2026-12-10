@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:73163",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "73163",
+    "description": {
+      "it": "FS Locomotiva elettrica E.656.072 Dep. Loc. Torino, ep.IV - DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:89d6951b-b504-4689-9140-e95c315c4682",
+        "roadNumber": "E.656 072",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "1a serie",
+        "depot": "Torino",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

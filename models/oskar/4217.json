@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4217",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4217",
+    "description": {
+      "it": "Set di 3 carri di cui due Hbchs e uno Gbhqs, ep.IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hbchs",
+        "id": "trn:rolling-stock:67a53549-8c2e-4c08-b74e-36cd6491d531",
+        "roadNumber": "21 83 212 6 030-7 Hbchs",
+        "series": "Hbchs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hbchs",
+        "id": "trn:rolling-stock:37a3ecfc-9eeb-4a06-8416-2ffa28c34c82",
+        "roadNumber": "21 83 212 6 040-6 Hbchs",
+        "series": "Hbchs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhqs",
+        "id": "trn:rolling-stock:dead6022-08c5-4650-b7f5-76c35005455b",
+        "roadNumber": "21 83 168 0 069-5 Gbhqs",
+        "series": "Gbhqs",
+        "isDummy": true
+      }
+    ]
+  }
+}

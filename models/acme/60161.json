@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60161",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60161",
+    "description": {
+      "it": "Locomotiva elettrica FS E 646.030 (2a serie) nella livrea verde/grigio con modanature, vomere giallo/nero, scalette grandi, dep. Napoli Sm"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:6a40e741-f45e-497d-968a-c5484128f30c",
+        "roadNumber": "E.646 030",
+        "livery": "verde/grigio con modanature",
+        "series": "2a serie",
+        "depot": "Napoli Smistamento",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

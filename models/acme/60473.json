@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60473",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60473",
+    "description": {
+      "it": "Locomotiva elettrica FS E.632 001 Tigre ep.IV, senza logotipo \"Tigre\" e pantografi monobraccio Faiveley"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "prototipo",
+        "id": "trn:rolling-stock:8d4574d9-3822-4335-a203-c52a36af7b09",
+        "roadNumber": "E.632 001",
+        "livery": "grigio perla/blu orientale, senza logo tigre",
+        "friendlyName": "Tigre",
+        "series": "prototipo",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

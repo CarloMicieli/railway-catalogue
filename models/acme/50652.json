@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50652",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50652",
+    "description": {
+      "it": "Carrozza FS di 1cl tipo 1910 \"centoporte\" cassa in legno Az 50.368 in livrea castano con coprigiunto"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1910 Centoporte",
+        "id": "trn:rolling-stock:271c0045-16cb-4d37-afd3-9d109cd62543",
+        "roadNumber": "Az 54.368",
+        "livery": "castano",
+        "series": "Tipo 1910 Centoporte",
+        "length": 213,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

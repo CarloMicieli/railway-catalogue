@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2073",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2073",
+    "description": {
+      "it": "Locomotiva elettrica FS E.632 030 nella livrea blu/grigio, logo a televisore"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.632",
+        "id": "trn:rolling-stock:3631f6f1-9c07-4157-af04-d07b0d18829a",
+        "roadNumber": "E.632 030",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.632",
+        "depot": "Bologna C.le",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

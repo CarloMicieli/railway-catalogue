@@ -1,0 +1,56 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55221",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55221",
+    "description": {
+      "it": "Set 3 carrozze TEE ''Adriatico'' formato da due carrozze di 1 KL. Gran Confort a compartimenti,\nuna carrozza di 1 KL. Gran Confort a salone, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:8641c40f-3751-4675-8b63-1dee8a40a9f9",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:e079610c-a2a4-4f6a-a565-aee5554f52ab",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:a634acd2-979f-4a69-922b-395bf2688052",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

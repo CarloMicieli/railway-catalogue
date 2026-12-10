@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40152",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40152",
+    "description": {
+      "it": "Bagagliaio FS ad assi tipo Dm 98 per treni merci"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DM 98",
+        "id": "trn:rolling-stock:0c7c0eb5-637b-4a8d-ad61-565f18b7a049",
+        "roadNumber": "Dm 98813",
+        "livery": "grigio ardesia",
+        "series": "DM 98",
+        "depot": "Cuneo",
+        "length": 115,
+        "isDummy": true
+      }
+    ]
+  }
+}

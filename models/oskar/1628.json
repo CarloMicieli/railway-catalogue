@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1628",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1628",
+    "description": {
+      "it": "Locomotiva a vapore FS Gr.625 091 con fanali elettrici targhe rosse tender a tre assi e Bissel anteriore a vela piena."
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.625",
+        "id": "trn:rolling-stock:6ce3fb5a-282f-46f5-84bd-8002e334da73",
+        "roadNumber": "Gr.625 091",
+        "series": "Gr.625",
+        "length": 195,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

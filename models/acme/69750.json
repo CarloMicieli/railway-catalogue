@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69750",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69750",
+    "description": {
+      "it": "FS locomotiva elettrica E 656 001 con trattore FIAT 619 T1P e carrello trasporti ferroviari Capperi, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS locomotiva elettrica E 656 001 con trattore FIAT 619 T1P e carrello trasporti ferroviari Capperi, ep. IV",
+        "id": "trn:rolling-stock:0144adb4-a42a-484c-8b81-c02fc2956d4e",
+        "series": "FS locomotiva elettrica E 656 001 con trattore FIAT 619 T1P e carrello trasporti ferroviari Capperi, ep. IV",
+        "length": 245,
+        "isDummy": false
+      }
+    ]
+  }
+}

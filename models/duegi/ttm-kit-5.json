@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:duegi",
+    "name": "Duegi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:duegi:ttm-kit-5",
+    "manufacturerId": "trn:manufacturer:duegi",
+    "productCode": "ttm-kit-5",
+    "description": {
+      "it": "Carro F con Garitta TTM - Kit"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo F",
+        "id": "trn:rolling-stock:11d9ca75-e22e-4067-80e1-4e7e1e389bcf",
+        "series": "Tipo F",
+        "isDummy": true
+      }
+    ]
+  }
+}

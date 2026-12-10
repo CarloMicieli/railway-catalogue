@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52448",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52448",
+    "description": {
+      "it": "FS locomotiva diesel D.141 1023 Dep. Loc. Savona, ep.IV (versione con decoder DCC)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.141",
+        "id": "trn:rolling-stock:97117b5a-c2d1-46fe-94e2-02751c10330e",
+        "roadNumber": "D.141 1023",
+        "livery": "verde",
+        "series": "D.141",
+        "depot": "Savona",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

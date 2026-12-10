@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:79090",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "79090",
+    "description": {
+      "it": "FS Elettrotreno ETR 250 \"Arlecchino\" composto da quattro elementi illuminati, arredamento interno di finissima qualità, stato anni 70' con terzo faro frontale, delle FS ep. IV. Modello con decoder SOUND integrato di serie.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Etr 250",
+        "id": "trn:rolling-stock:47b36cee-23eb-4ff2-a371-cd0e788b217f",
+        "roadNumber": "Etr 252",
+        "livery": "verde/grigio",
+        "series": "Etr 250",
+        "length": 1120,
+        "isDummy": true
+      }
+    ]
+  }
+}

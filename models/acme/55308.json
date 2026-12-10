@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55308",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55308",
+    "description": {
+      "it": "FS Set di due carrozze \"100porte\" Lunghe nella livrea grigio/ardesia di cui una di 1^ KL. ed una di 2^ KL. delle FS ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte",
+        "id": "trn:rolling-stock:59a4dec6-c415-4cbf-b3a4-2e1022f6f313",
+        "livery": "grigio ardesia",
+        "series": "Centoporte",
+        "length": 282,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte",
+        "id": "trn:rolling-stock:de93f06b-bc58-4311-830c-240289559659",
+        "livery": "grigio ardesia",
+        "series": "Centoporte",
+        "length": 282,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

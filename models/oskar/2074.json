@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2074",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2074",
+    "description": {
+      "it": "FS rimorchiata Le 800 011 attrezzata con RS, deposito Livorno, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS rimorchiata Le 800 011 attrezzata con RS, deposito Livorno, ep. IV",
+        "id": "trn:rolling-stock:2af055e2-457d-4510-981a-c1f05bc26dca",
+        "series": "FS rimorchiata Le 800 011 attrezzata con RS, deposito Livorno, ep. IV",
+        "isDummy": false
+      }
+    ]
+  }
+}

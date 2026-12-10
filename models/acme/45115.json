@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45115",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45115",
+    "description": {
+      "it": "Set di due carri Tipo Rlmmp-t di cui uno caricato con Bergenpanzer e l'altro con due M113, ep.IV-V."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rlmmp-t",
+        "id": "trn:rolling-stock:e3926a9f-e446-4fb5-9fa5-aa866ea9249a",
+        "series": "Rlmmp-t",
+        "length": 144,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rlmmp-t",
+        "id": "trn:rolling-stock:cfbab017-da23-469f-ba89-73633e2c72e4",
+        "series": "Rlmmp-t",
+        "length": 144,
+        "isDummy": true
+      }
+    ]
+  }
+}

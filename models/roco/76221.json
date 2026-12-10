@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:privat",
+      "name": "Private railway"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76221",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76221",
+    "description": {
+      "it": "AAE carro intermodale T3 con trailer LKV Walter ep.VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "T3",
+        "id": "trn:rolling-stock:28cac8c1-9322-4afe-bfc3-e366c909609e",
+        "series": "T3",
+        "length": 211,
+        "isDummy": true
+      }
+    ]
+  }
+}

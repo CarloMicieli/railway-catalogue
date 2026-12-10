@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64257",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64257",
+    "description": {
+      "it": "Carrozza passeggeri di 2 KL tipo Bpm delle SBB-CFF-FFS"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Eurocity",
+        "id": "trn:rolling-stock:763218e8-d399-4562-8379-0543b56335ef",
+        "roadNumber": "Bpm 61 85 20-90 207-2",
+        "series": "Eurocity",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

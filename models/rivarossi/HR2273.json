@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2273",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2273",
+    "description": {
+      "it": "Locomotiva elettrica FS E.447 074 Tartaruga nella livrea blu orientale/grigio perla, senza modanature, smorzatori, strisciante piatto."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.447",
+        "id": "trn:rolling-stock:93de2751-887d-45e0-b3fd-3637555c5189",
+        "roadNumber": "E.447 074",
+        "livery": "blu orientale/grigio perla",
+        "series": "E.447",
+        "length": 192,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

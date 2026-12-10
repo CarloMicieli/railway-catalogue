@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2079",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2079",
+    "description": {
+      "it": "Rimorchiata intermedia Le 763 123 di 2° KL. per ALe 582 nei colori d’origine MDVE rosso fuoco e grigio polvere con fascia arancio, ep. IV-V.\nIlluminazione interna di serie\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le.123",
+        "id": "trn:rolling-stock:b13a9033-b694-41e6-9206-4066d74d0538",
+        "roadNumber": "Le.763 123",
+        "series": "Le.123",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

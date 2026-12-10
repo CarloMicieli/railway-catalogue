@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50565",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50565",
+    "description": {
+      "it": "FS Carrozza letti Tipo MU con tetto blu, ep. V.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo MU",
+        "id": "trn:rolling-stock:c549fdb2-7b31-4c55-8a82-059b3aced759",
+        "series": "Tipo MU",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

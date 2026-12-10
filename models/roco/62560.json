@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62560",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62560",
+    "description": {
+      "it": "Locomotiva elettrica FS E.656 077 (1a serie) nella livrea blu/grigio. Senza climatizzatore, antenne sul tetto, smorzatori, respingenti tondi."
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:d231a7b4-846f-4139-bfc7-5dbf7456f6bf",
+        "roadNumber": "E.656 077",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "1a serie",
+        "depot": "Mestre",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

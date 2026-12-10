@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2317",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2317",
+    "description": {
+      "it": "Locomotiva elettrica E.453 001 nella livrea d'origine delle FS"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.453",
+        "id": "trn:rolling-stock:466aaf02-3692-43a7-a704-87175a237ecd",
+        "roadNumber": "E.453 001",
+        "livery": "grigio polvere/rosso",
+        "series": "E.453",
+        "length": 189,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

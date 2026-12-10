@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1020B",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1020B",
+    "description": {
+      "it": "Automotrice FS Ln 668 1416 (non motorizzata) in livrea d'origine"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 668",
+        "id": "trn:rolling-stock:84792844-6a9f-47df-987a-88fbcb844a8a",
+        "roadNumber": "Ln 668 1416",
+        "series": "Ln 668",
+        "isDummy": true
+      }
+    ]
+  }
+}

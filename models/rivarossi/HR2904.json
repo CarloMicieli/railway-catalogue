@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2904",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2904",
+    "description": {
+      "it": "FS, locomotiva elettrica E.402B 164, nuova livrea ''Frecciabianca'', ep. VI\n"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.402B",
+        "id": "trn:rolling-stock:27a32a6c-5773-4ecc-93da-dcd1b7c78219",
+        "roadNumber": "E.402B 164",
+        "livery": "Frecciabianca",
+        "series": "E.402B",
+        "depot": "Roma S. Lorenzo",
+        "length": 223,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

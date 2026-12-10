@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55323",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55323",
+    "description": {
+      "it": "FS Set \"Espresso notturno\" composto da 3 carrozze in livrea rosso fegato di cui una a cuccette di 2° KL., \nuna a cuccette mista di 1° e 2° KL con carrelli Fiat, una a cuccette di 2° KL con carrelli Tipo 24 ed una \ncarrozza letti Tipo MU in livrea TEN, ep. V\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo MU",
+        "id": "trn:rolling-stock:c5338f03-ec11-4a5f-9f3a-a9f43879f5dc",
+        "series": "Tipo MU",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

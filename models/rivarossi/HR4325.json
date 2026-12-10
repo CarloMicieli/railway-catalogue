@@ -1,0 +1,56 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4325",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4325",
+    "description": {
+      "it": "Set di tre carrozze di cui una di 1a classe tipo 1946 Az 13010 e due di 2a classe tipo 1946 Bz 33010, livrea grigia, epoca IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Az 13010",
+        "id": "trn:rolling-stock:698453d9-2e7b-4c61-bcec-91b040ae6247",
+        "livery": "grigio ardesia",
+        "series": "Tipo Az 13010",
+        "length": 261,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Bz 33010",
+        "id": "trn:rolling-stock:cd9d3d57-2708-4957-bdf6-d212b0c7cf8b",
+        "livery": "grigio ardesia",
+        "series": "Tipo Bz 33010",
+        "length": 261,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Bz 33010",
+        "id": "trn:rolling-stock:7a1089ab-618a-4929-badc-a098c95fd739",
+        "livery": "grigio ardesia",
+        "series": "Tipo Bz 33010",
+        "length": 261,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

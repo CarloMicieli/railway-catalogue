@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1108",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1108",
+    "description": {
+      "it": "Locomotiva diesel FS D.443 1001 nella livrea verde magnolia/isabella con carreli color bruno."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.443",
+        "id": "trn:rolling-stock:30731f05-810b-47ca-b481-b851bb1e6c12",
+        "roadNumber": "D.443 1001",
+        "livery": "verde magnolia/isabella",
+        "series": "D.443",
+        "length": 163,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

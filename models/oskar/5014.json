@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:5014",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "5014",
+    "description": {
+      "it": "Carrozza pilota per automotrici Aln 773/873, Aln 668"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:7da64b7d-a014-444e-ae21-1d6fa932c6da",
+        "livery": "blu/bianco/rosso",
+        "series": "~",
+        "length": 202,
+        "isDummy": true
+      }
+    ]
+  }
+}

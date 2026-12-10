@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE15230",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE15230",
+    "description": {
+      "it": "Elettrotreno ETR.231 con condizionatori \"Stone\" nello stato fine anni 70/inizio anni 80 nella livrea verde-magnolia grigio-nebbia, con carrelli neri."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:86f19823-9a8e-4eca-a7d3-e1b7c3fb550b",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:c4de12c8-3e1f-4bd4-882f-c392d3b0912b",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:37082e54-00ae-4cb3-854f-e688e4ca0715",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:acee5250-13f7-4a51-b788-9adfa7f68cd6",
+        "series": "~",
+        "isDummy": false
+      }
+    ]
+  }
+}

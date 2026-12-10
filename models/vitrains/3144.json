@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3144",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3144",
+    "description": {
+      "it": "Carrozza FS \"Sleeperette\" di 1cl nella livrea blu/bianco con fascia arancio."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVE",
+        "id": "trn:rolling-stock:84b03d3f-936b-4ce7-823b-741047ca3436",
+        "roadNumber": "50 83 19-78 533-8 nA",
+        "livery": "blu/bianco",
+        "series": "MDVE",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

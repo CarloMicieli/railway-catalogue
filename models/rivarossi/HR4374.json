@@ -1,0 +1,70 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:db",
+      "name": "Deutsche Bahn"
+    },
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    },
+    {
+      "id": "trn:railway-company:ns",
+      "name": "Nederlandse Spoorwegen"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4374",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4374",
+    "description": {
+      "it": "Set di 4 carrozze \"Italien-Holland Express\" composto da 1 carrozza letti NS WLABm MU in livrea TEN, 1 carrozza a cuccette DB Bcm 243 in livrea blu e avorio, \n1 carrozza FS di 2° KL. UIC-X in livrea rosso fegato/grigio ed 1 carrozza a cuccette FS UIC-X '68 in livrea rosso fegato/grigio, ep. V.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:ns",
+        "seriesCode": "Carrozza letti WLABm MU",
+        "id": "trn:rolling-stock:bba6fe6a-8c25-46b4-a94f-72b958423f78",
+        "livery": "TEN",
+        "series": "Carrozza letti WLABm MU",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "Carrozza a cuccette Bcm 243",
+        "id": "trn:rolling-stock:115d3508-018d-47b9-821a-9523696a8e31",
+        "livery": "blu e avorio",
+        "series": "Carrozza a cuccette Bcm 243",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-X",
+        "id": "trn:rolling-stock:76c0c9dc-e4fc-41ec-a907-cb04b90f4405",
+        "livery": "rosso fegato/grigio",
+        "series": "Tipo UIC-X",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozza a cuccette UIC-X '68",
+        "id": "trn:rolling-stock:36a67daa-acf3-452f-a366-5377caa8799e",
+        "livery": "rosso fegato/grigio",
+        "series": "Carrozza a cuccette UIC-X '68",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

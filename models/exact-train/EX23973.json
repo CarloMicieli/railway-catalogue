@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:exact-train",
+    "name": "Exact-Train"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:exact-train:EX23973",
+    "manufacturerId": "trn:manufacturer:exact-train",
+    "productCode": "EX23973",
+    "description": {
+      "it": "Carro a sponde alte tipo E in livrea rosso/vagone, ep.IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo E",
+        "id": "trn:rolling-stock:66cdd1fd-0ec0-40f9-9f70-17a990583475",
+        "livery": "rosso vagone",
+        "series": "Tipo E",
+        "isDummy": true
+      }
+    ]
+  }
+}

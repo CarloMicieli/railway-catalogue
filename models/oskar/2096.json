@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2096",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2096",
+    "description": {
+      "it": "FS ALe 880 set in due elementi composto da Ale 880 013 + Ale 880.019 non motorizzata, livrea Castano Isabella ep.IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "id": "trn:rolling-stock:4dd3aa17-28fb-4687-b3fd-448a08a2484a",
+        "roadNumber": "ALe 880 013",
+        "livery": "castano/isabella",
+        "series": "ALe 880",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "id": "trn:rolling-stock:f4402bf6-d0ac-4169-879a-19c8b050a357",
+        "roadNumber": "ALe 880 019",
+        "livery": "castano/isabella",
+        "series": "ALe 880",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

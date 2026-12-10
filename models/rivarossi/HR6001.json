@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6001",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6001",
+    "description": {
+      "it": "Carro tramoggia a carrelli FS tipo Tadns con logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tadgs",
+        "id": "trn:rolling-stock:46f281a5-1058-46da-b06d-67e11d40491a",
+        "roadNumber": "31 83 083 9 274-3 Tadns",
+        "series": "Tadgs",
+        "isDummy": true
+      }
+    ]
+  }
+}

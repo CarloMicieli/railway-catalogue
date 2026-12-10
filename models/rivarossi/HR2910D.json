@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2910D",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2910D",
+    "description": {
+      "it": "FS Draisina KLV 53 in livrea gialla \"SIRTI\", gancio calamitato tra Draisina e carro, ep. V. Con DCC digital decoder\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "KLV 53",
+        "id": "trn:rolling-stock:17559d92-a207-4349-b0e3-88c5a2005fed",
+        "livery": "gialla",
+        "series": "KLV 53",
+        "length": 155,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

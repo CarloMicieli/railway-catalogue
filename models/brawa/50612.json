@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:db",
+      "name": "Deutsche Bahn"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:50612",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "50612",
+    "description": {
+      "it": "Carro merci alla rinfusa Fads 175 delle DB, epoca IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "Carro merci alla rinfusa Fads 175 delle DB, epoca IV",
+        "id": "trn:rolling-stock:33a46055-5427-4d56-a846-76851b9e2339",
+        "series": "Carro merci alla rinfusa Fads 175 delle DB, epoca IV",
+        "isDummy": false
+      }
+    ]
+  }
+}

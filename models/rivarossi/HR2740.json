@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2740",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2740",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 019 di 1a serie nella livrea verde magnolia/grigio nebbia senza fregio FS, pantografi 42LR, stato di origine, epoca III-IV"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:0a15800f-78a5-44b7-9b52-7c64ebf95441",
+        "roadNumber": "E.646 019",
+        "livery": "verde magnolia/grigio nebbia",
+        "series": "1a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

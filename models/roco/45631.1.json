@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45631.1",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45631.1",
+    "description": {
+      "it": "Carrozza FS tipo Gran Confort a scompartimenti nella livrea Bandiera, logo FS inclinato, pittogrammi classe vecchio tipo"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:b18a6faa-71a0-4311-b069-c7b16c0310ec",
+        "roadNumber": "50 83 18-98 011-9 A",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

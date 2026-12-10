@@ -1,0 +1,70 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50051",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50051",
+    "description": {
+      "it": "Set di quattro carrozze FS a piano ribassato (di cui una pilota) nella livrea MDVC beige fasce arancio/viola"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973",
+        "id": "trn:rolling-stock:d0b2b384-eb2a-4ff4-a6b4-a6fa35a0035c",
+        "roadNumber": "50 83 22-39 618-7 nB",
+        "livery": "MDVC",
+        "series": "Tipo 1973",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973",
+        "id": "trn:rolling-stock:53f89ebf-4c28-435c-8447-5b645d5ea525",
+        "roadNumber": "50 83 22-39 621-1 nB",
+        "livery": "MDVC",
+        "series": "Tipo 1973",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973",
+        "id": "trn:rolling-stock:d729c699-a247-4efe-b99b-cd3e5aae51bc",
+        "roadNumber": "50 83 22-39 623-7 nB",
+        "livery": "MDVC",
+        "series": "Tipo 1973",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973",
+        "id": "trn:rolling-stock:dd92689c-9b3c-49f3-927e-6bd6983ccea5",
+        "roadNumber": "50 83 82-39 092-4 npBD",
+        "livery": "MDVC",
+        "series": "Tipo 1973",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

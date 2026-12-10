@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52444",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52444",
+    "description": {
+      "it": "Locomotiva diesel da manovra D.141 1004 del Deposito Locomotive di Mestre. con corrimani e \"battipiede\" antinfortunistico gialli, delle FS ep. V."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.141",
+        "id": "trn:rolling-stock:33c858e1-4cda-477f-863c-768905574f1c",
+        "roadNumber": "D.141 1004",
+        "livery": "verde/giallo",
+        "series": "D.141",
+        "depot": "Mestre",
+        "length": 152,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

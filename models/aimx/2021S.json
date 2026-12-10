@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:aimx",
+    "name": "AIMX"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:aimx:2021S",
+    "manufacturerId": "trn:manufacturer:aimx",
+    "productCode": "2021S",
+    "description": {
+      "it": "FS locomotiva elettrica E.428 103 di seconda serie, deposito Mestre, ep. IV - DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS locomotiva elettrica E.428 103 di seconda serie, deposito Mestre, ep. IV - DCC Sound",
+        "id": "trn:rolling-stock:2d84e778-6a8a-4535-8f17-ef07d602eaa6",
+        "series": "FS locomotiva elettrica E.428 103 di seconda serie, deposito Mestre, ep. IV - DCC Sound",
+        "length": 245,
+        "isDummy": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4125",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4125",
+    "description": {
+      "it": "FS Carro chiuso a grandi capacità carrelli tipo Gabs con porte in lega leggera scorrevoli con logo a losanga e tetto rosso delle FS ep. V-VI.\n"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gabs",
+        "id": "trn:rolling-stock:3414e530-6d94-4102-8ef8-21ff3ef95f8d",
+        "series": "Gabs",
+        "length": 252,
+        "isDummy": true,
+        "freightCarType": "CLOSED_CARGO_VEHICLE"
+      }
+    ]
+  }
+}

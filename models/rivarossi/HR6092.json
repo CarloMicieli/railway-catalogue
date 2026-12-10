@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6092",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6092",
+    "description": {
+      "it": "Carro pianale FS tipo Rgmms a stanti"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rgmms",
+        "id": "trn:rolling-stock:caf31859-74e0-4842-92c7-15d5d2e00a39",
+        "roadNumber": "31 83 396 8 806-7",
+        "series": "Rgmms",
+        "isDummy": true
+      }
+    ]
+  }
+}

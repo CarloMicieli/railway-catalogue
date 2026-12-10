@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:aimx",
+    "name": "AIMX"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:aimx:AX2046S",
+    "manufacturerId": "trn:manufacturer:aimx",
+    "productCode": "AX2046S",
+    "description": {
+      "it": "Locomotiva Elettrica E 428 226 “Pirata” FS serie aerodinamica Ansaldo · con mancorrenti e tergicristalli allo \nstato del 1986 in livrea MDVC Beige/Arancio/Viola · nuovi carrelli Ap1110 con dettagli in fotoincisione a \ntre livelli · presa 78poli · finestrino cabina modificato · ripetizione dei segnali in cabina \n· rapporto ingranaggi 29/103 · tiranteria dei freni interna.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "QUARTA SERIE aerodinamica",
+        "id": "trn:rolling-stock:c9a800b1-ba74-49a7-9aaa-87970c933144",
+        "roadNumber": "E.428 226",
+        "livery": "MDVC",
+        "series": "QUARTA SERIE aerodinamica",
+        "depot": "Bologna Centrale",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

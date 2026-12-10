@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55065",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55065",
+    "description": {
+      "it": "Set due carrozze FS \"centoporte\" Bz 44000 2cl e Bz 41000 2cl, nella livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "centoporte",
+        "id": "trn:rolling-stock:4227ef77-20f5-45f2-9482-f77311a641c5",
+        "roadNumber": "Bz 44 782",
+        "livery": "grigio ardesia",
+        "series": "centoporte",
+        "length": 210,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "centoporte",
+        "id": "trn:rolling-stock:b4bc52ef-9ca9-4d66-be37-bd951909931e",
+        "roadNumber": "Bz 44 708",
+        "livery": "grigio ardesia",
+        "series": "centoporte",
+        "length": 210,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

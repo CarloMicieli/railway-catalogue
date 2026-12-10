@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55210",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55210",
+    "description": {
+      "it": "Set di un bagagliaio UIC-X 1975 in livrea rosso fegato, una carrozza di 1a classe UIC-X 1975 con carenatura piccola in livrea grigio ardesia e una carrozza di 1a classe UIC-X 1968 sperimentale con aria condizionata in livrea grigio ardesia."
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1975",
+        "id": "trn:rolling-stock:9a0ad01e-9052-4e3f-8bfd-ae9df7b65d70",
+        "roadNumber": "50 83 10-78 028-5 A",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 1975",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1968",
+        "id": "trn:rolling-stock:1b9d66b3-e97f-4548-aac0-7263875eed45",
+        "roadNumber": "50 83 10-70 175-2 A",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 1968",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1975",
+        "id": "trn:rolling-stock:6a0763bd-0aae-41c2-bad3-5f958144f98b",
+        "roadNumber": "51 83 95-70 025-6 D",
+        "livery": "rosso fegato",
+        "series": "UIC-X 1975",
+        "length": 303,
+        "isDummy": true,
+        "passengerCarType": "RAILWAY_POST_OFFICE"
+      }
+    ]
+  }
+}

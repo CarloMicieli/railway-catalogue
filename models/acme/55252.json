@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55252",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55252",
+    "description": {
+      "it": "Set treno espresso FS 1988 composto da 3 carrozze UIC-X tipo 1970 2cl con comparto ristoro grande, carenatura ridotta, scalette carenate, UIC-X tipo 1968 2cl con porte di origine e una UIC-X tipo 1975 2c con griglia centrale, a. s. Westinghouse nella livrea rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "id": "trn:rolling-stock:1573217c-8e3b-4288-b433-f445e4764f32",
+        "roadNumber": "51 83 85-70 017-5 BR",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "id": "trn:rolling-stock:108a4635-05dc-4807-836e-476534c3d1da",
+        "roadNumber": "51 83 22-70 307-6 B",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "id": "trn:rolling-stock:c31c2e0e-cbed-4507-8ed0-31638dbfe08f",
+        "roadNumber": "51 83 22-70 837-6 B",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

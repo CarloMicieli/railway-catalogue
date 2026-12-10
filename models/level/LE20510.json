@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE20510",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE20510",
+    "description": {
+      "it": "Locomotiva elettrica FS E.626 089 (2a serie) in castano-isabella, ricostruita con avancorpi nello stato degli anni 90"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie ricostruita",
+        "id": "trn:rolling-stock:376d6eed-00f3-4752-b72e-64a6749a829d",
+        "roadNumber": "E.626 089",
+        "livery": "castano-isabella",
+        "series": "2a serie ricostruita",
+        "depot": "Bologna San Donato",
+        "length": 172,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

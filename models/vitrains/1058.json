@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1058",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1058",
+    "description": {
+      "it": "Set di tre carrozze FS MDVC beige fasce arancio/viola composto da pilota TD logo FS inclinato e\ndi due intermedie 2cl logo FS televisore e pittogrammi di classe vecchi, illuminazione interna\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC",
+        "id": "trn:rolling-stock:f53fee1a-9f08-47bb-ab8c-217226b8d129",
+        "roadNumber": "50 83 21-79 202-2 nB",
+        "livery": "beige fasce arancio/viola",
+        "series": "MDVC",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC",
+        "id": "trn:rolling-stock:77da8f23-8f3a-4ca7-bd11-597417be2578",
+        "roadNumber": "50 83 21-79 223-8 nB",
+        "livery": "beige fasce arancio/viola",
+        "series": "MDVC",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC pilota",
+        "id": "trn:rolling-stock:2119809b-bd5d-4674-94fb-9829f95de454",
+        "roadNumber": "50 83 82-79 308-3 npBD",
+        "livery": "beige fasce arancio/viola",
+        "series": "MDVC pilota",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

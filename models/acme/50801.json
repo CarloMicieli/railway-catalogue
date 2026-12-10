@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50801",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50801",
+    "description": {
+      "it": "Bagagliaio FS a due assi tipo DI 90000 nella livrea castano-isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DI 90000",
+        "id": "trn:rolling-stock:38658e99-63b5-44cd-b58b-4acc760084c7",
+        "roadNumber": "DI 90186",
+        "livery": "castano-isabella",
+        "series": "DI 90000",
+        "length": 145,
+        "isDummy": true
+      }
+    ]
+  }
+}

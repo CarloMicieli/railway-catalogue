@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50310",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50310",
+    "description": {
+      "it": "Bagagliaio FS Tipo UIC-Z nella livrea a due toni di grigio"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "id": "trn:rolling-stock:5a4c5acb-7303-4672-b9b7-fcdc40a9b40d",
+        "roadNumber": "61 83 95-90 118-3 D",
+        "livery": "bigrigio",
+        "series": "UIC-Z",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

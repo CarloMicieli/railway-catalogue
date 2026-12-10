@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2075",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2075",
+    "description": {
+      "it": "Locomotiva elettrica FS E.652 073 tigre nella livrea blu/grigio del deposito locomotive di Verona, epoca IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.652",
+        "id": "trn:rolling-stock:1ecde4c0-80a6-4333-9acb-cd86978faf50",
+        "roadNumber": "E.652 073",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.652",
+        "depot": "Verona",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

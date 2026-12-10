@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55030",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55030",
+    "description": {
+      "it": "Set tre carrozze FS rapido 394/395 Milano-Venezia (UIC-X 1cl tipo 1970 e 2 UIC-X 2cl tipo 1970) con carenature grandi in livrea grigio ardesia, carrelli MDfd."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1970",
+        "id": "trn:rolling-stock:95696096-c2da-4d86-ad92-b77c62c6f612",
+        "roadNumber": "51 83 10-70 181-9 Az",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 1970",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1970",
+        "id": "trn:rolling-stock:2b669339-2011-49f7-9c01-4e4d455cdf82",
+        "roadNumber": "51 83 22-70 393-6 Bz",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 1970",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1970",
+        "id": "trn:rolling-stock:35d3bb63-09c1-41ad-b346-b7aa5b5ead40",
+        "roadNumber": "51 83 22-70 404-1 Bz",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 1970",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

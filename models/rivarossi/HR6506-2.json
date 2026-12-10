@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6506-2",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6506-2",
+    "description": {
+      "it": "Set di due carri chiusi delle FS con pareti lisce tipo Gsm, con logo FS a losanga"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gs",
+        "id": "trn:rolling-stock:780788c0-8be9-49bf-9a0f-014f41aae1fb",
+        "series": "Gs",
+        "length": 121,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gs",
+        "id": "trn:rolling-stock:d6c45b15-b99e-44ef-a866-780211509806",
+        "series": "Gs",
+        "length": 121,
+        "isDummy": true
+      }
+    ]
+  }
+}

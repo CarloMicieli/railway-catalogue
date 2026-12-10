@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:22031",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "22031",
+    "description": {
+      "it": "FS locomotiva diesel D 445 1009 di prima serie in livrea verde e isabella, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS locomotiva diesel D 445 1009 di prima serie in livrea verde e isabella, ep. IV",
+        "id": "trn:rolling-stock:282fd86c-56a7-4140-87ef-680ae35a967a",
+        "series": "FS locomotiva diesel D 445 1009 di prima serie in livrea verde e isabella, ep. IV",
+        "length": 162,
+        "isDummy": false
+      }
+    ]
+  }
+}

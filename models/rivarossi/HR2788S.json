@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2788S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2788S",
+    "description": {
+      "it": "FS Locomotiva a vapore GR 835 con fanali a petrolio con casse acqua saldate, con Sound-Decoder, delle FS ep. III-IV.\nNuovo telaio con nuova motorizzazione. Nuovo impianto elettrico con presa decoder a Next18 e predisposizione al Sound-Decoder\ncon altoparlante \"Sugar Cube\". Luci con opzione \"Modalità di Manovra\". Nuovo portagancio anteriore con innesto a norma NEM.\nNuovi particolari riportati su panconi e caldaia per maggior realismo.\n"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.835",
+        "id": "trn:rolling-stock:f3a2aea5-8ead-4c48-86e5-7991b0fdd22e",
+        "roadNumber": "Gr.835 283",
+        "series": "Gr.835",
+        "length": 108,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

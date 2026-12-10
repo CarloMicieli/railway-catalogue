@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:rtc",
+      "name": "Rail Traction Company"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62559",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62559",
+    "description": {
+      "it": "Locomotiva elettrica RTC EU43 008 \"RTC\" Logo grande"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:rtc",
+        "seriesCode": "EU43",
+        "id": "trn:rolling-stock:d8b8d9ac-d0f9-426b-bfc7-0c853ac2094e",
+        "roadNumber": "EU43 008",
+        "series": "EU43",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3273",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3273",
+    "description": {
+      "it": "Sleeperette blu/bianco fascia arancio, 2a classe, sedili frontali, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVE",
+        "id": "trn:rolling-stock:cf1b6edc-91e0-4950-ac5b-91551dfa70f7",
+        "roadNumber": "50 83 19-78 501-2 nB",
+        "livery": "blu/bianco",
+        "series": "MDVE",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

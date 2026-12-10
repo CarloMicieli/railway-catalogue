@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70050",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70050",
+    "description": {
+      "it": "Set elettromotrici tipo Ale.801/940 e rimorchiate tipo Le.108 nella livrea originale arancio-gialla, ep IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 801",
+        "id": "trn:rolling-stock:1133cd55-7ba3-405c-8ce8-6715a43f1502",
+        "roadNumber": "ALe 801 020",
+        "livery": "giallo/arancio",
+        "series": "ALe 801",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 108",
+        "id": "trn:rolling-stock:aa547b67-030a-42ba-8d05-d6af2cc8992a",
+        "roadNumber": "Le 108 029",
+        "livery": "giallo/arancio",
+        "series": "Le 108",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 108",
+        "id": "trn:rolling-stock:34381021-f5b9-4d62-a071-de20476b5b98",
+        "roadNumber": "Le 108 026",
+        "livery": "giallo/arancio",
+        "series": "Le 108",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 940",
+        "id": "trn:rolling-stock:88fa6c60-d262-4213-8d37-ed3be124bfe3",
+        "roadNumber": "ALe 940 012",
+        "livery": "giallo/arancio",
+        "series": "ALe 940",
+        "isDummy": false
+      }
+    ]
+  }
+}

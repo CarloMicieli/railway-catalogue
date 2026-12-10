@@ -1,0 +1,67 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45906",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45906",
+    "description": {
+      "it": "Set quattro carrozze FS Gran Confort (salone + scompartimenti + ristorante + furgone) nella livrea TEE, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:4300b2e2-2e89-411a-9144-4a8d7373a187",
+        "roadNumber": "61 83 18-90 950-3 Az",
+        "livery": "TEE",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:d46146e0-aa50-4517-851f-a29009a06e71",
+        "roadNumber": "61 83 18-90 904-0 Az",
+        "livery": "TEE",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:1be1610b-1fa7-43f4-965e-a9ae842c73d1",
+        "roadNumber": "61 83 88-90 901-1 WRz",
+        "livery": "TEE",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true,
+        "passengerCarType": "DINING_CAR"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:ea77ac7d-a68c-4ca8-8248-171de9532df5",
+        "roadNumber": "61 83 95-90 951-7 Dz",
+        "livery": "TEE",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

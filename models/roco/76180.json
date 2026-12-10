@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:obb",
+      "name": "Österreichische Bundesbahnen"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76180",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76180",
+    "description": {
+      "it": "Set di tre carri tramoggia, a tetto apribile, di tipo Tds"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:obb",
+        "seriesCode": "tds",
+        "id": "trn:rolling-stock:27e11676-2e1c-49ac-8c23-c4c69255183d",
+        "series": "tds",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:obb",
+        "seriesCode": "tds",
+        "id": "trn:rolling-stock:fdd0bec9-b0ac-4608-b3d7-b956aa614401",
+        "series": "tds",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:obb",
+        "seriesCode": "tds",
+        "id": "trn:rolling-stock:ca42ac06-1a8c-43eb-9cec-1734484a591a",
+        "series": "tds",
+        "isDummy": true
+      }
+    ]
+  }
+}

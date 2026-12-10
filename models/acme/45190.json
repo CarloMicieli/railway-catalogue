@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45190",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45190",
+    "description": {
+      "it": "Set di carri pianali tipo Kgps ad assi caricati con due mezzi militari M113, delle FS ep. V-VI.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Kgps",
+        "id": "trn:rolling-stock:c265c790-cbdd-48a7-a828-140a552e6fb2",
+        "livery": "rosso vagone",
+        "series": "Kgps",
+        "length": 82,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Kgps",
+        "id": "trn:rolling-stock:cfbe8eb2-d242-4d3e-99ce-76cc46ee3bda",
+        "livery": "rosso vagone",
+        "series": "Kgps",
+        "length": 82,
+        "isDummy": true
+      }
+    ]
+  }
+}

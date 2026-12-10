@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:7510108",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "7510108",
+    "description": {
+      "it": "SBB-CFF-FFS Locomotiva elettrica \"Vectron\" 193 139-3 \"Monte Rosa\" della \"Railpool\" noleggiata alle SBB-CFF-FFS, ep. VI. \nArticolo con Sound-Decoder integrato di serie\n"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "193",
+        "id": "trn:rolling-stock:89042948-cf3d-4c04-8a7a-60f8eec32ff3",
+        "roadNumber": "193 139-3",
+        "friendlyName": "Monte Rosa",
+        "series": "193",
+        "length": 218,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

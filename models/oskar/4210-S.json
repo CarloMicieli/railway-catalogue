@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4210-S",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4210-S",
+    "description": {
+      "it": "Set carro FS a 2 assi tipo Gbhs logo inclinato tetto alluminio, servizio interno e carro di servizio FS a 2 assi tipo VGbhs"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhs",
+        "id": "trn:rolling-stock:c169cbbf-98dc-44c4-a2a9-79d9b822d9f7",
+        "roadNumber": "46 83 168 9 277-6 Gbhs",
+        "livery": "rosso vagone",
+        "series": "Gbhs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "VGbhs",
+        "id": "trn:rolling-stock:23458d1f-bdeb-4b14-b96a-155dfc6a5cba",
+        "roadNumber": "40 83 168 4 042-5 Gbhs",
+        "livery": "rosso vagone",
+        "series": "VGbhs",
+        "isDummy": true
+      }
+    ]
+  }
+}

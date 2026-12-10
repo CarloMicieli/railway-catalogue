@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50692",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50692",
+    "description": {
+      "it": "FS Carrozza di 2° KL. Tipo 1957R \"Corbellona\" in livrea grigio ardesia con marcatura unificata e carrelli FS 27, ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1957R",
+        "id": "trn:rolling-stock:4ca77811-0e23-4ff9-9218-a829d0af7698",
+        "series": "Tipo 1957R",
+        "length": 262,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

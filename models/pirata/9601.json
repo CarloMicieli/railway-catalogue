@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:privat",
+      "name": "Private railway"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:9601",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "9601",
+    "description": {
+      "it": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
+        "id": "trn:rolling-stock:c1f6cccd-2a33-43f7-9c7f-c22026a7816c",
+        "series": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
+        "length": 303,
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
+        "id": "trn:rolling-stock:b0065acd-83c8-4c5a-9920-eca82b84c108",
+        "series": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
+        "id": "trn:rolling-stock:1b33dddd-ca9c-412c-bc32-ab9ffb88bd3c",
+        "series": "Set di tre carrozze TUI Ferien Express: una Bcvmh tetto crema, una Bcvmh tetto scuro e una Bctmh 257 crema/turchese, ep. IV-V",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

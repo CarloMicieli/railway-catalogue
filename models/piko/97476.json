@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97476",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97476",
+    "description": {
+      "it": "FS Locomotiva elettrica E 428 117 di 1° Serie nella livrea castano e isabella con prese d'aria alte delle FS, ep. IV. \nDeposito Locomotive di Mestre. Decoder DCC sound già integrato di serie. Edizione limitata.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "PRIMA SERIE",
+        "id": "trn:rolling-stock:97ca4234-5d33-4781-97bc-57dd177f77d3",
+        "roadNumber": "E.428 117",
+        "livery": "castano/isabella",
+        "series": "PRIMA SERIE",
+        "depot": "Mestre",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

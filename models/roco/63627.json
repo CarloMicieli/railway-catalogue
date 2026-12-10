@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63627",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63627",
+    "description": {
+      "it": "Locomotiva elettrica FS E.645 102 nella livrea castano/isabella, fregio a scudo castano senza baffi"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "prototipo",
+        "id": "trn:rolling-stock:9fd4f6cb-8e34-43d1-8686-dd54901c1166",
+        "roadNumber": "E.645 102",
+        "livery": "castano/isabella",
+        "series": "prototipo",
+        "depot": "Udine",
+        "length": 211,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

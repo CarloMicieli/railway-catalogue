@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50525",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50525",
+    "description": {
+      "it": "Bagagliaio FS a carrelli tipo UIC-X 1975 senza vedetta e sgocciolatoio nella livrea bigrigio, residenza Firenze"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 75",
+        "id": "trn:rolling-stock:1ac8db8a-94c0-4bf5-876b-bc875fed0645",
+        "roadNumber": "51 83 95-90 053-4 D",
+        "livery": "bigrigio",
+        "series": "UIC-X 75",
+        "length": 303,
+        "isDummy": true,
+        "passengerCarType": "RAILWAY_POST_OFFICE"
+      }
+    ]
+  }
+}

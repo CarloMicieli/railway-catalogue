@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:28310",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "28310",
+    "description": {
+      "it": "Set di 2 carri Tipo Elo a due assi aperti con graffiti, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Elo",
+        "id": "trn:rolling-stock:97a2dedc-f19a-46ef-aba8-ca59f4261d0d",
+        "livery": "rosso vagone",
+        "series": "Elo",
+        "length": 52,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Elo",
+        "id": "trn:rolling-stock:fde66b7e-cdae-4f80-bc92-d1617f0ff0b5",
+        "livery": "rosso vagone",
+        "series": "Elo",
+        "length": 52,
+        "isDummy": true
+      }
+    ]
+  }
+}

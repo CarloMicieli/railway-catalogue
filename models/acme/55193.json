@@ -1,0 +1,69 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55193",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55193",
+    "description": {
+      "it": "Set di cinque carrozze FS del Rapido Milano-Napoli \"Treno Azzurro\" composto da due carrozze di 1cl tipo Az 23000, una 2cl Bz 33000, un bagagliaio e la carrozza ristorante C.I.W.L. \"Breda\". Il convoglio riproduce il treno così come in servizio tra il 1959 e il 1961. SERIE LIMITATA E NUMERATA, in confezione di pregio con brochure e foto d'epoca."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Az 23000",
+        "id": "trn:rolling-stock:49554b30-e3bf-4832-b05e-eb9d91a1736f",
+        "livery": "treno azzurro",
+        "series": "Az 23000",
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Az 23000",
+        "id": "trn:rolling-stock:49671e52-8f79-44c7-8f68-7a081fc779b7",
+        "livery": "treno azzurro",
+        "series": "Az 23000",
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Bz 33000",
+        "id": "trn:rolling-stock:08f1177f-6b69-46fe-bb43-71bb8385ede8",
+        "livery": "treno azzurro",
+        "series": "Bz 33000",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ristorante breda",
+        "id": "trn:rolling-stock:eae18b79-9f93-4361-8410-87837518dcb1",
+        "livery": "CIWL",
+        "series": "ristorante breda",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "bagagliaio",
+        "id": "trn:rolling-stock:50942544-063f-4ce5-9f47-39a8bd333830",
+        "livery": "treno azzurro",
+        "series": "bagagliaio",
+        "isDummy": true
+      }
+    ]
+  }
+}

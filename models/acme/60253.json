@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60253",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60253",
+    "description": {
+      "it": "Locomotiva Diesel elettrica da manovra pesante D.143.3022 in livrea verde, respingenti rettangolari e mancorrenti estesi."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.143",
+        "id": "trn:rolling-stock:c17692ca-9c33-45da-9205-adf33ce018b6",
+        "roadNumber": "D.143 3022",
+        "livery": "verde",
+        "series": "D.143",
+        "depot": "Firenze",
+        "length": 149,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

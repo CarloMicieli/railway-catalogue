@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1105",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1105",
+    "description": {
+      "it": "Locomotiva diesel FS D.443 1030 di costruzione Fiat nella livrea verde-isabella con vetri curvi"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.443",
+        "id": "trn:rolling-stock:b1469dcc-aa33-4e3f-82e2-404cf15e8ec9",
+        "roadNumber": "D.443 1030",
+        "livery": "verde magnolia/isabella",
+        "series": "D.443",
+        "depot": "Bari",
+        "length": 163,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

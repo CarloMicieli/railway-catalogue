@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6617",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6617",
+    "description": {
+      "it": "FS CEMAT Carro porta container a 4 assi Sgns, livrea verde, caricato con container \"Italia\" da 45 piedi, epoca V/VI."
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Sgns",
+        "id": "trn:rolling-stock:f3b3323d-cd6b-41fd-9dca-c1353d5205f7",
+        "livery": "verde",
+        "series": "Tipo Sgns",
+        "length": 227,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55010",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55010",
+    "description": {
+      "it": "Set di tre carrozze FS tipo 1951R \"Corbellini\": mista 1cl/2cl, 2cl ex mista e 2cl nella livrea grigio ardesia, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1951R Corbellini",
+        "id": "trn:rolling-stock:dc27d832-1995-40cb-b2fe-e9a41f5f4552",
+        "roadNumber": "50 83 28-08 395-3 Bz",
+        "livery": "grigio ardesia",
+        "series": "1951R Corbellini",
+        "length": 214,
+        "isDummy": true,
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1951R Corbellini",
+        "id": "trn:rolling-stock:f06592df-75ce-4819-b957-89776b76bbbd",
+        "roadNumber": "50 83 29-08 038-5 Bz",
+        "livery": "grigio ardesia",
+        "series": "1951R Corbellini",
+        "length": 214,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1951R Corbellini",
+        "id": "trn:rolling-stock:30be13d1-ea24-46de-8726-9843c772a192",
+        "roadNumber": "50 83 38-18 174-8 ABz",
+        "livery": "grigio ardesia",
+        "series": "1951R Corbellini",
+        "length": 214,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

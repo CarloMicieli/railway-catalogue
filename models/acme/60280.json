@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60280",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60280",
+    "description": {
+      "it": "Locomotiva elettrica FS E 656.569 \"Caimano\" (4a serie) nella livrea di origine. Smorzatori, respingenti rettangolari, striscianti curvi."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "4a serie",
+        "id": "trn:rolling-stock:968b5580-a2e6-438d-8078-f3163efa9014",
+        "roadNumber": "E.656 569",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "4a serie",
+        "depot": "Ancona",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

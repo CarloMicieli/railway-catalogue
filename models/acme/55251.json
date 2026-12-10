@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55251",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55251",
+    "description": {
+      "it": "Set treno espresso FS 1988 composto da una carrozza di 1cl UIC-X 1970, una carrozza di 2cl UIC-X 1970 entrambe con carenatura ridotta ed un bagagliaio UIC-X 1968 tutto in livrea rosso fegato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 70",
+        "id": "trn:rolling-stock:73c4dc10-1770-419d-a162-c1eb5491007c",
+        "roadNumber": "51 83 95-70 025-6 D",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X 70",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 70",
+        "id": "trn:rolling-stock:11ed60e7-db8c-4803-9e47-465034e4a3a5",
+        "roadNumber": "50 83 10-78 015-2 A",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X 70",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "id": "trn:rolling-stock:9d154a02-77b0-450b-b34e-f606d144da68",
+        "roadNumber": "50 83 22-78 035-6 B",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X 68",
+        "length": 303,
+        "isDummy": true,
+        "passengerCarType": "RAILWAY_POST_OFFICE"
+      }
+    ]
+  }
+}

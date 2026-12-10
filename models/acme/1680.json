@@ -1,0 +1,64 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:1680",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "1680",
+    "description": {
+      "it": "Set di due elettromotrici ALe 601 e due rimorchiate Le 700 e Le 780, così come in composizione ai treni Rapidi in servizio sulla \nrete FS negli anni settanta e ottanta. Confezione in serie limitata con libretto illustrativo e certificato. \nModelli finemente dettagliati, con illuminazione interna. Tabelle di percorrenza in metallo, con le destinazioni dei rapidi \neffettuati dai convogli ALe negli anni settanta e ottanta. Articolo con Sound-Decoder installato di serie.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ale 601",
+        "id": "trn:rolling-stock:66406326-c42f-4419-a744-25d6b5deb62e",
+        "roadNumber": "Ale 601 001",
+        "series": "Ale 601",
+        "length": 315,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 700 006",
+        "id": "trn:rolling-stock:6c7433ff-0abf-4c64-a778-81f131c0b51e",
+        "roadNumber": "Le 700",
+        "series": "Le 700 006",
+        "length": 315,
+        "isDummy": true,
+        "electricMultipleUnitType": "TRAILER_CAR"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 780",
+        "id": "trn:rolling-stock:1ff3c355-5edc-421a-b774-3fe2f1f87394",
+        "roadNumber": "Le 780 012",
+        "series": "Le 780",
+        "length": 315,
+        "isDummy": true,
+        "electricMultipleUnitType": "TRAILER_CAR"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ale 601",
+        "id": "trn:rolling-stock:21ebafac-7e26-47e7-b4c6-72080f79aa9f",
+        "roadNumber": "Gr 601 012",
+        "series": "Ale 601",
+        "length": 315,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

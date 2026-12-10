@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40153",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40153",
+    "description": {
+      "it": "Bagagliaio FS ad assi con terrazzino frenatore tipo Dm 99"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DM 99",
+        "id": "trn:rolling-stock:2cc81c2d-7fbb-4b7d-bf6d-afb446ecc328",
+        "roadNumber": "DM 99517",
+        "livery": "grigio ardesia",
+        "series": "DM 99",
+        "length": 125,
+        "isDummy": true
+      }
+    ]
+  }
+}

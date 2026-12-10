@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50411",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50411",
+    "description": {
+      "it": "Carrozza FS tipo Gran Confort \"Press & Conference\" nella livrea rossa con fasce oro"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:07138a0f-b6bf-4aed-86d8-47863aa9b3af",
+        "roadNumber": "61 83 90 000-1 Vcs",
+        "livery": "rossa con fasce oro",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

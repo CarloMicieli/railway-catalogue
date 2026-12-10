@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63890.1",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63890.1",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444 043 nella livrea d'origine."
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.444",
+        "id": "trn:rolling-stock:e61fe5cd-eab8-4c37-9ed7-7d9b33879cca",
+        "roadNumber": "E.444 043",
+        "livery": "blu/grigio",
+        "friendlyName": "Tartaruga",
+        "series": "E.444",
+        "depot": "Milano C.le",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

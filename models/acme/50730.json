@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50730",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50730",
+    "description": {
+      "it": "Carrozza FS di 2cl tipo UIC-X 1970 con carenature grandi ma senza impianto di aria condizionata e aereatori sul tetto. Livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 70",
+        "id": "trn:rolling-stock:5d502ac1-dacc-4e69-a270-ad8cf885a615",
+        "roadNumber": "51 83 22-70 357-1 Bz",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 70",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

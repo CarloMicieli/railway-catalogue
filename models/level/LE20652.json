@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE20652",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE20652",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 005 delle FS nello stato di fine anni 70 nella livrea verde magnolia/grigio perla con carrelli neri, fregio frontale FS a sfondo in verde magnolia, fascia grigia inferiore a scalino sul coprigiunto delle cabine. Assegnata al deposito di Bologna Centrale. Tutti i dettagli del modello conformi con l'epoca di ambientazione: montatoi dei manovratori modificati di tipo largo con corrimano supplementare, prese d'aria ad orecchio sulle fiancate nella disposizione definitiva, tientibene sul ricasco dell'imperiale di tipo lungo, dotata di boa per Ripetizione Segnali Discontinua. Accoppiatori delle condotte principali (gialle) sui panconi, vomeri neri, respingenti moderni e fanali automobilistici. Gocciolatoi frontali e rubinetto di sicurezza pantografi esterno. Pantografi di tipo 52 con strisciante centinato."
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "prototipo",
+        "id": "trn:rolling-stock:8a95d077-e17b-4aea-bc78-7516335ee6f8",
+        "roadNumber": "E.646 005",
+        "livery": "verde magnolia/grigio perla",
+        "series": "prototipo",
+        "depot": "Bologna Centrale",
+        "length": 211,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

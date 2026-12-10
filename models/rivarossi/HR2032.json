@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2032",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2032",
+    "description": {
+      "it": "Locomotiva a vapore Gr.740 451 senza spartineve - museo di Pistoia"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.740",
+        "id": "trn:rolling-stock:15d061a6-0776-49a0-86f1-dbfaaf2d35a7",
+        "roadNumber": "Gr.740 451",
+        "series": "Gr.740",
+        "depot": "Pistoia",
+        "length": 211,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69396",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69396",
+    "description": {
+      "it": "FS Locomotiva elettrica E 656 245 di seconda serie, nella livrea d'origine del Deposito Locomotive di Bologna Centrale ep. V, con Sound-Decoder di serie.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SECONDA SERIE",
+        "id": "trn:rolling-stock:fb701538-73e5-433a-bc92-e7d6e26f9ba1",
+        "roadNumber": "E.656 245",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Caimano",
+        "series": "SECONDA SERIE",
+        "depot": "Bologna Centrale",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

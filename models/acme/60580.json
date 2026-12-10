@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60580",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60580",
+    "description": {
+      "it": "Locomotiva elettrica FS E.626 132 del Deposito di Alessandria delle FS, nello stato di servizio degli anni Settanta, con avancorpi chiodati\ne fanali di tipo automobilistico.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.626",
+        "id": "trn:rolling-stock:5be7a847-9d80-46d6-8d0c-97f21cb7a759",
+        "roadNumber": "E.626 132",
+        "livery": "castano/isabella",
+        "series": "E.626",
+        "depot": "Alessandria",
+        "length": 172,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

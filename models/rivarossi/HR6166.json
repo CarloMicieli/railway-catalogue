@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6166",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6166",
+    "description": {
+      "it": "Carro FS pianale con stanti mobili tipo Rgs"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rgs",
+        "id": "trn:rolling-stock:c387f25b-e5dc-47e5-946f-04951ca554fe",
+        "roadNumber": "31 83 355 8 135-7 Rgs",
+        "series": "Rgs",
+        "isDummy": true
+      }
+    ]
+  }
+}

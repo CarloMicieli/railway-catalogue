@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2078",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2078",
+    "description": {
+      "it": "Locomotiva a vapore Gr.743 301 con preriscaldatori Franco Crosti"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.743",
+        "id": "trn:rolling-stock:46c3a64c-e082-4c12-a30c-0c26ce6f146a",
+        "roadNumber": "Gr.743 301",
+        "series": "Gr.743",
+        "length": 211,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69620",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69620",
+    "description": {
+      "it": "FS Locomotiva elettrica E 633 204 in livrea grigio perla e blu orientale, ep. V-VI. \nVersione con decoder DCC Sound già integrato di serie.\n"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.633",
+        "id": "trn:rolling-stock:2f5faad7-e9ac-4941-bf6c-7f14987e34e2",
+        "roadNumber": "E.633 204",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.633",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

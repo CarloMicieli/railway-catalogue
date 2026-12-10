@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:10042",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "10042",
+    "description": {
+      "it": "FS carro a pareti scorrevoli Tipo Hbbillns con logo inclinato FS rosso e marcatura I-MIR, ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS carro a pareti scorrevoli Tipo Hbbillns con logo inclinato FS rosso e marcatura I-MIR, ep. V-VI",
+        "id": "trn:rolling-stock:cded398b-c458-4043-aad1-e0cb704cf012",
+        "series": "FS carro a pareti scorrevoli Tipo Hbbillns con logo inclinato FS rosso e marcatura I-MIR, ep. V-VI",
+        "length": 179,
+        "isDummy": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50443",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50443",
+    "description": {
+      "it": "Carrozza snack bar/ristorante FS nella livrea bigrigio con filetti gialli, scritte con caratteri in Times"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Snack bar",
+        "id": "trn:rolling-stock:f01a4696-f676-4ace-89ef-7d1c735cf0bf",
+        "roadNumber": "61 83 88-90 112-5 WR",
+        "livery": "grigio",
+        "series": "Snack bar",
+        "length": 303,
+        "isDummy": true,
+        "passengerCarType": "DINING_CAR"
+      }
+    ]
+  }
+}

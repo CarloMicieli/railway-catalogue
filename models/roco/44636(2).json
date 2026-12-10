@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44636(2)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44636(2)",
+    "description": {
+      "it": "Carrozza FS tipo UIC-Z Eurofima 1cl nella livrea arancio fascia grigia, logo inclinato, pittogrammi classe gialli, senza corrimani"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "id": "trn:rolling-stock:3e3a40ca-1114-4fc9-ac8d-1a5d8177a923",
+        "roadNumber": "61 83 19-90 002-2 A",
+        "livery": "eurofima",
+        "series": "UIC-Z",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

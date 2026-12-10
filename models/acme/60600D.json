@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60600D",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60600D",
+    "description": {
+      "it": "FS Locomotiva elettrica E 652 002 Prototipo in livrea grigio perla e blu orientale, ep. V. con Decoder DCC installato di serie.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "PROTOTIPO",
+        "id": "trn:rolling-stock:8d4c3e94-734e-41c3-bce6-531412a67396",
+        "roadNumber": "E.652 002",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "PROTOTIPO",
+        "depot": "Verona",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

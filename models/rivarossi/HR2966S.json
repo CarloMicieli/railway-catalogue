@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2966S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2966S",
+    "description": {
+      "it": "FS Locomotiva elettrica E 656 239 \"Caimano\" di 2° Serie in livrea di origine con gocciolatoio, ep. IV. \nVersione con DCC Sound integrato di serie. Disponibile anche versione analogica HR2966. Nuovi stampi, con luci in \ncabina e lungo corridoio e possibilità di installazione del pattino centrale per uso terza rotaia (Marklin), con commutazione \nJumper sul circuito stampato.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SECONDA SERIE",
+        "id": "trn:rolling-stock:7cd8d119-afbd-4950-9a30-9f1f60291f3b",
+        "roadNumber": "E.656 239",
+        "livery": "livrea di origine",
+        "friendlyName": "Caimano",
+        "series": "SECONDA SERIE",
+        "length": 220,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

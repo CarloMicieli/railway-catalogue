@@ -1,0 +1,56 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:obb",
+      "name": "Österreichische Bundesbahnen"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58225",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58225",
+    "description": {
+      "it": "Set di 3 carrozze passeggeri ÖBB tipo Eurofima di 1cl e due di 2cl per treni rapidi"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:obb",
+        "seriesCode": "Eurofima",
+        "id": "trn:rolling-stock:7fa96eae-033c-43fc-88e5-55d835314296",
+        "roadNumber": "61 81 19-71 022-5 Amz",
+        "series": "Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:obb",
+        "seriesCode": "Eurofima",
+        "id": "trn:rolling-stock:27f8f459-679d-4a9f-8822-57c567a3d075",
+        "roadNumber": "61 81 21-71 035-3 Bmz",
+        "series": "Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:obb",
+        "seriesCode": "Eurofima",
+        "id": "trn:rolling-stock:899979ea-a045-4346-9594-ccec82c43f3b",
+        "roadNumber": "61 81 21-71 040-3 Bmz",
+        "series": "Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50950",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50950",
+    "description": {
+      "it": "Carrozza letti delle FS tipo T2s 1982, in livrea blu con logo TEN, tetto argento, logo inclinato, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "T2s 1982",
+        "id": "trn:rolling-stock:874c8e55-afba-48cd-8623-9a3caf3aad9e",
+        "roadNumber": "61 83 75-71 488-7 WLABm",
+        "livery": "blu con logo TEN",
+        "series": "T2s 1982",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

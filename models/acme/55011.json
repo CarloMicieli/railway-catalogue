@@ -1,0 +1,70 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55011",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55011",
+    "description": {
+      "it": "Set Intercity Vesuvio (1GC scompartimenti + 1GC salone + 2 UIC-Z 2cl) nella livrea bandiera"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:5c34eaa4-c914-4914-ae4a-18eed3e2da20",
+        "roadNumber": "50 83 18-98 194-1 A",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:5e7a7fcf-5c13-49af-b6d6-6f78706ca959",
+        "roadNumber": "50 83 18-98 607-4 AH",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "id": "trn:rolling-stock:9a801215-0916-42c5-b63e-f23f81984ea4",
+        "roadNumber": "61 83 21-90 076-2 B",
+        "livery": "bandiera",
+        "series": "UIC-Z",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "id": "trn:rolling-stock:922491fb-ffdd-446e-b0b9-f93e36ba062b",
+        "roadNumber": "61 83 21-90 078-8 B",
+        "livery": "bandiera",
+        "series": "UIC-Z",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

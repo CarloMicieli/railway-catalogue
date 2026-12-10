@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52846",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52846",
+    "description": {
+      "it": "Locomotiva diesel FS D.145 2004 Dep. Loc. Genova Riv.lo ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.145",
+        "id": "trn:rolling-stock:d0749624-25dc-474c-a28f-281fa0988ada",
+        "roadNumber": "D.145 2004",
+        "livery": "arancio",
+        "series": "D.145",
+        "depot": "Genova Rivarolo",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

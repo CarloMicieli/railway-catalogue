@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3250",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3250",
+    "description": {
+      "it": "Carrozza FS tipo MDVE di 1cl nella livrea di origine, logo FS inclinato, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVE",
+        "id": "trn:rolling-stock:fa9e0af2-bf83-4ce6-a22b-ac9c9f24d52b",
+        "roadNumber": "50 83 11-78 236-9 nA",
+        "livery": "grigio/rosso fegato",
+        "series": "MDVE",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

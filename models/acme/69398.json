@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69398",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69398",
+    "description": {
+      "it": "FS Locomotiva elettrica E 656 482 di quinta serie in livrea d'origine blu e grigia,\nDeposito Locomotive di Napoli, ep. V. Con Sound decoder integrato di serie\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "QUINTA SERIE",
+        "id": "trn:rolling-stock:687fe5f3-6cf9-4c5b-a207-7b22fa5f7f47",
+        "roadNumber": "E.656 482",
+        "livery": "blu e grigia",
+        "friendlyName": "Caimano",
+        "series": "QUINTA SERIE",
+        "depot": "Napoli",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

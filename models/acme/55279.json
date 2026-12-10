@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    },
+    {
+      "id": "trn:railway-company:sncb",
+      "name": "Société nationale des chemins de fer belges"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55279",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55279",
+    "description": {
+      "it": "FS-SNCB Set di due carrozze letti tipo \"MU\" nella livrea \"Ten Railtour\" di cui una FS e una SNCB ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MU",
+        "id": "trn:rolling-stock:0141cf89-1225-4a1c-8b6c-b34b55064df9",
+        "livery": "Ten Railtour",
+        "series": "MU",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:sncb",
+        "seriesCode": "MU",
+        "id": "trn:rolling-stock:705acec2-3b3d-401d-88e2-54cd01ec04db",
+        "livery": "Ten Railtour",
+        "series": "MU",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50605",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50605",
+    "description": {
+      "it": "FS carrozza ex UIC-Z di 2 cl. in livrea ''Frecciabianca'', ep.VI\n"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Z",
+        "id": "trn:rolling-stock:368b48d1-20cb-49f8-a06b-e85276061e87",
+        "livery": "Frecciabianca",
+        "series": "Tipo UIC-Z",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

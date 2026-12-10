@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60488",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60488",
+    "description": {
+      "it": "Locomotiva elettrica E 645 002 nella livrea interamente Isabella con scudo frontale rosso, assegnata al\nDeposito Locomotive di Milano Smistamento, delle FS ep. V\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:bc4315bf-f35a-4df0-9945-e387dd40a72c",
+        "roadNumber": "E.645 002",
+        "livery": "isabella",
+        "series": "1a serie",
+        "depot": "Milano Smistamento",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

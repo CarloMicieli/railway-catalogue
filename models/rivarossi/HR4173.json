@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4173",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4173",
+    "description": {
+      "it": "Carrozza FS di 2cl tipo 1959 per il servizio interno con \"Servizio Ristoro\" annesso, nella livrea rosso fegato/grigio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1959",
+        "id": "trn:rolling-stock:9993c5b3-0720-43a5-8744-f78cb7d53734",
+        "roadNumber": "50 83 85-48 031-6 BR",
+        "livery": "rosso fegato/grigio",
+        "series": "Tipo 1959",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

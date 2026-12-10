@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50771",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50771",
+    "description": {
+      "it": "Carrozza FS di 1cl tipo UIC-X 1982, tetto liscio, porte verniciate, testate rosse, griglia centrale nella livrea rosso fegato/grigio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 82",
+        "id": "trn:rolling-stock:f6210fad-7e03-47b4-bcbb-72e8c8b13e37",
+        "roadNumber": "51 83 10-70 575-2 A",
+        "livery": "rosso fegato/grigio",
+        "series": "UIC-X 82",
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

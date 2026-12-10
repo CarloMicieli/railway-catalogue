@@ -1,0 +1,56 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90148",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90148",
+    "description": {
+      "it": "Set composto da tre carrozze a  Piano Ribassato di cui  due Tipo 1973 in livrea MDVC con logo inclinato e da una carrozza\nPilota Piano Ribassato nella livrea pubblicitaria \"caffè KIMBO\" delle FS, in ESCLUSIVA Model-Center in SERIE LIMITATA\nE CERTIFICATA in 200 esemplari, rifinitissime, interni dettagliati, la carrozza Pilota ha luci bianco/rosso ad inversione\nautomatica in base al senso di marcia e predisposizione al sistema digitale con presa decoder 21 poli (Nem 660)\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973",
+        "id": "trn:rolling-stock:82c7f121-1bba-4ba3-ace6-c5190fe4505b",
+        "roadNumber": "50 83 22-39 056-0 nB",
+        "livery": "MDVC",
+        "series": "Tipo 1973",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973",
+        "id": "trn:rolling-stock:68ac76b5-0a54-426c-8734-995a6214252d",
+        "roadNumber": "50 83 22-39 055-2 nB",
+        "livery": "MDVC",
+        "series": "Tipo 1973",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973 Pilota",
+        "id": "trn:rolling-stock:46e2b4c6-964f-4cb9-8926-844e6acca4a6",
+        "roadNumber": "50 83 82-39138-3 npBD",
+        "livery": "MDVC",
+        "series": "Tipo 1973 Pilota",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

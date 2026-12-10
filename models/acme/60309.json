@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60309",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60309",
+    "description": {
+      "it": "Locomotiva elettrica FS E 447 074 in livrea di origine, dopo la modifica del rapporto di trasmissione avvenuta nel 1986."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.447",
+        "id": "trn:rolling-stock:fd5b0d0b-179e-4f96-b753-55eeb0d3ab62",
+        "roadNumber": "E.447 074",
+        "livery": "blu/grigio",
+        "series": "E.447",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

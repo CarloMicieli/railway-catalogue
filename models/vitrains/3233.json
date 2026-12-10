@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3233",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3233",
+    "description": {
+      "it": "Carrozza FS semipilota tipo MDVC per trazione elettrica con intercomunicante, logo FS a televisore e logo bici, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC pilota semipassante",
+        "id": "trn:rolling-stock:708900d0-69ee-48c4-b95e-506ed13758ea",
+        "roadNumber": "50 83 82-79 827-2 npBD",
+        "livery": "beige fasce arancio/viola",
+        "series": "MDVC pilota semipassante",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

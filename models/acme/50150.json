@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50150",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50150",
+    "description": {
+      "it": "Carrozza FS di 1cl tipo 1955 serie Az 20500 per servizio internazionale nella livrea castano-isabella con finestrini klein. Carrelli di tipo FS ABM con boccole a rulli."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "20500",
+        "id": "trn:rolling-stock:198835ff-f0b6-4d2b-b90d-e9b85aa1f2ec",
+        "roadNumber": "Az 20540",
+        "livery": "castano-isabella",
+        "series": "20500",
+        "length": 242,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4123",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4123",
+    "description": {
+      "it": "FS Carro tipo Gabs 31 RIV 83 I-TI 181 2 022-3 con logo televisore, porte in lega (2 porte nuovo tipo), tetto alluminio, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Gabs",
+        "id": "trn:rolling-stock:c31845a0-3f95-48bf-8819-2dc4c1e66ef9",
+        "series": "Tipo Gabs",
+        "length": 247,
+        "isDummy": true
+      }
+    ]
+  }
+}

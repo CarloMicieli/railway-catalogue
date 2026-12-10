@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60160",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60160",
+    "description": {
+      "it": "Locomotiva elettrica FS E 645.057 (2a serie) nella livrea castano/isabella con modanaure, vomere nero."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:3fdac402-82eb-40a0-b725-aab98bfee38a",
+        "roadNumber": "E.645 057",
+        "livery": "castano/isabella con modanaure",
+        "series": "2a serie",
+        "depot": "Reggio Calabria",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

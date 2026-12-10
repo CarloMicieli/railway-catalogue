@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60495",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60495",
+    "description": {
+      "it": "Locomotiva elettrica FS E.652 136 nella livrea grigio perla e blu orientale"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.652",
+        "id": "trn:rolling-stock:a8639851-01b4-47f2-9628-b2f3a75b7810",
+        "roadNumber": "E.652 136",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.652",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

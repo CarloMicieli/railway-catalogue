@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:47363",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "47363",
+    "description": {
+      "it": "Carrozza di 2° KL. tipo Bpm EC in livrea grigio chiaro/scuro con righe bianche, porte rosse e con logo fumatori/no fumatori delle SBB-CFF-FFS, ep. V\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Tipo Bpm EC",
+        "id": "trn:rolling-stock:be65f18f-bcb2-41d4-84b1-c699ef26aa09",
+        "livery": "grigio chiaro/scuro con righe bianche",
+        "series": "Tipo Bpm EC",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2701",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2701",
+    "description": {
+      "it": "Locomotiva elettrica FS E 652 088, pantografi Tipo 52, livrea di origine blu/grigio, logo inclinato, epoca IV"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.652",
+        "id": "trn:rolling-stock:6b2c4d6c-a75e-4429-9aff-d5d76b43ac7e",
+        "roadNumber": "E.652 088",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.652",
+        "depot": "Verona",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

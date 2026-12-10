@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4113",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4113",
+    "description": {
+      "it": "Carro Gabs FS con terrazzino, tetto marrone, porte alluminio, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gabs",
+        "id": "trn:rolling-stock:db8b5a9b-0511-4519-bcb7-482d3c48d2a7",
+        "roadNumber": "31 83 181 4 982-6",
+        "livery": "rosso vagone",
+        "series": "Gabs",
+        "isDummy": true
+      }
+    ]
+  }
+}

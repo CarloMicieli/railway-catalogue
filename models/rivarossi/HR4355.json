@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4355",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4355",
+    "description": {
+      "it": "FS Set di 2 carrozze UIC-Z1 ''Progetto 901'' di 2 KL. livrea Frecciabianca con porte rosse, ep. VI.\n"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Z1",
+        "id": "trn:rolling-stock:5528dd73-05f3-4e5a-bf51-5c9c0e017859",
+        "livery": "Frecciabianca",
+        "series": "Tipo UIC-Z1",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Z1",
+        "id": "trn:rolling-stock:ce216ead-aef1-4482-a91c-f0e14517d5ff",
+        "livery": "Frecciabianca",
+        "series": "Tipo UIC-Z1",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

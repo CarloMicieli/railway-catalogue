@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2040",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2040",
+    "description": {
+      "it": "Coppia di automotrici diesel FS ALn 990.3031 + rimorchiata Ln 990.3027 OM nella livrea castano isabella - dep. Pavia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 990",
+        "id": "trn:rolling-stock:6912e636-ebf9-4f86-985d-3bce012a0ecc",
+        "roadNumber": "ALn 990.3031",
+        "livery": "castano isabella",
+        "series": "ALn 990",
+        "depot": "Pavia",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 990",
+        "id": "trn:rolling-stock:9dceee00-0bef-40c8-84c5-80a77b0b1a4f",
+        "roadNumber": "Ln 990.3027",
+        "livery": "castano isabella",
+        "series": "Ln 990",
+        "isDummy": true
+      }
+    ]
+  }
+}

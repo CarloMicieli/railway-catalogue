@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60151",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60151",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 015 (1a serie) nella livrea verde e grigio"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:c1a48479-c230-4b07-a2f0-09907160f3ba",
+        "roadNumber": "E.646 015",
+        "livery": "verde magnolia e grigio medio",
+        "series": "1a serie",
+        "depot": "Napoli Smistamento",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

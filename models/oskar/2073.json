@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2073",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2073",
+    "description": {
+      "it": "FS set elettromotrice Ale 642 per servizi regionali livrea MDVE composto da quattro elementi,"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:fe9e9e51-d989-4d68-a0b8-72e424efcea0",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:0470d8c4-9a00-4498-9f07-a9fcb0a00196",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:652dd574-a4bc-495f-ba3e-992cb16920e4",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:9a15adde-9770-4f53-a327-7871f1d93d1e",
+        "series": "~",
+        "isDummy": false
+      }
+    ]
+  }
+}

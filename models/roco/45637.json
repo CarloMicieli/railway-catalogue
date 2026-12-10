@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45637",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45637",
+    "description": {
+      "it": "Carrozza FS tipo Gran Confort a scompartimenti nella livrea TEE, logo a televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:9fb8dbd7-e6dd-44c3-85ee-e55cedf98512",
+        "roadNumber": "61 83 18-90 908-1 Az",
+        "livery": "TEE",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:2968S",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "2968S",
+    "description": {
+      "it": "FS Locomotiva elettrica E 656 170 di 4° Serie \"Caimano\" senza gocciolatoi e con smorzatori in livrea d'origine delle FS, ep. IV. \nVersione con decoder DCC Sound già integrato di serie.\nNuovi stampi, con luci in cabina e lungo corridoio e possibilità di installazione del pattino centrale per uso terza rotaia (Marklin), \ncon commutazione Jumper sul circuito stampato.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "QUARTA SERIE",
+        "id": "trn:rolling-stock:025d9b8e-9c88-4c18-9dc1-a8fea290f6c3",
+        "roadNumber": "E.656 170",
+        "livery": "livrea di origine",
+        "friendlyName": "Caimano",
+        "series": "QUARTA SERIE",
+        "length": 220,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

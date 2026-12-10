@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2185",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2185",
+    "description": {
+      "it": "Locomotiva elettrica FS E.428 113 (2a serie con avancorpi) nella livrea castano/isabella senza compressore, ruote con tamponi in gomma, del deposito locomotive di Mestre."
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:cd4eaa9d-3997-47b1-826b-b5a4dd766d9a",
+        "roadNumber": "E.428 113",
+        "livery": "castano/isabella",
+        "series": "2a serie",
+        "depot": "Mestre",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

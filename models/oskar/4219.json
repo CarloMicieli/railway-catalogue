@@ -1,0 +1,58 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4219",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4219",
+    "description": {
+      "it": "Set di quattro carri FS a 2 assi tipo Gbhs di prima serie, livrea marrone, tetto alluminio, uno con volantino freno"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhs",
+        "id": "trn:rolling-stock:cda09fb2-e481-4324-8118-9580038e9a91",
+        "roadNumber": "21 83 168 3 050-2 Gbhs",
+        "series": "Gbhs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhs",
+        "id": "trn:rolling-stock:3f9f8ab4-7a7c-438f-a553-66930e3f3c4b",
+        "roadNumber": "21 83 168 2 741-7 Gbhs",
+        "series": "Gbhs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhs",
+        "id": "trn:rolling-stock:48191078-9478-4b10-8a52-63c32ae6a46d",
+        "roadNumber": "21 83 168 2 410-9 Gbhs",
+        "series": "Gbhs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhs",
+        "id": "trn:rolling-stock:6da6d217-e04e-4619-b6da-b51da05d2df4",
+        "roadNumber": "21 83 168 2 008-1 Gbhs",
+        "series": "Gbhs",
+        "isDummy": true
+      }
+    ]
+  }
+}

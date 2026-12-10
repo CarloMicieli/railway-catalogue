@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1005",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1005",
+    "description": {
+      "it": "Set di due carrozze FS a due piani \"Casaralta\" (di cui due intermedie e una pilota) nella livrea MDVC beige fasce arancio/viola, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due piani Casaralta",
+        "id": "trn:rolling-stock:d1c4fb7e-7f1c-44b2-bfc3-09b7fe18d1d5",
+        "roadNumber": "50 83 26-39 252-1 nB",
+        "livery": "beige fasce arancio/viola",
+        "series": "Due piani Casaralta",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due piani Casaralta",
+        "id": "trn:rolling-stock:0affc183-5f2f-428c-8b82-25454cc72f0b",
+        "roadNumber": "50 83 26-39 256-2 nB",
+        "livery": "beige fasce arancio/viola",
+        "series": "Due piani Casaralta",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due piani Casaralta",
+        "id": "trn:rolling-stock:d93d272b-fe67-4db9-9551-0d7b31f2ff7d",
+        "roadNumber": "50 83 26-39 855-1 npB",
+        "livery": "beige fasce arancio/viola",
+        "series": "Due piani Casaralta",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

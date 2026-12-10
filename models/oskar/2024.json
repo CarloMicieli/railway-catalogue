@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2024",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2024",
+    "description": {
+      "it": "Automotrici ALn 773 3540 + 3522 delle FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "id": "trn:rolling-stock:6392d14a-04d8-402a-bb6d-e2b558b57c12",
+        "roadNumber": "ALn 773 3540",
+        "series": "ALn 773",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "id": "trn:rolling-stock:b4877370-5442-4739-86b0-090f3e48266f",
+        "roadNumber": "ALn 773 3522",
+        "series": "ALn 773",
+        "isDummy": false
+      }
+    ]
+  }
+}

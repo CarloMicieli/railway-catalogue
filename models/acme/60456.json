@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60456",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60456",
+    "description": {
+      "it": "Locomotiva elettrica FS E.636 123 del deposito di Trieste nella livrea Isabella"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:7aa7b60c-58ff-4665-8385-c40590caa5cb",
+        "roadNumber": "E.636 123",
+        "livery": "isabella",
+        "series": "2a serie",
+        "depot": "Trieste",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

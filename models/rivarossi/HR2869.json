@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2869",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2869",
+    "description": {
+      "it": "FS Locomotiva elettrica E 646 di 2° Serie con modanature nella livrea verde/magnolia e carrelli neri, delle FS ep.IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:0eda68a1-f96e-4a9b-a419-e8e7c4708137",
+        "roadNumber": "E.646 177",
+        "livery": "verde/magnolia",
+        "series": "2a serie",
+        "depot": "Roma San Lorenzo",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

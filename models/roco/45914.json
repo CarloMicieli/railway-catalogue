@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45914",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45914",
+    "description": {
+      "it": "Set di due carrozze FS Gran Confort (salone + scompartimenti) nella livrea TEE, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:e5b1df65-4664-46c6-8ad3-ae6105b62577",
+        "roadNumber": "61 83 18-90 951-1 Az",
+        "livery": "TEE",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:1379fb48-3a0e-4578-b602-73e1521e0990",
+        "roadNumber": "61 83 18-90 900-8 Az",
+        "livery": "TEE",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

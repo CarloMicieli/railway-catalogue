@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2100",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2100",
+    "description": {
+      "it": "FS elettromotrice ALe 880.032 motorizzata, testate tronche e con intercomunicante, ep. IV\n\nALe 880.032 mot. livrea castano isabella ep. IV FS, testate tronche e con intercomunicante, pantografi tipo FS 42LR. Telaio in metallo, cassa e sotto cassa in ABS. Respingenti molleggiati. Fornito con un frontale in configurazione chiusa e l'altro in configurazione aperta, con mantice (possibilità di configurare a scelta tutti i frontali grazie agli aggiuntivi in dotazione). Dotato di doppia motorizzazione cardanica a 5 poli e trasmissione su entrambi i carrelli con giunti telescopici, timoni di allontanamento e porta gancio a norma NEM su entrambe le testate. Inversione delle luci in base al senso di marcia bianco/rosso. Illuminazione interna di serie. Luci configurabili in analogico tramite micro interruttori ed in digitale tramite funzioni (luci di testa, luci di coda, vano viaggiatori, cabina A e cabina B). Modello predisposto per installazione di decoder PLUX-22 e con altoparlante installato e cablato di serie. Raggio minimo suggerito 420mm.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "id": "trn:rolling-stock:5d3317df-4cbe-4d18-9e4c-ed003679ffa2",
+        "roadNumber": "ALe 880 032",
+        "series": "ALe 880",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

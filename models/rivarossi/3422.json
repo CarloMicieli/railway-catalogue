@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3422",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3422",
+    "description": {
+      "it": "FS, carrozza letti MU ‘73 in livrea TEN, tetto color alluminio, logo FS a “televisore” + logo “Railtour”, ep. IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MU '73",
+        "id": "trn:rolling-stock:6a36b410-0cac-4a27-9bfa-5ca0f863bc77",
+        "livery": "TEN",
+        "series": "MU '73",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

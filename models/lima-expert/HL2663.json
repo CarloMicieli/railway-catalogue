@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2663",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2663",
+    "description": {
+      "it": "FS Trenitalia set di due locomotive elettriche E.464 livrea Frecciabianca entrambe motorizzate, ep.VI\n"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.464",
+        "id": "trn:rolling-stock:e2b653c6-5619-438f-bcd1-94eb8910b25d",
+        "roadNumber": "E.464 393",
+        "livery": "Frecciabianca",
+        "series": "E.464",
+        "length": 179,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.464",
+        "id": "trn:rolling-stock:9673a83a-83d8-4127-bb1b-4d4e80e75aa6",
+        "roadNumber": "E.464 335",
+        "livery": "Frecciabianca",
+        "series": "E.464",
+        "length": 179,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

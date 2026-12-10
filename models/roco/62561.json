@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62561",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62561",
+    "description": {
+      "it": "Locomotiva elettrica FS E.656 064 (1a serie) nella livrea blu/grigio. Con climatizzatore, antenne, resp. rettangolari, senza vomeri."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:9c6e1b98-490c-4cd6-a3dc-e856e5cbde92",
+        "roadNumber": "E.656 064",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "1a serie",
+        "depot": "Roma S. Lorenzo",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

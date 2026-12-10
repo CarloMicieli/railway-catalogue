@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:aimx",
+    "name": "AIMX"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:aimx:AX2042S",
+    "manufacturerId": "trn:manufacturer:aimx",
+    "productCode": "AX2042S",
+    "description": {
+      "it": "FS locomotiva elettrica E.428 237 aerodinamica Dep. Loc. Milano C.le, ep.IV - DCC Sound\nCostruzione Ansaldo 1942.\nTrasmissione tipo ''Fanelli'', respingenti unificati, ripetizione segnali,\nrapp. 29/103, fanali automobilistici, mancorrenti di tipo moderno.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "QUARTA SERIE aerodinamica",
+        "id": "trn:rolling-stock:4006e681-1ff7-4f97-97f1-b709164e028d",
+        "roadNumber": "E.428 237",
+        "livery": "castano/isabella",
+        "series": "QUARTA SERIE aerodinamica",
+        "depot": "Milano Centrale",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

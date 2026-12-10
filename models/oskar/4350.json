@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4350",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4350",
+    "description": {
+      "it": "Confezione di due carri serie VFcc in livrea standard grigio cenere, ep. IV-V."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "VFcc",
+        "id": "trn:rolling-stock:9e9dcb7e-bb27-4678-ab4a-7d22e3c68f0e",
+        "roadNumber": "4083 639 1 198-8",
+        "series": "VFcc",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "VFcc",
+        "id": "trn:rolling-stock:ca342b4b-94d1-4803-8837-7564c0ddbe6e",
+        "roadNumber": "4083 639 1 023-8",
+        "series": "VFcc",
+        "isDummy": true
+      }
+    ]
+  }
+}

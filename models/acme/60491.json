@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60491",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60491",
+    "description": {
+      "it": "Locomotiva elettrica FS E 652.109 (Tigre) nella livrea grigio perla e blu orientale con pantografi FS 52."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.652",
+        "id": "trn:rolling-stock:f464a916-0491-42d2-8307-406e913a5adc",
+        "roadNumber": "E.652 109",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.652",
+        "depot": "Napoli",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

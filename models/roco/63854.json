@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63854",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63854",
+    "description": {
+      "it": "Locomotiva elettrica FS E.636 284 \"Camilla\" nella livrea rosso/grigio."
+    },
+    "scale": "H0",
+    "epoch": "Vm",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.636",
+        "id": "trn:rolling-stock:7a10fb71-cb50-42ec-9feb-8231d02cd896",
+        "roadNumber": "E.636 284",
+        "livery": "rosso/grigio",
+        "series": "E.636",
+        "depot": "Genova Rivarolo",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

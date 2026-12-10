@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2871",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2871",
+    "description": {
+      "it": "Locomotiva elettrica E 646 \"Navetta\" nella livrea MDVC con tetto scuro, delle FS ep. IVB"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:fbc188c2-8fdc-4812-aaf0-374e446a2b51",
+        "roadNumber": "E.646 167",
+        "livery": "MDVC",
+        "series": "2a serie",
+        "depot": "Genova Brignole",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

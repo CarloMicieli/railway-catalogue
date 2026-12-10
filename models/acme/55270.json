@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55270",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55270",
+    "description": {
+      "it": "Set di due carri FS tipo DDm seconda serie, ponti superiori mobili bloccati, grigio ardesia, logo televisore, carrelli 24"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DDm",
+        "id": "trn:rolling-stock:3b79cb4f-10fb-47f1-ad03-bb591059e000",
+        "roadNumber": "51 83 98-30 015-3 DDm",
+        "livery": "grigio ardesia",
+        "series": "DDm",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DDm",
+        "id": "trn:rolling-stock:0bf57e38-6522-4b41-aec2-cdaf397ca052",
+        "roadNumber": "51 83 98-30 024-5 DDm",
+        "livery": "grigio ardesia",
+        "series": "DDm",
+        "isDummy": true
+      }
+    ]
+  }
+}

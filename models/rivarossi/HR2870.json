@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2870",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2870",
+    "description": {
+      "it": "FS locomotiva elettrica E.645 di 2a serie, livrea castano/isabella con modanature in alluminio , ep.IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:a37c6505-40d7-428e-97e7-339cd60bad3c",
+        "roadNumber": "E.645 051",
+        "livery": "castano/isabella",
+        "series": "2a serie",
+        "depot": "Reggio Calabria",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2074",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2074",
+    "description": {
+      "it": "Locomotiva elettrica FS E.633 092 nella livrea blu/grigio con pantografi tipo 52, epoca IV."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.633",
+        "id": "trn:rolling-stock:37ab329b-2073-41f0-9fe1-a66115fe1738",
+        "roadNumber": "E.633.092",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.633",
+        "depot": "Genova Rivarolo",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

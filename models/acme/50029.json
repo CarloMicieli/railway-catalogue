@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50029",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50029",
+    "description": {
+      "it": "Carrozza FS snack bar nella livrea bigrigio con filetti gialli, scritte con caratteri in Times"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Self Service",
+        "id": "trn:rolling-stock:ff1b99b8-d4e9-4b5e-a944-69d9cb850ebb",
+        "roadNumber": "61 83 88-90 113-3 WR",
+        "livery": "bigrigio",
+        "series": "Self Service",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

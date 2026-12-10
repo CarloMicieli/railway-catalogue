@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62877",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62877",
+    "description": {
+      "it": "Locomotore diesel FS D 343.2012 in livrea Verde/Isabella"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2000",
+        "id": "trn:rolling-stock:0d06f95a-2ea2-4446-bf94-7be48a41f7d6",
+        "roadNumber": "D.343 2012",
+        "livery": "verde/isabella",
+        "series": "2000",
+        "depot": "Fabriano",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

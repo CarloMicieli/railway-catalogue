@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52850",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52850",
+    "description": {
+      "it": "Locomotiva diesel D.145 2029 Logo a losanga, con battipiedi ep.IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.145",
+        "id": "trn:rolling-stock:9e2e68e2-a9e4-498a-8d73-a936f5d26da9",
+        "roadNumber": "D.145 2029",
+        "livery": "arancio",
+        "series": "D.145",
+        "depot": "Catania",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

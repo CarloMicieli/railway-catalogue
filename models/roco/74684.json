@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:74684",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "74684",
+    "description": {
+      "it": "Carrozza FS mista 1cl/2cl \"Centoporte\" a cassa metallica tipo 1933R serie 66500 nella livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "66500",
+        "id": "trn:rolling-stock:2e10c15c-a7e9-4cd9-94cb-cb8917d2dfac",
+        "roadNumber": "ABz 66 528",
+        "livery": "castano/isabella",
+        "series": "66500",
+        "isDummy": true,
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

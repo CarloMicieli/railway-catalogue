@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sncf",
+      "name": "Société nationale des chemins de fer français"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:74032",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "74032",
+    "description": {
+      "it": "Set 3 carrozze ''Corail'' di 2cl. tipo B10tu. EC ''Monte Cenis'', ep.IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sncf",
+        "seriesCode": "B10tu",
+        "id": "trn:rolling-stock:415a7eb9-b00d-4b51-b0e8-02b1b721058f",
+        "series": "B10tu",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:sncf",
+        "seriesCode": "B10tu",
+        "id": "trn:rolling-stock:27bb8d78-391a-4762-91c6-75f4eacc9ca4",
+        "series": "B10tu",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:sncf",
+        "seriesCode": "B10tu",
+        "id": "trn:rolling-stock:7e5f1bd9-a71d-4428-a6dc-a0af06cc831a",
+        "series": "B10tu",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

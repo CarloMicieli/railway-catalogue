@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6227",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6227",
+    "description": {
+      "it": "Carro tramoggia a carrelli FS tipo Tadgns in livrea rosso vagone, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tadgns",
+        "id": "trn:rolling-stock:bb0826a1-d6c4-4146-9b37-e13e46fb0432",
+        "roadNumber": "31 83 082 5 145-9 Tadgns",
+        "livery": "rosso vagone",
+        "series": "Tadgns",
+        "isDummy": true
+      }
+    ]
+  }
+}

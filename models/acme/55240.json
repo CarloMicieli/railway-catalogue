@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55240",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55240",
+    "description": {
+      "it": "Set di due carrozze FS a tre assi del Tipo 1931R \"Centoporte\" formato da una carrozza Biy 34.000 ed una BDiy 67.000, entrambe in livrea grigio ardesia, a fine servizio."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Biy 34400",
+        "id": "trn:rolling-stock:eedce244-b0b2-4d2f-a52c-8e44e6e070f4",
+        "roadNumber": "Biy 34 000",
+        "livery": "grigio ardesia",
+        "series": "Biy 34400",
+        "length": 141,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BDiy 67000",
+        "id": "trn:rolling-stock:ddf0cc90-7d5c-46f1-a324-67a4f77e69b4",
+        "roadNumber": "Biy 34 000",
+        "livery": "grigio ardesia",
+        "series": "BDiy 67000",
+        "length": 141,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

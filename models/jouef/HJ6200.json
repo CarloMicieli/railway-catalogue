@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:jouef",
+    "name": "Jouef"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sncf",
+      "name": "Société nationale des chemins de fer français"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:jouef:HJ6200",
+    "manufacturerId": "trn:manufacturer:jouef",
+    "productCode": "HJ6200",
+    "description": {
+      "it": "Carro telonato a 4 assi Rils delle SNCF divisione Cargo nella livrea grigia Fret"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sncf",
+        "seriesCode": "Rils",
+        "id": "trn:rolling-stock:dc88b203-1a01-4918-8606-87b2af3b9298",
+        "series": "Rils",
+        "length": 227,
+        "isDummy": true
+      }
+    ]
+  }
+}

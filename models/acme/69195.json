@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69195",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69195",
+    "description": {
+      "it": "FS Locomotiva elettrica E 444R 061 con numeri bianchi in livrea d'origine, del deposito Locomotive di Milano Centrale,\ndelle FS ep. IV. Articolo con sound-decoder di serie.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.444R",
+        "id": "trn:rolling-stock:d0fef7b7-b5ef-4cda-ae53-1e0c4f314f8f",
+        "roadNumber": "E.444R 061",
+        "livery": "livrea d'origine",
+        "friendlyName": "Tartaruga",
+        "series": "E.444R",
+        "depot": "Milano Centrale",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

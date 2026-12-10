@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40217",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40217",
+    "description": {
+      "it": "Carro merci a sponde alte Tipo Taems prototipo con logo a televisore (1982) in livrea marrone, ep. IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Taems",
+        "id": "trn:rolling-stock:a525eabf-75cd-44ca-8fd4-031e2bb47c07",
+        "livery": "rosso vagone",
+        "series": "Tipo Taems",
+        "length": 163,
+        "isDummy": true
+      }
+    ]
+  }
+}

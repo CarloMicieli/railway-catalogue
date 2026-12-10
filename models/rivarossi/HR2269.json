@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2269",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2269",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444R 107 nella livrea rosso/grigio, marcatura frontale bianca, striscianti piatti, dep. Milano C.le"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.444R",
+        "id": "trn:rolling-stock:30d52c05-c1a0-4187-9709-2fc380a6b7ed",
+        "roadNumber": "E.444R 107",
+        "livery": "rosso/grigio",
+        "friendlyName": "Tartaruga",
+        "series": "E.444R",
+        "depot": "Milano Centrale",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

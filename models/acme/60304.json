@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60304",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60304",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444.114 di 2a serie, con baffo rosso, con modanature"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:fdb8d1a1-217f-43a5-a40c-60ef161eddb4",
+        "roadNumber": "E.444 114",
+        "livery": "blu/grigio",
+        "friendlyName": "Tartaruga",
+        "series": "2a serie",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52844",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52844",
+    "description": {
+      "it": "Locomotiva Diesel FS D.145 2016 di costruzione \"TIBB\" del Deposito Locomotive di Catania OMC nella livrea arancio, con battipiedi antinfortunistico, delle FS ep. IV, inversione luci (a led) b/r a secondo della direzione"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.145",
+        "id": "trn:rolling-stock:ef49a208-6aff-454d-8b77-2e65776e0cd0",
+        "roadNumber": "D.145 2016",
+        "livery": "arancio",
+        "series": "D.145",
+        "depot": "Catania",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

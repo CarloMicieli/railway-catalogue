@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2773",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2773",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 147, vetri di origine, pantografi tipo 52 curvi, livrea grigio perla/verde magnolia"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie navetta",
+        "id": "trn:rolling-stock:2b42eb2a-3d2f-4755-806a-5279d360b787",
+        "roadNumber": "E.646 147",
+        "livery": "verde magnolia/grigio perla",
+        "series": "2a serie navetta",
+        "length": 211,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

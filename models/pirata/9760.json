@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:9760",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "9760",
+    "description": {
+      "it": "FS carrozza letti Tipo T2s in livrea TEN, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS carrozza letti Tipo T2s in livrea TEN, ep. IV",
+        "id": "trn:rolling-stock:08c68014-5ccb-42e0-b4c3-a3df57c1166b",
+        "series": "FS carrozza letti Tipo T2s in livrea TEN, ep. IV",
+        "length": 303,
+        "isDummy": false
+      }
+    ]
+  }
+}

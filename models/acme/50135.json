@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50135",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50135",
+    "description": {
+      "it": "Carrozza FS mista 1cl/2cl tipo 1957 serie ABz 64191 nella livrea beige/rosso fegato Carrelli FS 24B. Senza coprigiunto sotto i finestrini."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1957",
+        "id": "trn:rolling-stock:a6ab059c-fb88-4c42-8956-ea38db077de1",
+        "roadNumber": "50 83 39-48 104-8 AB",
+        "livery": "beige/rosso fegato",
+        "series": "Tipo 1957",
+        "length": 272,
+        "isDummy": true,
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

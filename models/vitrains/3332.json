@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3332",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3332",
+    "description": {
+      "it": "FS Carro pianale Tipo Rs 31 83 391 2 004-6 con stanti, ep. IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Rs",
+        "id": "trn:rolling-stock:1b1167d7-6783-4ef5-ba70-38f0127edec1",
+        "roadNumber": "31 83 391 2 004-6",
+        "livery": "rosso vagone",
+        "series": "Tipo Rs",
+        "length": 230,
+        "isDummy": true
+      }
+    ]
+  }
+}

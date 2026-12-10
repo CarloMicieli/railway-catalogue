@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2936",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2936",
+    "description": {
+      "it": "FS, locomotiva elettrica E.636, 3a serie, senza gocciolatoi frontali, livrea castano/Isabella, ep. IV-V\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "TERZA SERIE",
+        "id": "trn:rolling-stock:d4e456c9-1d77-4c30-92be-79075f0ab4b5",
+        "roadNumber": "E.636 353",
+        "livery": "castano/isabella",
+        "series": "TERZA SERIE",
+        "depot": "Ancona",
+        "length": 211,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

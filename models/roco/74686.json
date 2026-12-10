@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:74686",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "74686",
+    "description": {
+      "it": "Carrozza FS di 3cl \"Centoporte\" a cassa metallica tipo 1928R serie 36000 nella livrea castano isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "36000",
+        "id": "trn:rolling-stock:dc9c92ea-5403-431a-85de-7884717f8227",
+        "roadNumber": "Bz 36 998",
+        "livery": "castano isabella",
+        "series": "36000",
+        "isDummy": true,
+        "serviceLevel": "THIRD"
+      }
+    ]
+  }
+}

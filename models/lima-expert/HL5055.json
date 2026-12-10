@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5055",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5055",
+    "description": {
+      "it": "Set 2 carrozze intermedie 'Vivalto'' ep.VI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Vivalto",
+        "id": "trn:rolling-stock:5d394b88-5667-4bed-be4d-d65243f461de",
+        "livery": "Trenord",
+        "series": "Vivalto",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Vivalto",
+        "id": "trn:rolling-stock:7fac5770-82d2-4375-aeaf-f71cacb7be2c",
+        "livery": "Trenord",
+        "series": "Vivalto",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

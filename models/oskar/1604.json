@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1604",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1604",
+    "description": {
+      "it": "FS locomotiva a vapore Gr S685 600 Speciale con distribuzione Caprotti, museo Pietrarsa, ep. III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS locomotiva a vapore Gr S685 600 Speciale con distribuzione Caprotti, museo Pietrarsa, ep. III",
+        "id": "trn:rolling-stock:1a622445-2220-402e-9973-67f1bdbfb9cc",
+        "series": "FS locomotiva a vapore Gr S685 600 Speciale con distribuzione Caprotti, museo Pietrarsa, ep. III",
+        "isDummy": false
+      }
+    ]
+  }
+}

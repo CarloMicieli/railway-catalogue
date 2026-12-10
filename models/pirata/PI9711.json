@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PI9711",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PI9711",
+    "description": {
+      "it": "FS Carrozza Tipo Vru Gril Express Girotondo \"Italy Express\" in livrea di d'origine rosso/bianca, noleggiata Italy Express (ex SNCF), ep. IV-V. Edizione limitata e certificata. Serie esclusiva e limitata 125 pezzi."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Vru Gril",
+        "id": "trn:rolling-stock:0a8dc460-9e92-456c-be15-e9c780b41250",
+        "livery": "rosso/bianca",
+        "series": "Tipo Vru Gril",
+        "length": 282,
+        "isDummy": true
+      }
+    ]
+  }
+}

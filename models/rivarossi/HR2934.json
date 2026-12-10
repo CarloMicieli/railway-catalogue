@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2934",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2934",
+    "description": {
+      "it": "FS, locomotiva elettrica E.645 005, 1a serie, livrea castano/Isabella con logo FS semplificato, pantografi 42U, ep. IV-V\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "PRIMA SERIE",
+        "id": "trn:rolling-stock:a263b2bb-a067-4de1-a560-531011dc0354",
+        "roadNumber": "E.645 005",
+        "livery": "castano/isabella",
+        "series": "PRIMA SERIE",
+        "depot": "Udine",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

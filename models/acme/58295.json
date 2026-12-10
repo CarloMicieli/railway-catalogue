@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:58295",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "58295",
+    "description": {
+      "it": "FS Set di due carri tipo Kgps caricati con container militari da 20', ep. IV-V.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Kgps",
+        "id": "trn:rolling-stock:ffb68c8f-4dc2-46c6-8943-37cff730a388",
+        "series": "Kgps",
+        "length": 160,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Kgps",
+        "id": "trn:rolling-stock:56351e8c-71aa-46bf-9d99-2c1956505d2f",
+        "series": "Kgps",
+        "length": 160,
+        "isDummy": true
+      }
+    ]
+  }
+}

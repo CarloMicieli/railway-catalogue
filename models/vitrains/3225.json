@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3225",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3225",
+    "description": {
+      "it": "Carrozza FS tipo MDVC mista 1cl/2cl nella livrea d'origine e fascia viola grande, logo FS inclinato, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC",
+        "id": "trn:rolling-stock:a73387a9-29bf-463d-b7b0-64642bca0939",
+        "roadNumber": "50 83 31-79 167-5 nAB",
+        "livery": "beige fasce arancio/viola",
+        "series": "MDVC",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

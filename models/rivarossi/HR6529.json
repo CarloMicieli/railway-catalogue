@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6529",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6529",
+    "description": {
+      "it": "FS set 2 carri a pareti scorrevoli tipo Habils, logo FS Televisore"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Habils",
+        "id": "trn:rolling-stock:94208a46-1ba8-4191-ac8d-c772f348d43f",
+        "series": "Habils",
+        "length": 211,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Habils",
+        "id": "trn:rolling-stock:1e37afd1-ff7f-42c8-8071-9d3cbb375b15",
+        "series": "Habils",
+        "length": 211,
+        "isDummy": true
+      }
+    ]
+  }
+}

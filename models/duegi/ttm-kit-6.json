@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:duegi",
+    "name": "Duegi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:duegi:ttm-kit-6",
+    "manufacturerId": "trn:manufacturer:duegi",
+    "productCode": "ttm-kit-6",
+    "description": {
+      "it": "Cisterna M con garitta, bensì una cisterna piccola da 20 m3 con garitta. La garitta è compatibile con il carro cisterna da \n27 m3 e il kit comprende i tappi per le serpentine; inoltre, troverete boccole a olio e a rulli per \nmantenere il \"kit-appeal\".\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo M",
+        "id": "trn:rolling-stock:4edef6e2-4552-4fb4-a03b-de7ed2ee6698",
+        "series": "Tipo M",
+        "isDummy": true
+      }
+    ]
+  }
+}

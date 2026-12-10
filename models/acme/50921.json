@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50921",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50921",
+    "description": {
+      "it": "Carrozza letti FS tipo T2s nella livrea TEN blu fascia bianca, tetto blu, logo inclinato, carrelli MD"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "T2s",
+        "id": "trn:rolling-stock:bf5735ea-e0e7-4ff0-8b9e-697765ac1bc9",
+        "roadNumber": "61 83 75-71 434-1 WLABm",
+        "livery": "blu con logo TEN",
+        "series": "T2s",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

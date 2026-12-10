@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40221",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40221",
+    "description": {
+      "it": "Carro pianale a carrelli tipo Rlmmp-t per trasporti pesanti, delle FS ep. IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rlmmp-t",
+        "id": "trn:rolling-stock:1985138e-3462-4928-9c92-f51e29a3882e",
+        "series": "Rlmmp-t",
+        "length": 144,
+        "isDummy": true
+      }
+    ]
+  }
+}

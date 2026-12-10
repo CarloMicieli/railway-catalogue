@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50233",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50233",
+    "description": {
+      "it": "Bagagliaio FS tipo 1946, Dz 83000, nella livrea castano-isabella, carrelli ABM in livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "id": "trn:rolling-stock:c6d0826d-a1b5-44f5-8fd5-ba0592930311",
+        "roadNumber": "Dz 83048",
+        "livery": "castano-isabella",
+        "series": "Tipo 1946",
+        "isDummy": true
+      }
+    ]
+  }
+}

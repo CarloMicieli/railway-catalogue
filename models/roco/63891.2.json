@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63891.2",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63891.2",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444R 048 nella livrea rosso/grigio"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.444R",
+        "id": "trn:rolling-stock:cf538336-c003-4439-b2b8-4712c8b8306c",
+        "roadNumber": "E.444R 048",
+        "livery": "rosso/grigio",
+        "friendlyName": "Tartaruga",
+        "series": "E.444R",
+        "depot": "Milano C.le",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

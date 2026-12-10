@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4318",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4318",
+    "description": {
+      "it": "FS Set \"Celerone\" di tre unità composto da un postale a carrelli tipo ULz 1400 nella livrea grigio/ardesia,\nun bagagliaio/postale tipo DUz 93100 nella livrea grigio/ardesia ed un carro chiuso ad assi tipo Hcs-uvwy\ncon mantici di comunicazione, delle FS ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ULz 1400",
+        "id": "trn:rolling-stock:4e71d599-8bcb-40d7-81b6-bfc07d8f24ee",
+        "livery": "grigio ardesia",
+        "series": "ULz 1400",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DUz 93100",
+        "id": "trn:rolling-stock:8eab3033-02da-4aea-86e6-45333c360b62",
+        "livery": "grigio ardesia",
+        "series": "DUz 93100",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hcs-uvwy",
+        "id": "trn:rolling-stock:bdc602d8-7f4c-484f-bd17-86d3fea1743e",
+        "livery": "rosso vagone",
+        "series": "Hcs-uvwy",
+        "isDummy": true
+      }
+    ]
+  }
+}

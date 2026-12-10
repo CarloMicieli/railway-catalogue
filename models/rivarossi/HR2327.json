@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2327",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2327",
+    "description": {
+      "it": "Locomotiva elettrica E.428 117 (2a serie con avancorpi) nella livrea castano/isabella, con biellino compressore e separatore d'Arbella, con cornici castano e prese d'aria su avancorpo posteriore."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:fd355a42-0e13-4208-88a6-4ad4d48b127c",
+        "roadNumber": "E.428 117",
+        "livery": "castano/isabella",
+        "series": "2a serie",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

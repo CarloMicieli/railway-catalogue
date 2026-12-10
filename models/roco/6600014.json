@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6600014",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6600014",
+    "description": {
+      "it": "FS Carro chiuso ad assi Ghks a passo lungo e tetto spiovente delle FS ep. IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Ghks",
+        "id": "trn:rolling-stock:154de923-9447-4050-bc31-22807e9f9389",
+        "series": "Tipo Ghks",
+        "length": 133,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2240",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2240",
+    "description": {
+      "it": "Locomotiva a vapore Gr.740 144 con spartineve tipo grande, delle FS ep. III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.740",
+        "id": "trn:rolling-stock:8c91d9db-3c7f-46db-b6ae-1b31a93d91ff",
+        "roadNumber": "Gr.740 144",
+        "series": "Gr.740",
+        "length": 211,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

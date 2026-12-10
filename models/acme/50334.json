@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50334",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50334",
+    "description": {
+      "it": "Carrozza FS Tipo UIC-Z1 prese d'aria sul tetto, 2a serie, nella livrea bigrigio con fasce gialle"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "id": "trn:rolling-stock:45ad2f47-d2ee-4a7f-bd9f-67032e140254",
+        "roadNumber": "61 83 21-90 771-8 B",
+        "livery": "bigrigio",
+        "series": "UIC-Z1",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

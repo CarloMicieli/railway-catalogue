@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4241",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4241",
+    "description": {
+      "it": "FS carrozza letti MU 1973 livrea TEN logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MU 1973",
+        "id": "trn:rolling-stock:faa9332d-5c1d-496a-a6ee-c8ca007a1965",
+        "roadNumber": "71 83 72-70 746-0 / 4822",
+        "livery": "blu",
+        "series": "MU 1973",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

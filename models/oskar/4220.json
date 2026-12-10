@@ -1,0 +1,58 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4220",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4220",
+    "description": {
+      "it": "Set di quattro carri FS a 2 assi, 2 Hbchs livrea marrone, tetto alluminio + 2 Gbhqs con REC livrea marrone, tetto alluminio"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hbchs",
+        "id": "trn:rolling-stock:88e7f1e0-613f-4955-8496-0f56542eb165",
+        "roadNumber": "21 83 233 5 004-9 Hbchs",
+        "series": "Hbchs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hbchs",
+        "id": "trn:rolling-stock:c1fe821b-dfcd-46c1-a439-a0e8d3e6dbc5",
+        "roadNumber": "21 83 233 5 010-6 Hbchs",
+        "series": "Hbchs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhqs",
+        "id": "trn:rolling-stock:b2048a02-75a2-4252-891e-65dbf79c5450",
+        "roadNumber": "21 83 168 0 055-4 Gbhqs",
+        "series": "Gbhqs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhqs",
+        "id": "trn:rolling-stock:d0d4f508-04a9-4eb8-a6ef-ceb91dbe50f7",
+        "roadNumber": "21 83 168 0 070-3 Gbhqs",
+        "series": "Gbhqs",
+        "isDummy": true
+      }
+    ]
+  }
+}

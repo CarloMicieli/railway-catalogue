@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55227",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55227",
+    "description": {
+      "it": "Set di tre carrozze FS tipo UIC-X 1968 con filetto rosso, idonee a viaggiare a 180 km/h, per treni Rapidi sulle direttrici Torino-Napoli e Milano-Roma, di cui due di prima classe (una con impianto di climatizzazione Galileo) e una seconda classe con comparto ristoro."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "id": "trn:rolling-stock:d9085ebd-31ae-4379-9cf8-9d0a5e33a41d",
+        "roadNumber": "50 83 10-78 001-2 Az",
+        "livery": "grigio ardesia con filetto rosso",
+        "series": "UIC-X 68",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 86",
+        "id": "trn:rolling-stock:2ad25334-6b8f-4c10-909e-987d19527c7f",
+        "roadNumber": "50 83 10-70 177-8 Az",
+        "livery": "grigio ardesia con filetto rosso",
+        "series": "UIC-X 86",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "id": "trn:rolling-stock:a67ab3bc-c4d3-4116-94ab-94c40175c894",
+        "roadNumber": "50 83 85-88 210-7 BRz",
+        "livery": "grigio ardesia con filetto rosso",
+        "series": "UIC-X 68",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

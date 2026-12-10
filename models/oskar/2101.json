@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2101",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2101",
+    "description": {
+      "it": "FS Automotrici elettriche ALe 880.062 motorizzata ep. IV una testata tronca con intercomunicante e una\naerodinamica, fanali di moderni e trombe corte, con IR e RS, pantografi tipo FS 42LR. Telaio in metallo,\ncassa e sotto cassa in ABS.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "id": "trn:rolling-stock:d77abe23-cf8d-4a4b-94ac-29b96cdf01fd",
+        "roadNumber": "ALe 880 062",
+        "livery": "castano/isabella",
+        "series": "ALe 880",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "id": "trn:rolling-stock:749f73eb-7fc0-4994-b1a7-8f23670cd5f8",
+        "roadNumber": "ALe 790 054",
+        "livery": "castano/isabella",
+        "series": "ALe 790",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:bigmodels",
+    "name": "BigModels"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:bigmodels:91401",
+    "manufacturerId": "trn:manufacturer:bigmodels",
+    "productCode": "91401",
+    "description": {
+      "it": "Elettromotrice ALe803.106 + Le803.108 + Le803.01"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 803",
+        "id": "trn:rolling-stock:567a3162-76b3-4d0a-929e-021c09577ecf",
+        "roadNumber": "ALe 803.106",
+        "livery": "giallo sabbia/rosso bordeaux",
+        "series": "ALe 803",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "id": "trn:rolling-stock:bd6b85c7-a772-4e30-9a5e-f60edb730600",
+        "roadNumber": "Le803.108",
+        "livery": "giallo sabbia/rosso bordeaux",
+        "series": "Le 803",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "id": "trn:rolling-stock:25d82dd6-6ce7-41d9-8c74-b48abf087dc2",
+        "roadNumber": "Le803.013",
+        "livery": "giallo sabbia/rosso bordeaux",
+        "series": "Le 803",
+        "isDummy": true
+      }
+    ]
+  }
+}

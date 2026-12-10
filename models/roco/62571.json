@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62571",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62571",
+    "description": {
+      "it": "Locomotiva elettrica FS E.645 089 (2a serie) nella livrea castano/isabella senza modanature"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:51f5b01c-b7b6-4b5d-908e-ac9b2d1880b1",
+        "roadNumber": "E.645 089",
+        "livery": "castano/isabella",
+        "series": "2a serie",
+        "depot": "Milano Smistamento",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

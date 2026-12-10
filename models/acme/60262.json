@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60262",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60262",
+    "description": {
+      "it": "Locomotiva elettrica FS E 656.306 \"Caimano\" (3a serie) nella livrea di origine con respingenti tondi. Senza smorzatori, senza condizionatori, striscianti curvi."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "3a serie",
+        "id": "trn:rolling-stock:3330ef5e-614e-40fe-8bdf-b5f9812bf0fd",
+        "roadNumber": "E.656 306",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "3a serie",
+        "depot": "Milano C.le.",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2061",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2061",
+    "description": {
+      "it": "Set di due elementi di Ale.540 013 + Le.760 003, nella livrea castano-isabella delle FS ep. III. La confezione comprende le parti necessarie ad allestire i frontali con mantice aperto/chiuso a scelta del modellista. Illuminazione interna di serie, decoder Plux22 con predisposizione al Sound-Decoder."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "id": "trn:rolling-stock:2dc3f111-1acc-4275-b248-ffc140538464",
+        "roadNumber": "ALe 540.013",
+        "livery": "castano isabella",
+        "series": "ALe 540",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 760",
+        "id": "trn:rolling-stock:3f6fb56b-6bfc-4dac-b0d4-3e12270bce34",
+        "roadNumber": "Le 760.003",
+        "livery": "castano isabella",
+        "series": "Le 760",
+        "isDummy": true
+      }
+    ]
+  }
+}

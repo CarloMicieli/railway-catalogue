@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51200",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51200",
+    "description": {
+      "it": "FS Postale tipo 1964T con griglie ai vetri e lampeggiatori d'emergenza nella livrea grigio ardesia delle FS, ep. IV-V\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1964T",
+        "id": "trn:rolling-stock:1b247033-9892-4197-81f6-73b8e01ffe38",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1964T",
+        "length": 144,
+        "isDummy": true
+      }
+    ]
+  }
+}

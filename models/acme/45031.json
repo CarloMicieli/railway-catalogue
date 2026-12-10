@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45031",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45031",
+    "description": {
+      "it": "Set di tre carri a sponde alte Tipo Eas con carico di carbone in livrea marrone, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Eas",
+        "id": "trn:rolling-stock:7f3e6849-ba01-4250-954e-abcd00901b6d",
+        "livery": "marrone",
+        "series": "Tipo Eas",
+        "length": 161,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Eas",
+        "id": "trn:rolling-stock:2def8e1d-6269-4f28-a984-ae19605b8995",
+        "livery": "marrone",
+        "series": "Tipo Eas",
+        "length": 161,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Eas",
+        "id": "trn:rolling-stock:ebae87a7-365a-45e6-8d06-7724a31a2ff7",
+        "livery": "marrone",
+        "series": "Tipo Eas",
+        "length": 161,
+        "isDummy": true
+      }
+    ]
+  }
+}

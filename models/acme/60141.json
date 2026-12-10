@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60141",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60141",
+    "description": {
+      "it": "Locomotiva elettrica FS E.645 011 (1a serie) nella livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:bda6e3c4-d4d9-420a-a9b2-576199980aac",
+        "roadNumber": "E.645 011",
+        "livery": "castano/isabella",
+        "series": "1a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

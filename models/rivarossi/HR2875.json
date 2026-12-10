@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2875",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2875",
+    "description": {
+      "it": "FS Set di due Locomotive elettrice E 633 serie \"200\" nella livrea d'origine con pantografi tipo 52FS delle FS ep. IV-V.\nArticoli con numerazione di servizio diversi, ed entrambe motorizzate.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.633",
+        "id": "trn:rolling-stock:f39636b2-1ba1-4a6b-8dfb-2b8de5a9b71c",
+        "livery": "grigio perla/blu orientale",
+        "series": "E.633",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.633",
+        "id": "trn:rolling-stock:a31b5ce8-6da3-498b-b4a3-b3eed81937c0",
+        "livery": "grigio perla/blu orientale",
+        "series": "E.633",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

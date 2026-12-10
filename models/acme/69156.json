@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69156",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69156",
+    "description": {
+      "it": "FS locomotiva elettrica E 646 003 in livrea semplificata, deposito Firenze, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS locomotiva elettrica E 646 003 in livrea semplificata, deposito Firenze, ep. IV",
+        "id": "trn:rolling-stock:ac50f532-b885-4c1d-9a33-dfc444ad5246",
+        "series": "FS locomotiva elettrica E 646 003 in livrea semplificata, deposito Firenze, ep. IV",
+        "length": 210,
+        "isDummy": false
+      }
+    ]
+  }
+}

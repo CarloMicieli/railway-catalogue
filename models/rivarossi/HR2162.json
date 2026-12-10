@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2162",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2162",
+    "description": {
+      "it": "Locomotore diesel FS D.445 1025 nella livrea di origine verde-isabella"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:6c0d74ca-19c1-4370-acf3-e88e13f9aee6",
+        "roadNumber": "D.445 1025",
+        "livery": "verde magnolia/isabella",
+        "series": "1a serie",
+        "depot": "Taranto",
+        "length": 165,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40154",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40154",
+    "description": {
+      "it": "Bagagliaio FS per treni merci Tipo Dm, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Dm",
+        "id": "trn:rolling-stock:0d03288b-8ed9-4cf6-8217-ac2e1ee39360",
+        "roadNumber": "Dm 99682",
+        "livery": "grigio",
+        "series": "Dm",
+        "length": 125,
+        "isDummy": true
+      }
+    ]
+  }
+}

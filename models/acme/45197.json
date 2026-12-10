@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:db",
+      "name": "Deutsche Bahn"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45197",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45197",
+    "description": {
+      "it": "DB Cargo set di tre carri Tamns895 con pezzature e graffiti, ep.V-VI\ncosì come in servizio allo stato attuale. Tutti i carri sono\ndecorati su entrambi i lati ed in modo differente tra di loro.\n"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "Tamns895",
+        "id": "trn:rolling-stock:8420fdc5-15ce-45f6-ac60-214389166860",
+        "livery": "rosso vagone",
+        "series": "Tamns895",
+        "length": 161,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "Tamns895",
+        "id": "trn:rolling-stock:fabc08c3-34f1-4127-b71f-4151ba357b71",
+        "livery": "rosso vagone",
+        "series": "Tamns895",
+        "length": 161,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "Tamns895",
+        "id": "trn:rolling-stock:c4b0e914-51e3-4117-8b62-88edef72b2cf",
+        "livery": "rosso vagone",
+        "series": "Tamns895",
+        "length": 161,
+        "isDummy": true
+      }
+    ]
+  }
+}

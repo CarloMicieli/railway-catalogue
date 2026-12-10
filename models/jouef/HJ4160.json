@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:jouef",
+    "name": "Jouef"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sncb",
+      "name": "Société nationale des chemins de fer belges"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:jouef:HJ4160",
+    "manufacturerId": "trn:manufacturer:jouef",
+    "productCode": "HJ4160",
+    "description": {
+      "it": "Carrozza letti tipo T2 TEN livrea \"Railtour\" con tetto blu, ep. IVb."
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sncb",
+        "seriesCode": "T2 Ten",
+        "id": "trn:rolling-stock:d48c8f5e-ee31-462e-a230-98b40b51d9f1",
+        "livery": "Railtour",
+        "series": "T2 Ten",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97468",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97468",
+    "description": {
+      "it": "Locomotiva elettrica E 428 037 di 1° Serie con prese d'aria basse, nella livrea castano e isabella delle FS, ep. III-IV. \nDeposito di Livorno. Con Decoder DCC già installato di serie. Edizione limitata. Predisposizione al Sound-Decoder.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.428",
+        "id": "trn:rolling-stock:698b5ac1-3603-443e-8865-b0f02aa8df28",
+        "roadNumber": "E.428 037",
+        "livery": "castano/isabella",
+        "series": "E.428",
+        "depot": "Livorno",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

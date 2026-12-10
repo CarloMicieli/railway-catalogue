@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4247",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4247",
+    "description": {
+      "it": "Bagagliaio FS tipo UIC-X 1970T nella livrea MDVE, testate e serrande rosse, per trasporto bici, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 70T",
+        "id": "trn:rolling-stock:26060f00-2f05-4402-9d36-656f5579d093",
+        "roadNumber": "50 83 91-78 094-9 nDU",
+        "livery": "MDVE",
+        "series": "UIC-X 70T",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2179",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2179",
+    "description": {
+      "it": "Locomotiva elettrica FS E.424 335 nella livrea MDVE grigio fasce rosso/arancio, pantografi tipo 52, vomere giallo/nero del deposito locomotive di Bolzano."
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Navetta Ricostruite",
+        "id": "trn:rolling-stock:3630b8c5-19fe-460f-8b62-d3e0f166e7c7",
+        "roadNumber": "E.424 335",
+        "livery": "MDVE",
+        "series": "Navetta Ricostruite",
+        "depot": "Bolzano",
+        "length": 175,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

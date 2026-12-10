@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2172",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2172",
+    "description": {
+      "it": "Automotrici FS Aln668 3111 + Aln 668 3142 in livrea d'origine azzurro/crema"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "3100/3300",
+        "id": "trn:rolling-stock:422a1963-f69a-4d54-a169-d062b39544cd",
+        "roadNumber": "Aln 668 3111",
+        "livery": "azzurro/crema",
+        "series": "3100/3300",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "3100/3300",
+        "id": "trn:rolling-stock:e0fe3eb7-19c0-491a-8b84-4e61d6dee2a1",
+        "roadNumber": "Aln 668 3142",
+        "livery": "azzurro/crema",
+        "series": "3100/3300",
+        "isDummy": false
+      }
+    ]
+  }
+}

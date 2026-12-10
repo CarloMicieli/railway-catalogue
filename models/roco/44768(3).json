@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44768(3)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44768(3)",
+    "description": {
+      "it": "Carrozza SBB tipo Eurocity Panoramica"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Eurocity",
+        "id": "trn:rolling-stock:55f0aeb7-11cc-4051-9c63-4b1ae0243dc0",
+        "roadNumber": "Apm 61 85 19-90 100-2",
+        "series": "Eurocity",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

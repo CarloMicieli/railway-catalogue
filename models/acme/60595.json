@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60595",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60595",
+    "description": {
+      "it": "Lcomotiva elettrica E.646 081 ''Navetta'' livrea MDVC, Dep. Loc. Milano Sm., ep.IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:86e4ddfb-a913-49f5-9d6a-1c9db95dea28",
+        "roadNumber": "E.646 081",
+        "livery": "MDVC",
+        "series": "2a serie",
+        "depot": "Milano Smistamento",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

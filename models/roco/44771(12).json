@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44771(12)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44771(12)",
+    "description": {
+      "it": "Carrozza SBB 2cl tipo Eurofima"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Eurocity",
+        "id": "trn:rolling-stock:b7049c29-d393-43b8-8f2b-595f8e18d6be",
+        "roadNumber": "Apm 61 85 10-90 268-6",
+        "series": "Eurocity",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

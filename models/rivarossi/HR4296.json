@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4296",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4296",
+    "description": {
+      "it": "Set di due carrozze FS di 3cl \"Corbellini\" a due assi tipo 1947 serie 35300 nella livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1947 Corbellini",
+        "id": "trn:rolling-stock:31dd6583-b05a-4203-9f2f-aff170d39d02",
+        "roadNumber": "CI 35490",
+        "livery": "castano/isabella",
+        "series": "Tipo 1947 Corbellini",
+        "isDummy": true,
+        "serviceLevel": "THIRD"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1947 Corbellini",
+        "id": "trn:rolling-stock:965cef4f-945b-48b1-8efc-46107907548b",
+        "roadNumber": "CI 35499",
+        "livery": "castano/isabella",
+        "series": "Tipo 1947 Corbellini",
+        "isDummy": true,
+        "serviceLevel": "THIRD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50300",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50300",
+    "description": {
+      "it": "Carrozza FS Tipo UIC-Z1 BH per disabili - 2cl nella livrea bigrigio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1 BH",
+        "id": "trn:rolling-stock:7e4bb670-1967-443b-9412-607d09c30537",
+        "roadNumber": "61 83 28-90 036-9 BH",
+        "livery": "bigrigio",
+        "series": "UIC-Z1 BH",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

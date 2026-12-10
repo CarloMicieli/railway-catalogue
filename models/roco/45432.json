@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45432",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45432",
+    "description": {
+      "it": "Carrozza ristorante FS tipo Gran Confort a due porte nella livrea bandiera, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:22eaf159-2a02-4674-b549-14ccf6e9880b",
+        "roadNumber": "61 83 88-90 900-3 WR",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

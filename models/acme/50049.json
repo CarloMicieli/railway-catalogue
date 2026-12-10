@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50049",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50049",
+    "description": {
+      "it": "FS Carrozza tipo Y mista di 2° KL. in livrea grigio ardesia, ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Y",
+        "id": "trn:rolling-stock:ccfcc94f-7667-4414-96c1-18a1b30b9f58",
+        "livery": "grigio ardesia",
+        "series": "Tipo UIC-Y",
+        "length": 288,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50511",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50511",
+    "description": {
+      "it": "Carrozza FS di 2cl a cuccette tipo UIC-X 1975, carrelli FIAT, nella livrea beige/rosso fegato."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1975",
+        "id": "trn:rolling-stock:625e040b-0717-4d7b-b079-3a1066b21a14",
+        "roadNumber": "61 83 50-70 319-4 Bc",
+        "livery": "beige/rosso fegato",
+        "series": "UIC-X 1975",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

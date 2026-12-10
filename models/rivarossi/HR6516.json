@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6516",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6516",
+    "description": {
+      "it": "Cisterna a carrelli FS tipo Zaes con terrazzino frenatore, trasporto prodotti chimici \"Montedison\""
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Zaes",
+        "id": "trn:rolling-stock:e9280b67-b7b3-4775-88b1-f4bb9028639d",
+        "series": "Zaes",
+        "length": 170,
+        "isDummy": true
+      }
+    ]
+  }
+}

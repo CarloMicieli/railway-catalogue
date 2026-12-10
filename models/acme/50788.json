@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50788",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50788",
+    "description": {
+      "it": "Carrozza FS di 2cl tipo UIC-X 1975, con carenature, griglia centrale, carrelli FIAT nella livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Uic-x 79",
+        "id": "trn:rolling-stock:eeddb9fe-89f8-43e6-a3da-f72063673bcb",
+        "roadNumber": "51 83 22-70 932-1 B",
+        "livery": "grigio ardesia",
+        "series": "Uic-x 79",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

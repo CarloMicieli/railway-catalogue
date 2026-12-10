@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40248",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40248",
+    "description": {
+      "it": "Carro chiuso FS tipo Ghs a passo lungo con venti sportelli bassi"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ghs",
+        "id": "trn:rolling-stock:9e74255e-0ed2-44ce-b682-4a0bdf0f10ed",
+        "roadNumber": "21 83 167 9 302-3 Ghkks",
+        "series": "Ghs",
+        "isDummy": true
+      }
+    ]
+  }
+}

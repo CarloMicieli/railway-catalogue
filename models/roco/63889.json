@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63889",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63889",
+    "description": {
+      "it": "Locomotiva elettrica FS E.636 119 (2a serie) nella livrea isabella."
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:2aaf1f8f-5465-4598-9cf6-b609c11b4244",
+        "roadNumber": "E.636.119",
+        "livery": "isabella",
+        "series": "2a serie",
+        "depot": "La Spezia",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

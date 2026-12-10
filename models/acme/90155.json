@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90155",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90155",
+    "description": {
+      "it": "Carrozza FS di 2cl a piano ribassato tipo 1973 in livrea MDVC con porte in allumino e logo FS inclinato. ESCLUSIVA Model-Center in SERIE LIMITATA e CERTIFICATA in 250 esemplari,rifinitissima, interni dettagliati, Sistema Nem, Ep. IV/V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973",
+        "id": "trn:rolling-stock:93d65a84-ba81-45a9-a777-1378155a825e",
+        "roadNumber": "50 83 22-39 277-2",
+        "livery": "MDVC",
+        "series": "Tipo 1973",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

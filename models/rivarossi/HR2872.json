@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2872",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2872",
+    "description": {
+      "it": "FS locomotiva elettrica E.645 di 2a serie, livrea castano/isabella, ep.IV-V Dep. Loc. Reggio Calabria"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:ac77a0a7-6e5b-48cf-a297-8b2332462800",
+        "roadNumber": "E.645 083",
+        "livery": "castano/isabella",
+        "series": "2a serie",
+        "depot": "Reggio Calabria",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

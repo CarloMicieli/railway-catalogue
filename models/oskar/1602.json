@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1602",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1602",
+    "description": {
+      "it": "FS locomotiva a vapore Gr 685 524 con distribuzione Caprotti, ep. III-IV"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS locomotiva a vapore Gr 685 524 con distribuzione Caprotti, ep. III-IV",
+        "id": "trn:rolling-stock:1a994248-7904-40b4-855a-c88736535cf7",
+        "series": "FS locomotiva a vapore Gr 685 524 con distribuzione Caprotti, ep. III-IV",
+        "isDummy": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60485",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60485",
+    "description": {
+      "it": "Locomotiva elettrica E 645 024 nella livrea Castano/Isabella con scudo frontale rosso, senza gocciolatoio assegnata\nal Deposito Locomotive di Milano Smistamento, delle FS ep. IV-V.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:a2ec43b7-b3a0-4e9c-b168-b688d6b758a2",
+        "roadNumber": "E.645 024",
+        "livery": "castano/isabella",
+        "series": "1a serie",
+        "depot": "Milano Smistamento",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

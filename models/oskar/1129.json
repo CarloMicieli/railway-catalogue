@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1129",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1129",
+    "description": {
+      "it": "FS Locomotiva Diesel D 445 1108 in livrea MDVC, con antenna SSC e vomere, Dep. Loc. Torino Sm.to, ep. IV-V. \nPresa decoder PLUX22. Speaker installato di serie, ventole sul tetto realmente funzionanti, illuminazione \n(interna della cabina, fanali anteriori e posteriori, terzo faro) funzionante. Tutte le funzioni luci \ncomandabili in analogico tramite micro interruttori e in digitale con funzioni decoder. Frontali configurabili con \npancone modellistico/vomere chiuso/vomere aperto e porta gancio\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.445",
+        "id": "trn:rolling-stock:58fe26ef-10b6-496d-a642-f3be9eb2d91b",
+        "roadNumber": "D.445 1108",
+        "livery": "MDVC",
+        "series": "D.445",
+        "depot": "Torino Smistamento",
+        "length": 222,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

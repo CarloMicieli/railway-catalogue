@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:12.011",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "12.011",
+    "description": {
+      "it": "FS Set di 2 carri Tipo Eanos di cui uno con logo inclinato ed uno con marcatura RIV delle FS, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Eanos",
+        "id": "trn:rolling-stock:eb5d36d1-1c03-4f2d-be68-735090415502",
+        "series": "Tipo Eanos",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Eanos",
+        "id": "trn:rolling-stock:89c3162e-edef-47b9-bdb7-f98994056f66",
+        "series": "Tipo Eanos",
+        "isDummy": true
+      }
+    ]
+  }
+}

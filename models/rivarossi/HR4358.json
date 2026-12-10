@@ -1,0 +1,57 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4358",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4358",
+    "description": {
+      "it": "Set di 3 carrozze IC 572/579 \"Petruzzelli\", Milano - Bari, livrea Bandiera, composto da 1 carrozza salone\nGran Confort 1985, 1 carrozza a scompartimenti Gran Confort 1985 e 1 carrozza ristorante Gran Confort WR83 con\ntetto liscio, epoca V.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 1985",
+        "id": "trn:rolling-stock:1a35c9e0-6354-42a7-a5fb-75c0d37bfb94",
+        "livery": "bandiera",
+        "series": "Gran Confort 1985",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 1985",
+        "id": "trn:rolling-stock:8ef369f2-4f71-4950-bf0b-1e07dbdc6dec",
+        "livery": "bandiera",
+        "series": "Gran Confort 1985",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort WR83",
+        "id": "trn:rolling-stock:2a5dd77d-358a-4d06-a7ce-0d58b5930cc5",
+        "livery": "bandiera",
+        "series": "Gran Confort WR83",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND",
+        "passengerCarType": "DINING_CAR"
+      }
+    ]
+  }
+}

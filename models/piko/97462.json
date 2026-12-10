@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97462",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97462",
+    "description": {
+      "it": "FS Locomotiva elettrica E 428 137 di 2° Serie semiaerodinamica, nella livrea castano e isabella delle FS, ep. III. Deposito di Mestre. Con Decoder DCC già installato di serie.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SECONDA SERIE",
+        "id": "trn:rolling-stock:06df2da1-02f8-451f-8250-32c0e19f4243",
+        "roadNumber": "E.428 137",
+        "livery": "castano/isabella",
+        "series": "SECONDA SERIE",
+        "depot": "Mestre",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6597",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6597",
+    "description": {
+      "it": "FS Set di 2 carri a pareti scorrevoli Habillss, livrea argento/marrone, delle FS ep. V\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Habillss",
+        "id": "trn:rolling-stock:11bc2fdc-518e-4ded-acb4-75314588dc85",
+        "livery": "argento/marrone",
+        "series": "Tipo Habillss",
+        "length": 267,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Habillss",
+        "id": "trn:rolling-stock:51797cf1-043e-44ed-9bc2-b12adf7564dd",
+        "livery": "argento/marrone",
+        "series": "Tipo Habillss",
+        "length": 267,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50500",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50500",
+    "description": {
+      "it": "Carrozza FS a cuccette tipo UIC-X 70, carenature piccole, carrelli MD nella livrea grigio ardesia con porte dorate"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 70",
+        "id": "trn:rolling-stock:6028ff88-78b4-45e5-ba99-81835249c501",
+        "roadNumber": "50 83 50-78 029-4 Bcz",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 70",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

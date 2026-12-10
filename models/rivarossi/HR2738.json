@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2738",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2738",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 013 di 1a serie nella livrea verde magnolia/grigio nebbia, fregio frontale FS alto su cabine, pantografi 42LR, FS"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:f1d3620f-7821-49ef-8ae7-7cc4532b38fb",
+        "roadNumber": "E.646 013",
+        "livery": "verde magnolia/grigio nebbia",
+        "series": "1a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

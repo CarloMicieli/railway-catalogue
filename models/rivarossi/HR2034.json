@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2034",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2034",
+    "description": {
+      "it": "Locomotiva elettrica FS E 428.226 \"Pirata\" nella livrea MDVC beige fasce arancio/viola"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "4a serie",
+        "id": "trn:rolling-stock:fe716d42-c8e0-4c23-80f1-57be0bb71411",
+        "roadNumber": "E.428 226",
+        "livery": "MDVC",
+        "series": "4a serie",
+        "depot": "Bologna San Donato",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

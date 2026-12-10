@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50983",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50983",
+    "description": {
+      "it": "FS carrozza a cuccette Tipo UIC-X 1968 per treni internazionali, livrea rosso fegato, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS carrozza a cuccette Tipo UIC-X 1968 per treni internazionali, livrea rosso fegato, ep. V",
+        "id": "trn:rolling-stock:72479d88-de93-4d09-8317-ce55e7fe19f2",
+        "series": "FS carrozza a cuccette Tipo UIC-X 1968 per treni internazionali, livrea rosso fegato, ep. V",
+        "length": 303,
+        "isDummy": false
+      }
+    ]
+  }
+}

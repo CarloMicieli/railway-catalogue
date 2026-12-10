@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60127",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60127",
+    "description": {
+      "it": "Locomotiva elettrica E 645.082 nello stato di servizio della fine degli anni Ottanta in livrea originale castano e \ncastano Isabella senza modanature, ep. IV/V, con presa decoder 21 MTC\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.645",
+        "id": "trn:rolling-stock:41e65b55-f8ea-4460-bd13-cf065df13458",
+        "roadNumber": "E.645 082",
+        "livery": "castano/isabella",
+        "series": "E.645",
+        "depot": "Livorno",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

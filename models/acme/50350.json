@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50350",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50350",
+    "description": {
+      "it": "Carrozza FS tipo UIC-Z1 a scompartimenti di 1cl, presa d'aria lato corridoio, 1a serie, nella livrea bigrigio con fasce gialle"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "id": "trn:rolling-stock:44b00400-20b1-41b7-801a-af9046d9d707",
+        "roadNumber": "61 83 19-90 168-1 A",
+        "livery": "bigrigio",
+        "series": "UIC-Z1",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

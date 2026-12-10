@@ -1,0 +1,56 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5052",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5052",
+    "description": {
+      "it": "Set di tre carrozze di 2° KL. di cui una Pilota tipo \"Vivalto\" nella livrea \"Trenord\", ep. VI."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Vivalto",
+        "id": "trn:rolling-stock:bdafec1d-980a-4548-84e3-15be1b2390f1",
+        "livery": "Trenord",
+        "series": "Vivalto",
+        "length": 306,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Vivalto",
+        "id": "trn:rolling-stock:80a4cde6-d51f-40f4-a639-5398773eb0e9",
+        "livery": "Trenord",
+        "series": "Vivalto",
+        "length": 306,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Vivalto",
+        "id": "trn:rolling-stock:c9f073a2-9756-4f00-be4e-5a3fac37dfd5",
+        "livery": "Trenord",
+        "series": "Vivalto",
+        "length": 306,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69196",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69196",
+    "description": {
+      "it": "Locomotiva elettrica E 444R.060 delle Ferrovie dello Stato Italiane (FS) in livrea d'origine e con numeri gialli, \nepoca V, con Sound-Decoder di serie\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.444R",
+        "id": "trn:rolling-stock:6ba17861-c421-4235-8979-e52ef751420f",
+        "roadNumber": "E.444R 060",
+        "livery": "grigio/rosso",
+        "friendlyName": "Tartaruga",
+        "series": "E.444R",
+        "depot": "Milano Centrale",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

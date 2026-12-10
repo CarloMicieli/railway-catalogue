@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2067",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2067",
+    "description": {
+      "it": "FS Automotrice Le 600 006 con RS (NON MOTORIZZATA) in livrea castano isabella e rosso, ep. IV. \nPresa decoder funzioni PluX22 (NEM658). Serie Limitata 250pz. Interni raffinati e illuminati di serie a led; \nilluminazione cabine di guida indipendente dal comparto viaggiatori. \nFrontali configurabili (chiusi o con mantice esteso, con fanali accesi o spenti – possibile anche in analogico grazie \na microswitch nel vano decoder). Speaker per decoder sonoro installato di serie e già collegato all’interfaccia PluX 22.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 600",
+        "id": "trn:rolling-stock:fb208baf-2aca-44f1-9cbb-25f6c63c0821",
+        "roadNumber": "Le 600 006",
+        "series": "Le 600",
+        "length": 300,
+        "isDummy": true
+      }
+    ]
+  }
+}

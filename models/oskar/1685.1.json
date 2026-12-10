@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1685.1",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1685.1",
+    "description": {
+      "it": "FS Locomotiva a vapore GR 685 362 in livrea nera, ep. III . Nuovo impianto elettrico con nuovo circuito stampato \nPredisposto con presa decoder Plux 22. Fanali a petrolio illuminati. Sovrastruttura in metallo preso-fuso (caldaia, telaio, ruote, praticabili e particolari minori), \ncabina, tender in plastica ABS ad alta resistenza. Nuovo motore a 5 poli, biellismo finemente riprodotto e funzionante (in metallo e plastica). \nNuove ruote con razze ultra fini per garantire l'effetto \"galleggiamento\" ad alta trasparenza. Diffusore sonoro già installato e cablato nel tender. \nR.min 420 mm. Edizione limitata 200 PZ\n"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.685",
+        "id": "trn:rolling-stock:054bce74-201c-4e5e-8320-885991c1e45b",
+        "roadNumber": "Gr.685 362",
+        "livery": "nero",
+        "series": "Gr.685",
+        "length": 240,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

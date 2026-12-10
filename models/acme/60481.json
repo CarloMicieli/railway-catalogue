@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60481",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60481",
+    "description": {
+      "it": "Locomotiva elettrica FS E.645 018 con griglie laterali supplementari nella livrea isabella"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.645",
+        "id": "trn:rolling-stock:dd430875-96eb-49ff-9b8b-4026b429e06f",
+        "roadNumber": "E.645 018",
+        "livery": "isabella",
+        "series": "E.645",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51090",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51090",
+    "description": {
+      "it": "FS bagagliaio Tipo 1978R, realizzato alla fine degli anni 70, nella livrea originale grigio ardesia, ep.IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1978R",
+        "id": "trn:rolling-stock:31010086-45d6-4d22-9684-7d6c39114864",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1978R",
+        "isDummy": true
+      }
+    ]
+  }
+}

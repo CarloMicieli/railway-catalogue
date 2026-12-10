@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66727",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66727",
+    "description": {
+      "it": "Carro FS tipo Shmmns telescopico logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Shimmns",
+        "id": "trn:rolling-stock:9cb08045-7374-45e0-8f69-f9d8b926fca8",
+        "roadNumber": "31 83 466 8 278-0 Shimmns",
+        "livery": "rosso vagone",
+        "series": "Shimmns",
+        "isDummy": true
+      }
+    ]
+  }
+}

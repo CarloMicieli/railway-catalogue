@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5841",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5841",
+    "description": {
+      "it": "Cisterna a carrelli FS \"Agip\""
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "id": "trn:rolling-stock:52362939-d9c9-4edf-a2d0-df30b836aa0c",
+        "roadNumber": "44 83 782 9 022-6 Uas",
+        "series": "Carri cisterna a carrelli",
+        "isDummy": true
+      }
+    ]
+  }
+}

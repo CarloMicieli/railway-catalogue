@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76343",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76343",
+    "description": {
+      "it": "Set di 4 pezzi Rollende Landstraße. Il set contiene la carrozza Rollende Landstraße della\nsocietà Tillig e tre carri a pianale ribassato.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Tipo Schliren",
+        "id": "trn:rolling-stock:cb5f798e-867b-4bef-9849-206b63583ff8",
+        "series": "Tipo Schliren",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Saadkmms",
+        "id": "trn:rolling-stock:4dc73800-22ee-4b65-855f-a1fae7495d7b",
+        "series": "Saadkmms",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Saadkmms",
+        "id": "trn:rolling-stock:85d94a0a-4d47-435a-af6d-b85388ee21e9",
+        "series": "Saadkmms",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Saadkmms",
+        "id": "trn:rolling-stock:e013cb5c-8d7c-423b-b57b-780f5ca6609d",
+        "series": "Saadkmms",
+        "isDummy": true
+      }
+    ]
+  }
+}

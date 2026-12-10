@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fnm",
+      "name": "Ferrovie Nord Milano"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2865",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2865",
+    "description": {
+      "it": "Locomotiva diesel Nord Cargo D520 \"Occhialuta\" nella livrea verde/bianca \"NORD-CARGO\""
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fnm",
+        "seriesCode": "D.520",
+        "id": "trn:rolling-stock:c5e5d8e6-abf6-4d63-91ff-38ad1ed6b079",
+        "roadNumber": "D.520 002",
+        "series": "D.520",
+        "length": 190,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97473",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97473",
+    "description": {
+      "it": "FS Locomotiva elettrica E 428 236 di 3° Serie aerodinamica nella livrea castano e isabella delle FS, ep. III-IV. \nDeposito Locomotive di Bologna Smistamento. Decoder DCC sound già integrato di serie. Edizione limitata.\n"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "TERZA SERIE",
+        "id": "trn:rolling-stock:70ce424a-3626-4fe5-a573-acb969ea0cb4",
+        "roadNumber": "E.428 236",
+        "livery": "castano/isabella",
+        "series": "TERZA SERIE",
+        "depot": "Bologna Smistamento",
+        "length": 222,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

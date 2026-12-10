@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60455",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60455",
+    "description": {
+      "it": "Locomotiva elettrica E.636.186, livrea castano isabella, assegnata al D.L. Genova Brignole"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.636",
+        "id": "trn:rolling-stock:14d19ce2-a181-4804-aad9-19b106afeacf",
+        "roadNumber": "E.636 186",
+        "livery": "castano/isabella",
+        "series": "E.636",
+        "depot": "Genova Brignole",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

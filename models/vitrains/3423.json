@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3423",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3423",
+    "description": {
+      "it": "FS Carrozza di 2^ KL. a due piani Tipo \"Casaralta\" in livrea d'origine con logo trasversale delle FS ep. IV-V\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Casaralta",
+        "id": "trn:rolling-stock:0bf33369-a5d5-41fe-931f-089e92927988",
+        "livery": "MDVC",
+        "series": "Casaralta",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

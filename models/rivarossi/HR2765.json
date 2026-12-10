@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2765",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2765",
+    "description": {
+      "it": "Locomotiva elettrica FS E.402A nella livrea di origine bianco/rosso, pantografi tipo 52 con strisciante piano"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.402A",
+        "id": "trn:rolling-stock:dc6e4852-b9e7-4860-8bb3-c2b925f1baf9",
+        "roadNumber": "E.402A 009",
+        "livery": "bianco/rosso",
+        "series": "E.402A",
+        "length": 215,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

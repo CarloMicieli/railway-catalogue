@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63110",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63110",
+    "description": {
+      "it": "Automotrici FS Binato Breda \"Mediolanum\""
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 448 201",
+        "id": "trn:rolling-stock:0b084271-8e7a-42d4-a302-729181244452",
+        "roadNumber": "ALn 448",
+        "livery": "TEE",
+        "series": "ALn 448 201",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 442",
+        "id": "trn:rolling-stock:d5fc4bb1-c204-4859-aea7-afc81ea07dc5",
+        "roadNumber": "ALn 442 201",
+        "livery": "TEE",
+        "series": "ALn 442",
+        "isDummy": false
+      }
+    ]
+  }
+}

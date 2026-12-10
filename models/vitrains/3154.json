@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3154",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3154",
+    "description": {
+      "it": "Carrozza pilota FS tipo MDVE di 2cl TE nella livrea grigio/rosso fegato con illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVE pilota",
+        "id": "trn:rolling-stock:9ead1421-3f92-4e73-aad1-47183e5ea7a8",
+        "roadNumber": "50 83 82-78 106-2 npBD",
+        "livery": "grigio/rosso fegato",
+        "series": "MDVE pilota",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

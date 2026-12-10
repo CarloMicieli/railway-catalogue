@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50764",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50764",
+    "description": {
+      "it": "Carrozza FS tipo UIC-X 1968 di 2cl, porte di origine, aeratori sul tetto, carrelli MD50 in livrea rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "id": "trn:rolling-stock:dee1c6da-01a2-4fee-90b4-ed8c1491b830",
+        "roadNumber": "51 83 22-70 170-8 B",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X 68",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

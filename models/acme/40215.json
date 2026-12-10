@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40215",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40215",
+    "description": {
+      "it": "FS Carro merci tipo Taems con tetto scorrevole delle FS, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Taems",
+        "id": "trn:rolling-stock:302c282f-7111-47af-aa06-07e5e57518af",
+        "series": "Taems",
+        "length": 161,
+        "isDummy": true
+      }
+    ]
+  }
+}

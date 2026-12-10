@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55288",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55288",
+    "description": {
+      "it": "Set di 2 carrozze di cui una Az13000 ed una Bz33000 con aeratori sul tetto, in livrea grigio ardesia,\nentrambe con pittogrammi, nello stato di servizio degli anni Ottanta\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Az13000",
+        "id": "trn:rolling-stock:1ac7653b-d018-4f16-9c72-504af128d733",
+        "livery": "grigio ardesia",
+        "series": "Az13000",
+        "length": 262,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Bz33000",
+        "id": "trn:rolling-stock:d7b456e9-8a9b-464b-9d09-cb95b1b277d4",
+        "livery": "grigio ardesia",
+        "series": "Bz33000",
+        "length": 262,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

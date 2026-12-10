@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60570",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60570",
+    "description": {
+      "it": "Locomotore FS E.626 139 del Deposito di Napoli, nella stato di servizio degli anni Cinquanta, con avancorpi saldati e fanali\ncon ghiera in bronzo.\n"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.626",
+        "id": "trn:rolling-stock:a67c0305-0fc3-4d22-a655-9c21b9706c08",
+        "roadNumber": "E.626 139",
+        "livery": "castano/isabella",
+        "series": "E.626",
+        "depot": "Napoli",
+        "length": 172,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

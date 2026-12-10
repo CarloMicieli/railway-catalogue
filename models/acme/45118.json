@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45118",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45118",
+    "description": {
+      "it": "FS Set di due carri pianali Rmmp Tipo 1920 entrambi con garitta, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1920",
+        "id": "trn:rolling-stock:b6bb466f-bb03-4d1d-84b8-0a703ad0112f",
+        "series": "Tipo 1920",
+        "length": 182,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1920",
+        "id": "trn:rolling-stock:ed595102-439c-449d-a1d0-7c3b1101aed6",
+        "series": "Tipo 1920",
+        "length": 182,
+        "isDummy": true
+      }
+    ]
+  }
+}

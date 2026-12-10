@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58998",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58998",
+    "description": {
+      "it": "FS Carro chiuso ad assi con feltrino \"Pulisci binario\" con grafitti delle FS ep. V. I carri pulisci binari sono un aiuto\nindispensabile per ogni modellista PIKO che vuole garantire un transito regolare dei rotabili sul proprio tracciato ferroviario.\nLe rotaie si sporcano a causa della polvere, ma anche per l'abrasione dei pneumatici di trazione montati su alcune locomotive.\nQuesto ostacola la conduttività elettrica tra la ruota e la rotaia con la conseguenza che le locomotive iniziano a sobbalzare o a\nfermarsi completamente. Per ovviare a tale inconveniente è necessaria una pulizia regolare delle rotaie, che può avvenire in maniera\nsemplice, mediante l'impiego del carro PIKO pulisci binari. Questo carro può completare il tuo convoglio e transitare con altri vagoni\nsul tuo plastico. Il meccanismo per la pulizia die binari è posizionato , tramite delle molle, sotto il corpo del carro e consente la pulizia\ndi tutte le traversine che ne entrano in contatto.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbs",
+        "id": "trn:rolling-stock:d1bc1ed1-7a43-4e62-89ab-19ed4191c496",
+        "series": "Gbs",
+        "length": 160,
+        "isDummy": true
+      }
+    ]
+  }
+}

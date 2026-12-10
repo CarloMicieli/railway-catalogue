@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2233",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2233",
+    "description": {
+      "it": "Automotrice FS ALn 668 1624 in livrea d'origine"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "id": "trn:rolling-stock:b738fb2e-9da2-45ca-966c-506fd98d77b1",
+        "roadNumber": "ALn 668 1624",
+        "series": "ALn 668",
+        "isDummy": false
+      }
+    ]
+  }
+}

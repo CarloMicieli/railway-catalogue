@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60392",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60392",
+    "description": {
+      "it": "FS Locomotiva elettrica E 656 291 di Terza Serie nella livrea d'origine con smorzatori,\ndelle FS ep. Vb. Modello di nuova Costruzione, con meccanica rinnovata, luci indipendenti in testa\ne coda anche in analogico, illuminazione cabina e Corridoio AT. Numerosi dettagli riportati,\ntra cui porta fanali, tuberie e ammortizzatori\n"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "3a serie",
+        "id": "trn:rolling-stock:18c87f62-8876-4768-afa6-ec3c281ed1b2",
+        "roadNumber": "E.656 291",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "3a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

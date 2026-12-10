@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2346",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2346",
+    "description": {
+      "it": "Locomotiva elettrica FS E.632 011 Tigre nella livrea blu/grigio, pantografi faiveley, logo televisore"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:b2b2071d-0b4d-4f61-a304-595716798870",
+        "roadNumber": "E.632 011",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "1a serie",
+        "depot": "Milano Centrale",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

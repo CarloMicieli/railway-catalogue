@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2026",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2026",
+    "description": {
+      "it": "Locomotiva elettrica FS E.428 099 (2a serie) nella livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:7ae74769-b8c3-4643-a2dc-9e30d7a852a0",
+        "roadNumber": "E.428 099",
+        "livery": "castano/isabella",
+        "series": "2a serie",
+        "depot": "Ancona",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

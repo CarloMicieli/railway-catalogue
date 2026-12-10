@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:70890",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "70890",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444 032 Tartaruga."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.444",
+        "id": "trn:rolling-stock:247198fe-56c0-4abc-8c1e-d50b6bb103f1",
+        "roadNumber": "E.444 032",
+        "livery": "blu/grigio",
+        "friendlyName": "Tartaruga",
+        "series": "E.444",
+        "length": 195,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

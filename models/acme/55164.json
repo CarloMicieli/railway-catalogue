@@ -1,0 +1,69 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55164",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55164",
+    "description": {
+      "it": "Set di quattro carrozze ÖBB una tipo ABmoz di 1a/2a classe, due carrozze tipo Bmz di 2a classe in livrea C1 e una carrozza letti MU per il treno \"Adria Express\""
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ABmoz",
+        "id": "trn:rolling-stock:40cf335c-2acb-428c-b167-dc1ccd4d807c",
+        "roadNumber": "61 81 30-70 039-5 ABmz",
+        "livery": "eurofima",
+        "series": "Tipo ABmoz",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Bmz",
+        "id": "trn:rolling-stock:77375f80-0f3b-4933-ba32-f8aef26f4f64",
+        "roadNumber": "51 81 21-70 533-0 Bmoz",
+        "livery": "eurofima",
+        "series": "Tipo Bmz",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Bmz",
+        "id": "trn:rolling-stock:c3cfaf27-7e7a-448f-a558-4804871f420a",
+        "roadNumber": "51 81 21-70 557-9 Bmoz",
+        "livery": "eurofima",
+        "series": "Tipo Bmz",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "letti MU",
+        "id": "trn:rolling-stock:cb95ec2f-e55b-461f-babe-adf436a89a4b",
+        "roadNumber": "71 81 72-70 602-7 / 4788",
+        "livery": "TEN",
+        "series": "letti MU",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

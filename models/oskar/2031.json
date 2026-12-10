@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2031",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2031",
+    "description": {
+      "it": "FS automotrice diesel Aln 773.3555 livrea celeste/avorio/rosso ep.IV\nPresa per decoder Plux22 e predisposizione sound con altoparlante montato di serie\nTelaio in metallo, illuminazione interna di serie, carrelli entrambi motorizzati, arredo interno completo, fanali illuminati selezionabili\nSerie limitata 340 pezzi\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "id": "trn:rolling-stock:bf4a9af2-f70e-4f3b-a2d1-383e8f01e205",
+        "roadNumber": "ALn 773 3555",
+        "livery": "grigio azzurro pergamena",
+        "series": "ALn 773",
+        "isDummy": false
+      }
+    ]
+  }
+}

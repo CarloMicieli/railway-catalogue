@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6600093",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6600093",
+    "description": {
+      "it": "Hupach carro ultraribassato intermedio senza sponde di testa, ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hupach carro ultraribassato intermedio senza sponde di testa, ep. V-VI",
+        "id": "trn:rolling-stock:63376c5f-6cda-4355-b8f2-720bb2caf990",
+        "series": "Hupach carro ultraribassato intermedio senza sponde di testa, ep. V-VI",
+        "length": 216,
+        "isDummy": false
+      }
+    ]
+  }
+}

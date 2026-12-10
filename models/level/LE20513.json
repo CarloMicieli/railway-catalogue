@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE20513",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE20513",
+    "description": {
+      "it": "Locomotiva elettrica FS E.626 076 (2a serie) con avancorpi di quarta serie, costruttore SNOS, seconda metà anni 70"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie ricostruita",
+        "id": "trn:rolling-stock:06a3f77f-6053-4c82-852d-d46727748515",
+        "roadNumber": "E.626 076",
+        "livery": "castano-isabella",
+        "series": "2a serie ricostruita",
+        "depot": "Alessandria",
+        "length": 172,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

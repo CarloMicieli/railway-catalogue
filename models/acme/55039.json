@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55039",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55039",
+    "description": {
+      "it": "Set di due carrozze FS tipo \"centoporte\" a cassa in legno tipo Bz 44000 di 2cl in livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Bz 44000 Centoporte",
+        "id": "trn:rolling-stock:61670541-5a3a-406a-8d19-fe3b03fd0fa6",
+        "roadNumber": "Bz 44 324",
+        "livery": "castano",
+        "series": "Bz 44000 Centoporte",
+        "length": 210,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Bz 44000 Centoporte",
+        "id": "trn:rolling-stock:6ab9ab1c-e373-483b-94de-d09a545253c8",
+        "roadNumber": "Bz 44 098",
+        "livery": "castano",
+        "series": "Bz 44000 Centoporte",
+        "length": 210,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4363",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4363",
+    "description": {
+      "it": "FS Bagagliaio UIC-X '70 con grandi carenature in livrea grigia, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "id": "trn:rolling-stock:d81d5361-8ad4-4be4-9a9e-5194b54d9ccb",
+        "livery": "grigio ardesia",
+        "series": "UIC-X",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

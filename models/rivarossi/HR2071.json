@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2071",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2071",
+    "description": {
+      "it": "Locomotiva elettrica FS E.656 558 \"Caimano\" (6a serie) nella livrea blu/grigio con condizionatore e respingenti tondi."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "6a serie",
+        "id": "trn:rolling-stock:490d24e8-81f9-4bc9-b352-c6d4d7e90268",
+        "roadNumber": "E.656 558",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "6a serie",
+        "depot": "Genova Brignole",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

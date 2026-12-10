@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6602",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6602",
+    "description": {
+      "it": "Carro telone scorrevole Lails \"Indesit\" delle FS, epoca V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Lails",
+        "id": "trn:rolling-stock:d4793fbc-11e2-424d-b305-df25e85b6e57",
+        "livery": "grigio",
+        "series": "Tipo Lails",
+        "length": 304,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:28308",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "28308",
+    "description": {
+      "it": "Set 2 carri Shimmns livrea grigia, telaio marrone, uno con logo FS inclinato e l'altro con logo a televisore, \nmarcatura I-TI, ep. V-VI.\n"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Shimmns",
+        "id": "trn:rolling-stock:63383b5f-3d19-468d-a266-7e2cf9dc388e",
+        "series": "Shimmns",
+        "length": 138,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Shimmns",
+        "id": "trn:rolling-stock:b8e5e75b-f0ed-4d3a-a282-8b555d247607",
+        "series": "Shimmns",
+        "length": 138,
+        "isDummy": true
+      }
+    ]
+  }
+}

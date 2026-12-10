@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cargo",
+      "name": "SBB Cargo"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:71949",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "71949",
+    "description": {
+      "it": "Locomotiva elettrica 193 525-3 \"Vectron\" delle SBB Cargo International"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cargo",
+        "seriesCode": "193",
+        "id": "trn:rolling-stock:43ca96e3-4e3a-454c-a1d0-c45418e30742",
+        "roadNumber": "193 525-3",
+        "friendlyName": "Hollandpiercer",
+        "series": "193",
+        "length": 218,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

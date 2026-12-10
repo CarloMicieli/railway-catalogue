@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60131",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60131",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 199 (2a serie) nella livrea verde/grigio navetta senza modanature"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:c1629345-42dd-495b-a440-84b476f1507e",
+        "roadNumber": "E.646 199",
+        "livery": "verde/grigio",
+        "series": "2a serie",
+        "depot": "Milano",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

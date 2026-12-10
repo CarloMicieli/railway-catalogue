@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60150",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60150",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 014 (1a serie) nella livrea verde e grigio"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:885b2e63-9dd4-49da-95c6-6dc59ff1a92a",
+        "roadNumber": "E.646 014",
+        "livery": "verde e grigio",
+        "series": "1a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

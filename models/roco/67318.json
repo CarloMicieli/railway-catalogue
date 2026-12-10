@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sj",
+      "name": "Statens Järnvägar"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67318",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67318",
+    "description": {
+      "it": "Carro chiuso con pareti scorrevoli (al vero) a grandi capacità per trasporto elettrodomestici, tipo Habins noleggiato dalla società \"Nordwaggon\" delle SJ ep. IV-V."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sj",
+        "seriesCode": "Habins",
+        "id": "trn:rolling-stock:292dd321-5308-4748-991b-a64ca392c72d",
+        "roadNumber": "???",
+        "series": "Habins",
+        "length": 267,
+        "isDummy": true
+      }
+    ]
+  }
+}

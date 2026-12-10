@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2028",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2028",
+    "description": {
+      "it": "Locomotiva a vapore Gr.740 108 con vomere ripiegabile"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.740",
+        "id": "trn:rolling-stock:745783f1-597d-4279-8ae0-6dc3a6a6deea",
+        "roadNumber": "Gr.740 108",
+        "series": "Gr.740",
+        "depot": "Trieste",
+        "length": 211,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

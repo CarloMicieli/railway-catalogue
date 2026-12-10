@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:exact-train",
+    "name": "Exact-Train"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:exact-train:EX23974",
+    "manufacturerId": "trn:manufacturer:exact-train",
+    "productCode": "EX23974",
+    "description": {
+      "it": "Carro a sponde alte tipo L 446 1564 con marcatura EUROP, ep.III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1957",
+        "id": "trn:rolling-stock:e9fff5bc-3db0-4f48-abdc-8c78ea1aa1fe",
+        "livery": "rosso vagone",
+        "series": "Tipo 1957",
+        "isDummy": true
+      }
+    ]
+  }
+}

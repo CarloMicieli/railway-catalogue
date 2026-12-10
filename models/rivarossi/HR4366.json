@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4366",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4366",
+    "description": {
+      "it": "FS, set di 2 carrozze Tipo 1946, composto da 1 bagagliaio per trasporto biciclette Dz 83000 e 1 carrozza di 2a classe Bz 33010, \nlivrea grigia, ep. IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "id": "trn:rolling-stock:6f24e89c-ee3d-4be4-bdd0-0920afd31391",
+        "livery": "grigia",
+        "series": "Tipo 1946",
+        "length": 262,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Dz 83000",
+        "id": "trn:rolling-stock:3ba3b030-4133-4473-85d5-65c377129adf",
+        "livery": "grigia",
+        "series": "Tipo Dz 83000",
+        "length": 262,
+        "isDummy": true
+      }
+    ]
+  }
+}

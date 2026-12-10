@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1680",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1680",
+    "description": {
+      "it": "Locomotiva a vapore GR 680 037 con fanali a petrolio, asse anteriore a vela piena, motore Plancher a quattro cilindri e doppia espansione, \ncaldaia a vapore saturo, ep. III-IV. Presa decoder PluX22. Edizione Limitata e Certificata 350 PZ. \nNuovo motore a 5 poli ad elevata efficienza. Fanali illuminati a Micro led. Assi di nuova produzione con razze Raffinate e \nanelli di aderenza inclusi. Diffusore Sonoro installato e Cablato. \nRiproduzione allo stato anni 50' appena revisionata, prima di terminare il servizio attivo ed in seguito trasferita al \nMuseo della Scienza e della Tecnica a Milano dove ancora oggi è in visione\n"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.680",
+        "id": "trn:rolling-stock:95a32c16-4725-4936-96fe-124fda507969",
+        "roadNumber": "Gr.680 037",
+        "livery": "nero",
+        "series": "Gr.680",
+        "length": 240,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

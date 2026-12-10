@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64983(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64983(1)",
+    "description": {
+      "it": "Carrozza FS di 2cl \"Centoporte\" a cassa metallica tipo 1928R serie 36000 nella livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "36000",
+        "id": "trn:rolling-stock:243e9cd3-30a3-4b16-a7e4-4091159eacb7",
+        "roadNumber": "Bz 36 023",
+        "livery": "grigio ardesia",
+        "series": "36000",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

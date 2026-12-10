@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51190",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51190",
+    "description": {
+      "it": "Bagagliaio postale Tipo 1964 DUI 97100 in livrea grigio ardesia, ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1964",
+        "id": "trn:rolling-stock:08c3cf91-b8e7-46e5-9ef9-907f75c2872c",
+        "roadNumber": "DUI 97100",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1964",
+        "length": 142,
+        "isDummy": true
+      }
+    ]
+  }
+}

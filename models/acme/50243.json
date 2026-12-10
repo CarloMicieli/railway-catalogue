@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50243",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50243",
+    "description": {
+      "it": "Bagagliaio posta Tipo 1946 della serie DUz 93100 in livrea grigio ardesia con cassa parzialmente risanata, carrelli FS tipo 27."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1946",
+        "id": "trn:rolling-stock:61495bad-99ac-45e4-a6a9-31a43128900f",
+        "roadNumber": "50 83 91-48 132-4 DU",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1946",
+        "length": 260,
+        "isDummy": true,
+        "passengerCarType": "RAILWAY_POST_OFFICE"
+      }
+    ]
+  }
+}

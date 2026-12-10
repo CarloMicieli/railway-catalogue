@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1625",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1625",
+    "description": {
+      "it": "Locomotiva a vapore FS Gr.625 100 con fanali ad olio, tender a tre assi e Bissel anteriore a vela piena."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.625",
+        "id": "trn:rolling-stock:e36e3f12-d021-4daf-a04a-4925b88c716c",
+        "roadNumber": "Gr.625 100",
+        "series": "Gr.625",
+        "depot": "Bologna",
+        "length": 195,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

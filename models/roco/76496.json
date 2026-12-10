@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76496",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76496",
+    "description": {
+      "it": "FS Carro chiuso a grandi capacità tipo Gabs con porte in lega leggera con logo televisivo delle FS ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gabs",
+        "id": "trn:rolling-stock:5961261e-0935-427e-b7c3-a4586e692a98",
+        "series": "Gabs",
+        "length": 249,
+        "isDummy": true
+      }
+    ]
+  }
+}

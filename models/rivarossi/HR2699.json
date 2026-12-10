@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2699",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2699",
+    "description": {
+      "it": "Locomotiva elettrica FS E 652 004 prototipo, pantografi Tipo 52, livrea di origine blu/grigio, logo inclinato, epoca IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "prototipo",
+        "id": "trn:rolling-stock:42385091-1267-4b0b-9b97-1f149dd0a350",
+        "roadNumber": "E.652 004",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "prototipo",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

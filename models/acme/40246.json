@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40246",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40246",
+    "description": {
+      "it": "Carro chiuso FS Ghks a passo lungo, 8 aeratori per fiancata"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ghs",
+        "id": "trn:rolling-stock:055a257b-8179-4f9a-91c1-b601ec01c07f",
+        "roadNumber": "21 83 165 1 181-3 Ghks",
+        "livery": "rosso vagone",
+        "series": "Ghs",
+        "length": 133,
+        "isDummy": true
+      }
+    ]
+  }
+}

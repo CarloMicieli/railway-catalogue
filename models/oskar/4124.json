@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4124",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4124",
+    "description": {
+      "it": "FS Carro tipo Gabs 31 RIV 83 I-FS 181 2 250-0 con logo inclinato, porte in legno e tetto alluminio, ep. V\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Gabs",
+        "id": "trn:rolling-stock:dab41d75-ae40-455b-a231-73592b492f04",
+        "roadNumber": "31 RIV 83 I-FS 181 2 250-0",
+        "series": "Tipo Gabs",
+        "length": 252,
+        "isDummy": true
+      }
+    ]
+  }
+}

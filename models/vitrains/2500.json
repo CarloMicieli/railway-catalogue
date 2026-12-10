@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2500",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2500",
+    "description": {
+      "it": "Locomotiva elettrica E.326-009 con compressore meccanico senza separatore d'Arbela nella livrea castano/isabella. Con decoder digitale DCC.\n\nTelaio interno con sede motore e alloggiamento per gli ingranaggi in metallo. Trasmissione con vite senza fine e volani su due assi centrali.\nTutto il telaio esterno comprensivo dei panconi in metallo verniciato. Mancorrenti in metallo. Ruote in microfusione di ottone, con cerchione\nin acciaio riportato ed un assale con anelli di aderenza. Fari illuminati bianco e rosso.\n"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.326",
+        "id": "trn:rolling-stock:f084fec4-5bab-4477-a39a-f0322a6b5802",
+        "roadNumber": "E.326 004",
+        "livery": "castano/isabella",
+        "series": "E.326",
+        "depot": "Bologna Centrale",
+        "length": 188,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60153",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60153",
+    "description": {
+      "it": "FS Locomotiva elettrica E.646 006 di 1a serie nella livrea di origine verde-magnolia e grigio-medio con logo FS anteriore grande, pantografi 42LR, scalette piccole ep. III. Presa decoder a 21 poli. Questa locomotiva è in composizione con l'articolo AC55193 \"Treno Azzurro\" Milano-Napoli."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:2456c763-8d4a-469b-ba8a-c9ceac058b90",
+        "roadNumber": "E.646 006",
+        "livery": "verde magnolia e grigio medio",
+        "series": "1a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1126",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1126",
+    "description": {
+      "it": "Locomotiva diesel FS D.445 1031 nella livrea d'origine verde-isabella"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:adb903a8-cab1-4629-a8a9-9ba45e50d444",
+        "roadNumber": "D.445 1031",
+        "livery": "verde magnolia/isabella",
+        "series": "1a serie",
+        "depot": "Palermo",
+        "length": 162,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

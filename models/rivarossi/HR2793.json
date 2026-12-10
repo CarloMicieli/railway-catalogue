@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2793",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2793",
+    "description": {
+      "it": "Locomotiva diesel gruppo 245, livrea verde con corrimani antinfortunistici, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.245",
+        "id": "trn:rolling-stock:9b9b2d9a-7260-4c1c-ace9-09b143b66d62",
+        "roadNumber": "D.245",
+        "livery": "verde",
+        "series": "D.245",
+        "length": 106,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

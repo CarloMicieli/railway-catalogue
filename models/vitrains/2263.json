@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2263",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2263",
+    "description": {
+      "it": "Automotrice diesel FS Aln 668 1528 nella livrea azzurra (con fascia lunga) beige/medio anni 90' delle FS, ep. IV. Illuminazione interna."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Aln.668",
+        "id": "trn:rolling-stock:d5e98f44-4e59-4d3b-aa9b-750e9520ed70",
+        "roadNumber": "Aln.668 1528",
+        "livery": "azzurro/crema",
+        "series": "Aln.668",
+        "length": 272,
+        "isDummy": false
+      }
+    ]
+  }
+}

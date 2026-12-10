@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50521",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50521",
+    "description": {
+      "it": "Bagagliaio FS tipo UIC-X 1975 con carenature in livrea C1 arancio fascia grigia, logo televisore, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1975",
+        "id": "trn:rolling-stock:0c3c9148-6c54-470d-be05-c76c6b31defb",
+        "roadNumber": "51 83 95-70 047-0 Dz",
+        "livery": "eurofima",
+        "series": "UIC-X 1975",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4314",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4314",
+    "description": {
+      "it": "Carrozza ristorante FS tipo Gran Confort con tetto cannellato, per servizi internazionali, livrea bandiera crema/grigio con filetto rosso, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 87",
+        "id": "trn:rolling-stock:4d342fb9-a1ca-4928-bdce-f32448fc4eb6",
+        "roadNumber": "61 83 88-90 810-4 WR",
+        "livery": "bandiera",
+        "series": "Gran Confort 87",
+        "length": 303,
+        "isDummy": true,
+        "passengerCarType": "DINING_CAR"
+      }
+    ]
+  }
+}

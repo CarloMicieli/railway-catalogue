@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2653",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2653",
+    "description": {
+      "it": "FS Coppia di Automotrici Diesel ALn 668 serie \"1900\" con vetri piani nella livrea d'origine, delle FS ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Aln.668",
+        "id": "trn:rolling-stock:efec6e0c-c3ab-4403-b4fc-cd2d8d837045",
+        "roadNumber": "Aln.668 1095",
+        "livery": "blu/beige",
+        "series": "Aln.668",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Aln.668",
+        "id": "trn:rolling-stock:2abcfcfa-443c-4c60-a906-ef473a61ce72",
+        "roadNumber": "Aln.668 1919",
+        "livery": "blu/beige",
+        "series": "Aln.668",
+        "isDummy": false
+      }
+    ]
+  }
+}

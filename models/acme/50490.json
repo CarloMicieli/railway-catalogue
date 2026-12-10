@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50490",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50490",
+    "description": {
+      "it": "Carrozza FS a cuccette di 2cl tipo 1985R, finestrini ritirate di origine nella livrea rosso fegato"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1985R",
+        "id": "trn:rolling-stock:d0ff60f0-c4e4-4e05-ac7f-a05598614b3b",
+        "roadNumber": "51 83 59-70 119-1 Bc",
+        "livery": "rosso fegato",
+        "series": "Tipo 1985R",
+        "length": 282,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

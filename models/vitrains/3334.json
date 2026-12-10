@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3334",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3334",
+    "description": {
+      "it": "FS carro pianale tipo RS con terrazzino e stanti, ep.IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo RS",
+        "id": "trn:rolling-stock:b732ba5c-3390-466b-877c-54ca131f4446",
+        "livery": "rosso vagone",
+        "series": "Tipo RS",
+        "length": 230,
+        "isDummy": true
+      }
+    ]
+  }
+}

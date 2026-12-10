@@ -1,0 +1,70 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55213",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55213",
+    "description": {
+      "it": "Set di quattro carrozze FS del convoglio IC \"Benedetto Croce\" composta da una carrozza ristorante tipo \"Gran Confort 1983\" con tetto cannellato, una carrozza Gran Confort 1986 a salone e due carrozze di 2cl di tipo UIC-Z nella livrea grigio/panna con filetto azzurro, così come era in servizio negli anni Novanta tra Napoli-Roma-Milano"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 85",
+        "id": "trn:rolling-stock:f3c286ac-310e-4b2a-9b50-25966b00b593",
+        "roadNumber": "50 83 18-98 543-1 A",
+        "livery": "bandiera",
+        "series": "Gran Confort 85",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 87",
+        "id": "trn:rolling-stock:b50f4337-3935-4d1c-ace5-32975312954f",
+        "roadNumber": "61 83 88-90 817-9 WR",
+        "livery": "bandiera",
+        "series": "Gran Confort 87",
+        "length": 303,
+        "isDummy": true,
+        "passengerCarType": "DINING_CAR"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "id": "trn:rolling-stock:17a80354-127a-4dfc-9494-60bea0d34317",
+        "roadNumber": "61 83 21-90 105-9 B",
+        "livery": "bandiera",
+        "series": "UIC-Z",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "id": "trn:rolling-stock:7c60fb8b-3d17-4a36-90ac-f417d04b9fc8",
+        "roadNumber": "61 83 21-90 206-5 B",
+        "livery": "bandiera",
+        "series": "UIC-Z",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

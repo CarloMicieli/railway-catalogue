@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60101",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60101",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444 003 nella livrea blu/grigio senza modanature"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "prototipo",
+        "id": "trn:rolling-stock:9bea3efe-b204-4426-95a5-2a2fd9a4a681",
+        "roadNumber": "E.444 003",
+        "livery": "blu/grigio senza modanature",
+        "friendlyName": "Tartaruga",
+        "series": "prototipo",
+        "depot": "Roma S. Lorenzo",
+        "length": 195,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

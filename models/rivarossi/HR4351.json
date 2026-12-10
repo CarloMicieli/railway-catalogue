@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4351",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4351",
+    "description": {
+      "it": "FS set 2 carrozze tipo Gran Confort '85 (progetto 901) in livrea FRECCIABIANCA con porte rosse, ep. VI."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:fdde80cf-931c-4b91-b42c-248f6283a515",
+        "livery": "FRECCIABIANCA",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:93cf8186-afd6-493d-aa45-186bb6635408",
+        "livery": "FRECCIABIANCA",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

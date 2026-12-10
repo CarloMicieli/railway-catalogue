@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50532",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50532",
+    "description": {
+      "it": "FS Carrozza a cuccette di 2° KL. tipo 1959 in livrea grigio ardesia, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1959",
+        "id": "trn:rolling-stock:9e5fc070-02a8-4eb6-966d-377ded616b8c",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1959",
+        "length": 282,
+        "isDummy": true
+      }
+    ]
+  }
+}

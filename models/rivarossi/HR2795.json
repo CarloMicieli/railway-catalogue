@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2795",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2795",
+    "description": {
+      "it": "Locomotiva diesel 250 2001, livrea arancio, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.250",
+        "id": "trn:rolling-stock:1a13529b-59b9-412d-9569-f546f9dbfd86",
+        "roadNumber": "D.250 2001",
+        "livery": "arancio",
+        "series": "D.250",
+        "length": 106,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

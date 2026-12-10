@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2348",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2348",
+    "description": {
+      "it": "Locomotiva elettrica FS E.428 184 (3a serie semiaerodinamica) nella livrea castano-isabella con carrelli AP1110, ruote con tamponi in gomma, dep. Ancona."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "3a serie",
+        "id": "trn:rolling-stock:704c7385-9949-4888-94ab-335020a7e92c",
+        "roadNumber": "E.428 184",
+        "livery": "castano/isabella",
+        "series": "3a serie",
+        "depot": "Ancona",
+        "length": 219,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46400",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46400",
+    "description": {
+      "it": "Carro per la pulizia dei binari, sulla base di un carro merci coperto con garitta del frenatore. "
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "tds",
+        "id": "trn:rolling-stock:7e0ded18-2c90-47dc-8c5c-691d5cdedc15",
+        "series": "tds",
+        "isDummy": true
+      }
+    ]
+  }
+}

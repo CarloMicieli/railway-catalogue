@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51152",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51152",
+    "description": {
+      "it": "Carrozza postale con cassa di legno Tipo 1913 - UI 1050 con carrelli tipo AA, in livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UI (1913) 1050",
+        "id": "trn:rolling-stock:ebbaeeb3-fb57-40a8-875e-229f413148ee",
+        "roadNumber": "UI 1050",
+        "livery": "grigio ardesia",
+        "series": "Tipo UI (1913) 1050",
+        "length": 212,
+        "isDummy": true
+      }
+    ]
+  }
+}

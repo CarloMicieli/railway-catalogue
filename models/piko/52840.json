@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:52840",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "52840",
+    "description": {
+      "it": "FS locomotiva diesel D.145 2018 dep.loc. Milano Sm.to ep.V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.145",
+        "id": "trn:rolling-stock:6de51c1c-fa0b-42d6-98fd-248ac32a7ee3",
+        "roadNumber": "D.145 2018",
+        "livery": "arancio",
+        "series": "D.145",
+        "depot": "Milano Smistamento",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

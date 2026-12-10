@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58224",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58224",
+    "description": {
+      "it": "Set di tre carrozze FS tipo UIC-Z Eurofima, logo FS inclinato."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "id": "trn:rolling-stock:3f54176f-8452-44f1-b1c0-20f2e5600174",
+        "roadNumber": "61 83 19-90 015-4 A",
+        "livery": "arancio",
+        "series": "UIC-Z Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "id": "trn:rolling-stock:def03c7c-f474-45e8-9210-f8e0b3e1402f",
+        "roadNumber": "61 83 21-90 063-0 B",
+        "livery": "arancio",
+        "series": "UIC-Z Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "id": "trn:rolling-stock:bf792828-fbea-42dd-8712-7ee2627b546b",
+        "roadNumber": "61 83 21-90 052-3 B",
+        "livery": "arancio",
+        "series": "UIC-Z Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4370",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4370",
+    "description": {
+      "it": "FS Set di 2 carrozze \"Corbellini\" 1947, livrea grigia, composto da 1 carrozza a 2 assi e 1 carrozza a 4 assi, ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1947",
+        "id": "trn:rolling-stock:3fd227b1-8688-46fb-867c-81d4198389ca",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1947",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1947",
+        "id": "trn:rolling-stock:b439e0df-cefd-4734-b968-daea704ce613",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1947",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

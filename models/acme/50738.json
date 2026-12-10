@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50738",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50738",
+    "description": {
+      "it": "Carrozza Bagagliaio FS tipo X 1970 senza carenature in livrea bandiera"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 70",
+        "id": "trn:rolling-stock:98668867-1425-440f-ab7d-026b2a3ef343",
+        "roadNumber": "51 83 95-80 239-1 D",
+        "livery": "bandiera",
+        "series": "UIC-X 70",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

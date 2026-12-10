@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:4431",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "4431",
+    "description": {
+      "it": "FS bagagliaio Tipo UIC-X 1970 in livrea rosso fegato-grigio beige Omnia Express, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS bagagliaio Tipo UIC-X 1970 in livrea rosso fegato-grigio beige Omnia Express, ep. V",
+        "id": "trn:rolling-stock:1bca435d-709c-4245-9274-423287fd4066",
+        "series": "FS bagagliaio Tipo UIC-X 1970 in livrea rosso fegato-grigio beige Omnia Express, ep. V",
+        "isDummy": false
+      }
+    ]
+  }
+}

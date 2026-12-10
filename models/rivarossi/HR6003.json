@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6003",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6003",
+    "description": {
+      "it": "Carro a carrelli con telone scorrevole FS tipo Rils con telo grigio scuro"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Rils",
+        "id": "trn:rolling-stock:dc6e9a19-af56-4af5-be22-5c8f622cb682",
+        "roadNumber": "31 83 354 0 018-6",
+        "livery": "grigio scuro",
+        "series": "Rils",
+        "isDummy": true
+      }
+    ]
+  }
+}

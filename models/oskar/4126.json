@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4126",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4126",
+    "description": {
+      "it": "FS Carro tipo Gabs RIV 31 83 181 4 549-1, con logo televisore, con porte in metallo, ep.V.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gabs",
+        "id": "trn:rolling-stock:15a04e73-776a-44b3-bf52-107e05ef5163",
+        "roadNumber": "31 83 181 4 549-1",
+        "series": "Gabs",
+        "length": 252,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60393",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60393",
+    "description": {
+      "it": "FS Locomotiva elettrica E 656 510 di Quinta Serie nella livrea d'origine con smorzatori, delle FS\nep. Vb. Modello di nuova Costruzione, con meccanica rinnovata, luci indipendenti in testa e coda\nanche in analogico, illuminazione cabina e Corridoio AT. Numerosi dettagli riportati, tra cui porta\nfanali, tuberie e ammortizzatori.\n"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "5a serie",
+        "id": "trn:rolling-stock:bd8b9635-20e8-400c-a1b2-a9aa7bf73cb6",
+        "roadNumber": "E.656 510",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "5a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

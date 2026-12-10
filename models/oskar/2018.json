@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2018",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2018",
+    "description": {
+      "it": "FS automotrice diesel ALn.772.3277 livrea castano isabella, trombe lunghe, ep. IV\nPresa per decoder Plux22 e predisposizione sound con altoparlante montato di serie\nTelaio in metallo, illuminazione interna di serie, carrelli entrambi motorizzati, arredo interno completo, fanali illuminati selezionabili\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "id": "trn:rolling-stock:3b0fc316-0c6b-4618-abf1-1b2a7975ea21",
+        "roadNumber": "ALn 772 3277",
+        "series": "ALn 772",
+        "isDummy": false
+      }
+    ]
+  }
+}

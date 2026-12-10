@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55214",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55214",
+    "description": {
+      "it": "Set di tre carrozze FS Intercity 524/525 \"Benedetto Croce\" composto da una carrozza tipo Gran Confort 1986 a scompartimenti con tetto cannellato, un bagagliaio tipo Gran Confort ed una tipo UIC-Z tutte in livrea bandiera, così come in servizio agli inizi degli anni '90 tra Napoli, Roma e Milano."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 1986",
+        "id": "trn:rolling-stock:7200a53f-c07f-4fa2-a139-70ff32979908",
+        "roadNumber": "50 83 18-98 150-5 A",
+        "livery": "bandiera",
+        "series": "Gran Confort 1986",
+        "length": 303,
+        "isDummy": true,
+        "passengerCarType": "RAILWAY_POST_OFFICE"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort 85",
+        "id": "trn:rolling-stock:38328897-3e1c-4b95-839a-096be46d5819",
+        "roadNumber": "50 83 95-98 000-8 D",
+        "livery": "bandiera",
+        "series": "Gran Confort 85",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "id": "trn:rolling-stock:071b9d54-df06-4f45-9bcd-74b136751b16",
+        "roadNumber": "61 83 21-90 387-3 B",
+        "livery": "bandiera",
+        "series": "UIC-Z1",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

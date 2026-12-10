@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60431",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60431",
+    "description": {
+      "it": "Locomotiva elettrica FS E 636.080, nella classica livrea blu orientale e grigio nebbia, nello stato di servizio degli anni novanta, del deposito locomotive di Livorno"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:0a147a54-766f-42b2-8150-389a54eca1c6",
+        "roadNumber": "E.636 080",
+        "livery": "blu orientale e grigio nebbia",
+        "series": "1a serie",
+        "depot": "Livorno",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:trenord",
+      "name": "Trenord"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2662",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2662",
+    "description": {
+      "it": "FNM Locomotiva elettrica E 464 nella livrea \"Trenord\" ep. VI."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:trenord",
+        "seriesCode": "E.464",
+        "id": "trn:rolling-stock:476c1835-8610-4d8f-8e0c-495419eba069",
+        "roadNumber": "E.464 497",
+        "livery": "trenord",
+        "series": "E.464",
+        "length": 179,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

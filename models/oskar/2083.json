@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2083",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2083",
+    "description": {
+      "it": "FS set due elettromotrici ALe 642 030 + ALe 642 024 (dummy) livrea caffè KIMBO®, ep.V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 642",
+        "id": "trn:rolling-stock:00d2d4b4-f587-47a5-8c4a-d58676747307",
+        "roadNumber": "ALe 642 030",
+        "series": "ALe 642",
+        "length": 303,
+        "isDummy": false,
+        "electricMultipleUnitType": "POWER_CAR"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 642",
+        "id": "trn:rolling-stock:ccd6c448-3572-4792-9ed7-1f0e583ce37f",
+        "roadNumber": "ALe 642 024",
+        "series": "ALe 642",
+        "length": 303,
+        "isDummy": false,
+        "electricMultipleUnitType": "POWER_CAR"
+      }
+    ]
+  }
+}

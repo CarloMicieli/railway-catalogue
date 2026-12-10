@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55226",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55226",
+    "description": {
+      "it": "Set di tre carrozze FS tipo UIC-X 1968 con filetto rosso, idonee a viaggiare a 180 km/h, per treni Rapidi sulle direttrici Torino-Napoli e Milano-Roma, di cui una di prima classe e due di seconda classe."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "id": "trn:rolling-stock:6c517682-1d36-47e3-872a-fed7e7384736",
+        "roadNumber": "50 83 10-70 174-5 Az",
+        "livery": "grigio ardesia con filetto rosso",
+        "series": "UIC-X 68",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "id": "trn:rolling-stock:c5f5349f-e23b-4953-a893-2e9c50c1b628",
+        "roadNumber": "50 83 22-70 160-0 Bz",
+        "livery": "grigio ardesia con filetto rosso",
+        "series": "UIC-X 68",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 68",
+        "id": "trn:rolling-stock:52dfae7c-2043-46ab-9b57-1c0d8ab5e7da",
+        "roadNumber": "50 83 22-70 320-0 Bz",
+        "livery": "grigio ardesia con filetto rosso",
+        "series": "UIC-X 68",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

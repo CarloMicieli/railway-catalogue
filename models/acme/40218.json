@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40218",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40218",
+    "description": {
+      "it": "Carro merci a sponde alte Tipo Taems della serie 300 ambientato nella fase iniziale di servizio in livrea marrone, ep. V\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Taems",
+        "id": "trn:rolling-stock:c9f528d8-ddf2-43c3-ae44-81d61066a215",
+        "livery": "rosso vagone",
+        "series": "Tipo Taems",
+        "length": 163,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2874",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2874",
+    "description": {
+      "it": "Locomotiva elettrica E 424 nella livrea isabella delle FS ep. V. Nuovo frontale con gocciolatoio. Nuovo\npantografo 42LR. Nuovo impianto elettrico. Nuovo impianto sonoro con altoparlante sugar cube\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.424",
+        "id": "trn:rolling-stock:0ca2c774-9738-4744-84e3-ad705ca1f65d",
+        "roadNumber": "E.424 015",
+        "livery": "isabella",
+        "series": "E.424",
+        "depot": "Saline Joniche",
+        "length": 178,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

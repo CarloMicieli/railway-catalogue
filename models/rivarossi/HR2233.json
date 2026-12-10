@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2233",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2233",
+    "description": {
+      "it": "Locomotiva elettrica FS E.428 140 (3a serie semiaerodinamica) nella livrea castano/isabella con carrelli di origine, ruote con tamponi in gomma, dep. Foggia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "3a serie",
+        "id": "trn:rolling-stock:a9347d2c-fce6-4845-a41c-3720c6811161",
+        "roadNumber": "E.428 140",
+        "livery": "castano/isabella",
+        "series": "3a serie",
+        "depot": "Foggia",
+        "length": 219,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2002",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2002",
+    "description": {
+      "it": "Automotrici FS Aln 772 Seria FIAT - Tromba lunga"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Aln 772",
+        "id": "trn:rolling-stock:609d2b68-a942-43d1-add6-a3784f9c28de",
+        "series": "Aln 772",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Aln 772",
+        "id": "trn:rolling-stock:4eaf1b0c-7890-4e96-98b9-725cadc4f7e3",
+        "series": "Aln 772",
+        "isDummy": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2084",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2084",
+    "description": {
+      "it": "Rimorchiata intermedia di sola seconda classe Le 764 135, livrea speciale pubblicitaria del caffè KIMBO Illuminazione interna di serie"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le.763",
+        "id": "trn:rolling-stock:daabbc2b-313a-478b-b409-852d560213c8",
+        "roadNumber": "Le.763 135",
+        "series": "Le.763",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

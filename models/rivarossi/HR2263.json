@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2263",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2263",
+    "description": {
+      "it": "Locomotiva elettrica FS E.424 330 \"navetta\" nella livrea MDVE grigio/rosso/arancio, finestrini d'origine, pantografi 42, vomere giallo/nero, dep. La Spezia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Navetta Ricostruite",
+        "id": "trn:rolling-stock:da5b1e8c-852d-42ee-b2fe-859306d0ba4c",
+        "roadNumber": "E.424 330",
+        "livery": "MDVE",
+        "series": "Navetta Ricostruite",
+        "depot": "La Spezia",
+        "length": 175,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

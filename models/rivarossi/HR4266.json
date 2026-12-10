@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4266",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4266",
+    "description": {
+      "it": "Set di due carrozze FS di 2cl tipo UIC-X 79 tetto liscio e tipo UIC-X 75 con tetto liscio argentato, nella livrea rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 75",
+        "id": "trn:rolling-stock:9fe1f24c-cadc-4ff6-8cca-abd0f1201889",
+        "roadNumber": "51 83 10-70 381-5 A",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X 75",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 79",
+        "id": "trn:rolling-stock:cf8aa7f8-aed2-48b8-9e12-4054f55414d5",
+        "roadNumber": "51 83 22-71 148-3 B",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X 79",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

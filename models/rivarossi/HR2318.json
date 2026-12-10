@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2318",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2318",
+    "description": {
+      "it": "Locomotiva elettrica E.454 002 nella livrea d''origine delle FS"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.454",
+        "id": "trn:rolling-stock:aa5555ac-311e-440b-9c4e-fbf188ad3842",
+        "roadNumber": "E.454 002",
+        "livery": "grigio polvere/rosso",
+        "series": "E.454",
+        "length": 189,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

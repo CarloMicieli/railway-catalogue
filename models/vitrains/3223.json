@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3223",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3223",
+    "description": {
+      "it": "FS Rimorchiata Ln 882 nella livrea d'origine anni 70' per composizioni con le ALn 668 dalla serie 1500 in poi, delle FS ep. IV.\nArticolo con Decoder Funzioni montato di serie, così come illuminazione interna.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 882",
+        "id": "trn:rolling-stock:86af22aa-8f0b-466a-ad72-bdf546a4e66b",
+        "series": "Ln 882",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

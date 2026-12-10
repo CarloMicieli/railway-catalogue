@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:47350",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "47350",
+    "description": {
+      "it": "Carrozza SBB di 2cl tipo Bpm Eurocity nella tonalità di due grigi, riga bianca e porte rosse"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "Bpm",
+        "id": "trn:rolling-stock:9741a4e8-6d0a-46f2-b0a3-54211fa0a62e",
+        "roadNumber": "Bpm 61 85 20-90 204-9",
+        "livery": "due grigi",
+        "series": "Bpm",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

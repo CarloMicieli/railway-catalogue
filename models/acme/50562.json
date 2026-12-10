@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50562",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50562",
+    "description": {
+      "it": "Carrozza letti tipo MU di costruzione Fiat (ordinazione 1982) nella livrea blu con fascia bianca (ex TEN)."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo MU",
+        "id": "trn:rolling-stock:341ee15b-a2b1-4c3a-bff8-7cfc3703a994",
+        "roadNumber": "61 83 72-71 847-7 WLABm",
+        "livery": "blu con fascia bianca",
+        "series": "Tipo MU",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

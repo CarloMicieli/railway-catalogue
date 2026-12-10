@@ -1,0 +1,58 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55024",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55024",
+    "description": {
+      "it": "Set tre carrozze FS Intercity \"Vesuvio\" (tipo Gran Confort 1cl + UIC-Z 2cl + Bagagliaio) nella livrea bandiera"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:19ecdcbb-dc71-4181-bad9-d50690ee61d2",
+        "roadNumber": "50 83 18-98 189-3 A",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z",
+        "id": "trn:rolling-stock:a2d0c1a0-2771-4a44-b0ab-1ff3349d4ac4",
+        "roadNumber": "61 83 21-90 291-7 B",
+        "livery": "bandiera",
+        "series": "UIC-Z",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:73e75ce5-6e4f-4bfc-a565-4cb5f180ae6b",
+        "roadNumber": "50 83 95-98 013-1 D",
+        "livery": "bandiera",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

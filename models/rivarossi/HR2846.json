@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2846",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2846",
+    "description": {
+      "it": "Locomotiva elettrica FS E.636 018 di 1a serie, livrea castano/isabella. Nella confezione speciale per la commemorazione dei 75 anni di Rivarossi e gli 80 anni della messa in servizio delle E 636."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:f129464c-befe-4c7f-83a3-215fa62160e7",
+        "roadNumber": "E.636 018",
+        "livery": "castano/isabella",
+        "series": "1a serie",
+        "length": 211,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

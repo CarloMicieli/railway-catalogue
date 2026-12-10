@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4252",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4252",
+    "description": {
+      "it": "Carrozza FS di 1cl tipo UIC-X 1982 con carenature nella livrea rosso fegato/grigio filetto rosso, deflettori, 200 km/h, tetto cannellato, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 82",
+        "id": "trn:rolling-stock:c2c8a83a-6ade-4dd5-8915-5e6a161720ff",
+        "roadNumber": "51 83 10-70 478-9 A",
+        "livery": "rosso fegato/grigio",
+        "series": "UIC-X 82",
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4299",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4299",
+    "description": {
+      "it": "Set di due carrozze FS di 2cl tipo \"Corbellini\" a carrelli serie 34700/34900 nella livrea grigio ardesia, una con aeratori, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini",
+        "id": "trn:rolling-stock:1120333a-5a9a-4e03-9d27-c4920744a767",
+        "roadNumber": "50 83 29-08 193-1 Bz",
+        "livery": "grigio ardesia",
+        "series": "Corbellini",
+        "length": 209,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini",
+        "id": "trn:rolling-stock:e98dcfd4-afff-4f58-ae5d-2e557bd716c3",
+        "roadNumber": "50 83 29-20 018-4 Bz",
+        "livery": "grigio ardesia",
+        "series": "Corbellini",
+        "length": 209,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

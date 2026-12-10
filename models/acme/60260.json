@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60260",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60260",
+    "description": {
+      "it": "Locomotiva elettrica FS E 656.544 \"Caimano\" (5a serie) nella livrea di origine. Senza smorzatori, senza condizionatori, striscianti curvi"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "5a serie",
+        "id": "trn:rolling-stock:da4ef1ad-f6c1-4c04-aedc-8cedba6aa9e4",
+        "roadNumber": "E.656 544",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "5a serie",
+        "depot": "Genova Rivarolo",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

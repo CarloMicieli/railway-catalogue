@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3445",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3445",
+    "description": {
+      "it": "FS Carrozza di 2° KL. Pilota TD in livrea d'origine MDVC \"Mazinga\" con logo inclinato, delle FS ep. IV. \nIlluminazione interna di serie con decoder funzioni.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Pilota TD",
+        "id": "trn:rolling-stock:d7cbd6f5-877c-4db4-83fd-ccb71fa26dd1",
+        "roadNumber": "50 83 82-79 362-0 npBD",
+        "livery": "MDVC",
+        "series": "Pilota TD",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

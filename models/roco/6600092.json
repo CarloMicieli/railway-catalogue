@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:privat",
+      "name": "Private railway"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6600092",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6600092",
+    "description": {
+      "it": "Set Hupach di tre carri ultraribassati, ep. V-VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set Hupach di tre carri ultraribassati, ep. V-VI",
+        "id": "trn:rolling-stock:be03125f-83ef-46c6-af5b-f5efb61a8d39",
+        "series": "Set Hupach di tre carri ultraribassati, ep. V-VI",
+        "length": 664,
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set Hupach di tre carri ultraribassati, ep. V-VI",
+        "id": "trn:rolling-stock:21450979-9b9b-45eb-ba14-778e2b55264e",
+        "series": "Set Hupach di tre carri ultraribassati, ep. V-VI",
+        "length": 664,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set Hupach di tre carri ultraribassati, ep. V-VI",
+        "id": "trn:rolling-stock:eca53c00-4eea-49d0-8c3e-8749bb6b75f9",
+        "series": "Set Hupach di tre carri ultraribassati, ep. V-VI",
+        "length": 664,
+        "isDummy": true
+      }
+    ]
+  }
+}

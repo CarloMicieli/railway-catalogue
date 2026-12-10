@@ -1,0 +1,65 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55284",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55284",
+    "description": {
+      "it": "FS Set \"Frecciabianca\" formato da una carrozza di 1 KL., una carrozza BRH e due carrozze di 2 KL., ep. VI\n"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Z1",
+        "id": "trn:rolling-stock:cc4fac47-f1aa-45e3-9624-550031b43304",
+        "livery": "Frecciabianca",
+        "series": "Tipo UIC-Z1",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Z1",
+        "id": "trn:rolling-stock:eabd5bc4-bedd-4fb3-a259-df5703d6edd9",
+        "livery": "Frecciabianca",
+        "series": "Tipo UIC-Z1",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Z1",
+        "id": "trn:rolling-stock:4e54b0e4-a9c7-4f62-b623-e9cc7d39e5b0",
+        "livery": "Frecciabianca",
+        "series": "Tipo UIC-Z1",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Z1",
+        "id": "trn:rolling-stock:96aef140-e55f-4c2d-bb8d-ed79f6b333fa",
+        "livery": "Frecciabianca",
+        "series": "Tipo UIC-Z1",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

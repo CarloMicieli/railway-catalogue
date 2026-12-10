@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58534",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58534",
+    "description": {
+      "it": "Carrozza FS tipo UIC-Z Eurofima di 1cl con logo a televisore nella livrea arancio fascia grigia, logo a televisore, triangoli bianchi su testate"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "id": "trn:rolling-stock:28a46497-4cd2-4f8e-b389-e7c0be52384b",
+        "roadNumber": "61 83 19-90 013-9 Az",
+        "livery": "arancio",
+        "series": "UIC-Z Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

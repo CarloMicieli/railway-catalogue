@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2112",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2112",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 028 nella livrea verde magnolia/grigio nebbia con modanature, carrelli castano e scalette piccole. Epoca IV."
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:3393299f-7141-477b-8053-e9645b4dbb51",
+        "roadNumber": "E.646.028",
+        "livery": "verde magnolia/grigio nebbia con modanature",
+        "series": "2a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

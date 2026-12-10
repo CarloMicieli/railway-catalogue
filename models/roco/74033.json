@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:74033",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "74033",
+    "description": {
+      "it": "Set due carrozze Eurofima di 1 cl. EC ''Monte Cenis'', ep.IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Eurofima",
+        "id": "trn:rolling-stock:ffd83ec2-c269-44b4-a187-3aa3d97adb29",
+        "series": "Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Eurofima",
+        "id": "trn:rolling-stock:faffbc95-25dd-4686-8644-d9d64a28fd78",
+        "series": "Eurofima",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

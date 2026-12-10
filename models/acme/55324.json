@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55324",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55324",
+    "description": {
+      "it": "FS Set \"Espresso notturno\" composto da 2 carrozze in livrea rosso fegato di cui una a cuccette di 2° KL. \ncon tetto cannellato ed una a cuccette di 2° KL con tetto liscio, ep. V.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo MU",
+        "id": "trn:rolling-stock:09e3efd6-0381-4d49-9c08-56c57cc2be68",
+        "series": "Tipo MU",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

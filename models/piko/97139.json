@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sncf",
+      "name": "Société nationale des chemins de fer français"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97139",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97139",
+    "description": {
+      "it": "Carrozza passeggeri SNCF Corail di 2a classe, Epoca IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sncf",
+        "seriesCode": "Corail",
+        "id": "trn:rolling-stock:937ba44d-3f3d-400d-b244-30d9c613b59b",
+        "series": "Corail",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40450",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40450",
+    "description": {
+      "it": "FS Carro DDm trasporto auto con ponti fissi, in livrea grigio ardesia con logo inclinato, ep. V"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DDm",
+        "id": "trn:rolling-stock:9c492af8-22d3-436a-b3fc-a398f61d8acb",
+        "series": "DDm",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50115",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50115",
+    "description": {
+      "it": "Carrozza FS tipo 1957 serie Bz 45000 di 2cl nella livrea rosso fegato/grigio, cassa risanata, carrelli tipo 24. Senza coprigiunto sotto i finestrini."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1957",
+        "id": "trn:rolling-stock:178eaace-da7b-4eee-8b1d-ce064da56364",
+        "roadNumber": "51 83 29-30 038-9 B",
+        "livery": "beige/rosso fegato",
+        "series": "Tipo 1957",
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

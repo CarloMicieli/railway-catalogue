@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58295",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58295",
+    "description": {
+      "it": "FS Set di 2 carri Shimmns-u telescopici per trasporto coils in livrea grigia, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Shimmns-u",
+        "id": "trn:rolling-stock:c7f6dcbe-3921-4ee6-9c07-ed281721c309",
+        "series": "Shimmns-u",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Shimmns-u",
+        "id": "trn:rolling-stock:67f264fe-678b-4bd2-9e59-2974b40280df",
+        "series": "Shimmns-u",
+        "isDummy": true
+      }
+    ]
+  }
+}

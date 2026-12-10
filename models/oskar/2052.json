@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2052",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2052",
+    "description": {
+      "it": "Set di due automotrici Diesel Aln.556 2117 + Aln. 556 2225 (folle) nella livrea castano/isabella, delle FS ep. III. Illuminazione interna di serie sia in analogico che in digitale."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Aln.556",
+        "id": "trn:rolling-stock:46b5c4a8-e281-4e9a-b423-3a4b015e8b0b",
+        "roadNumber": "Aln.556 2117",
+        "series": "Aln.556",
+        "length": 255,
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Aln.556",
+        "id": "trn:rolling-stock:5200fdac-8bed-43f0-9f7d-71f2f033637a",
+        "roadNumber": "Aln. 556 2225",
+        "series": "Aln.556",
+        "length": 255,
+        "isDummy": false
+      }
+    ]
+  }
+}

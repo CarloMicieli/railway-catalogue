@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:sncf",
+      "name": "Société nationale des chemins de fer français"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97138",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97138",
+    "description": {
+      "it": "Carrozza passeggeri SNCF Corail di 1a classe, Epoca IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:sncf",
+        "seriesCode": "Corail",
+        "id": "trn:rolling-stock:3d9cad37-108c-4cbe-9bda-5f432265e393",
+        "series": "Corail",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60109",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60109",
+    "description": {
+      "it": "Locomotiva elettrica FS E.444 005 \"Tartaruga\" \"Elettronica\" nella livrea di origine, con libro e portachiavi"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.444",
+        "id": "trn:rolling-stock:eda7cb22-1320-4683-b902-61ccd4e3f549",
+        "roadNumber": "E.444 005",
+        "livery": "blu/grigio",
+        "friendlyName": "Tartaruga",
+        "series": "E.444",
+        "depot": "Firenze",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

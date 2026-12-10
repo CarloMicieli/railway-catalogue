@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2741",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2741",
+    "description": {
+      "it": "Locomotiva elettrica FS E.645 002 1a serie, livrea castano/isabella, pantografi tipo 42U"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:f5b7aec8-bf96-4502-a8ec-3b7bcc8b5c7f",
+        "roadNumber": "E.645 002",
+        "livery": "castano/isabella",
+        "series": "1a serie",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

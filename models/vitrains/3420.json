@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3420",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3420",
+    "description": {
+      "it": "FS Carrozza di 2^ KL. 50 83 26 39 248-9 a due piani Tipo \"Casaralta\" in livrea d'origine con logo trasversale delle FS ep. IV-V. \nL'articolo è una nuova versione rispetto alla precedente, con illuminazione su entrambi livelli.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due piani",
+        "id": "trn:rolling-stock:d2386ad5-e1f1-4d2e-ad83-6f430bb84e28",
+        "roadNumber": "50 83 26 39 248-9",
+        "livery": "MDVC",
+        "series": "Due piani",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

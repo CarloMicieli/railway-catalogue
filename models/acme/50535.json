@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50535",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50535",
+    "description": {
+      "it": "Carrozza a cuccette Tipo 1959 di 2° KL. in livrea beige/rosso fegato, con carrelli Tipo 24Au, ep. V."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1959",
+        "id": "trn:rolling-stock:ae2b31b6-2c66-4ac2-80da-7b65d40f3a5e",
+        "series": "Tipo 1959",
+        "length": 282,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

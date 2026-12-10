@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:6207",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "6207",
+    "description": {
+      "it": "Carro doppio FS con telone scorrevole \"AUSILIARE Milano\""
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:e89b5a2d-d3a7-4d08-87fa-b0eb544917a6",
+        "roadNumber": "23 83 430 7 783-6",
+        "series": "~",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:d8eed09b-ad1b-4c2f-a7a8-61585216ab95",
+        "series": "~",
+        "isDummy": true
+      }
+    ]
+  }
+}

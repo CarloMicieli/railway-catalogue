@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55228",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55228",
+    "description": {
+      "it": "Set di 3 carrozze con filetto rosso per treni Rapidi, composto da una carrozza ristorante 1925R Pistoiesi, una carrozza di 1 KL. UIC-Y con impianto di condizionamento Galileo e una UIC-X 1968 di 2 KL. ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Y",
+        "id": "trn:rolling-stock:c71d49aa-49d3-4d50-bc6a-96853ba9cd38",
+        "series": "UIC-Y",
+        "length": 288,
+        "isDummy": true,
+        "serviceLevel": "FIRST"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "id": "trn:rolling-stock:57fcb8f5-ec03-40af-846f-f76ceb053bd0",
+        "series": "UIC-X",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1925R",
+        "id": "trn:rolling-stock:856acb04-ca74-4029-a8b5-8c02c9d8a2da",
+        "series": "Tipo 1925R",
+        "isDummy": true
+      }
+    ]
+  }
+}

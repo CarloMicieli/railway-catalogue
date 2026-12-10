@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66962",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66962",
+    "description": {
+      "it": "Carro Ealos a sponde alte FS, marrone, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ealos",
+        "id": "trn:rolling-stock:0a141a12-9ea9-4621-ac35-ff244fde8a06",
+        "roadNumber": "31 83 592 7 115-8 Ealos",
+        "series": "Ealos",
+        "isDummy": true
+      }
+    ]
+  }
+}

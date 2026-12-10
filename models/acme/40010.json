@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40010",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40010",
+    "description": {
+      "it": "FS Set di due carri tipo Uai con carico di \"Dozer\" militari delle FS ep IV/V\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Uai",
+        "id": "trn:rolling-stock:a1a4c37d-8c5a-42ef-a1cb-044978115d1a",
+        "series": "Tipo Uai",
+        "length": 295,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Uai",
+        "id": "trn:rolling-stock:cb35aa63-74b5-4985-b5ce-b4780f70bd2e",
+        "series": "Tipo Uai",
+        "length": 295,
+        "isDummy": true
+      }
+    ]
+  }
+}

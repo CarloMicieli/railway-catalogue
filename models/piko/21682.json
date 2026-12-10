@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:db",
+      "name": "Deutsche Bahn"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:21682",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "21682",
+    "description": {
+      "it": "Locomotiva elettrica 191 018-7 nella livrea rossa delle DB-Italia ep. VI."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:db",
+        "seriesCode": "191",
+        "id": "trn:rolling-stock:c2685490-6846-4197-be6a-fd4fb547752f",
+        "roadNumber": "191 018-7",
+        "livery": "rossa",
+        "friendlyName": "Vectron",
+        "series": "191",
+        "length": 219,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

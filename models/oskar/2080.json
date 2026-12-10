@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2080",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2080",
+    "description": {
+      "it": "FS elettromotrice ALe 660 009 assegnata al deposito Mestre, ep. IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "FS elettromotrice ALe 660 009 assegnata al deposito Mestre, ep. IV-V",
+        "id": "trn:rolling-stock:d1adf5fb-15b1-49bf-b9a8-d72d0a2788b2",
+        "series": "FS elettromotrice ALe 660 009 assegnata al deposito Mestre, ep. IV-V",
+        "isDummy": false
+      }
+    ]
+  }
+}

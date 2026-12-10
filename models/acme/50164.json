@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50164",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50164",
+    "description": {
+      "it": "Carrozza FS di 2cl tipo 1956R serie Bz 30800 in livrea beige/rosso fegato. Carrelli FS27."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "30800",
+        "id": "trn:rolling-stock:1e08886c-011d-4f66-b31d-bc9518801a1c",
+        "roadNumber": "50 83 20-08 993-3 B",
+        "livery": "beige/rosso fegato",
+        "series": "30800",
+        "length": 242,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

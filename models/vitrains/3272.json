@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3272",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3272",
+    "description": {
+      "it": "FS Carrozza di 2 KL. \"SLEEPERETTE\" sedili a correre 50 83 19-78 528-5 nB ep. IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SLEEPERETTE",
+        "id": "trn:rolling-stock:3719d740-c214-49de-ba3f-b3085a6574bf",
+        "roadNumber": "50 83 19-78 528-5 nB",
+        "livery": "SLEEPERETTE",
+        "series": "SLEEPERETTE",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

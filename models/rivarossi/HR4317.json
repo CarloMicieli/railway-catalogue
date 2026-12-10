@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4317",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4317",
+    "description": {
+      "it": "FS Bagagliaio tipo Dz 83000 con carrelli 27FS, nella livrea grigio/ardesia delle FS ep. IV."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Dz 83000",
+        "id": "trn:rolling-stock:fabea98d-a086-4cc4-8ddd-58b03fee1dd2",
+        "livery": "grigio ardesia",
+        "series": "Tipo Dz 83000",
+        "length": 261,
+        "isDummy": true,
+        "passengerCarType": "RAILWAY_POST_OFFICE"
+      }
+    ]
+  }
+}

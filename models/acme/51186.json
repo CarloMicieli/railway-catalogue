@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51186",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51186",
+    "description": {
+      "it": "FS Bagagliaio-posta Tipo 1952R, nella livrea grigio ardesia e logo inclinato delle FS, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1952R",
+        "id": "trn:rolling-stock:30b1e8e8-6b53-4214-866c-edc04cb27f45",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1952R",
+        "length": 144,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50246",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50246",
+    "description": {
+      "it": "Bagagliaio DUz 93.100, livrea grigio ardesia, marcatura UIC, carrelli FS tipo 27"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DUz 93100 TIPO 49",
+        "id": "trn:rolling-stock:ac416592-c36c-467d-98aa-348961a91304",
+        "roadNumber": "50 83 91-48 130-8 DUz",
+        "livery": "grigio ardesia",
+        "series": "DUz 93100 TIPO 49",
+        "isDummy": true
+      }
+    ]
+  }
+}

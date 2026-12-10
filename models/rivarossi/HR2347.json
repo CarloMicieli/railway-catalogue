@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2347",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2347",
+    "description": {
+      "it": "Locomotiva elettrica FS E.633 018 Tigre nella livrea blu/grigio, pantografi Faiveley con strisciante piatto."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.633",
+        "id": "trn:rolling-stock:c02b0e49-6ffc-4b8b-8bf3-aa331703e790",
+        "roadNumber": "E.633 018",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.633",
+        "depot": "Verona",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

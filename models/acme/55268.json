@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55268",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55268",
+    "description": {
+      "it": "Set di due carrozze FS a piano ribassato tipo 1973 di 2cl nella livrea MDVC di cui una pilota."
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973 Pilota",
+        "id": "trn:rolling-stock:4a280903-504d-44f1-b4a2-ac89b2215cfe",
+        "roadNumber": "50 83 82-39 028-6 npBD",
+        "livery": "MDVC",
+        "series": "Tipo 1973 Pilota",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1973",
+        "id": "trn:rolling-stock:eeab9ea9-4f30-46be-9b16-1e438cbffd00",
+        "roadNumber": "50 83 22-39 250-9 nB",
+        "livery": "MDVC",
+        "series": "Tipo 1973",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

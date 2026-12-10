@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55229",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55229",
+    "description": {
+      "it": "Set di due carrozze FS a cuccette tipo UIC-X 1970, una di 2cl e una mista di 1cl/2cl in livrea grigio ardesia."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1970",
+        "id": "trn:rolling-stock:cc193bed-396f-4f54-8f3b-510b85523fd8",
+        "roadNumber": "51 83 50-70 237-0 Bcz",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 1970",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X 1970",
+        "id": "trn:rolling-stock:c7955a85-c167-42fa-aab2-671c638805af",
+        "roadNumber": "51 83 40-70 029-4 AcBcz",
+        "livery": "grigio ardesia",
+        "series": "UIC-X 1970",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

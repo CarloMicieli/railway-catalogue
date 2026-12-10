@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50171",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50171",
+    "description": {
+      "it": "Carrozza FS buffet-bar tipo 1951R nella livrea verde e grigia. Carrelli tipo FS 24."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1951R",
+        "id": "trn:rolling-stock:54fcb6c7-ec66-4820-b0cc-cd1ef2999b39",
+        "roadNumber": "ARz 601",
+        "livery": "verde e grigia",
+        "series": "Tipo 1951R",
+        "length": 242,
+        "isDummy": true
+      }
+    ]
+  }
+}

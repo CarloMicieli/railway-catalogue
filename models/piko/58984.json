@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58984",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58984",
+    "description": {
+      "it": "Carro cisterna a carrelli FS con terrazzino per trasporto Infiammabili \"ESSO\""
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "id": "trn:rolling-stock:f88196c8-77cc-4b28-b5e7-df0d9e903676",
+        "roadNumber": "33 83 796 0 157-2 Zaes",
+        "series": "Carri cisterna a carrelli",
+        "length": 190,
+        "isDummy": true
+      }
+    ]
+  }
+}

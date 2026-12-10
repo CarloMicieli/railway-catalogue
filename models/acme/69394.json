@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69394",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69394",
+    "description": {
+      "it": "Locomotiva elettrica E.656.541 (quinta serie). Livrea origine, Deposito di Napoli."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "5a serie",
+        "id": "trn:rolling-stock:b68c2fec-908a-426c-ad78-ac7aa0ee6bef",
+        "roadNumber": "E.656 541",
+        "livery": "blu/grigio",
+        "friendlyName": "Caimano",
+        "series": "5a serie",
+        "depot": "Napoli",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

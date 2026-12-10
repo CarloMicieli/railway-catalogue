@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4353",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4353",
+    "description": {
+      "it": "FS Set di due carrozze di 1° KL. tipo \"Gran confort 1985\" a salone di cui una \"AH\" nella livrea d'origine delle FS ep. V.\nLe carrozze \"Gran Confort 1985\" delle FS delle ordinazioni 1985 e 1988, immediatamente riconoscibili dalle precedenti per la\npresenza delle cannellatura di rinforzo sul tetto erano suddivise quasi equamente tra le tipologie a scompartimenti e a salone\ncon la medesima capacità (48 posti di 1° KL.) ma diversa disposizione interna. Tra le carrozze a salone due unità sono state attrezzate\nsin dalla costruzione per il trasporto disabili e classificate \"AH\" con una piccola riduzione dei posti a causa del maggior spazio\nnecessario per le carrozzine e con una estremità dotata di ritirata appositamente attrezzata.\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:d1bb6e35-34fd-4352-b172-9390c15ad68e",
+        "livery": "livrea d'origine",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "id": "trn:rolling-stock:2d81e27d-5ee5-4317-8c49-c71ee78edbea",
+        "livery": "livrea d'origine",
+        "series": "Gran Confort",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

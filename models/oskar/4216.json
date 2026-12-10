@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4216",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4216",
+    "description": {
+      "it": "Set di tre carri FS; 2 Gbhs di prima serie, livrea marrone e 1 Hbchs livrea marrone, tetto alluminio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhs",
+        "id": "trn:rolling-stock:0eae7e68-a676-4e80-bff7-57edd2ee06d9",
+        "roadNumber": "21 83 168 0 324 0 Gbhs",
+        "series": "Gbhs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gbhs",
+        "id": "trn:rolling-stock:097cf0fb-4a3b-47e9-a289-3e8876f9a715",
+        "roadNumber": "21 83 168 1 947-1 Gbhs",
+        "series": "Gbhs",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Hbchs",
+        "id": "trn:rolling-stock:a733210c-dd05-4a7f-9bf4-1d577f30a959",
+        "roadNumber": "21 83 212 6 000-0 Hbchs",
+        "series": "Hbchs",
+        "isDummy": true
+      }
+    ]
+  }
+}

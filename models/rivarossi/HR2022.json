@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2022",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2022",
+    "description": {
+      "it": "Locomotiva elettrica FS E.645 064 nella livrea castano/isabella con modanature"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:c10c4f1e-e735-4cb3-8933-810b30e02975",
+        "roadNumber": "E.645 064",
+        "livery": "castano/isabella con modanature",
+        "series": "2a serie",
+        "depot": "Milano",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

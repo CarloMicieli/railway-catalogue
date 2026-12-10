@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2937",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2937",
+    "description": {
+      "it": "FS, locomotiva elettrica E.636, 3a serie, senza gocciolatoi frontali, livrea Isabella, ep. V\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "TERZA SERIE",
+        "id": "trn:rolling-stock:6d522f9f-1bca-471c-99c0-ea0a0787cfaf",
+        "roadNumber": "E.636 378",
+        "livery": "isabella",
+        "series": "TERZA SERIE",
+        "depot": "Genova Brignole",
+        "length": 211,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

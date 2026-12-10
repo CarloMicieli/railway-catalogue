@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HRS2472",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HRS2472",
+    "description": {
+      "it": "Set di quattro elementi dell'ETR 450 nella livrea Bianco-Rossa composto da una unità BBPc motorizzata + unità BBP folle + due unità di testa BAC con fanali illuminati."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:ac4b983a-29a0-4197-bffc-6c0eafb58b59",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:5e2141f8-d778-4753-ab14-ce4f59345da5",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:2ccba313-3eb6-4832-b6d9-d261139816b6",
+        "series": "~",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "~",
+        "id": "trn:rolling-stock:9a222609-8e4b-46d0-8bd1-e4d856e97c48",
+        "series": "~",
+        "isDummy": false
+      }
+    ]
+  }
+}

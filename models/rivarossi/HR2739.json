@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2739",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2739",
+    "description": {
+      "it": "FS locomotiva Elettrica E.646 033 Ia serie, livrea castano/isabella, pantografi tipo 42U"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "1a serie",
+        "id": "trn:rolling-stock:7740e6c4-76a0-41c6-8c74-5535fbe5cdf3",
+        "roadNumber": "E.646 033",
+        "livery": "castano/isabella",
+        "series": "1a serie",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

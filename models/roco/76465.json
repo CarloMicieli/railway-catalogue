@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76465",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76465",
+    "description": {
+      "it": "Carro FS ad apertura telescopica tipo Shimmns, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Shimmns",
+        "id": "trn:rolling-stock:d0525bc8-6480-4a68-998a-f5a7fbdbb685",
+        "roadNumber": "31 83 466 8 069-3 Shimmns",
+        "series": "Shimmns",
+        "length": 138,
+        "isDummy": true
+      }
+    ]
+  }
+}

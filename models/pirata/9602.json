@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:privat",
+      "name": "Private railway"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:9602",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "9602",
+    "description": {
+      "it": "Set TUI Ferien Express composto da una carrozza Bcvmh TUI tetto crema e una DB Bctmh 257 blu e crema, ep. IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set TUI Ferien Express composto da una carrozza Bcvmh TUI tetto crema e una DB Bctmh 257 blu e crema, ep. IV-V",
+        "id": "trn:rolling-stock:6be993ca-02b7-4af8-bbe4-f848847ae1b5",
+        "series": "Set TUI Ferien Express composto da una carrozza Bcvmh TUI tetto crema e una DB Bctmh 257 blu e crema, ep. IV-V",
+        "length": 303,
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set TUI Ferien Express composto da una carrozza Bcvmh TUI tetto crema e una DB Bctmh 257 blu e crema, ep. IV-V",
+        "id": "trn:rolling-stock:1b4e9368-790c-4de2-93d5-d58fb3664fed",
+        "series": "Set TUI Ferien Express composto da una carrozza Bcvmh TUI tetto crema e una DB Bctmh 257 blu e crema, ep. IV-V",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:privat",
+        "seriesCode": "Set TUI Ferien Express composto da una carrozza Bcvmh TUI tetto crema e una DB Bctmh 257 blu e crema, ep. IV-V",
+        "id": "trn:rolling-stock:458204b1-da3b-4506-a1f4-e3665133950a",
+        "series": "Set TUI Ferien Express composto da una carrozza Bcvmh TUI tetto crema e una DB Bctmh 257 blu e crema, ep. IV-V",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

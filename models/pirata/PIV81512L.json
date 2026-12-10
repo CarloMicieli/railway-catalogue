@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PIV81512L",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PIV81512L",
+    "description": {
+      "it": "FS Set 2 carrozze MDVE conferenze + video in livrea rosso scuro, fascia grigia delle FS ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVE",
+        "id": "trn:rolling-stock:58ca511c-3b47-466b-97af-4818eee227b8",
+        "livery": "rosso scuro",
+        "series": "MDVE",
+        "length": 303,
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVE",
+        "id": "trn:rolling-stock:28a93a85-e4cd-4856-ab4d-06627c1e1462",
+        "livery": "rosso scuro",
+        "series": "MDVE",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1009",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1009",
+    "description": {
+      "it": "Locomotiva diesel FS D.341 4001 Ansaldo nella livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.341",
+        "id": "trn:rolling-stock:36ab80f6-7659-4b72-b7f0-b00452ce5722",
+        "roadNumber": "D.341 4001",
+        "livery": "castano/isabella",
+        "series": "D.341",
+        "depot": "Bari",
+        "length": 170,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

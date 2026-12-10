@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1641",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1641",
+    "description": {
+      "it": "Locomotiva a vapore FS Gr.640 019 con fanali elettrici non illuminati"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.640",
+        "id": "trn:rolling-stock:61276be5-19c2-4480-80ab-f4821eea5a22",
+        "roadNumber": "Gr.640 019",
+        "series": "Gr.640",
+        "depot": "Alessandria",
+        "length": 195,
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

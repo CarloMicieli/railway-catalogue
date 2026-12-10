@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50541",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50541",
+    "description": {
+      "it": "Carrozza FS a cuccette UIC-X tipo 1970 mista 1cl/2cl nella livrea rosso fegato/grigio beige, carenature ridotte, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "id": "trn:rolling-stock:f6759d0e-b990-4534-9f6b-a56f8f739195",
+        "roadNumber": "50 83 40-78 006-5 AcBc",
+        "livery": "rosso fegato/grigio beige",
+        "series": "UIC-X",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

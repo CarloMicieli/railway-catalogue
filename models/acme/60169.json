@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60169",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60169",
+    "description": {
+      "it": "Locomotiva elettrica E 645 055 di seconda serie in livrea castano e isabella, con cornici dei finestrini frontali di tipo metallico"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:728f700b-0669-4f54-9279-5d753e9c5db7",
+        "roadNumber": "E.645 055",
+        "livery": "castano/isabella",
+        "series": "2a serie",
+        "depot": "Reggio Calabria",
+        "length": 210,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

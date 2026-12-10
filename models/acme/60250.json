@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60250",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60250",
+    "description": {
+      "it": "Locomotiva diesel FS D 143 3019 \"Truman\""
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.143",
+        "id": "trn:rolling-stock:e0d27e8d-2599-4a1d-a98c-410eed6fcd31",
+        "roadNumber": "D.143 3019",
+        "livery": "verde",
+        "series": "D.143",
+        "depot": "Roma Trastevere",
+        "length": 149,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

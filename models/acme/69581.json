@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:69581",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "69581",
+    "description": {
+      "it": "Locomotore E 626.362 nello stato di servizio degli anni 80/90 con cassa modificata, porta metallica, finestrini a scorrimento verticale,\ncassa modificata, avancorpi ricostruiti e pantografi Tipo FS42\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.626",
+        "id": "trn:rolling-stock:38f84c98-052b-4c7e-8249-0a31bd30f227",
+        "roadNumber": "E.626 362",
+        "livery": "castano/isabella",
+        "series": "E.626",
+        "depot": "Napoli Smistamento",
+        "length": 172,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

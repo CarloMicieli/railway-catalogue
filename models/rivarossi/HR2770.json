@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2770",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2770",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 049, vetri triplex, senza smorzatori, pantografi tipo 52 curvi, livrea MDVC con tetto argento"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie navetta",
+        "id": "trn:rolling-stock:f465604a-85f0-4b59-b288-4e5c82b48892",
+        "roadNumber": "E.646 049",
+        "livery": "MDVC con tetto argento",
+        "series": "2a serie navetta",
+        "depot": "Livorno",
+        "length": 211,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

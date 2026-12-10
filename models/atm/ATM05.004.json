@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:ATM05.004",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "ATM05.004",
+    "description": {
+      "it": "FS Bagagliaio Postale e Messaggeri ad assi tipo UM24 serie 218 nella livrea grigio ardesia con residenza Torino Porta Nuova delle FS, ep. IV.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "218",
+        "id": "trn:rolling-stock:be1ee791-ead9-495d-8517-53b3e7dc79e9",
+        "livery": "grigio ardesia",
+        "series": "218",
+        "depot": "Torino Porta Nuova",
+        "isDummy": true
+      }
+    ]
+  }
+}

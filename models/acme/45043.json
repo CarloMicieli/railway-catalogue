@@ -1,0 +1,56 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45043",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45043",
+    "description": {
+      "it": "Set di tre carri \"Interfrigo\" FS isotermici bianchi, due con portellone piccolo ed uno con portellone grande"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Ibbehs / Ibbghps",
+        "id": "trn:rolling-stock:50f8857b-2824-4206-a407-466da88828c3",
+        "roadNumber": "03 83 824 3 037-9 Ibbehs",
+        "series": "Tipo Ibbehs / Ibbghps",
+        "length": 161,
+        "isDummy": true,
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Ibbehs / Ibbghps",
+        "id": "trn:rolling-stock:acb8f2c5-4f36-4650-82ef-a4535ed1720c",
+        "roadNumber": "03 83 824 3 062-7",
+        "series": "Tipo Ibbehs / Ibbghps",
+        "length": 161,
+        "isDummy": true,
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo Ibbehs / Ibbghps",
+        "id": "trn:rolling-stock:982aa864-6f64-4aec-bced-57b641362cd9",
+        "roadNumber": "03 83 823 6 096-4 Ibbehps",
+        "series": "Tipo Ibbehs / Ibbghps",
+        "length": 161,
+        "isDummy": true,
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

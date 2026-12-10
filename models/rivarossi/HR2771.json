@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2771",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2771",
+    "description": {
+      "it": "Locomotiva elettrica FS E.646 157, vetri di origine, smorzatori antiserpeggio e vomere, pantografi tipo 52 piani, livrea MDVC con tetto argento"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie navetta",
+        "id": "trn:rolling-stock:b7c36047-7583-41eb-89ba-1c952ec87306",
+        "roadNumber": "E.646 157",
+        "livery": "MDVC con tetto argento",
+        "series": "2a serie navetta",
+        "depot": "Milano Smistamento",
+        "length": 211,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

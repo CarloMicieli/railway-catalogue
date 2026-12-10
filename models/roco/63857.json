@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63857",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63857",
+    "description": {
+      "it": "Locomotiva elettrica FS E.636 210 (2a serie) nella livrea castano/isabella."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:fcc1b2be-6e7a-4acd-8706-ffd20c8b8dc7",
+        "roadNumber": "E.636.210",
+        "livery": "castano/isabella",
+        "series": "2a serie",
+        "depot": "Alessandria",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1121",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1121",
+    "description": {
+      "it": "Locomotiva diesel FS D.445 1039 di 2a serie con vomere, vetri piani nella livrea MDVC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "2a serie",
+        "id": "trn:rolling-stock:aef772f0-83ef-4c18-a7a6-b8f718266753",
+        "roadNumber": "D.445 1039",
+        "livery": "MDVC",
+        "series": "2a serie",
+        "depot": "Siena",
+        "length": 165,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

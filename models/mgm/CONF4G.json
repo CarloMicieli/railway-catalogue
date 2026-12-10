@@ -1,0 +1,58 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:mgm",
+    "name": "MGM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:mgm:CONF4G",
+    "manufacturerId": "trn:manufacturer:mgm",
+    "productCode": "CONF4G",
+    "description": {
+      "it": "Confezione 4 carri G FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo G",
+        "id": "trn:rolling-stock:2155bc98-ad1a-46de-a0fc-83e9ab2ec137",
+        "roadNumber": "???",
+        "series": "Tipo G",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo G",
+        "id": "trn:rolling-stock:6a49ee30-566b-429d-9212-f8865fb6de29",
+        "roadNumber": "???",
+        "series": "Tipo G",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo G",
+        "id": "trn:rolling-stock:c0622453-37c3-46c3-9e44-2f3752d96a88",
+        "roadNumber": "???",
+        "series": "Tipo G",
+        "isDummy": true
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo G",
+        "id": "trn:rolling-stock:5b3bcb22-540d-4ead-8761-a1d8a06e2588",
+        "roadNumber": "???",
+        "series": "Tipo G",
+        "isDummy": true
+      }
+    ]
+  }
+}

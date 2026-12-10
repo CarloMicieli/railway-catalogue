@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50924",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50924",
+    "description": {
+      "it": "FS carrozza letti Tipo T2s immatricolata presso le FS. Livrea blu TEN, ep V\n"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo T2s",
+        "id": "trn:rolling-stock:7d72b527-34fe-4789-bb11-01dab0657862",
+        "livery": "TEN",
+        "series": "Tipo T2s",
+        "length": 303,
+        "isDummy": true
+      }
+    ]
+  }
+}

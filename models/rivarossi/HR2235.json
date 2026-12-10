@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2235",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2235",
+    "description": {
+      "it": "Set composto da locomotiva elettrica FS E.652 003 e E.652 058"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.652",
+        "id": "trn:rolling-stock:4e02aeac-52cd-4ae3-a4b1-8878982d2ee7",
+        "roadNumber": "E.652 003",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.652",
+        "depot": "Verona",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E.652",
+        "id": "trn:rolling-stock:4550aa4d-5fd5-4144-bd73-fc205636834d",
+        "roadNumber": "E.652 058",
+        "livery": "grigio perla/blu orientale",
+        "friendlyName": "Tigre",
+        "series": "E.652",
+        "depot": "Verona",
+        "length": 206,
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:3304",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "3304",
+    "description": {
+      "it": "FS Carrozza Tipo 1951R di 2 classe (29-08 096-6 B), livrea grigio ardesia, marcatura\nuniforme UIC e logo FS, con contrassegni fumatori (seconda numerazione, per accrescere la composizione a 4 vetture), ep. IV\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1951R",
+        "id": "trn:rolling-stock:674c2d34-954e-4b2a-9d35-249785723ce8",
+        "livery": "grigio ardesia",
+        "series": "Tipo 1951R",
+        "length": 215,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

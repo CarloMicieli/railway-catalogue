@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1135",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1135",
+    "description": {
+      "it": "Locomotiva Diesel D 345 1088 vetri curvi livrea d'origine con vomere, Dep. Alessandria ep. IV. Presa decoder PLUX22. \nPotente motore a 5 poli, telaio in metallo, cassa in ABS, Arredo cabine riprodotto. Nuovo impianto elettrico, \nspeaker installato di serie, ventole sul tetto realmente funzionanti, illuminazione (interna della cabina. \nfanali anteriori e posteriori, terzo faro) funzionante. Tutte le funzioni luci comandabili in analogico tramite \nmicro interruttori e in digitale con funzioni decoder. Timone di allontanamento con porta gancio a norma NEM su \nentrambe le testate. Frontali configurabili con pancone modellistico/vomere chiuso/vomere aperto e porta gancio.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D.345",
+        "id": "trn:rolling-stock:bd51f2ee-11b0-4eb4-a51f-e42dc3169cf8",
+        "roadNumber": "D.345 1088",
+        "series": "D.345",
+        "depot": "Alessandria",
+        "length": 155,
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

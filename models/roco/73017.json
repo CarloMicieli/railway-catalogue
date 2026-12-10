@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:73017",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "73017",
+    "description": {
+      "it": "FS locotender Gr.875 045 ep.III"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr.875",
+        "id": "trn:rolling-stock:a384f438-731b-473c-a523-f8f5c88d855f",
+        "roadNumber": "Gr.875 045",
+        "series": "Gr.875",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

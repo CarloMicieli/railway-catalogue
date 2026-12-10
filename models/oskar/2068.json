@@ -1,0 +1,42 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2068",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2068",
+    "description": {
+      "it": "FS Coppia di automotrici tipo ALe 540 030 di 3° serie motorizzata senza modanature + Le 760 017 (non motorizzata) in livrea \ncastano isabella e rosso, con loghi fumatori alti e fanali automobilistici, nella versione dei primi anni 90, ep. IV-V. \nDep. Loc. Trieste. Presa decoder PluX22 (NEM658). Serie Limitata 350pz. Elettromotrice con doppia motorizzazione nascosta sotto \nl'arredo interno. \nInterni raffinati e illuminati di serie a led; illuminazione cabine di guida indipendente dal comparto viaggiatori. \nFrontali configurabili (chiusi o con mantice esteso, con fanali accesi o spenti – possibile anche in analogico grazie a microswitch nel vano decoder). \nPer il rimorchio stesse caratteristiche della motrice ma senza motorizzazione.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "id": "trn:rolling-stock:e5a05a4c-59aa-4900-8a59-5613ad66920c",
+        "roadNumber": "ALe 540 030",
+        "series": "ALe 540",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 760",
+        "id": "trn:rolling-stock:07dabc0f-4bc1-4088-9171-6a89847bef8e",
+        "roadNumber": "Le 760 017",
+        "series": "Le 760",
+        "isDummy": true
+      }
+    ]
+  }
+}

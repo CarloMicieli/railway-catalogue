@@ -1,0 +1,56 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4369",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4369",
+    "description": {
+      "it": "Set di 3 carrozze a 2 assi \"Corbellini\" 1947 di 3a classe per treni storici, livrea castano/Isabella, epoca V/VI"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1947",
+        "id": "trn:rolling-stock:995993b5-0086-450f-916d-5111cbce862e",
+        "livery": "castano/isabella",
+        "series": "Tipo 1947",
+        "length": 214,
+        "isDummy": true,
+        "serviceLevel": "THIRD"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1947",
+        "id": "trn:rolling-stock:706301a6-14af-46b0-84d8-a6d90a1234da",
+        "livery": "castano/isabella",
+        "series": "Tipo 1947",
+        "length": 214,
+        "isDummy": true,
+        "serviceLevel": "THIRD"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1947",
+        "id": "trn:rolling-stock:82fe9b73-75c8-4ae7-990e-35013de18dc4",
+        "livery": "castano/isabella",
+        "series": "Tipo 1947",
+        "length": 214,
+        "isDummy": true,
+        "serviceLevel": "THIRD"
+      }
+    ]
+  }
+}

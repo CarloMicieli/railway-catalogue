@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2033",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2033",
+    "description": {
+      "it": "FS Set comprendente una Aln 773 3550 + Ln 664 3536 nella livrea Azzurro/Beige/Rosso, delle FS ep. ep. IV.\nEdizione Limitata. Interfaccia Digitale PluX22. Illuminazione interna montata di serie.\n"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Aln.773",
+        "id": "trn:rolling-stock:bb81af80-6895-48f2-9372-73fa3c2ff53f",
+        "roadNumber": "Aln.773 3550",
+        "livery": "blu/beige",
+        "series": "Aln.773",
+        "isDummy": false
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln.664",
+        "id": "trn:rolling-stock:3198a062-f796-49e3-bfb0-6c31071c80cb",
+        "roadNumber": "Ln.664 3536",
+        "livery": "blu/beige",
+        "series": "Ln.664",
+        "isDummy": true
+      }
+    ]
+  }
+}

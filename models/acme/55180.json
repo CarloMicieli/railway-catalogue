@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55180",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55180",
+    "description": {
+      "it": "Set di due carrozze ÖBB formato da due tipo Bmoz/Bmz di cui una in livrea C1 e una in livrea arancio sanguigno/grigio ombra per il treno \"Adria Express\""
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Bmoz/Bmz",
+        "id": "trn:rolling-stock:c027e4c9-78a8-4fa1-aa37-89f5665901a4",
+        "roadNumber": "51 81 21-70 535-5 Bmoz",
+        "livery": "eurofima C1",
+        "series": "Bmoz/Bmz",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      },
+      {
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Bmoz/Bmz",
+        "id": "trn:rolling-stock:0253908c-c8d5-44a5-b659-cdea74a9a5cb",
+        "roadNumber": "51 81 21-70 521-5 Bmz",
+        "livery": "arancio sanguigno/grigio ombra",
+        "series": "Bmoz/Bmz",
+        "length": 303,
+        "isDummy": true,
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}
