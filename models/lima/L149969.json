@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:L149969",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "L149969",
+    "description": {
+      "it": "Set carrozza MDVE 1a classe + 2 carrozze MDVE 2a classe + bagagliaio nDU tipo X, livrea MDVE rosso/grigio loghi XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6afa056a-49bf-5fe3-8054-4eddc9650964",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 11-78 229-8 nA"
+      },
+      {
+        "id": "trn:rolling-stock:1c426ee9-62f6-54f5-9cb1-e373aef255ca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 493-8 nB"
+      },
+      {
+        "id": "trn:rolling-stock:fe0c6f42-0c80-59c3-b5ac-78c4c88a27bb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 609-9 nB"
+      },
+      {
+        "id": "trn:rolling-stock:ba88a2ee-239e-5e2a-b6e7-599182dcd359",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 91-78 084-0 nDU"
+      }
+    ]
+  }
+}

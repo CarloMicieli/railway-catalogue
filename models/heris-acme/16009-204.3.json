@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris-acme",
+    "name": "Heris/ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris-acme:16009-204.3",
+    "manufacturerId": "trn:manufacturer:heris-acme",
+    "productCode": "16009-204.3",
+    "description": {
+      "it": "Rosso fegato/grigio, logo XMPR, porte alluminio, predellini rib.li, carrelli 24"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6c152606-3966-5d02-bbcb-1a907717594f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 001-0 Bc"
+      }
+    ]
+  }
+}

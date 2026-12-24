@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3599-(1)",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3599-(1)",
+    "description": {
+      "it": "Grigio ardesia, carenature, porte dorate, triangoli bianchi su testate, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fc2dcc35-3a72-5687-9fdb-d1762710d163",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 163-9 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

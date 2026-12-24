@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62382",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62382",
+    "description": {
+      "it": "Livrea nera, telaio rosso, fanali elettrici, deposito Bolzano"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:99cc518c-e462-50c0-96f4-76b27c82faa0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E432",
+        "roadNumber": "E432 010",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

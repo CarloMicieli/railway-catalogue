@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70121",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70121",
+    "description": {
+      "it": "Z1 2a cl. ristrutt., IC grigio/azzurro/bianco, nuova griglia, senza pannello LED; “Frecciarossa” nuova livrea, set intermedia Business (carrozza 2) + intermedia Premium (carrozza 6) + intermedia Standard (carrozza 8)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fb037fac-7e46-5e81-a006-370cb95f56fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 968-2 I-TI B"
+      },
+      {
+        "id": "trn:rolling-stock:520d3e25-3a93-5728-bec1-97eaefb6e720",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500"
+      }
+    ]
+  }
+}

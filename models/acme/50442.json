@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50442",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50442",
+    "description": {
+      "it": "Bigrigio con filetti gialli, scritte con caratteri in Helvetica"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:19aa919e-9bbc-5261-b938-9533716fcaae",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ristorante/Self Service",
+        "roadNumber": "61 83 88-90 110-9 WR"
+      }
+    ]
+  }
+}

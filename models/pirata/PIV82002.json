@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PIV82002",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PIV82002",
+    "description": {
+      "it": "SV livrea beige/blu fasce rosse, porta frontale unica"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9d426f13-3d69-501c-8e29-3cac3b7407ed",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ADn 601"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2006",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2006",
+    "description": {
+      "it": "OM senza numerazione frontale, marmitta vecchio tipo, tromba lunga, anni ‘60"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a5026c8f-fa92-5e89-a9c4-9ffa6ff81372",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3236"
+      },
+      {
+        "id": "trn:rolling-stock:bd35391c-c070-5416-84bc-9b829e9e5d96",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3267"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:446917",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "446917",
+    "description": {
+      "it": "Grigio ardesia, seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1991",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d328bb5a-44a8-5913-ac9e-ef9f37a7a457",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "B 36686"
+      }
+    ]
+  }
+}

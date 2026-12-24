@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45153",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45153",
+    "description": {
+      "it": "Ferrovia Udine Cividale, I-FUC, set 3 carri Sgnss livrea blu, con carico di bramme"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:678017d1-d07c-5996-9a82-3220840eba9f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:5eeb628c-27c6-5af3-bef0-f0fb8bddd6aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:f537aeed-d413-52b2-90c9-33fee0441872",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

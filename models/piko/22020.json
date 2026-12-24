@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:22020",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "22020",
+    "description": {
+      "it": "MDVC 3a serie, 4 fanali, vomere, dep. Siena (22022 DCC Sound, 55930 DCC Sound + fumogeno)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1e7ef264-85f0-5bf3-97d9-c1663daf834e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D445",
+        "roadNumber": "D445 1112",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

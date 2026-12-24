@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70097",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70097",
+    "description": {
+      "it": "Set Intercity Giorno, GC ’70 ex scomparti 1a cl. + Z1 2a cl. ristrutturata, griglia modificata, livrea bianca fascia rossa, fascia grigia su finestrini, senza display"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:522607e4-c7d5-50ab-8b8e-9cbdb2211fe4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 500-5 I-TI A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:1960ba34-53d6-5559-bba3-23cf7f0a4b6d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 917-9 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

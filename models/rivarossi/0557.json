@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:0557",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "0557",
+    "description": {
+      "it": "Start set E321 + bagagliaio 2 assi + carrozza Corbellini, trasformatore, binari"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "STARTER_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "1986",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dfc99d36-2751-5ca9-b0af-823795928161",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E321",
+        "roadNumber": "E321 112",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

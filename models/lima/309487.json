@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309487",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309487",
+    "description": {
+      "it": "XMPR 2a classe tetto grigio senza fascia verde superiore"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1997",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0f58e61e-209f-5b17-9fc9-547bc3d694be",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 112-4 nB"
+      }
+    ]
+  }
+}

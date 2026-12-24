@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66166",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66166",
+    "description": {
+      "it": "Set due carri Tms FS RIV-EUROP a 2 assi"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2500dd95-06af-5cfc-8f03-22996fb36176",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "01 83 575 6 044-2 Tms"
+      },
+      {
+        "id": "trn:rolling-stock:b1aa6e3d-68b6-54ef-8468-54781961e92a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "01 83 575 6 413-9 Tms"
+      }
+    ]
+  }
+}

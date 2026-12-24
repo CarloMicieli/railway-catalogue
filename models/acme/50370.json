@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50370",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50370",
+    "description": {
+      "it": "Az 11000 prima classe, livrea verde vagone"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e9ff642-2db0-541e-9962-95b4103df1c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘31",
+        "roadNumber": "Az 11 008"
+      }
+    ]
+  }
+}

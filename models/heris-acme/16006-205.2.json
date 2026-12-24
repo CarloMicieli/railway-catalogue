@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris-acme",
+    "name": "Heris/ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris-acme:16006-205.2",
+    "manufacturerId": "trn:manufacturer:heris-acme",
+    "productCode": "16006-205.2",
+    "description": {
+      "it": "Rosso fegato/grigio beige, porte in lega, predellini ribaltabili, carrelli MD"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:289890ad-5570-55a7-ab92-e7d5ff22d707",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 212-3 Bc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1720",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1720",
+    "description": {
+      "it": "Blu/beige/rosso anni ‘80, mantice, motorizzata + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c0db00f2-4a41-5386-9cdb-5c3633ad2ca2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1409",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:eb01c637-af41-5b47-aa05-5d2455700869",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1416"
+      }
+    ]
+  }
+}

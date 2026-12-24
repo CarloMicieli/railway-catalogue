@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:mgm",
+    "name": "MGM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:mgm:3007",
+    "manufacturerId": "trn:manufacturer:mgm",
+    "productCode": "3007",
+    "description": {
+      "it": "Carro chiuso tipo F"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4d68633d-1427-5178-964e-c5322e264f55",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "Europ F 1147 319",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

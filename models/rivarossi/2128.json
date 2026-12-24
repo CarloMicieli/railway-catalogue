@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:2128",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "2128",
+    "description": {
+      "it": "Carro tramoggia Uas Ferruzzi"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d4fe3931-77d3-5fe2-97ae-c80368eaf168",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "21 83 097 0 103-3 Uas",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

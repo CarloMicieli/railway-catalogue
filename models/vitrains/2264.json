@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2264",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2264",
+    "description": {
+      "it": "Grigio azzurro/beige/rosso, fascia telaio corta (2764 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4c5b1b41-9f0e-5666-ab68-27f0264f309d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1514",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

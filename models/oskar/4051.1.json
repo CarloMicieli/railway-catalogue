@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4051.1",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4051.1",
+    "description": {
+      "it": "Carro pianale FS VRgmms di servizio marrone con pezze grigie"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:073e28ad-0f85-504e-a812-65ecd9716877",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "80 83 396 9 469-3",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

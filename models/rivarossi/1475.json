@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1475",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1475",
+    "description": {
+      "it": "Livrea verde, corrimani e fasce gialle, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:55800186-bf2f-5e8a-bf28-de194417e463",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E321",
+        "roadNumber": "E321 107",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "id": "trn:rolling-stock:d0d6fc98-0add-587d-98d1-1c4e4b792f41",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E322",
+        "roadNumber": "E322 107"
+      }
+    ]
+  }
+}

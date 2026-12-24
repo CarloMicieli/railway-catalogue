@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS00064",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS00064",
+    "description": {
+      "it": "Set carro Hg passo lungo, scritte “Gelati Motta” + camion frigrorifero FIAT"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c08c5bc0-0713-5338-9b79-a4953f0779dc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hg 309 538",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

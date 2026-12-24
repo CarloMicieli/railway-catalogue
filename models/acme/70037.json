@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70037",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70037",
+    "description": {
+      "it": "Set ALe 601 1a serie declassata + Le 780, XMPR FS Trenitalia, 2 testate verdi"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a9841587-be8a-51d9-84dc-cfae0f70a100",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 021"
+      },
+      {
+        "id": "trn:rolling-stock:b29c1b9b-05cd-56cf-8dbc-0768c15d89dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 780",
+        "roadNumber": "Le 780 005"
+      }
+    ]
+  }
+}

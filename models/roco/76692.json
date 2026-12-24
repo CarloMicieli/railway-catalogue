@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76692",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76692",
+    "description": {
+      "it": "Carro Msc FS Italia, Soc. An. Supertessile, grigio/nero, con garitta"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4db35775-3bde-54ce-a37d-d5aaf5660cd4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Msc. 902.829",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

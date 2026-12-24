@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55100",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55100",
+    "description": {
+      "it": "Set EN Thellò Parigi-Venezia, 2 cuccette Tipo X ‘82 tetto cannellato, vetri fissi, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c448440e-d80d-5329-980b-cf970c08d1db",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 510-8 I-FS Bc"
+      },
+      {
+        "id": "trn:rolling-stock:70374660-31a7-5f04-b63b-61dbfca9acab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 495-2 I-FS Bc"
+      }
+    ]
+  }
+}

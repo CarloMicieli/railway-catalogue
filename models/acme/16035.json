@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:16035",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "16035",
+    "description": {
+      "it": "Set 1a classe + mista 1a/2a classe + 2a classe, livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c57dc0dd-2a88-5a9b-a41c-f63942e6baae",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Y",
+        "roadNumber": "Az 23794"
+      },
+      {
+        "id": "trn:rolling-stock:86b4da8e-d400-5258-9cc5-9fcfd6bfe4e0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Y",
+        "roadNumber": "ABz 64799"
+      },
+      {
+        "id": "trn:rolling-stock:3ff0a3a6-aed4-5b1d-bd47-5ba27e9aac59",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Y",
+        "roadNumber": "Bz 45799"
+      }
+    ]
+  }
+}

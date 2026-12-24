@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "name": "ViTrains/Pi.r.a.t.a."
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains-pi-r-a-t-a:PIV83100",
+    "manufacturerId": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "productCode": "PIV83100",
+    "description": {
+      "it": "MDVC livrea pubblicitaria Volkswagen bianca telaio verde"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b4632edd-b00b-583b-b415-c2ed505f29bb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 2186 259-3"
+      }
+    ]
+  }
+}

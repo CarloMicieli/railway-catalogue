@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6518",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6518",
+    "description": {
+      "it": "Set 2 carri cisterna da 27m3 2 assi tipo Mop, uno con garitta, loghi Shell"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b45d62bb-1b3d-55b3-be41-b3f0466d1753",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 941 752",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:177044bd-6d86-54f6-a0bb-42d9b1c92691",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 941 420",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63117",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63117",
+    "description": {
+      "it": "TEE Lemano livrea rosso/beige, epoca IIIb"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5170d98d-e8ea-5e7d-9d15-943c563e7d6b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 448",
+        "roadNumber": "ALn 448 204"
+      },
+      {
+        "id": "trn:rolling-stock:1848f46e-54f7-5c95-98d4-5987c32e1326",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 442",
+        "roadNumber": "ALn 442 204"
+      }
+    ]
+  }
+}

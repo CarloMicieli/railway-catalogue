@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66497",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66497",
+    "description": {
+      "it": "Carro a pianale a carrelli Rlmmp FS, con carro armato Leopard 1A5"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5d12ba33-26ca-53fc-b1e9-43bbcf07a56c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "52 83 389 1 004-2 Rlmmp",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

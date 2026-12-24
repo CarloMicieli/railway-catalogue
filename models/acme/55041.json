@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55041",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55041",
+    "description": {
+      "it": "Set treno navetta, pilota npABDz a carrelli ex 2 assi + Corbellini ‘51R nBz 2a classe + Corbellini ‘51R nABz mista 1a/2a classe, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4255c20f-2c79-5e05-bfbe-7d48b88bfefd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "50 83 29-08 078-4 nBz"
+      },
+      {
+        "id": "trn:rolling-stock:b56bdc7e-cc92-5fd3-8b48-5eae51396cd9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "50 83 38-08 203-7 nABz"
+      },
+      {
+        "id": "trn:rolling-stock:9d9c13e8-db32-5130-a64f-814b07799d1f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "50 83 81-08 005-2 npABDz"
+      }
+    ]
+  }
+}

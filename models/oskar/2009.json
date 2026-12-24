@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2009",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2009",
+    "description": {
+      "it": "Set ALn 772 OM 4a serie + bagagliaio LDn 24 isabella telaio castano"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:05fef725-b9ec-5986-b254-46e40b66ab23",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3390"
+      },
+      {
+        "id": "trn:rolling-stock:99495d61-c336-5201-ad09-0d8be08589a7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 332"
+      }
+    ]
+  }
+}

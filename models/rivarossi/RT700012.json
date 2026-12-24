@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RT700012",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RT700012",
+    "description": {
+      "it": "Set due carri cisterna Mop551 BP grigio chiaro"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:41728e9a-16f8-50ea-9cf5-fda1d2d19326",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 585 104",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:de11b0b1-662a-5141-8ed6-f05b90472292",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 585 137",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50033",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50033",
+    "description": {
+      "it": "Livrea d’origine grigio fasce rosse, logo XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:966123bf-9db4-5096-b037-1f9336a0ce43",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ristorante/Self Service",
+        "roadNumber": "50 83 88-98 139-3 WR"
+      }
+    ]
+  }
+}

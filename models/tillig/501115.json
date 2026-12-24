@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:501115",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "501115",
+    "description": {
+      "it": "Carro chiuso FS Italia tipo G09 ex USTC, livrea rosso vagone"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e5cc3c07-decf-5e95-a4bc-ea3ee60be251",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo G e H",
+        "roadNumber": "H 379 126",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

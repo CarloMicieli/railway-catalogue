@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:timishoara",
+    "name": "Timishoara"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:timishoara:781",
+    "manufacturerId": "trn:manufacturer:timishoara",
+    "productCode": "781",
+    "description": {
+      "it": "Castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3acf39d8-4600-5c66-9766-466032c04675",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E624",
+        "roadNumber": "E 624 006"
+      }
+    ]
+  }
+}

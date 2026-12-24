@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3428",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3428",
+    "description": {
+      "it": "Carrozza Pilota 2 piani livrea MDVC logo FS inclinato, logo disabili, illlum. interna"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:af3e1092-453c-580f-af3e-11658b9283ac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 836-1 npBH"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3320",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3320",
+    "description": {
+      "it": "Carro pianale Rs marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:737ba854-1c22-5dcc-a7fe-55b53b692f02",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "11 83 390 0 696-7 Rs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6449",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6449",
+    "description": {
+      "it": "FS Laas “Transwaggon” livrea grigio scuro, con 4 furgoni Mercedes Sprinter"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:430a12ac-d677-5e7b-ae03-1fb26fe143eb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri trasporto auto/furgoni",
+        "roadNumber": "21 83 044 9 144-0",
+        "freightCarType": "AUTO_TRANSPORT_CARS"
+      }
+    ]
+  }
+}

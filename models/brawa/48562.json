@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48562",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48562",
+    "description": {
+      "it": "DRG ex FS, livrea argento, passo lungo"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d66229c6-f76e-50ed-977e-abf69180b9a3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgc 307 117",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

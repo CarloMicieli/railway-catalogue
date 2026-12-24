@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M-7103",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M-7103",
+    "description": {
+      "it": "Pianale a carrelli ex US-ATC, residuato bellico"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8e4e72c9-a66c-565b-a663-b3aa345a5471",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "Pcarz 677 326",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

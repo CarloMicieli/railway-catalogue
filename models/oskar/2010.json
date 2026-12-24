@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2010",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2010",
+    "description": {
+      "it": "OM 4a serie, respingenti argento, senza motorizzazione"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7277c683-6b61-5376-a283-ab260f2b4767",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3343"
+      }
+    ]
+  }
+}

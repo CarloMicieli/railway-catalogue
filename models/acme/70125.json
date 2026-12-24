@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70125",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70125",
+    "description": {
+      "it": "“Frecciarossa” nuova livrea, set intermedia Business (carrozza 4)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cff1d0c3-7373-5931-8be3-e9ea8a9be106",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500"
+      }
+    ]
+  }
+}

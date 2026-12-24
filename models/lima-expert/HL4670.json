@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL4670",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL4670",
+    "description": {
+      "it": "FS Trenitalia, livrea “Frecciargento 2” grigio/rosso, set 3 elementi intermedi (carrozza 2 1a classe + carrozza 3 1a classe/ristorante con pantografo + carrozza 6 2a classe con pantografo)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:52eefc9c-903f-5d12-a795-ea39ed332130",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 208-6"
+      },
+      {
+        "id": "trn:rolling-stock:ff8862d6-443f-526a-9c63-0de00b4174af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 308-4"
+      },
+      {
+        "id": "trn:rolling-stock:9f23dd4e-987d-5a5c-b603-d314a409381e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 608-7"
+      }
+    ]
+  }
+}

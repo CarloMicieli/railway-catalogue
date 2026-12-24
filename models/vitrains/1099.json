@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1099",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1099",
+    "description": {
+      "it": "Set pilota TE MDVC con intercomunicante + 2 carrozze MDVC 2a classe, livrea XMPR, logo Trenitalia verde/blu, con illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:56a5f636-33ba-5819-8d05-8389d3215764",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 539-7 nB"
+      },
+      {
+        "id": "trn:rolling-stock:b1c0713f-ede9-594e-a155-3ac5a06f678b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 314-4 nB"
+      },
+      {
+        "id": "trn:rolling-stock:0f053848-a583-5a7b-9209-dbfcb7c8417f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-79 850-4 npBD"
+      }
+    ]
+  }
+}

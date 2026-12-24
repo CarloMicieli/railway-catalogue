@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1075M",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1075M",
+    "description": {
+      "it": "FS Trenitalia livrea XMPR, motorizzato, interni semplificati"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:688cbbdb-2710-51a3-b53c-42c46fad8c8e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 501/502 “Minuetto”",
+        "roadNumber": "ME 079 / ALe 501 079"
+      },
+      {
+        "id": "trn:rolling-stock:12b37ec8-d3ef-5c2a-944c-fb16456e10cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 220",
+        "roadNumber": "Le 220 079"
+      },
+      {
+        "id": "trn:rolling-stock:69d76d4c-5fe8-5a8b-934f-86a8674167f6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 502",
+        "roadNumber": "ALe 502 079"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2148",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2148",
+    "description": {
+      "it": "finestrini Klein"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9c0198a6-5941-57f8-93c2-6a22f5b810b6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840"
+      }
+    ]
+  }
+}

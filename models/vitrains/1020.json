@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1020",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1020",
+    "description": {
+      "it": "Blu/beige/rosso anni ‘80 con mantice frontale, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1fbc3d2d-e8cf-55e7-a1d2-400f6fc55db5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1409"
+      },
+      {
+        "id": "trn:rolling-stock:2804d2a4-9b85-53f4-bf5f-2467889fc421",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1416"
+      }
+    ]
+  }
+}

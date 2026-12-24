@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50136",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50136",
+    "description": {
+      "it": "Castano/isabella, servizio internazionale, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f3d2097c-d8f2-5a2e-8c6d-734129d58365",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "ABz 64210"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:76668",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "76668",
+    "description": {
+      "it": "Carro Eanos FS logo inclinato, con telone a rete"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7d5e2c2c-a607-5680-85b0-4d4b43cfbec2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 246-7 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

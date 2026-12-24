@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2472",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2472",
+    "description": {
+      "it": "ETR 450 treno 4, set 4 elementi, 2 BAC di testa + intermedia BBP con pantografo + intermedia BBPc con pantografo e cucina, livrea di origine bianco/rosso, logo FS inclinato (HR2506 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6a5280e8-8301-57a7-a098-26dfb13052df",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.009 BAC",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:6e6b845e-e900-57a9-bf8c-a647e0f88b10",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.406 BBP"
+      },
+      {
+        "id": "trn:rolling-stock:08c50b55-3553-5e6f-802b-7e42e78b55ac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.453 BBPc"
+      },
+      {
+        "id": "trn:rolling-stock:38eb297f-db2b-5488-85a0-5ff020e53c7a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.010 BAC"
+      }
+    ]
+  }
+}

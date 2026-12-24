@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45859",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45859",
+    "description": {
+      "it": "Arancio fascia grigia, logo a televisore, “Lemano”"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0eacdf9c-9e96-515b-b9ca-644a394c9e38",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 021-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

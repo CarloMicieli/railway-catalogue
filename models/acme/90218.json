@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90218",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90218",
+    "description": {
+      "it": "Set “Palinuro Express” Milano-Sapri, 3 carrozze Gran Confort a scompartimenti + bagagliaio UIC-Z1, livrea blu con arcobaleno, esclusiva Model Center"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ebae4b69-0e70-5082-863f-da38af6bc64e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "-"
+      },
+      {
+        "id": "trn:rolling-stock:c8da663f-db69-5a90-a51d-90183fbabfd9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 054-9"
+      },
+      {
+        "id": "trn:rolling-stock:7dee1957-b665-5f47-9190-2ea920dd4f19",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 122-4"
+      },
+      {
+        "id": "trn:rolling-stock:f9c93b08-95bd-5467-b1e0-3f57a8293be0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 95-90 103-5"
+      }
+    ]
+  }
+}

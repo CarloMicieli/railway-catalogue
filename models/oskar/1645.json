@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1645",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1645",
+    "description": {
+      "it": "Fanali elettrici, vomere ripiegabile, cerchioni bianchi, storica"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:51d8f694-7e8e-52d3-9325-796f5d4ffbcd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 640",
+        "roadNumber": "640 148",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

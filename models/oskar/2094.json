@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2094",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2094",
+    "description": {
+      "it": "Set ALe 724 + Le 724, livrea MDVC con pubblicità KIMBO"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3f3d80ef-6876-5bbf-8b97-60d6ac9576eb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 724 e rimorchiate"
+      }
+    ]
+  }
+}

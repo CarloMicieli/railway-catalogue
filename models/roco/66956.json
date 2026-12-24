@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66956",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66956",
+    "description": {
+      "it": "Carro Ealos FS livrea verde XMPR"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c7d7fb9d-76e6-5d4e-ba5f-dade991bace7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 592 7 004-4 Ealos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

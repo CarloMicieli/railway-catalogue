@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64281",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64281",
+    "description": {
+      "it": "Carrozza a 3 assi di 2a classe livrea verde con garitta frenatore, ex DRG"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8dd2501c-5a58-5f3a-a861-48880a9708fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "Bycr 72.627"
+      }
+    ]
+  }
+}

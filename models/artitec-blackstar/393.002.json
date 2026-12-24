@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:artitec-blackstar",
+    "name": "Artitec/Blackstar"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:artitec-blackstar:393.002",
+    "manufacturerId": "trn:manufacturer:artitec-blackstar",
+    "productCode": "393.002",
+    "description": {
+      "it": "Carro a pianale a 6 assi tipo Poz FS Italia"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1baf8203-6322-5c55-980b-3b04ae65cc50",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "Poz 690 506",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

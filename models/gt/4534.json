@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4534",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4534",
+    "description": {
+      "it": "Complesso bicorrente continua/trifase"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f1fe5ab5-d803-5434-8090-fb75cb26eb75",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 026"
+      },
+      {
+        "id": "trn:rolling-stock:0b949c75-2420-5e88-8bc5-c9ff4652622a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 207"
+      }
+    ]
+  }
+}

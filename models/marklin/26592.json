@@ -1,0 +1,65 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    },
+    {
+      "id": "trn:railway-company:sbb-cff-ffs",
+      "name": "SBB CFF FFS"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:26592",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "26592",
+    "description": {
+      "it": "Set treno merci, loco da manovra 213 “Köf II” + 2 carri pianale Sammp a 6 assi + carro a sponde basse tipo P + carro chiuso tipo F + carro a 2 assi SBB con botti di vino"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "AC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:beea3c63-8d12-5f21-963e-150a83751355",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "213 915"
+      },
+      {
+        "id": "trn:rolling-stock:654a6320-43b8-5b52-96ae-5bdcb049ff92",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI"
+      },
+      {
+        "id": "trn:rolling-stock:ad3544e7-addf-5333-9b3c-f84d6e7d58cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI"
+      },
+      {
+        "id": "trn:rolling-stock:bb61b56a-f429-5697-b475-4a043580674f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "P 661 993"
+      },
+      {
+        "id": "trn:rolling-stock:58373cf2-992f-5ab6-8438-41f299dd41b4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "F 1136 339"
+      },
+      {
+        "id": "trn:rolling-stock:d891d6e1-4b48-5247-9777-151949b7e4d4",
+        "railwayCompanyId": "trn:railway-company:sbb-cff-ffs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "SBB 524 553"
+      }
+    ]
+  }
+}

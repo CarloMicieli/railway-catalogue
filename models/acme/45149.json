@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45149",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45149",
+    "description": {
+      "it": "Set 2 carri Rmmp ex Poz Tipo 1920, caricati con 4 coils ciascuno"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d6c4c41d-27be-5819-9c2a-bf006dbf9452",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 387 0 036-8 Rmmp",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:939d91de-84e9-5464-a0c4-dc9e3e9c1492",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 387 0 201-8 Rmmp",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

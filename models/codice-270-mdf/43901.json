@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:codice-270-mdf",
+    "name": "Codice 270/MdF"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:codice-270-mdf:43901",
+    "manufacturerId": "trn:manufacturer:codice-270-mdf",
+    "productCode": "43901",
+    "description": {
+      "it": "Set “Espresso 821 (829)”, cuccetta mista 1a/2a classe + 2 cuccette 2a classe Tipo ’59T risanate, livrea rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0ef99f6e-7bcb-5c3a-a1a0-704f10699b2a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "50 83 44-78 112-7 AcBc"
+      },
+      {
+        "id": "trn:rolling-stock:1fbd9ca0-9b5e-52c9-9e7e-b94a7707cf5a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 59-70 177-9 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:7b2ca2a1-8eef-55df-ae0c-07b08f8aebd6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 59-70 183-7 Bc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48325",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48325",
+    "description": {
+      "it": "Carro FS Ibes INTERFRIGO livrea argento"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4c2fa6a0-8c16-540f-80f0-d1d47b623036",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 802 6 738-5",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

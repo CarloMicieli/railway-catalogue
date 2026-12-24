@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3724",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3724",
+    "description": {
+      "it": "Tipo 1970T, livrea MDVE, serrande rosse, trasporto biciclette, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d0907fd3-dcb8-50dd-b0ff-43604972c1c4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 91-78 083-2 nDU"
+      }
+    ]
+  }
+}

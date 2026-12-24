@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:76381",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "76381",
+    "description": {
+      "it": "Carro FS grigio con fascia nera, con garitta, “SAIRO”"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b647eacf-ee5d-5f53-b536-9b9ac890a32a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "33 83 070 6 478-6",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

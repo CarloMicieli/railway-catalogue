@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70028",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70028",
+    "description": {
+      "it": "Set EuroStarCity Italia, BHR 2a cl./disabili/ristoro ex Z1 BH + 2a cl. ex tipo Z1, livrea bigrigia con fasce rosse, logo FS Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0dccc743-c2d5-52cb-84ca-0dded65e1a94",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 85-90 094-8 I-FS n"
+      },
+      {
+        "id": "trn:rolling-stock:f637beee-2b47-536b-b26f-3484967a0460",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 341-2 I-FS B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

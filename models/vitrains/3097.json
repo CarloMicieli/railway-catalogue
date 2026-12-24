@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3097",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3097",
+    "description": {
+      "it": "Carrozza 2 piani intermedia livrea XMPR, logo Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3a5e6ac3-d9e3-5ae7-aeaa-0b367b4c0ca3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 196-0 I-TI nB"
+      }
+    ]
+  }
+}

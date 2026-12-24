@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6600185",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6600185",
+    "description": {
+      "it": "Res livrea verde XMPR FS Trenitalia, con carico di bobine di filo metallico"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eff3bc99-af35-5400-9897-1e18513472a3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 393 6 022-0 Res",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

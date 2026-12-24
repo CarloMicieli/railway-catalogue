@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2015-3015",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2015-3015",
+    "description": {
+      "it": "automotrice presidenziale FIAT"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6c4c363f-0960-581c-b91d-f65587bb406e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1009"
+      }
+    ]
+  }
+}

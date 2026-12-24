@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6102",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6102",
+    "description": {
+      "it": "Set 2 carri Uagpps “Savona Silos spa” livrea marrone"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e2ae9fc3-04a9-5385-a5e4-43384d51555d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 280-3 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:ec18e9bd-6b64-5f79-b8c8-bef1a400a502",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 282-9 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

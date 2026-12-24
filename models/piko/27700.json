@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:27700",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "27700",
+    "description": {
+      "it": "Carro pianale FS con container da 40’ “G.T.S. Bari”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e0315b37-200c-5a56-aa29-520bc2c984fb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 032 0 303-6 Ks",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

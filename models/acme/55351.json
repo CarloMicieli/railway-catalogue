@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55351",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55351",
+    "description": {
+      "it": "Set “Postale”, UM 7000 Tipo 1907 + carro UFF, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fbf66f98-6609-5f76-9996-0bc1e74ea739",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "UM 7019"
+      },
+      {
+        "id": "trn:rolling-stock:57df2e87-cd1c-5a3f-9a6d-525774ab18aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "UFF 9051"
+      }
+    ]
+  }
+}

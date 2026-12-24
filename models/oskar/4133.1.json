@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4133.1",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4133.1",
+    "description": {
+      "it": "Carro porta container FS Sgns con container 40’ “Messina” arancione"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bda3dee1-9207-54b4-9811-b846b66ac116",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "35 83 455 7 241-8 Sgns",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

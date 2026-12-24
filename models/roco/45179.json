@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45179",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45179",
+    "description": {
+      "it": "XMPR PAX, fascia blu su finestrini, carrelli MD50"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1640a27b-0bf4-5c12-9de3-33aad3341de2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-80 003-3 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

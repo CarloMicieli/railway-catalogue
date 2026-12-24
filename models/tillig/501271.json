@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:501271",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "501271",
+    "description": {
+      "it": "Set 2 carri Eanos FS logo inclinato, un portello bianco, marcatura I-FS, con carico di rottami, esclusiva DOC Models"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b9dff00f-30d5-5be5-bda6-f7a29f6a8895",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 340-8 Eanos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:2edb94b0-d4a4-5647-9241-180b0e0bc928",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 729-2 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

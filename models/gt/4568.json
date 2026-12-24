@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4568",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4568",
+    "description": {
+      "it": "Grigio ardesia, nuova motorizzazione"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6644fac6-91b2-525f-87b7-b04e5dac156f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E623",
+        "roadNumber": "E 623 616"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55148",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55148",
+    "description": {
+      "it": "Set 2 UIC-X “Giubileo”, 1996R 160 km/h, porte a battente, tetto liscio, XMPR PAX fascia blu + 2000R 200 km/h, porte scorrevoli, tetto liscio, XMPR bianco telaio verde"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce3405f4-f497-542f-ac5d-aec276237fc6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X ricostruite",
+        "roadNumber": "61 83 22-72 906-1 I-TI B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:4356587b-15bb-510f-b57f-bd549bf5d25e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X ricostruite",
+        "roadNumber": "61 83 22-90 025-5 I-FS B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

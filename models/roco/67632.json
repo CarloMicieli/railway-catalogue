@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67632",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67632",
+    "description": {
+      "it": "Carro tipo E FS RIV EUROP marcatura UIC, parasala neri"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c8fb6d59-07f8-5f82-aa5f-57b48f35c6a7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 0 306-9 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

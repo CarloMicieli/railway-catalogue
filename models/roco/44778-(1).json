@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44778-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44778-(1)",
+    "description": {
+      "it": "Castano/isabella, mista 1a/2a classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:559ca103-3e9f-5cd3-9b0b-d029545be285",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "ABz 66508"
+      }
+    ]
+  }
+}

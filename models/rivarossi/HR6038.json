@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6038",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6038",
+    "description": {
+      "it": "Set 4 carri commemorativo 125 anni Gottardo, cisterna 2 assi FS + carro G + carro E + carro silos SBB-CFF-FFS"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ee18caf1-d45f-547f-a27e-b476f40234d7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "M[x] 501 712"
+      },
+      {
+        "id": "trn:rolling-stock:42734fa0-3992-50cc-b9b8-510b26b18106",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "G 47950"
+      },
+      {
+        "id": "trn:rolling-stock:f6304089-dfb9-58b1-9954-ba742b8e2ba5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "L 55342"
+      },
+      {
+        "id": "trn:rolling-stock:0dd25721-47b4-5686-9c1c-602fa4639260",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "D 75625"
+      }
+    ]
+  }
+}

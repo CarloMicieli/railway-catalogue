@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50104",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50104",
+    "description": {
+      "it": "Tipo P CIWL inox marcatura UIC CIWL, gest. FS, mantici di testa a soffietto"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:84de257b-5193-5e59-84b5-221e6521a5bb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4571 / 55 66 06-50 071-3",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

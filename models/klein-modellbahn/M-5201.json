@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M-5201",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M-5201",
+    "description": {
+      "it": "Carro Tms con copertura scorrevole FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ea71ba3f-7998-5676-9053-aa9b761ffe6f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "01 83 875 6 258-9 Tms"
+      }
+    ]
+  }
+}

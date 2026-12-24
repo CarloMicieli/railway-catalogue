@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:47403",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "47403",
+    "description": {
+      "it": "T2s ’82 XMPR Treno Notte, tetto grigio, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:69b54e27-bb8f-5234-968c-01bee7e3bf67",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:24535",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "24535",
+    "description": {
+      "it": "Carro FS aperto a 2 assi ex DRG, livrea gialla di servizio"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:18c545d6-4056-5a47-bfd6-4267b1f185d0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "R.L.F. n. 022 BA",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

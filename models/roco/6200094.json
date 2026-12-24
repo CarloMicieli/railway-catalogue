@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6200094",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6200094",
+    "description": {
+      "it": "CIcrz 30000 livrea verde vagone, terza classe"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1003e9d4-46cd-51b2-896d-a2a1641cdbde",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "CIcrz 30.685"
+      }
+    ]
+  }
+}

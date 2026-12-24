@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "name": "ViTrains/Pi.r.a.t.a."
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains-pi-r-a-t-a:PIV81509",
+    "manufacturerId": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "productCode": "PIV81509",
+    "description": {
+      "it": "Set pilota MDVC passante livrea XMPR tetto bianco + MDVC mista livrea pubblicitaria “Alto Adige” + MDVC 2a cl. livrea MDVC beige fasce arancio/viola, logo XMPR (PIV81509LD illuminazione interna, ganci con condotta elettrica)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:42350627-eee6-55b3-9e45-8b7ad2620e13",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-79 814-0 npBD"
+      },
+      {
+        "id": "trn:rolling-stock:73cd60ae-bf1e-5d48-9fa0-619799124261",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-79 111-3"
+      },
+      {
+        "id": "trn:rolling-stock:d1b6fe20-8c65-5067-b0e6-300cad9d80f9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 706-2 nB"
+      }
+    ]
+  }
+}

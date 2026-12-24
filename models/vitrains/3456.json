@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3456",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3456",
+    "description": {
+      "it": "Pilota 2a classe, nuova livrea Regionale Trenitalia verde/giallo/nero, illum., DCC"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:49cbf69d-5c71-5535-baf6-b6d943f068f9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "npBH 50 83 86-78 097-9 I-TI"
+      }
+    ]
+  }
+}

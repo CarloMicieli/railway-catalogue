@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70039",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70039",
+    "description": {
+      "it": "Le 480 declassata, livrea XMPR FS Trenitalia, testate bianche"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6c9f2810-10f1-5718-9464-f46cf87180a2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 480",
+        "roadNumber": "Le 480 005"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55130",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55130",
+    "description": {
+      "it": "Set “Rome Express”, letti CIWL Tipo U-Hansa, carenature, mantici + cuccette 2a classe FS Tipo ’59 livrea castano, carrelli 27 + DEV U50 SNCF 2a classe livrea verde (REE Modeles) + Tipo 1937 2a classe FS livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d025d1e3-3da3-5c54-8b2d-b970c1f3fe2c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4603",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:ff7db97c-3255-53f1-94cc-ee3ae600abf4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "Bcz 33912",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:5d773539-c092-5935-8b2e-a5b6b4ae72f6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "B10 myfi 53068",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:abfc0cf3-8534-51af-9595-19efce8c4c25",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "Bz 32191",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

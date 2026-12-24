@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40002",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40002",
+    "description": {
+      "it": "Pvz (Uai) per trasporti eccezionali Carrelli tipo ORE"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ad7ceeab-015a-5dd9-8874-d2d7a79df981",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "Pvz 697 904",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

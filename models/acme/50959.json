@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50959",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50959",
+    "description": {
+      "it": "XMPR Treno Notte Class FS Trenitalia, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8ff30c3e-5695-5f6d-b99a-43a290faabbf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 70-71 471-8 I-FS WLAbm",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

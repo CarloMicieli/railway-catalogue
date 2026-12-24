@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3564",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3564",
+    "description": {
+      "it": "TEN blu fascia bianca logo a televisore, carenata, tetto grigio, carrelli MD M4"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1997",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:712173e7-7e94-521b-b190-9cb80bb7ad12",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-71 326-2 / 4756",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

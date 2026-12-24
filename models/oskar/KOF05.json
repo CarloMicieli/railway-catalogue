@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:KOF05",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "KOF05",
+    "description": {
+      "it": "Treno Azzurro, set 2 Az 13000 + 2 Bz 33000"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:378ff4ce-9c67-5676-b343-008d666fdeb6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 13022"
+      },
+      {
+        "id": "trn:rolling-stock:da7c5289-80e6-51a0-a038-8ec0da821981",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 13029"
+      },
+      {
+        "id": "trn:rolling-stock:477e7e4b-490e-5253-a211-f5498c7e315a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 33790"
+      },
+      {
+        "id": "trn:rolling-stock:9eb96fc2-9ae8-5451-89d0-c337a166387b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 33627"
+      }
+    ]
+  }
+}

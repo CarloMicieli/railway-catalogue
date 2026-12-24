@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:568601",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "568601",
+    "description": {
+      "it": "Carrozza a carrelli 3a classe tipo C4 ex KPEV con garitta, livrea verde"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ed8aab00-cd57-5c71-90ef-d14d6c9cb570",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "Czcr 74.015"
+      }
+    ]
+  }
+}

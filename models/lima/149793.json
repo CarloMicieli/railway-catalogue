@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149793",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149793",
+    "description": {
+      "it": "Set ETR 401 livrea XMPR 4 elementi, motore G"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Modello in scala 1:100"
+    },
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2ed5a03e-db03-5cf6-aa26-fe6b587e268e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 401",
+        "roadNumber": "ETR 401"
+      }
+    ]
+  }
+}

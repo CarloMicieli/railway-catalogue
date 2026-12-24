@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45084",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45084",
+    "description": {
+      "it": "Laadgrs a 2 elementi, FS Trenitalia, verde XMPR, sponde alluminio, senza volantino"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:acac8796-8dc5-58d9-8a27-07827053183b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri trasporto auto/furgoni",
+        "roadNumber": "21 83 430 1 012-8",
+        "freightCarType": "AUTO_TRANSPORT_CARS"
+      }
+    ]
+  }
+}

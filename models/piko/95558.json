@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95558",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95558",
+    "description": {
+      "it": "Cisterna ‘GINOCCHIO’ a 2 assi FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d3531406-9547-5886-9717-7386d1eec2fe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 715 1 119-3 Z",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

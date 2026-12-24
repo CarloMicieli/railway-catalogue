@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4553",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4553",
+    "description": {
+      "it": "Costruzione FIAT MARELLI"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:68944160-33b5-5198-b1d7-f672baf2c292",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 883",
+        "roadNumber": "Le 883 013"
+      },
+      {
+        "id": "trn:rolling-stock:5a025795-c150-5242-9b49-460dad4261bd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 883",
+        "roadNumber": "Le 883 016"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:5001",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "5001",
+    "description": {
+      "it": "Livrea castano/isabella/sabbia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a474ef2e-7774-5bdc-985d-9808d5563daa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 324"
+      }
+    ]
+  }
+}

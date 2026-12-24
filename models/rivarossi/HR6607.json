@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6607",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6607",
+    "description": {
+      "it": "Set 2 carri cisterna da 27m3 tipo M3 noleggiati Mobil, uno con garitta"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c5cf73d5-2d5e-5e4b-b5a2-0716f5c4d795",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "M3 5941 512",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:07b33fff-eae1-5f1f-b702-ec176196ab94",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "M3 5941 215",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

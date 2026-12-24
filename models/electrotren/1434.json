@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:1434",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "1434",
+    "description": {
+      "it": "Carro pianale FS con 2 container “Fiat” e “Tarros”"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1f51595d-861d-5420-9e1a-11abd7cf213f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "01 83 330 0 148-3",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

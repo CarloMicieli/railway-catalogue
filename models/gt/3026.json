@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:3026",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "3026",
+    "description": {
+      "it": "Rimorchiate LDn 24 330"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c0f79471-e246-5d5d-bed8-2d9344a8b4d4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 330"
+      }
+    ]
+  }
+}

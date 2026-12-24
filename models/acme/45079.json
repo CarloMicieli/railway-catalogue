@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45079",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45079",
+    "description": {
+      "it": "Set 2 carri Interfrigo immatricolati FS, livrea azzurra, telaio nero, logo moderno blu/azzurro, fiancate lisce"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d2a92fbc-fc51-5631-a083-69dcdef25007",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "14 83 089 1 500-5 Ibfls",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:500e71c4-6380-5ffa-b6a1-c46e8e97e880",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "14 83 089 1 503-9 Ibfls",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

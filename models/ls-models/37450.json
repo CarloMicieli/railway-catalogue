@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:37450",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "37450",
+    "description": {
+      "it": "Set 2 carri Habis corti, marrone/alluminio, logo TV, con/senza volantino"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fffe7988-50f7-5f57-b754-c73ce5d3750c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a carrelli",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

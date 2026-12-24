@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:16015",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "16015",
+    "description": {
+      "it": "XMPR Treno Notte Excelsior, finestrini modificati"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cdfe051c-16e9-5e32-9325-48de49dc7219",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 78-90 011-1 WLABm",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

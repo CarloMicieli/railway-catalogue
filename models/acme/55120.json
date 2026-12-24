@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55120",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55120",
+    "description": {
+      "it": "Set 2 carrozze Eurofima 1a + 2a classe livrea XMPR InterCity Plus"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f7476179-acb8-5282-a728-6bcca9ce1a35",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 19-90 010-5 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:25d5ea04-b359-562e-8c11-d0f064c2385a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 034-1 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

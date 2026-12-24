@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:3045",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "3045",
+    "description": {
+      "it": "Carro tipo L con cassone in lamiera"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1998",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d43eb754-6ac3-540d-9a39-e38b0be8ad1f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 496 943",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

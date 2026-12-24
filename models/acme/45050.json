@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45050",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45050",
+    "description": {
+      "it": "Set 2 carri Mv trasporto vino FS, società ERMEWA, grigio, tetto alluminio"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:73ea1757-a064-502d-961e-ad6335086ff7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo M trasporto vino",
+        "roadNumber": "Mv 549 707",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:94b6a7de-ecc6-5b8f-8b41-d06fe73754a4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo M trasporto vino",
+        "roadNumber": "Mv 549 710",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

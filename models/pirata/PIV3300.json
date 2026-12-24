@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PIV3300",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PIV3300",
+    "description": {
+      "it": "Carro pianale Rs marcatura UIC, con carico di pala meccanica New Holland"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ff75093c-4f28-52cb-ba43-ec8421652a5e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 390 0 223-6 Rs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

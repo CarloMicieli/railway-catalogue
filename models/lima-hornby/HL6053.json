@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-hornby",
+    "name": "Lima/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-hornby:HL6053",
+    "manufacturerId": "trn:manufacturer:lima-hornby",
+    "productCode": "HL6053",
+    "description": {
+      "it": "Set 2 carri E con carico di carbone, invecchiati"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0afa070d-d3f9-5b6d-8f8e-56f0b7e6fcd8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 507 0 007-9",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:8b059ef8-b857-5284-8be2-ada43d824330",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 501 4 798-2",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

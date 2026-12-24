@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66176",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66176",
+    "description": {
+      "it": "Set 3 carri cisterna “TRASFEIMER” trasporto gas, livrea bianca fascia arancio, epoca V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e92522ec-4927-5232-ad10-8ca0e0bd5b48",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 781 6 429-1 Zags",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:263b34dd-b58b-538d-ac6d-a7c7aedd8ece",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 781 6 432-5 Zags",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:215e8240-2c2b-5b86-a9d8-4a809737cb18",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 781 6 435-8 Zags",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

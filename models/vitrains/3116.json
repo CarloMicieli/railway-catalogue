@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3116",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3116",
+    "description": {
+      "it": "Pilota TD XMPR Trenitalia logo verde/rosso, revamping, SCMT, illum. interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:685b661b-4c9b-5735-92d1-d36fef98ecb5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-86 330-8 npBD"
+      }
+    ]
+  }
+}

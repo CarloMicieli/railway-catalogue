@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:laser",
+    "name": "Laser"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:laser:1075-06",
+    "manufacturerId": "trn:manufacturer:laser",
+    "productCode": "1075-06",
+    "description": {
+      "it": "Carro interfrigo, base Brawa"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3f20e4bf-344a-58b1-bbc9-78b0976010d1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 801 7 922-6 Ibces",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

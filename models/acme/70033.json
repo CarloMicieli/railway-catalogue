@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70033",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70033",
+    "description": {
+      "it": "Set treno prove Alta Velocità, 2 ALe 601 1a serie AV (motorizzata + folle), vetri frontali grandi, una con vetri Triplex, livrea verde/grigio, antenne sperimentali"
+    },
+    "scale": "H0",
+    "epoch": "IIIb/IVa",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d94066fb-d180-5afe-9346-27559789da11",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 008"
+      },
+      {
+        "id": "trn:rolling-stock:0bd543e7-962b-502f-be41-71980ea702af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 010"
+      }
+    ]
+  }
+}

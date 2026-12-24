@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-12.008-B",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-12.008-B",
+    "description": {
+      "it": "Carro Elo-v (ex LLk tipo 1959) a sponde alte, sopralzo a griglie"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:38f798ef-540d-59ca-90a6-fd0ea11ce115",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 513 6 000-1 Elo-v",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51291",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51291",
+    "description": {
+      "it": "Grigio ardesia, porte in lega, carrelli MD50"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6cb63032-523e-5a9b-8dfa-bcbdac69e709",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-70 926-2 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

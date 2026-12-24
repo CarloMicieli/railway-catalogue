@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40231",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40231",
+    "description": {
+      "it": "Carro Sggnss FS con 2 container 30’ Intermodal Trasporti"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f575fa15-838d-5cbb-ada4-3b1044ee4d8b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6191-6 I-TI Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

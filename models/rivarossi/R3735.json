@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3735",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3735",
+    "description": {
+      "it": "Set 4 Corbellini grigio ardesia (2 a 2 assi + 2 a carrelli)"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c8eb6088-66f9-5b24-bdeb-fd037009879f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bi 35563"
+      },
+      {
+        "id": "trn:rolling-stock:bd8d9abe-a305-567a-adce-c92fc7fae838",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bi 35672"
+      },
+      {
+        "id": "trn:rolling-stock:36c68d11-b8c7-5a4b-9447-7877bf9e583b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34706"
+      },
+      {
+        "id": "trn:rolling-stock:e86d5d62-9335-56cc-a4a6-fadd48918aa2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34732"
+      }
+    ]
+  }
+}

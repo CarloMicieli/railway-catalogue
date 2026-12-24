@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3014",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3014",
+    "description": {
+      "it": "Carrozza 2 piani intermedia livrea MDVC logo FS televisore tetto grigio"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:318baa5a-4165-5199-831e-9524489b5b7f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 032-7 nBz"
+      }
+    ]
+  }
+}

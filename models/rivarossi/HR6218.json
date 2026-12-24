@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6218",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6218",
+    "description": {
+      "it": "Carro cisterna delle FS, blu scuro"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a187ba24-9e6a-5e89-9e88-a3f0ca82aebd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 788 0 024-1 Zaes",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

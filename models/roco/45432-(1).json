@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45432-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45432-(1)",
+    "description": {
+      "it": "Livrea bandiera, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dbf16f30-9201-5c67-af9a-b114151e2268",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ristorante/Self Service",
+        "roadNumber": "50 83 88-98 020-5 WR"
+      }
+    ]
+  }
+}

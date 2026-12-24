@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R2191",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R2191",
+    "description": {
+      "it": "Set due carri cisterna a due assi FS Italia, con logo Shell"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8a06ab09-a320-5bcf-af8d-214a690ee988",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 551 117 P",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:26c8ba9d-789e-56c2-bbd6-40115dc181a3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 551 132 P",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

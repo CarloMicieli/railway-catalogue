@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50250",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50250",
+    "description": {
+      "it": "Grigio ardesia, finestrini Klein, testate con mantici, carrelli 24"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ab1c7cde-2af7-5b4d-bdb3-79378bdb54b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 19-38 025-1 Az",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

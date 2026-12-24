@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2054",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2054",
+    "description": {
+      "it": "ALn 556 motorizzata+ folle stato di origine, castano/isabella, fascia rossa, respingenti piccoli, radiatori frontali"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f4c414c1-08d6-51be-8ec7-e76b013b9a99",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56 / ALn 556 Breda"
+      }
+    ]
+  }
+}

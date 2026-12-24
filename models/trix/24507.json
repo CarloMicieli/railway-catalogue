@@ -1,0 +1,83 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trix",
+    "name": "Trix"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trix:24507",
+    "manufacturerId": "trn:manufacturer:trix",
+    "productCode": "24507",
+    "description": {
+      "it": "Set otto carri ultraribassati tipo Saadkms per trasporto camion, livrea verde XMPR, logo FS Trenitalia, ep. V + otto camion con bilico ‘FERCAM’ + ‘TRANS ALBERT’ + TRANS BOZEN LOGISTIK’ + ‘GRUBER LOGISTIC’"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6c5e0938-5795-51e8-8f77-a42cb409dd8f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 941-1",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:a3eba1e3-ddd1-55eb-be3c-534e415a0c46",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 944-5",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:e92f24cb-21fd-5139-935e-bdc8a2dd8818",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 945-2",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:f513e0c0-dea8-5309-88c2-85ff9f9fae6b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 946-0",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:3adc38b9-a066-536e-94f4-d3522d49091a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 949-5",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:c003f70e-4a09-5425-afaa-41ebd0a795c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 972-6",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:6492e5de-87e0-545a-910e-27d0709863c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 987-4",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:52dfd3b9-a6b7-5b2f-9070-a84ab1bfd86a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 989-0",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

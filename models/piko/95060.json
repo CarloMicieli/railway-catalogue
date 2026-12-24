@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95060",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95060",
+    "description": {
+      "it": "Carro refrigerante a 2 assi tipo Hg FS argento"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:71290a81-34b8-599d-8a2b-fa2b96e80688",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hg 300 983",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46199.2",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46199.2",
+    "description": {
+      "it": "Carro FS cisterna gas “SO.GE.TANK” 120m³"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f4d3b03c-7d22-5835-9772-2dca92a32ff7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 781 6 107-3 Zagkks",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

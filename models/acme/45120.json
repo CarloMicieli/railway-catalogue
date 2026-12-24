@@ -1,0 +1,55 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45120",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45120",
+    "description": {
+      "it": "Set carro F con garitta, passo lungo, aeratori singoli + carro frigo Hg con pubblicità Cinzano + carro pianale tipo P con carico di motore + carro trasporto vino M con garitta Ermewa"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3b33de0e-783b-5db9-a82d-6fc9ec552623",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "F 1 116 438",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:20e6cb44-ba2c-5b5c-90e1-f1d96d6fee4c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "Hg 546 501",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:afecda9f-996a-5305-a52c-ea5c357f5161",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "P 660 560",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:08ac51c6-29ea-572f-a1c5-a28c03af2a75",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "Mv 549 818",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

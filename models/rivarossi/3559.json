@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3559",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3559",
+    "description": {
+      "it": "Grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:559cb251-8ee8-5f8b-89ae-34c65bd28167",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "51 83 29-70 221-2 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

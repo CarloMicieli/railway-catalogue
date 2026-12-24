@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70007",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70007",
+    "description": {
+      "it": "Set \"125 Jahre Gotthard\" Cisalpino, locomotiva elettrica E484 + 2 carrozze Z 1a classe + carrozza ristorante, livrea grigia fascia blu, serie limitata"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3d2eb2e8-e3fd-50b2-9f80-e96dd923e722",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E484",
+        "roadNumber": "E 484 013 SR"
+      },
+      {
+        "id": "trn:rolling-stock:fe123758-3d53-5551-a7b1-a24c4b6d373a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 191-3 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:714583da-8425-5774-884b-a269be65159c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 171-5 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:8f8dff93-fba4-5f67-bb7f-75c8b19e343f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 88-90 108-3 WR"
+      }
+    ]
+  }
+}

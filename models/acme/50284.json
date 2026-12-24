@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50284",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50284",
+    "description": {
+      "it": "ABCz 61000 1a, 2a e 3a classe, livrea verde vagone"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5ec60931-caa3-5b56-8e8f-ba98b1bf2214",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "ABCz 61005"
+      }
+    ]
+  }
+}

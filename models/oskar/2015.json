@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2015",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2015",
+    "description": {
+      "it": "OM, fascia rossa, trombe corte, Fondazione FS"
+    },
+    "scale": "H0",
+    "epoch": "III/VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:abfef33e-c91d-5870-a80e-d338526758d6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3265"
+      }
+    ]
+  }
+}

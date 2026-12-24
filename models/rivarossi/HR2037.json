@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2037",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2037",
+    "description": {
+      "it": "Castano/isabella, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "III/IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:99217228-df10-54c1-8634-0be1830411eb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1202"
+      },
+      {
+        "id": "trn:rolling-stock:a36c8900-cba6-53b9-a692-6c162a415a1b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1216"
+      }
+    ]
+  }
+}

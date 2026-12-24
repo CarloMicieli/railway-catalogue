@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2501",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2501",
+    "description": {
+      "it": "Set E444 blu/grigio senza modanature, dep. Roma S. L. + E656 IV serie livrea blu/grigio, dep. Torino Sm., con smorzatori, entrambe motorizzate"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7363ed97-8b6f-58eb-a4e6-02e2bd86cf54",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444",
+        "roadNumber": "E444 025"
+      },
+      {
+        "id": "trn:rolling-stock:577b99c7-af9a-541e-870d-8ca4eb0f2b85",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 179"
+      }
+    ]
+  }
+}

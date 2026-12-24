@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:jouef-hornby",
+    "name": "Jouef/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:jouef-hornby:HJ6033",
+    "manufacturerId": "trn:manufacturer:jouef-hornby",
+    "productCode": "HJ6033",
+    "description": {
+      "it": "Carro frigo FS trasporto pesce livrea argento logo inclinato, Hobby Line"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:920859ff-f1e7-523d-bc62-394c2af1f022",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "01 83 802 6 396-4",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

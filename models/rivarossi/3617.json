@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3617",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3617",
+    "description": {
+      "it": "Grigio ardesia con comparto ristoro, logo FS Italia ovale"
+    },
+    "scale": "H0",
+    "epoch": "IIIb/IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1997",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7dee688b-e206-5011-b294-785dba01f4fe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Bz 45281"
+      }
+    ]
+  }
+}

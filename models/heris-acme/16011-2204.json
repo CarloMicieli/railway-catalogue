@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris-acme",
+    "name": "Heris/ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris-acme:16011-2204",
+    "manufacturerId": "trn:manufacturer:heris-acme",
+    "productCode": "16011-2204",
+    "description": {
+      "it": "Set Treno Notte XMPR, cuccetta X Tipo ’68 carrelli 24 + cuccetta X Tipo ’68 carrelli MD porte alluminio + letti T2s carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c9eb32b0-69d4-5e7e-bbfa-c108a1578c27",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 010-1 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:2f8fd2de-5b96-55a0-a4a1-d525784145d4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 205-9 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:a85227c6-40ed-504d-8c1a-0586611f1a61",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 75-71 519-9 WLABm"
+      }
+    ]
+  }
+}

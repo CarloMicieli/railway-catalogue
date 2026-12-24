@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:3045",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "3045",
+    "description": {
+      "it": "OM CGE"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:20944b95-c7df-5f5e-857f-7d63768f7d3f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 880",
+        "roadNumber": "Le 880.006"
+      }
+    ]
+  }
+}

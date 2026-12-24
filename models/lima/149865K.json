@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149865K",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149865K",
+    "description": {
+      "it": "Set 3 carrozze a carrelli Bz 34700 grigio ardesia, una attrezzata per treni navetta, serie speciale Modeltreno"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c8d83430-0c3b-5bc8-8d41-4d8eff5a88eb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "50 83 29-08 507-2 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:4f72287e-f5b4-5735-a9db-db3085df0cfd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "50 83 29-08 047-7 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:c492d8d2-82e8-5cdf-b1ec-699f4715e027",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "50 83 29-08 096-6 nB"
+      }
+    ]
+  }
+}

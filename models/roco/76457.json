@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76457",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76457",
+    "description": {
+      "it": "Hbbillns FS Mercitalia Rail, livea verde XMPR"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9e998086-b13a-5126-b806-0d8b80faabff",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a 2 assi",
+        "roadNumber": "21 83 245 9 256-5 Hbbillns",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45012",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45012",
+    "description": {
+      "it": "Set 2 carri Sggnss FS, con container 25’ IBC Bulk + “R” e Bulkhaul + VOS Logistics"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:203e712a-746d-58ec-b767-e2581c48d372",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "35 83 457 6 241-5 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:52cec39c-d9e1-54ab-9239-95a9e93a2168",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "35 83 457 6 916-2 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

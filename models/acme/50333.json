@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50333",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50333",
+    "description": {
+      "it": "XMPR InterCity Plus, carrelli grigi, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:df1a5274-bafa-56f6-aac8-adb8a6d0f4d8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 141-4 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

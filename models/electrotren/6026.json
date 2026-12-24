@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:6026",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "6026",
+    "description": {
+      "it": "Carro porta auto FS “SITFA” grigio con carico di 8 auto “Nuova Mini”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c1804974-8438-5bf3-8dfa-c360e0501163",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri trasporto auto/furgoni",
+        "roadNumber": "43 83 425 4 334-3",
+        "freightCarType": "AUTO_TRANSPORT_CARS"
+      }
+    ]
+  }
+}

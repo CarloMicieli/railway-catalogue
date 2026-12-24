@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4011.1",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4011.1",
+    "description": {
+      "it": "Carro pianale FS Rgmms con 2 container-cisterna “Seaco”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fa2661a1-d39f-5e91-b4e1-8b3f097d438d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 9 294-5",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

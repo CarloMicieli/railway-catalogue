@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:24639",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "24639",
+    "description": {
+      "it": "Carro Shimmns verde XMPR logo FS Mercitalia Rail, CH-MIR, telone aperto"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5d5f867c-d602-5c09-a638-023860703753",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri telonati",
+        "roadNumber": "33 85 466 8 012-9",
+        "freightCarType": "SLIDE_TARPAULIN_WAGON"
+      }
+    ]
+  }
+}

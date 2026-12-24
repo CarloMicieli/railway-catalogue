@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40305",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40305",
+    "description": {
+      "it": "Riscaldo Vrz in livrea grigio ardesia, carrelli castano"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d7b438fd-baea-513b-8792-dabe674ea7bd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "CARRI RISCALDO / GENERATORI"
+      }
+    ]
+  }
+}

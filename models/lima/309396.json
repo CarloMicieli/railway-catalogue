@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309396",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309396",
+    "description": {
+      "it": "Grigio ardesia riscaldamento elettrico, seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8daaa698-cd68-5834-906b-8e5d48146ff9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "BI 35563"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3094",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3094",
+    "description": {
+      "it": "MDVC beige/arancio/viola 1a/2a classe, fascia 1a cl. grande, illuminaz. interna"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:21a057c7-3f3b-5a96-9f00-8ed58091f98e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-79 108-9 nAB"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M8104",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M8104",
+    "description": {
+      "it": "Carro Vsr FS trasporto scorie dep. Firenze"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8bc17911-6ecb-5b4f-b6ea-43f559e8af66",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "30 83 537 1 692-8 Vsr",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

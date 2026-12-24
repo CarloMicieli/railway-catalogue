@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44700-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44700-(1)",
+    "description": {
+      "it": "Verde vagone, seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:369a0f1f-14bc-54e1-a571-de82389dceb0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "BIcrz 20.037"
+      }
+    ]
+  }
+}

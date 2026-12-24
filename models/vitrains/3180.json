@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3180",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3180",
+    "description": {
+      "it": "Intermedia 2a cl. DPR grigio/blu/arancio, nuovo logo “Vivalto” (L illum. interna)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:11b2f471-78c6-51a0-860d-693d24607fd8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "nB 50 83 26-78 756-3 I-TI"
+      }
+    ]
+  }
+}

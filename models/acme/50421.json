@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50421",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50421",
+    "description": {
+      "it": "UTMR FS Trenitalia, XMPR con fascia rossa obliqua"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:96335f6b-163f-58d9-9a41-fbfa40588735",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 95-98 019-8 D"
+      }
+    ]
+  }
+}

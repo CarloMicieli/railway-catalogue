@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60176",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60176",
+    "description": {
+      "it": "Mercitalia Rail nuova livrea argento/grigio/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d4506375-e2b2-5c4f-a21a-531d0bf10ea3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E405",
+        "roadNumber": "E405 026",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

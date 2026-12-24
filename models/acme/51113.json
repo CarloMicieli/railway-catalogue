@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51113",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51113",
+    "description": {
+      "it": "Castano/isabella, 2a classe, aeratori circolari, numeri alluminio, carrelli tipo AM"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8b736ec8-4894-54dc-b604-2cf0b8597be7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 33041"
+      }
+    ]
+  }
+}

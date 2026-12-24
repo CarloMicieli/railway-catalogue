@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4256",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4256",
+    "description": {
+      "it": "Grigio ardesia, servizio internazionale"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a1603af3-5d03-58fd-bd8b-8a63bab946b7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "51 83 39-70 054-5 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

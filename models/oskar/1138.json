@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1138",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1138",
+    "description": {
+      "it": "XMPR FS Trenitalia logo verde/rosso, vetri piani, captatori SSC, dep. Palermo"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:900b0bb6-a1a4-5d0a-810b-61c0363ede11",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D345",
+        "roadNumber": "D345 1062",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel-safer",
+    "name": "Lineamodel/Safer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel-safer:LM-18582",
+    "manufacturerId": "trn:manufacturer:lineamodel-safer",
+    "productCode": "LM-18582",
+    "description": {
+      "it": "Kit ALe 582 + Le 562 livrea MDVE, senza motorizzazione"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b6d08244-bf5c-5381-9a98-0aa380016fe3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 582",
+        "roadNumber": "ALe 582 068"
+      },
+      {
+        "id": "trn:rolling-stock:5b0e60bc-13a8-5268-8d87-21d7024d8791",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 562",
+        "roadNumber": "Le 562 024"
+      }
+    ]
+  }
+}

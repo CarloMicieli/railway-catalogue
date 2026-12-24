@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50680",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50680",
+    "description": {
+      "it": "Livrea verde vagone, 3a classe, cassa in legno con tetto liscio"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4aa49886-ec38-5922-b86f-c785d7fb5eb3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "CIcrz 44.133"
+      }
+    ]
+  }
+}

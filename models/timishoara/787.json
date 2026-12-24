@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:timishoara",
+    "name": "Timishoara"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:timishoara:787",
+    "manufacturerId": "trn:manufacturer:timishoara",
+    "productCode": "787",
+    "description": {
+      "it": "Rimorchiata pilota livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:594232d6-4801-596d-9950-b40db25fc638",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E624 e rimorchiate",
+        "roadNumber": "pBiz 620-002"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66067",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66067",
+    "description": {
+      "it": "Set 2 carri Ltm a 2 assi con barra reggi telone"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9141b925-394e-5e3e-a9bb-b2d81fc440bd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "Ltm 499 523",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:91dd5909-33e1-56d2-b051-c1d0ef021e42",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "Ltm 498 776",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

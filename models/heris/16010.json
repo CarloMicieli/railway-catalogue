@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris",
+    "name": "Heris"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris:16010",
+    "manufacturerId": "trn:manufacturer:heris",
+    "productCode": "16010",
+    "description": {
+      "it": "Tipo P inox immatricolata CIWL, gestione FS, scritte in italiano, tubolari"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:487acd9c-db28-5b30-8139-29eab09530bc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4556 / 51 66 06-50 056-4",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

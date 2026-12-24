@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:00799-02",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "00799-02",
+    "description": {
+      "it": "Carro tramoggia Uagpps F.lli Moretti FS grigio fascia gialla, Set Display"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dc87aa26-da7e-55b8-a46c-a8036c418e8b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 206-8 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

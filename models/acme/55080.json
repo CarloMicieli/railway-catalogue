@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55080",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55080",
+    "description": {
+      "it": "Espresso “Mediterraneo”, 2 cuccette DB Bcm243 livrea blu/beige, una con cornici alluminio + cuccetta DB Bcm241 livrea blu + ristorante NS ex Bm 232 livrea blu/giallo + letti FS Tipo U-Hansa livrea TEN tetto alluminio, carenature ridotte, logo TV"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bd751034-5b61-561b-87f1-296979d5995d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "51 80 50-40 054-9 Bcm 243",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:9614b887-c468-53d9-87df-5a8bacccbfc9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "51 80 52-40 147-9 Bcm 241",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:45e12cd1-ba52-5a4f-9abc-c9971d5f4893",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "51 84-88-40 012-9",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:27e494af-0a79-5198-86eb-c13e5ec80d7f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "51 80 50-40 367-5 Bcm 243",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:82a7c65f-99a0-55ba-8604-354e6bf75ec5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 71-80 752-7",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

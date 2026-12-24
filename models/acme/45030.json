@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45030",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45030",
+    "description": {
+      "it": "Set 2 carri tipo Eas, con carico di sabbia, marcatura I-FS"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:db31f5b1-0012-522a-8aee-9a0ec6f6523a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 595 0 011-9 Eas",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:b97ec410-23ab-5b1e-baf2-7b37537899f3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 595 0 023-4 Eas",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

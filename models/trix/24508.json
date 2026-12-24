@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trix",
+    "name": "Trix"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trix:24508",
+    "manufacturerId": "trn:manufacturer:trix",
+    "productCode": "24508",
+    "description": {
+      "it": "Carro FS Hbbillns coperto livrea XMPR grigio/verde"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aff3d9d0-8eec-5024-aa5a-26c1395b1f9d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a 2 assi",
+        "roadNumber": "21 83 245 7 781-4 Hbbillns",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55019",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55019",
+    "description": {
+      "it": "IC “Peloritano” Z 1a classe bigrigio logo XMPR giallo + Z BH bigrigio con telefono + 2 Z 2a classe bigrigio logo XMPR giallo"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:025aac2c-a0fb-5d41-a47f-4fd5335b0fc8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 192-1 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:bd583e9a-dccc-52a7-ad59-92080c62dd78",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 28-90 060-9 BH"
+      },
+      {
+        "id": "trn:rolling-stock:74626a97-8c5d-56cc-b6f6-c3e1305c46e7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 725-4 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:96e0fa22-2506-51a0-b067-eac2ed9c6df0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 794-3 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

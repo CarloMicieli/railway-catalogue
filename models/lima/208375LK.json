@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208375LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208375LK",
+    "description": {
+      "it": "Ferrovia “Alifana” Napoli-S.M. Capua Vetere, livrea bianco/blu"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1994",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:786dfc95-9cbe-5ab8-b07f-afd2067aa93f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 114"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:47121",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "47121",
+    "description": {
+      "it": "Carro pianale Rgmms FS con stanti, senza carico"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce2cd94f-9f78-50ca-a0ca-fa213f165c64",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 8 879-4",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

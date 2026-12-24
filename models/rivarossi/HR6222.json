@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6222",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6222",
+    "description": {
+      "it": "Set 2 carri Uagpps \"FERRUZZI\" blu delle FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e36630e1-9802-56b4-97b2-f48897b84878",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 249-8 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:7766a847-e86d-5abf-a5c4-4ce5b69347bc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 254-8 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

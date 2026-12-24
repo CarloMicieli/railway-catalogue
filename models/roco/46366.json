@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46366",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46366",
+    "description": {
+      "it": "Carro Sdkmmss FS con semirimorchio Malenstein"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1989",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4a33f47f-8fe2-55ac-9957-ec822b4f05b6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 479 4 388-3",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

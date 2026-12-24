@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:euro-scale",
+    "name": "Euro-Scale"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:euro-scale:8307",
+    "manufacturerId": "trn:manufacturer:euro-scale",
+    "productCode": "8307",
+    "description": {
+      "it": "Carro chiuso FS a carrelli tipo Habillss su base Jouef"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1995",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f42037ed-3e46-5089-a17e-b0addf8c14d3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a carrelli",
+        "roadNumber": "31 83 285 2 262-4 Habillss",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

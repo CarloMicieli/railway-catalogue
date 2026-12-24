@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50474",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50474",
+    "description": {
+      "it": "BI 35000 grigio ardesia, balestre singole"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:94a58b2b-a41c-5f4f-84f7-3364770fcdf1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "BI 35021"
+      }
+    ]
+  }
+}

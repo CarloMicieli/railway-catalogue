@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:makette",
+    "name": "Makette"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:makette:4457",
+    "manufacturerId": "trn:manufacturer:makette",
+    "productCode": "4457",
+    "description": {
+      "it": "Cisterna FS a 2 assi SOLVAY trasporto gas, bianco/blu fascia arancio"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:13e46a0c-4744-5e92-ba0c-5dba3671ec5a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

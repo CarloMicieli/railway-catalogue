@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4097",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4097",
+    "description": {
+      "it": "Rosso fegato/grigio filetto rosso, deflettori, 200 km/h, tetto cannellato, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d1df80b-f6d2-5a58-a297-c943f3a6a861",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 348-9 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

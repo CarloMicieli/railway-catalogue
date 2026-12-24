@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70084",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70084",
+    "description": {
+      "it": "Set “Frecciabianca”, carrozza 1a classe GC ex scomparti tetto liscio + 2 carrozze 2a classe tipo Z, livrea bianca fasce rosse, telaio grigio scuro"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:818527d1-2cc8-5613-b312-cc29ad313c20",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 353-9 I-TI A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:b2c16d20-fa48-5c64-a3e9-7e075932ba69",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 734-8 I-TI B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:069bf1db-ce87-5c09-a81a-c0c7567ff947",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 359-4 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

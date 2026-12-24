@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55127",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55127",
+    "description": {
+      "it": "Set “EN Roma”, MU ’73 SBB livrea blu fascia bianca, luna e stelle + cuccetta SBB tipo Z blu fascia bianca, tetto alluminio + 2 carrozze Z1 2a classe FS livrea bigrigia fasce gialle, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aad4b00d-ba35-5994-9fa6-801724f90235",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "WLABm 61 85 72-70 624-9"
+      },
+      {
+        "id": "trn:rolling-stock:58f3bb6a-2e17-5839-bf77-863180237b8b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 85 50-70 104-8 Bcm"
+      },
+      {
+        "id": "trn:rolling-stock:d94c1e2a-5fe7-5bf9-b182-26e7f60f84e6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 502-7 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:81a11e39-86e7-5fd6-9b37-6fe725f8b04a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 517-5 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

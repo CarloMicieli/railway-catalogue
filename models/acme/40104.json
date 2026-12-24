@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40104",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40104",
+    "description": {
+      "it": "Carro refrigerante Tipo Hg, livrea alluminio, passo lungo"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dc0e8f0e-30c5-56fd-8a3a-b8a6eea74643",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 813 2 632-9 Ims",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

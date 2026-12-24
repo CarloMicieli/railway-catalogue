@@ -1,0 +1,79 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:models-world",
+    "name": "Models World"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:models-world:MW1603",
+    "manufacturerId": "trn:manufacturer:models-world",
+    "productCode": "MW1603",
+    "description": {
+      "it": "Set EC 90/91 “Vauban”, I6 1a classe SNCB livrea “New Look” bianco/blu/rosso + 4 carrozze Eurofima 2a classe livrea XMPR (1 IC Plus + 2 logo FS Trenitalia + 1 logo XMPR1) + I10 ristorante Resto livrea blu banda gialla + 2 I6 1a classe SNCB livrea “New Look” bianco/blu/rosso (una con con comparto bici) + I6 2a classe SNCB livrea \"Memling\" grigio/blu/rosso, anni 2001-2004"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cfd1c7e3-127d-52f8-b924-1747713001fb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 016-8 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:ee49433a-a5c2-5c4d-bda1-9c61b19c9d9c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 050-7 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:b3c5bd5b-fd16-5d42-bfd9-cbed8f6f8f02",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 003-6 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:b56e672f-7557-5d17-998d-e81f5ac68abd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 069-7 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:853fef56-dda1-529e-8e63-8ae4bfc94c4b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 88 19-70 611-9"
+      },
+      {
+        "id": "trn:rolling-stock:3a01f92a-f1d1-5614-aaba-2b90f19d6f4c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 88 19-70 616-8"
+      },
+      {
+        "id": "trn:rolling-stock:a3c2c4f1-2f33-575a-b97d-7fe76b683073",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 88 21-70 047-2"
+      },
+      {
+        "id": "trn:rolling-stock:a79cc239-db44-53fe-868e-8a9dc172dbbb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 88 88-90 007-2"
+      }
+    ]
+  }
+}

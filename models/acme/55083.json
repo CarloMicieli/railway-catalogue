@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55083",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55083",
+    "description": {
+      "it": "Set EN Thellò Parigi-Venezia, carrozza ristorante + cuccetta Tipo X ‘82 tetto cannellato, vetri fissi, carrelli FIAT + 1 cuccetta Tipo X ’75 ristrutturata, carrelli FIAT, livrea XMPR con fasce bianco/grigio o bianco/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:efb0706a-fb31-58f3-add5-91fd5be1c00c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 88-90 117-4 I-FS"
+      },
+      {
+        "id": "trn:rolling-stock:5bc992c5-098e-5a51-a3a7-bc8b15c27956",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 494-5 I-FS Bc"
+      },
+      {
+        "id": "trn:rolling-stock:e276d80e-96e6-50cb-ad13-e1de1896f437",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 867-2 I-FS Bc"
+      }
+    ]
+  }
+}

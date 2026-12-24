@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149992-1",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149992-1",
+    "description": {
+      "it": "Set 4 carrozze a carrelli Bz 34700 grigio ardesia, due con marcatura FS + due con marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0ea3fb8b-19ba-529a-a7a4-8caf70711504",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34113"
+      },
+      {
+        "id": "trn:rolling-stock:aae96e40-c015-56d2-8f40-78882bf4418e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34715"
+      },
+      {
+        "id": "trn:rolling-stock:73e59938-4e7e-5f1d-be59-1691ca538198",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 50 83 29-08 176-6"
+      },
+      {
+        "id": "trn:rolling-stock:d96eb93f-ef41-537b-9be4-c8518d6cf6bb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 50 83 29-08 504-9"
+      }
+    ]
+  }
+}

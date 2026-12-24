@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1145",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1145",
+    "description": {
+      "it": "FS Trenitalia, livrea XMPR, captatori SSC, illuminazione interna (1745 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2c5cb2e5-69e6-5a6e-9f63-5d2a0ecad11f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD 087 / 95 83 3501 087-1 I-TI",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:6298546b-12cb-5416-a941-f6192fb808e2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "95 83 0220 087-7 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:2ecdceb9-bc2d-5cec-935d-ab694943953e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "95 83 4502 087-8 I-TI"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:2137",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "2137",
+    "description": {
+      "it": "Carro tramoggia Uas Savona Silos marrone"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ed39dc1e-62be-5eca-b70d-564a0d1736d4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 289-4 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

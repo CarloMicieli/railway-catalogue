@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel-safer",
+    "name": "Lineamodel/Safer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel-safer:LM-2039TM",
+    "manufacturerId": "trn:manufacturer:lineamodel-safer",
+    "productCode": "LM-2039TM",
+    "description": {
+      "it": "Livrea verde fasce gialle, meccanica Lineamodel (LM 2039TMDGT DCC)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3501e8c9-e61e-58ed-bf3c-c88c9ca233ec",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D143",
+        "roadNumber": "D143 3017",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

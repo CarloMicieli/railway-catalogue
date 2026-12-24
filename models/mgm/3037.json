@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:mgm",
+    "name": "MGM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:mgm:3037",
+    "manufacturerId": "trn:manufacturer:mgm",
+    "productCode": "3037",
+    "description": {
+      "it": "Carro F con garitta 2 aeratori x fiancata, passo 6,1 m, boccole ad olio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d266b59-a1ed-58ef-b5c5-d77465ad34fc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "21 83 161 4 542-2 Ghms",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

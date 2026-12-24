@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4051",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4051",
+    "description": {
+      "it": "Grigio ardesia, triangoli bianchi riscaldamento elettrico"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c686f8e5-8759-5a70-ba56-516c373ff722",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "50 83 39-38 013-3 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

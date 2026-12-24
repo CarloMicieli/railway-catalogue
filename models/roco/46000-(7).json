@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46000-(7)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46000-(7)",
+    "description": {
+      "it": "Carro merci chiuso a due assi Ghs rosso vagone con scritte Hobby Model Expo 95"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1995",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:993871ca-545f-5ebd-abaa-6e9403a8e6ad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "21 83 167 9 302-3 Ghs",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

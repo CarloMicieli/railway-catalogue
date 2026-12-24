@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle-tillig",
+    "name": "Sachsenmodelle/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle-tillig:16214",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle-tillig",
+    "productCode": "16214",
+    "description": {
+      "it": "Cisterna a 2 assi"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3658fb79-1d72-5a8f-b96e-0d553077a389",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "911 012 Ma",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

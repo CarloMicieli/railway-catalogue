@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:238400",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "238400",
+    "description": {
+      "it": "Trasporto eccezionale “Badoni” FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3847f61a-c105-596b-bc90-93250462dc36",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri speciali",
+        "roadNumber": "11 83 006 9 166-4",
+        "freightCarType": "SPECIAL_TRANSPORT"
+      }
+    ]
+  }
+}

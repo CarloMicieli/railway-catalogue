@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90230",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90230",
+    "description": {
+      "it": "Set postale UM 7000 + ABz 59500 “centoporte” 1a/2a classe + Cz 44000 “centoporte” terza classe, livrea verde vagone, esclusiva Essemme"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3e5605d6-7add-5bd7-bc97-2d8d7d6b01a1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "UM 7002"
+      },
+      {
+        "id": "trn:rolling-stock:c07bf734-3b7e-523c-9af9-8b98fb533b1c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "ABz 59506"
+      },
+      {
+        "id": "trn:rolling-stock:dc927aaa-cf71-5511-8002-d6366edbb80d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "Cz 44136"
+      }
+    ]
+  }
+}

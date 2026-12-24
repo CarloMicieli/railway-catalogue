@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:3303",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "3303",
+    "description": {
+      "it": "Seconda classe, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ade3cba7-e93e-5c28-9f88-162341ec0afe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38244"
+      }
+    ]
+  }
+}

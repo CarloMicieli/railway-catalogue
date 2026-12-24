@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55001",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55001",
+    "description": {
+      "it": "Set Z 1a classe 2a serie + Z 2a classe BH + 2 Z 2a classe 2a serie livrea XMPR Intercity Plus"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5603795b-0610-5ef4-8db2-41847f20ec6f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 172-3 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:054d116c-0a7a-537f-a7f1-f5bde4fb45ee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 28-90 067-4 BH"
+      },
+      {
+        "id": "trn:rolling-stock:6edd05df-6d6b-52ed-90e7-ea6f37c36de5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 751-0 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:3b5490f2-628b-59e0-a413-eb4aeed91d24",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 834-4 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

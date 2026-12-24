@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2121",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2121",
+    "description": {
+      "it": "Castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:02c18e03-263b-5e21-9e02-409918836546",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E623 e rimorchiate",
+        "roadNumber": "pDUiz 623 900"
+      }
+    ]
+  }
+}

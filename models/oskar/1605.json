@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1605",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1605",
+    "description": {
+      "it": "Fanali a petrolio, tender 29 mc, resp. bovolo, guida a sx., fumaiolo largo, preriscaldatore Knorr"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7b351b83-db23-5075-a424-686756e296d2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 685",
+        "roadNumber": "S685 558",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

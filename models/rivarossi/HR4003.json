@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4003",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4003",
+    "description": {
+      "it": "Castano/isabella, terza classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1798b695-d1e4-5ee6-97e3-3dcba2e9063e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "CI 35.304"
+      }
+    ]
+  }
+}

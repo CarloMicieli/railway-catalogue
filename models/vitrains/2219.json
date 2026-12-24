@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2219",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2219",
+    "description": {
+      "it": "Grigio azzurro/beige pergamena/rosso, dep. Fortezza (2719 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:35c6ce06-43a4-50f2-aef2-576fb9568a1b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1713",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

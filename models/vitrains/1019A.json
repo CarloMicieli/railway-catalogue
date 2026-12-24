@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1019A",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1019A",
+    "description": {
+      "it": "Verde lichene/giallo coloniale, mantice frontale,"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5a9e7c04-8321-5a5b-9388-a85feea1fada",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1449"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:51280",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "51280",
+    "description": {
+      "it": "Start set DCC, V100 Serfer ex DB + carro FF grigio cenere + carro FF rosso vagone + carro E a sponde alte, multiMaus, binari"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "STARTER_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f1692d18-b200-5c76-9347-10f6e2c92310",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "D D FMT GE 0243 C"
+      },
+      {
+        "id": "trn:rolling-stock:24876e45-fa8f-578d-9bc0-0d41d136fa12",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "01 83 500 0 302-8 E"
+      },
+      {
+        "id": "trn:rolling-stock:8ca6bc92-d070-5847-8776-fc61cb3e7291",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "21 83 160 3 391-7 Ghs"
+      },
+      {
+        "id": "trn:rolling-stock:db962184-07c3-5747-9091-1c88d1703e7e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "21 83 160 3 376-8 Ghs"
+      }
+    ]
+  }
+}

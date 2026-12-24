@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:5304",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "5304",
+    "description": {
+      "it": "Castano/isabella/rosso scritte rosse e saracinesca argento anni ‘60, un motore"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1999",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0c72b19e-15ba-5aa4-922f-b4590f51258e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 210",
+        "roadNumber": "ETR 210"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55231",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55231",
+    "description": {
+      "it": "Set ALX München-Schwandorf-Hof Z1 Bmz ex FS 2a classe Alex grigio/bianco fascia gialla + 2 Halberstadt Alex porte scorrevoli + porte a battente, livrea turchese/grigio fascia gialla"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7a268022-bc7d-54c0-ba7e-3c13ceea2b04",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 101-8 Bmz"
+      },
+      {
+        "id": "trn:rolling-stock:57f03a0d-e311-549c-b450-472294c17f2c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "56 80 20-95 506-4 Bomz"
+      },
+      {
+        "id": "trn:rolling-stock:694f8559-8e01-5cad-8af0-48c6a0a82d85",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "56 80 21-95 239-1 Bomz"
+      }
+    ]
+  }
+}

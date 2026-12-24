@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4508",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4508",
+    "description": {
+      "it": "ALn 772 ALn 772 3273 + ALn 772 3296"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0af25641-4437-5a88-afeb-d8a72f5dd0b7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3273"
+      },
+      {
+        "id": "trn:rolling-stock:20360020-cb4c-57ca-b953-4fab458deadf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3296"
+      }
+    ]
+  }
+}

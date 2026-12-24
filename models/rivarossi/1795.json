@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1795",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1795",
+    "description": {
+      "it": "Castano/isabella stato d’origine"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c31c482d-3c00-58d5-857e-dafaf8e04123",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56 / ALn 556 Breda",
+        "roadNumber": "ALb 56 205"
+      },
+      {
+        "id": "trn:rolling-stock:5cc6ba49-a881-5e76-a884-e700b6c551be",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56 / ALn 556 Breda",
+        "roadNumber": "ALb 56 208"
+      }
+    ]
+  }
+}

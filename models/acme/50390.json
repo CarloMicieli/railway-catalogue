@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50390",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50390",
+    "description": {
+      "it": "Cz 31000 terza classe, livrea verde vagone"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b88f52c4-dd56-5666-8f9a-09077eb5b443",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘31",
+        "roadNumber": "Cz 31 027"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55290",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55290",
+    "description": {
+      "it": "Set Tipo ’55 Az 23500 1a classe + Bz 32000 Tipo ’37 2a classe, livrea castano/isabella, servizio internazionale"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d7eb58b7-9419-5146-9da7-894f50d646a0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "Az 23519"
+      },
+      {
+        "id": "trn:rolling-stock:54055ba3-dac4-56e4-a1bc-c626ed1be53f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "Bz 32232"
+      }
+    ]
+  }
+}

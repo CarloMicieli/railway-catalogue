@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45054",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45054",
+    "description": {
+      "it": "Set 2 carri Mv trasporto vino FS, società Vinicola Rotolo grigio/nero fascia verde, tetto nero, senza ceppi freno + Fratelli Folonari grigio, tetto alluminio"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2a26c2f6-30d8-5717-8119-3d05fba5b920",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo M trasporto vino",
+        "roadNumber": "Mv 555 750",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:0a3045aa-b6b9-5761-a6f5-2f9518ff975a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo M trasporto vino",
+        "roadNumber": "Mv 572 115",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

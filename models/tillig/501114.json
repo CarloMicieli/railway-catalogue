@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:501114",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "501114",
+    "description": {
+      "it": "Carro FS Italia aperto a 2 assi ex USATC livrea marrone"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a79ef3f5-7a15-5ad3-9287-8c2d42a7aecc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 437 750",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:FS221206LA",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "FS221206LA",
+    "description": {
+      "it": "Pianale a 6 assi Salp FS con mezzo anfibio Esercito Italiano Lagunari UN"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a983bb8a-15dc-50d6-931e-ad1e164897f8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 482 4 005-8 Salp",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

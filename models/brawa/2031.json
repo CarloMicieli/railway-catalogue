@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:2031",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "2031",
+    "description": {
+      "it": "Carro FS Italia Ibes Interfrigo"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8acdefcb-88d5-560a-bcfc-b01247628ba8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgm 557 360 Ices",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

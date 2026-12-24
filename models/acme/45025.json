@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45025",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45025",
+    "description": {
+      "it": "Set 3 carri tipo Eas, con reggitelone superiore, noleggiati Italisider"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fe6d01d8-3061-5a4e-a110-861d2ca88199",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "16 83 595 0 042-3 Eas",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:6ea3ee99-e58c-5450-9763-66de7b80e278",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "16 83 595 0 050-5 Eas",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:66510678-e6c1-5787-9867-87d41029f3e6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "16 83 595 0 037-3 Eas",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

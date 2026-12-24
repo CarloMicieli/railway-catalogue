@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-12.006",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-12.006",
+    "description": {
+      "it": "Carro LL tipo 1956 a sponde alte"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f5db6514-dcb0-5191-83af-27ff7eed9c42",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "LL 449300",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

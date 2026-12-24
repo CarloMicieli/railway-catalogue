@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M-5203",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M-5203",
+    "description": {
+      "it": "Carro ex Tms appoggio gru color giallo con fasce blu"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:093b9bfe-88d1-5658-a154-7d8d1d4e0e29",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "40 83 951 4 002-8 Vof"
+      }
+    ]
+  }
+}

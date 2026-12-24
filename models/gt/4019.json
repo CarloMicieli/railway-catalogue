@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4019",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4019",
+    "description": {
+      "it": "Alifana livrea blu/bianco"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:30ec9646-dbd7-5a85-a527-b93aa20c98bf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 880",
+        "roadNumber": "ALn 880.I.3"
+      }
+    ]
+  }
+}

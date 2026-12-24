@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:3100.5",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "3100.5",
+    "description": {
+      "it": "Carro FS tipo E con carico carbone"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1f119b1c-0f6f-55e8-8f7a-e687bc6f8148",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 507 1 389-9 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

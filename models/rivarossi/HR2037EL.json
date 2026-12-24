@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2037EL",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2037EL",
+    "description": {
+      "it": "Set ALn 556 FIAT motorizzata + folle castano/isabella + eLink + RailMaster"
+    },
+    "scale": "H0",
+    "epoch": "III/IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bac37907-48ba-52c9-9bca-5957e1fefe19",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1202"
+      },
+      {
+        "id": "trn:rolling-stock:aaec628f-7499-5988-ada4-7c29130de9c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1216"
+      }
+    ]
+  }
+}

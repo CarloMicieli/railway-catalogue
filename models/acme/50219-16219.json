@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50219-16219",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50219-16219",
+    "description": {
+      "it": "Treno Azzurro, 1 Az 13000 1a cl. + 2 Bz 33000 2a cl."
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5eb929b8-629d-5735-9f7b-69520872c5c5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 13035"
+      },
+      {
+        "id": "trn:rolling-stock:cd747a0d-a151-50de-926e-b32ee4c9bd68",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 33685"
+      },
+      {
+        "id": "trn:rolling-stock:66be172b-3934-58b7-a72f-6f11caf8f8fb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 33680"
+      }
+    ]
+  }
+}

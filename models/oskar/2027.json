@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2027",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2027",
+    "description": {
+      "it": "Set ALn 873 1a serie + rimorchiata Ln 779, livrea azzurro/beige/rosso"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:19e295e0-3d6f-5ab0-b454-5c99a4de7376",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 873",
+        "roadNumber": "ALn 873 3504"
+      },
+      {
+        "id": "trn:rolling-stock:bf605636-d04b-57bf-bd43-3734c5849983",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 779",
+        "roadNumber": "Ln 779 3503"
+      }
+    ]
+  }
+}

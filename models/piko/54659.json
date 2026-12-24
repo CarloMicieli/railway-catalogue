@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:54659",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "54659",
+    "description": {
+      "it": "Cisterna 120 mc “Sogetank” bianco fascia arancio, marcatura I-TANK"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c014cd19-a53b-51a3-8462-637453c06e0c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 7816 108-1 Zags",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

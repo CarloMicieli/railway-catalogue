@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:timishoara",
+    "name": "Timishoara"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:timishoara:707",
+    "manufacturerId": "trn:manufacturer:timishoara",
+    "productCode": "707",
+    "description": {
+      "it": "Livrea verde fasce gialle, deposito Livorno"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:18f0afa4-7fa1-547e-9e60-0927b252bdf9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D141",
+        "roadNumber": "D141 1017",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

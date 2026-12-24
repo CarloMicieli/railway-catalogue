@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ttm-kit",
+    "name": "TTM Kit"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ttm-kit:Kit-08",
+    "manufacturerId": "trn:manufacturer:ttm-kit",
+    "productCode": "Kit-08",
+    "description": {
+      "it": "Carro tramoggia a 2 assi tipo Vfcc"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fad430b9-5eca-5644-abe0-33daddc52aca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri in kit"
+      }
+    ]
+  }
+}

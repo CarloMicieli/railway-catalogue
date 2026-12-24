@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M5106",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M5106",
+    "description": {
+      "it": "Carro E FS Italia con sabbia"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:33c3bda6-c3bc-5a57-8e4a-7ae6ca8ec740",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 463 364",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

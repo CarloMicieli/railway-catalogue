@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS00083",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS00083",
+    "description": {
+      "it": "Carro pianale a carrelli Poz FS Italia, con carico di bulldozer (Tillig)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5ffec54e-e0d9-5d8b-aabd-7d120935c85e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "Poz 690 523",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

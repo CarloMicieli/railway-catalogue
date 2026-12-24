@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L240016",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L240016",
+    "description": {
+      "it": "Set 2 carri a carrelli con cassoni ribaltabili, livrea gialla, impresa Valditerra, res. comp.le Genova"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8cf51b46-c8e6-5dcd-b6c1-86417f68bb16",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "6357 / E D CTR GE 0100 I",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:278603c9-22ab-599e-91de-7b123cf7d4f1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "6358 / E D CTR GE 0099 M",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50132",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50132",
+    "description": {
+      "it": "Grigio ardesia, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IIIb/IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:daade76f-309f-53eb-bb6f-cdeca4362e8c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "ABz 64511"
+      }
+    ]
+  }
+}

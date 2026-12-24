@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4530",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4530",
+    "description": {
+      "it": "ALe 883 e rimorchiate ALe 883 037/038 + Le 883 009/010"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:82940c2d-c065-5246-a5f9-302cece8735b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 883",
+        "roadNumber": "ALe 883 037/038"
+      },
+      {
+        "id": "trn:rolling-stock:99a5f71f-f702-53f1-9e2a-a54b0a200abe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 883",
+        "roadNumber": "Le 883 009/010"
+      }
+    ]
+  }
+}

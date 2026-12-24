@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2056",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2056",
+    "description": {
+      "it": "ALn 56 castano/isabella di origine, fascia rossa, respingenti piccoli"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c84e42b1-f091-57c7-b4ab-50943b9938b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2038"
+      }
+    ]
+  }
+}

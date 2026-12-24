@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149615",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149615",
+    "description": {
+      "it": "Set 4 carrozze a carrelli Bz 34700 castano, una attrezzata per elettromotrici E623"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8e55eedf-edd5-5d93-8bae-0de929d654be",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34100"
+      },
+      {
+        "id": "trn:rolling-stock:a0c5b829-57fa-59b5-abee-69eb1dd5530e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34729"
+      },
+      {
+        "id": "trn:rolling-stock:c9fa7dd4-cc32-502b-9c24-31d645ecd852",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34934"
+      },
+      {
+        "id": "trn:rolling-stock:07846270-343d-5194-b4d4-c8d7741ef2c2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "eBz 634741"
+      }
+    ]
+  }
+}

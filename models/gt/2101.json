@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2101",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2101",
+    "description": {
+      "it": "Livrea verde fasce gialle, costruzione TIBB"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ba7f240b-4071-5ef0-a253-a5ab01916261",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D141",
+        "roadNumber": "D141 1014",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

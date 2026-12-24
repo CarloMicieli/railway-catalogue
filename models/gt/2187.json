@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2187",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2187",
+    "description": {
+      "it": "Ocren, finestrini Klein"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:14b7faf1-c27e-5674-8dac-b1b53f0723f6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 800",
+        "roadNumber": "Le 800 002"
+      },
+      {
+        "id": "trn:rolling-stock:1fc9a21c-2b56-54f9-a49a-f5e077198996",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 600",
+        "roadNumber": "Le 600 003"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55190",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55190",
+    "description": {
+      "it": "Set TEE 84/85 “Mediolanum” Milano-Monaco estate 1978, furgone generatore + 2 scomparti + ristorante + salone, livrea rosso/beige, tetto grigio cenere, senza numeri di classe + 3 Avmz 207 Eurofima DB 1a classe livrea TEE rosso/beige"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:73280677-abac-544a-afce-b109b16c0d32",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 900-8 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:6667b4e2-d567-5cf0-bc7e-26eccfd3c1ad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 901-6 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:72afb25c-a802-5b2a-ab10-228f1e9f7ed6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 951-1 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:23b3ac7d-f88f-5611-8d12-bf016bc8c9df",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 88-90 901-1 WRz"
+      },
+      {
+        "id": "trn:rolling-stock:4d14316d-c9c9-5c27-90f0-ebacb50f96cf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 95-90 900-4 Dz"
+      },
+      {
+        "id": "trn:rolling-stock:07940542-ed3b-5ec6-a0e4-319415e9679f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 80 19-90 526-3"
+      },
+      {
+        "id": "trn:rolling-stock:e72ac954-508c-5d3a-91a2-2a06e6dbee0c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 80 19-90 589-1"
+      },
+      {
+        "id": "trn:rolling-stock:367797a3-7180-526c-b6df-a4d022fe2604",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 80 19-90 575-4"
+      }
+    ]
+  }
+}

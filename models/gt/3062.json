@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:3062",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "3062",
+    "description": {
+      "it": "semipilota azzurro crema"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:daa59277-c45f-5e44-8202-963782a62cc6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 664",
+        "roadNumber": "Ln 664 1428"
+      }
+    ]
+  }
+}

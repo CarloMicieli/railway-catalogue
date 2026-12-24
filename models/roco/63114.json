@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63114",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63114",
+    "description": {
+      "it": "ALn 448+ALn 460 ex TEE, logo FS in rilievo, inizio anni ‘70"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c0ccc846-61ff-5459-b7bd-d725ae557017",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 448",
+        "roadNumber": "ALn 448 2003"
+      },
+      {
+        "id": "trn:rolling-stock:6c08beac-c7f6-564d-a460-bc23f5b5f495",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 460",
+        "roadNumber": "ALn 460 2003"
+      }
+    ]
+  }
+}

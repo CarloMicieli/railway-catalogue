@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3134",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3134",
+    "description": {
+      "it": "Intermedia mista 1a/2a cl. TRENORD verde/grigio/bianco (3134L illum. interna)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9dbd63aa-fe8a-5361-a5e4-6c632fc159f1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "nB 50 83 26-78 359-6 I-TN"
+      }
+    ]
+  }
+}

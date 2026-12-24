@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44660-(3)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44660-(3)",
+    "description": {
+      "it": "Arancio fascia grigia, logo a televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3b5049fc-ed66-5230-abd4-0c3595a3e936",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 012-7 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

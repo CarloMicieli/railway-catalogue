@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:99996VS",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "99996VS",
+    "description": {
+      "it": "Carro FS sponde basse tipo Ks con carico di assi di legno, invecchiato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d0eeaef5-97e0-52bb-97f1-e4b6227c5d07",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

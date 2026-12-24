@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PIV82004",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PIV82004",
+    "description": {
+      "it": "SV livrea di origine beige/blu, 1 porta frontale"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:08a7273b-c978-54a6-be19-9506652d2782",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ADn 602"
+      }
+    ]
+  }
+}

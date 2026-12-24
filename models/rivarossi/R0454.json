@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R0454",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R0454",
+    "description": {
+      "it": "Convoglio n. 27 politensione \"Francia\" carrozze 1-2-8-9 (pilota 1a cl. pantografo 52 FS, intermedia 1a cl. pantografo monobraccio SNCF, intermedia 2a cl. pantografo monobraccio SNCF, pilota 2a cl. pantografo 52 FS), bianco/rosso, logo XMPR FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:36c7df85-d73c-5463-86b3-ded79785ccb7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.007 BAC"
+      },
+      {
+        "id": "trn:rolling-stock:37f6db36-e872-55e2-b786-823d47c69dac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.207 BB"
+      },
+      {
+        "id": "trn:rolling-stock:28523852-dc4e-58d8-aa67-c1591f46f680",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.263 BB"
+      },
+      {
+        "id": "trn:rolling-stock:dd0826c4-ac9e-5ed4-9f23-1556a1ec6ccf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.057 BAC"
+      }
+    ]
+  }
+}

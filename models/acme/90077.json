@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90077",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90077",
+    "description": {
+      "it": "Carro Kgps FS, livrea marrone, sponde alluminio, I-FS, container 40’ Merzario"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aad7c231-7962-5df7-b1f9-ad78b06b8819",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 335 8 678-0 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

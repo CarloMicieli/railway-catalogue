@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4169",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4169",
+    "description": {
+      "it": "Set 3 carrozze letti MU ’68 FS, livrea ex CIWL blu scuro fasce gialle senza stemma + TEN blu fasce bianche, tetto alluminio, logo televisore, porte bianche + TEN blu fasce bianche, tetto blu, logo inclinato, porte in lega alluminio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a345916d-cc9e-58d5-b400-2dd8f9e54209",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-80 586-8 / 4815",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:9f61fc54-b3b6-59c9-a679-f3d6936951cc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-80 582-7 / 4811",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:2767fd1f-6147-5685-a8aa-26e947003e77",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-80 578-5 / 4807",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

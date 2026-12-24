@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3195",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3195",
+    "description": {
+      "it": "XMPR FS Trenitalia logo verde/rosso, finestrini fissi, vetri grandi centrali, illum."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7477afc6-22fc-579d-8a33-46a0c038b8ce",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-86 818-2 I-TI npBD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2006---3006",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2006---3006",
+    "description": {
+      "it": "stato d'origine - serbatoio acqua sul tetto"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2de30230-d123-568b-a935-e77e3b34078c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2201"
+      }
+    ]
+  }
+}

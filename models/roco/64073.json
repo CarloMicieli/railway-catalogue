@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64073",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64073",
+    "description": {
+      "it": "Set “Lemano”, TEE scompartimenti beige/rosso logo FS televisore + 2 carrozze Eurofima 2a classe livrea C1 arancio fascia grigia, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce794b5b-2e34-5a40-a05a-d461ea564dfc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 906-5 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:90911893-0935-57b6-9223-6aa098e8515f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 21-90 026-7 B+ 61 83 21-90 035-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

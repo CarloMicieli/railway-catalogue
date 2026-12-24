@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70036",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70036",
+    "description": {
+      "it": "Set ALe 601 1a serie + Le 780, livrea verde/grigio, vetri triplex (79036 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c9558b22-3bd4-5085-9fae-f6d6f664d6d6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601 e rimorchiate",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:timishoara",
+    "name": "Timishoara"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:timishoara:782",
+    "manufacturerId": "trn:manufacturer:timishoara",
+    "productCode": "782",
+    "description": {
+      "it": "Castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1ae6b2b3-13e7-5a87-8255-0340078864e1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E624",
+        "roadNumber": "E 624 007"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:46931",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "46931",
+    "description": {
+      "it": "Carro ad apertura telescopica, con copertura apribile, carico di coils d’acciaio"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e5d5c68d-327f-560f-8805-f1d66963f79e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 466 8 110-5 Shimmns",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      }
+    ]
+  }
+}

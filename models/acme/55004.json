@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55004",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55004",
+    "description": {
+      "it": "Rapido R30/33, Az13000 + Bz23000 + Cz33000 con comparto ristoro Castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5cae2e4d-22de-5fe1-9ded-90bffa2847bb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 13018"
+      },
+      {
+        "id": "trn:rolling-stock:ad714d37-378e-5982-98da-aed4d14eb558",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 23105"
+      },
+      {
+        "id": "trn:rolling-stock:9bc19524-d9a1-5aaf-8c90-f591ccf211a2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Cz 33639"
+      }
+    ]
+  }
+}

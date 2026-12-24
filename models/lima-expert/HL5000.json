@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5000",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5000",
+    "description": {
+      "it": "Set due carrozze Gran Confort 1985/88 livrea Bandiera, logo FS inclinato, tetto cannellato, 2 portatabella, “IC Partenope”"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ecb54ba2-b5b0-5070-9915-dc2c15e69d9e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 164-6 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:fa4f476f-d2ff-5480-8d96-9fc25cf25cee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 200-8 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

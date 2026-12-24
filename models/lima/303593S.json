@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:303593S",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "303593S",
+    "description": {
+      "it": "Hbis FS logo inclinato, “Acqua Minerale Merano”, grigio, pareti scorrevoli"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c501022a-00e3-5b10-a663-04abf4bafd22",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a 2 assi",
+        "roadNumber": "21 83 225 0 318-2 Hbis",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

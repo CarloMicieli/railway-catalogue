@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PIV-85010",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PIV-85010",
+    "description": {
+      "it": "FPS ex FS blu/beige/rosso, mantice, motorizzata + folle (L illum. int., DCC)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:059ecfd3-f2a7-557e-8372-efb8f538cc41",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1446"
+      },
+      {
+        "id": "trn:rolling-stock:a500340e-d31b-566a-8232-3e2ed6655059",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1466"
+      }
+    ]
+  }
+}

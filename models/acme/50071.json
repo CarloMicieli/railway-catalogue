@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50071",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50071",
+    "description": {
+      "it": "Intermedia MDVC beige fasce arancio/viola"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b8ba64dd-0f11-587d-be4c-be3eaf33e998",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 477-8 nB"
+      }
+    ]
+  }
+}

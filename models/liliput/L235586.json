@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L235586",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L235586",
+    "description": {
+      "it": "CLF carro a cassoni ribaltabili, giallo, telaio grigio, res. comp.le Bologna"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b824db4b-264c-5655-96c7-e7187e3ff49b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "7407",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

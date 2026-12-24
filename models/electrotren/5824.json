@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5824",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5824",
+    "description": {
+      "it": "Cisterna FS “GRP”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cae69653-b375-5288-949f-2a32b1d810ca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "21 83 077 1 174-5 Uahs",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

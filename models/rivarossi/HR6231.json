@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6231",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6231",
+    "description": {
+      "it": "Carro pianale Rgmms FS con stanti, con carico di traversine"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:905dbf29-ffa2-5e98-9ef0-60d8884c524b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 8 820-8",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

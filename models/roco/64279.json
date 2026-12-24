@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64279",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64279",
+    "description": {
+      "it": "Bagagliaio a 2 assi livrea verde con garitta frenatore, ex DRG"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3ba5cc17-5623-5ace-91d0-5e2999bdb706",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "D 78.245"
+      }
+    ]
+  }
+}

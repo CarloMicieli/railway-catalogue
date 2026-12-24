@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:comofer",
+    "name": "Comofer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:comofer:200603",
+    "manufacturerId": "trn:manufacturer:comofer",
+    "productCode": "200603",
+    "description": {
+      "it": "Set 2 intermedie + pilota livrea MDVC beige fasce arancio/viola, tetto grigio, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dfb1b925-6f0e-5a2e-813a-818d1239353a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 010-3 nB"
+      },
+      {
+        "id": "trn:rolling-stock:6ab1f008-2376-5ce4-b63d-f77c04c23d32",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 018-6 nB"
+      },
+      {
+        "id": "trn:rolling-stock:af8ebeec-fbc9-589c-8da4-33b089d9bd08",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 807-2 npB"
+      }
+    ]
+  }
+}

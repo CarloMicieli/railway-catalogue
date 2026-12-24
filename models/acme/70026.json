@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70026",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70026",
+    "description": {
+      "it": "Set EuroStarCity Italia, due E414 (motorizzata + folle) + 1a classe ex Gran Confort salone + 2a classe ex tipo Z1, livrea bigrigia con fasce rosse, logo FS Trenitalia verde/rosso; Set EuroStarCity Italia, due E414 (motorizzata + folle) + ex Gran Confort scomparti 1a classe + ex tipo Z1 2a classe, livrea bigrigio/rosso, logo FS Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cf815207-76ec-5c33-98c1-9299a4736a27",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E414",
+        "roadNumber": "E414 116"
+      },
+      {
+        "id": "trn:rolling-stock:6d96cfea-b973-5397-b1c4-d618a5b7ff6d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 205-1 I-FS A"
+      },
+      {
+        "id": "trn:rolling-stock:78b5be8c-5331-55be-8287-566e7a4def11",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 715-7 I-FS B"
+      },
+      {
+        "id": "trn:rolling-stock:0cb0f2a3-c466-50a6-9641-72a053e0ccfe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E414",
+        "roadNumber": "E414 127"
+      }
+    ]
+  }
+}

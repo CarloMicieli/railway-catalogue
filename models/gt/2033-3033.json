@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2033-3033",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2033-3033",
+    "description": {
+      "it": "Ansaldo"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a41cb928-6780-57ed-aca7-11de6d8c8dc4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "roadNumber": "ALe 790.055"
+      },
+      {
+        "id": "trn:rolling-stock:f8bb86c9-2473-59b1-98e9-0c846a770fc7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 018"
+      },
+      {
+        "id": "trn:rolling-stock:5ce7a1ba-f87e-5fdb-b994-f97cc5e0f7cc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 091"
+      }
+    ]
+  }
+}

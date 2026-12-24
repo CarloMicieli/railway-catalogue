@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ferfyx",
+    "name": "Ferfyx"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ferfyx:F002",
+    "manufacturerId": "trn:manufacturer:ferfyx",
+    "productCode": "F002",
+    "description": {
+      "it": "Carro chiuso FS tipo Hbillns (Lineamodel/Safer LMS F002.2 con assi Lineamodel)"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:54a6ae44-476c-59d9-aae5-081f79091d5e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri in kit"
+      }
+    ]
+  }
+}

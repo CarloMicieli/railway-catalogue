@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3172",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3172",
+    "description": {
+      "it": "XMPR nuovo logo Trenitalia, 1a classe, finestrini fissi, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d92d627e-9aa8-5098-8d3d-a735f5e35c48",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 11-87 090-3 I-TI nA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2042",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2042",
+    "description": {
+      "it": "FIAT, livrea castano/isabella, set motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2414a860-9b41-5336-bf53-3de3fe71f100",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 990"
+      }
+    ]
+  }
+}

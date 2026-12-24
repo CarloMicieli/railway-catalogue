@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:E1000",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "E1000",
+    "description": {
+      "it": "Set FCL, M1 verde magnolia/grigio nebbia ricostruita per trasporto collettame + M1 castano con telaio e tetto isabella, entrambe motorizzate, H0e/H0m"
+    },
+    "scale": "H0",
+    "epoch": "III/IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2c2f1dc9-7483-584a-9ca3-cce7fb516c48",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Automotrice Leggera Monodirezionale M1 “Emmina”",
+        "roadNumber": "M1 11"
+      },
+      {
+        "id": "trn:rolling-stock:5eda41ed-ea1c-5afa-a878-930f245a324d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Automotrice Leggera Monodirezionale M1 “Emmina”",
+        "roadNumber": "M1 32"
+      }
+    ]
+  }
+}

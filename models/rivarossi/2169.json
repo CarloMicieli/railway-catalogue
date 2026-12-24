@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:2169",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "2169",
+    "description": {
+      "it": "Carro pianale Rgs con 3 container Nedlloyd, OCL, Messina"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8a14fb05-d233-52b0-8451-6fe130f5ed6f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 9 751-5",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

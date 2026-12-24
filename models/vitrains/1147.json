@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1147",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1147",
+    "description": {
+      "it": "Trenitalia nuova livrea Regionale verde/giallo/nero, illuminazione interna (1747 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bfe3f2e6-496b-5ef2-83d8-340d20676eb9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 501/502 “Minuetto”",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2170",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2170",
+    "description": {
+      "it": "Ex ALe 790 testate piatte, con coprigiunto, motrice + rimorchiata"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8d4e5d07-1b86-5368-86db-2f23512348b4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 630",
+        "roadNumber": "ALe 630 001"
+      },
+      {
+        "id": "trn:rolling-stock:a41ae9ad-239a-535a-928d-26c8d04e239c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 790",
+        "roadNumber": "Le 790 013"
+      }
+    ]
+  }
+}

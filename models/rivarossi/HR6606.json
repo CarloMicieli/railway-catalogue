@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6606",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6606",
+    "description": {
+      "it": "Set 2 carri Hgb con cassa metallica, livrea alluminio, livrea pubblicitaria “Cinzano” grande + piccola"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5c784164-4d4c-58b6-b2ee-4b95f238daef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgb 391 763",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:08339dc6-833c-591c-aaa7-3200c9e01512",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgb 391 924",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

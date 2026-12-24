@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4062",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4062",
+    "description": {
+      "it": "Set MDVC 2a classe + MDVC mista 1a/2a classe, livrea MDVC beige fasce arancio/viola"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2567f0e1-fb72-5838-ac59-7f3a8d726f92",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-79 210-3 nAB"
+      },
+      {
+        "id": "trn:rolling-stock:d0355bcc-3db3-5930-ab55-4f04ae702800",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 633-8 nB"
+      }
+    ]
+  }
+}

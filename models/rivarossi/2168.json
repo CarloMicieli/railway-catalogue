@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:2168",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "2168",
+    "description": {
+      "it": "Carro pianale Rgs con tre container Cosco"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1b85ba2d-36cd-5118-bda1-13823dee1028",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 9 751-5",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

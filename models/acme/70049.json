@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70049",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70049",
+    "description": {
+      "it": "Stato di origine, verde magnolia/grigio nebbia, vettura 3 con bagagliaio grande e terzo pantografo, illuminazione interna, DCC"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f255c486-8c61-5941-b9b2-3e1f18644dd2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 301",
+        "roadNumber": "ETR 301"
+      }
+    ]
+  }
+}

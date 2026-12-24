@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1055",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1055",
+    "description": {
+      "it": "Set 4 carrozze MDVC, 3 intermedie 2a classe + pilota, livrea XMPR logo Trenitalia verde/rosso, revamping, nuove maniglie, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c298ac88-2d7f-500d-91de-6a080bc67871",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 520-7 I-FS nB"
+      },
+      {
+        "id": "trn:rolling-stock:df1a5f6c-36ce-5852-9621-df76b4d8d6d8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-86 133-0 I-FS nB"
+      },
+      {
+        "id": "trn:rolling-stock:52777ae5-e022-5de2-9270-cc0cb92ab52e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-86 204-9 I-FS nB"
+      },
+      {
+        "id": "trn:rolling-stock:b1493dcf-b3f6-53ba-894c-17e16c92e64d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-87 095-6 I-FS npBD"
+      }
+    ]
+  }
+}

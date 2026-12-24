@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:kombimodell",
+    "name": "Kombimodell"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:kombimodell:20619.01",
+    "manufacturerId": "trn:manufacturer:kombimodell",
+    "productCode": "20619.01",
+    "description": {
+      "it": "Set 2 carri Sgnss porta container FS Cemat livrea verde"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:198d5f37-3d07-5295-8a8e-62bc4392267d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

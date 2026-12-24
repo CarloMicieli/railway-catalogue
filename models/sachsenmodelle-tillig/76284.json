@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle-tillig",
+    "name": "Sachsenmodelle/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle-tillig:76284",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle-tillig",
+    "productCode": "76284",
+    "description": {
+      "it": "Carro FS grigio con fascia nera, con garitta, “Agenzia Marittima”"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a17b58cd-48e5-59ea-818b-cc51d6e1ad17",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Me 910 201",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

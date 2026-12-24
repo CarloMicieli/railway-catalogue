@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4529",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4529",
+    "description": {
+      "it": "Livrea azzurro/crema finestrini Klein"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:22d7d7d0-78c5-5359-905d-3bb83a525733",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 873",
+        "roadNumber": "ALn 873 3502"
+      },
+      {
+        "id": "trn:rolling-stock:f26e2741-a8e7-50fd-b540-e6acc29084af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 779",
+        "roadNumber": "Ln 779 3508"
+      }
+    ]
+  }
+}

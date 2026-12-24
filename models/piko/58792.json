@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58792",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58792",
+    "description": {
+      "it": "Carro cisterna “Ausiliare Milano”, livrea blu"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:98030ec5-c261-5825-89f2-fadc1737082e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 737 4 224-2 Z",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

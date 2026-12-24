@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle",
+    "name": "Sachsenmodelle"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle:16201-76201",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle",
+    "productCode": "16201-76201",
+    "description": {
+      "it": "Carro Eanos FS logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1998",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2d881839-a5a9-56eb-8231-839424b9bba0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 007-3 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

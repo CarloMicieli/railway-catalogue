@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149614",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149614",
+    "description": {
+      "it": "Set 4 carrozze a carrelli Bz/Cz 34700 castano/isabella, due di 2a classe + due di 3a classe"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8e749415-49ce-594f-ac12-6680491c7b60",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34704"
+      },
+      {
+        "id": "trn:rolling-stock:d38fe371-fb83-5094-87fa-6c9c58627e7f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34721"
+      },
+      {
+        "id": "trn:rolling-stock:b2c70388-530d-5253-be9e-e12f0943ecc7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Cz 34711"
+      },
+      {
+        "id": "trn:rolling-stock:1f08b61f-8d9e-51d8-ae17-707918aa9c58",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Cz 34724"
+      }
+    ]
+  }
+}

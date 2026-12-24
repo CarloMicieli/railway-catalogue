@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44711",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44711",
+    "description": {
+      "it": "Grigio ardesia, mista 1a/2a cl., sottoserie ABz 60050/68 ricostruite, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1988",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:22ed55ef-cace-5603-a34f-2d76d00e7aaa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "50 83 37-18 010-5 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

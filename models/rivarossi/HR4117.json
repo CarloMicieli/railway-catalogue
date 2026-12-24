@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4117",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4117",
+    "description": {
+      "it": "Grigio ardesia, porte grigie, aeratori sul tetto, carrelli MDfd, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8a581fba-4221-5da5-b7ee-0a7ae85fe4ea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 312-6 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ttm-kit",
+    "name": "TTM Kit"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ttm-kit:Kit-04",
+    "manufacturerId": "trn:manufacturer:ttm-kit",
+    "productCode": "Kit-04",
+    "description": {
+      "it": "Carro serbatoio Vzekk tipo M"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d0d31fd2-87b0-589c-bfb2-f1956b9b3d7a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri in kit"
+      }
+    ]
+  }
+}

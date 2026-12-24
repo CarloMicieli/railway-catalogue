@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76756",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76756",
+    "description": {
+      "it": "Carro doppio Saadss delle FS, livrea marrone, senza carico"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e4cb0296-6b53-588d-b2b5-1d34c3aff943",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 499 2 101-0 Saadss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

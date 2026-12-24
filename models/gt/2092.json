@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2092",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2092",
+    "description": {
+      "it": "2a serie"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3ed4bd7f-8980-5ade-8c65-04888b483480",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 016"
+      }
+    ]
+  }
+}

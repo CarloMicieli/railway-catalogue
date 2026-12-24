@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3663-(1)",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3663-(1)",
+    "description": {
+      "it": "Rosso fegato/grigio beige, porte in lega, predellini ribaltabili, aeratori, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:906be626-1afb-56e2-a66a-59ca260e3b62",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 321-7 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

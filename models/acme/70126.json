@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70126",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70126",
+    "description": {
+      "it": "“Frecciarossa” nuova livrea, set intermedia Standard (carrozza 10)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:69f8bdd8-88a5-54a7-af8b-477a759d52ab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500"
+      }
+    ]
+  }
+}

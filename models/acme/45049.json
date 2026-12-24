@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45049",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45049",
+    "description": {
+      "it": "Set 3 carri Interfrigo FS, frigorifero blu con generatore e tettuccio + isotermico bianco, fiancate cannellate, scritte blu chiaro + isotermico bianco, fiancate lisce, scritte blu scuro"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37b4a88e-a72e-5d7f-b41f-977100834fb3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 9 845-2 Igs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:228066f3-1944-5d91-9100-1beb36d84e65",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 3 970-4 Ibbes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:bd896514-825d-567b-afb6-37fef31796df",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 8 085-6 Ibbes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

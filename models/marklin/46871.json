@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:46871",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "46871",
+    "description": {
+      "it": "Set 2 carri Shimms FS Trenitalia, carico di coils d’acciaio"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f0835d76-0d32-512a-bf93-b39e769222f5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 466 8 727-6 Shimms",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      },
+      {
+        "id": "trn:rolling-stock:7fb1c72d-72f0-5e5c-ac34-d3ce3a35f9a3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 466 9 888-5 Shimms",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55151",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55151",
+    "description": {
+      "it": "Set “Accelerato” FS, Az 24000 1a cl. con coprigiunto, cassa chiodata + Bz 44000 2a cl. castano/isabella + bagagliaio/posta 2 assi DUI 96000 livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2ce9a522-7c6d-5c72-a75b-18b942c82270",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "Az 24 701 +Bz 44 728"
+      },
+      {
+        "id": "trn:rolling-stock:276050a2-c9c4-5f75-acfd-e6380f5c66be",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "DUI 96 521"
+      }
+    ]
+  }
+}

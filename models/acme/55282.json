@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55282",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55282",
+    "description": {
+      "it": "Set carrozza Biy 34.000 Tipo 1904 2a classe + centoporte 3 assi Tipo 1931R BDiy 67.000 2a classe/bagagliaio, livrea castano, respingenti a bovolo"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c3a53b4a-00d3-52fe-8d10-2e2d58bdf9ac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1904 a 3 assi ex Rete Adriatica",
+        "roadNumber": "BIy 34 615"
+      },
+      {
+        "id": "trn:rolling-stock:59880dc6-02a0-5788-8c77-a01af0f97388",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1904 a 3 assi ex Rete Adriatica",
+        "roadNumber": "BDiy 67 063"
+      }
+    ]
+  }
+}

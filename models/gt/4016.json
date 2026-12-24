@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4016",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4016",
+    "description": {
+      "it": "FP Ferrara Codigoro"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:430755e5-61ca-5c9a-bca6-3807b2edc4a9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1004"
+      },
+      {
+        "id": "trn:rolling-stock:a005ff7e-4aa7-5542-bd6a-08ac021b6fa4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1005"
+      }
+    ]
+  }
+}

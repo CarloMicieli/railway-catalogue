@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:VB-50271",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "VB-50271",
+    "description": {
+      "it": "SNCF ex Cz32000 FS 3a classe, livrea verde, carrelli 31, esclusiva REE Modeles"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:feeb0d47-6186-5f41-b4f1-91c93e3b8732",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "C10 myfi 11979"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2011",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2011",
+    "description": {
+      "it": "OM livrea verde oliva + pubblicazione numero 229 di Domus - 1948"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6df6e3c9-30f1-5a73-b1f0-13d82cfd13ba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALTn 444 3001"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4131",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4131",
+    "description": {
+      "it": "Carro porta container FS Sngs con 3 container 20’ “Gr Grendi”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fca69910-6948-5c21-a7e0-b556e4310b4a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "35 83 455 7 046-5 Sgns",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

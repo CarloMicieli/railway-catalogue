@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64375",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64375",
+    "description": {
+      "it": "Arancio fascia grigia, logo a televisore, carrelli SGP"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1a560b95-32ac-5801-888f-52b7b24f759a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 30-90 000-1 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44704",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44704",
+    "description": {
+      "it": "Verde vagone, terza classe"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1987",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7d330e20-0b06-56d0-a330-a855f2ae7c95",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "CIcrz 30.690"
+      }
+    ]
+  }
+}

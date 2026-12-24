@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:3060",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "3060",
+    "description": {
+      "it": "stato d'origine castano isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:284563b2-5bf9-5706-b747-dd2d4cbaf723",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 68",
+        "roadNumber": "Ln 68 1401"
+      }
+    ]
+  }
+}

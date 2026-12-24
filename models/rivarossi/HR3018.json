@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR3018",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR3018",
+    "description": {
+      "it": "Castano/isabella, non motorizzata"
+    },
+    "scale": "H0",
+    "epoch": "III/IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b6c54af3-3a88-5b2d-9add-cfe9ebd09939",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1228",
+        "isDummy": true
+      }
+    ]
+  }
+}

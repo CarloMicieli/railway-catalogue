@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76905",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76905",
+    "description": {
+      "it": "Carro tipo Eanos logo XMPR bianco, marcatura I-TI"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b4c7d536-cd72-587d-9c02-1de7f774e1a7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 051-1 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

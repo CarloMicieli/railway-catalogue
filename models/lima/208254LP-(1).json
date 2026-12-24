@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208254LP-(1)",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208254LP-(1)",
+    "description": {
+      "it": "Verde magnolia/grigio nebbia, navetta, baffo verde frontale, dep. Alessandria, dettagli migliorati"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "1991",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b82301d8-b028-5efb-b1c7-dabf1a70c09c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 185",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

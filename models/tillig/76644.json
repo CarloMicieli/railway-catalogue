@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:76644",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "76644",
+    "description": {
+      "it": "Carro cisterna Mvd FS Italia grigio con fascia nera, “FERT”"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:47820571-1ffa-58a0-84ec-009fc1017ad7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mvd 509 111",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

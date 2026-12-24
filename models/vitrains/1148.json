@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1148",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1148",
+    "description": {
+      "it": "XMPR con graffiti, sporcatura e lamiere sui vetri, demolende, non motorizz."
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:29795834-0784-5b3c-8315-0f6dad8690a2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1529"
+      },
+      {
+        "id": "trn:rolling-stock:e1b3a252-0448-5e32-8cdb-6c64e2a0ed7f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1514"
+      }
+    ]
+  }
+}

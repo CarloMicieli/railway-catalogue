@@ -1,0 +1,57 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RHR1003",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RHR1003",
+    "description": {
+      "it": "Set E424 castano/isabella + 4 Corbellini (2 castano/isabella + 2 grigio ardesia)"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:994fa093-685f-5018-8a08-efa62d85bb1a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "HR2013"
+      },
+      {
+        "id": "trn:rolling-stock:54591bf9-6a0a-5b95-8545-43abef8052e0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "HR4002"
+      },
+      {
+        "id": "trn:rolling-stock:65bc98db-0315-5e62-9993-9a3ae2e199e9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "HR4003"
+      },
+      {
+        "id": "trn:rolling-stock:3a5f8223-cb8c-5f20-978d-42ffe6d5a329",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "HR4004"
+      },
+      {
+        "id": "trn:rolling-stock:f203de0c-5517-5b59-9c88-34c3f96e8ce5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "HR4005"
+      }
+    ]
+  }
+}

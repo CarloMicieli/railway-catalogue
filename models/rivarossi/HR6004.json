@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6004",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6004",
+    "description": {
+      "it": "Set due carri a carrelli tipo Eaos FS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:68e34984-fa27-5313-954a-6903a07b532e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "11 83 530 0 696-8 Eaos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:bd154a24-2072-5438-b62d-8e8316fcc9f9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "11 83 530 0 702-4 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3095",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3095",
+    "description": {
+      "it": "Carrozza Conferenze livrea XMPR fascia rossa, “Treno Verde”, illuminaz. interna"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:736e2155-1534-52cc-b5f6-e1dde1b09a64",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 89-78 000-0 Vc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5869",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5869",
+    "description": {
+      "it": "Cisterna a carrelli FS “Ausiliare Milano”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8747a3db-545c-5bb0-b445-e58fb64c20c8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 708 0 007-6 Zaes",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208342LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208342LK",
+    "description": {
+      "it": "Livrea originale blu/beige/rosso, vetri curvi, dep. Siena, motrice+ folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2bbcce8e-7567-5d6a-abb8-e60518ee7ed0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3171"
+      },
+      {
+        "id": "trn:rolling-stock:4c542866-2263-55c4-ae75-670e9a7c7541",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3195"
+      }
+    ]
+  }
+}

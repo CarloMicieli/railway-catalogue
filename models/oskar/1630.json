@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1630",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1630",
+    "description": {
+      "it": "Fanali a petrolio, telaio rosso chiaro, vomere ripiegabile, cerchioni bianchi, ruotino a vela piena"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ed9ab07c-e23f-5d5a-ae7f-6688eab458ac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 625",
+        "roadNumber": "625 107",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

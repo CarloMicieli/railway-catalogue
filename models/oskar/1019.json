@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1019",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1019",
+    "description": {
+      "it": "Isabella/verde, 2 fanali, costruzione FIAT, dep. Taranto"
+    },
+    "scale": "H0",
+    "epoch": "IIIb/IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:638973d3-aad1-5a14-8b91-13380d7765a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D341",
+        "roadNumber": "D341 1019",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HRS2512",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HRS2512",
+    "description": {
+      "it": "Set 4 elementi, argento/blu, logo FS inclinato, smorzatori (HRS2513 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0f4a473d-b57b-5798-8eaa-84ddc598b3e8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 401",
+        "roadNumber": "ETR 401",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

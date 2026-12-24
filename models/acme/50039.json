@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50039",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50039",
+    "description": {
+      "it": "Prima classe, livrea sperimentale grigio-blu, logo FS Italia sperimentale"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ec4d5ad1-e805-5b56-82a5-1a0aec9e5b09",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Y",
+        "roadNumber": "Az 23 780"
+      }
+    ]
+  }
+}

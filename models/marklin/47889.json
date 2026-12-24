@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:47889",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "47889",
+    "description": {
+      "it": "Set “Italienische Klassik”, 1 carro aperto E, 1 carro coperto G, 1 carro coperto F"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "TRAIN_SETS",
+    "powerMethod": "AC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9fd51ef3-ffec-550d-9177-ce59c6f899fe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "L4469191"
+      },
+      {
+        "id": "trn:rolling-stock:92a6f4cc-2265-5647-aa8d-c7ab040a0338",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "F1165173"
+      },
+      {
+        "id": "trn:rolling-stock:29f04bec-42ce-5693-80fb-242429e0a44e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "F1147320"
+      }
+    ]
+  }
+}

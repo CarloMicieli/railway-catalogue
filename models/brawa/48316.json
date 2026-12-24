@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48316",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48316",
+    "description": {
+      "it": "Carro Hgm MIGROS / INTERFRIGO immatricolato FS, disegni di ortaggi"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cce4f060-f388-54fe-9b74-9df04a37189c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgm 563 915",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

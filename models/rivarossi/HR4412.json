@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4412",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4412",
+    "description": {
+      "it": "Set Exp 234/235 “Remus” 3/3, cuccetta UIC-X ’68 2a classe, carrelli 24au, grigio ardesia + UIC-X ’68 1a classe grigio ardesia, carrelli MDfd + UIC-X ’75 mista 1a/2a classe grigio ardesia, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:64876563-46d4-59a5-8657-6279889f7509",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 50-70 133-1 Bcz"
+      },
+      {
+        "id": "trn:rolling-stock:7a61d29e-611d-52ef-a3c7-75cb04dbd3a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 155-3 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:56342526-b41d-5525-ba6d-2f2d6eb14be1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-70 152-5 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3123",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3123",
+    "description": {
+      "it": "Pilota 2a classe, livrea TRENORD verde/grigio/bianco (3123L illuminaz. interna)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e0fb6d5e-8791-52be-948c-a1e6bd1ef4f6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "npBH 50 83 86-78 902-3 I-TI"
+      }
+    ]
+  }
+}

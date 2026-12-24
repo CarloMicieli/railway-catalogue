@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:56251",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "56251",
+    "description": {
+      "it": "Carro FS Vfcck trasporto ghiaia Tipo Talbot, livrea grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:01c70294-e268-5e60-90ff-01f479a184f6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "40 83 639 4 004-5",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

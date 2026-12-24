@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4298",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4298",
+    "description": {
+      "it": "Set 2 Corbellini a 2 assi, 2a classe, livrea grigio ardesia, una per servizio navetta"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d1d4bde3-d221-5b3d-8ffe-8cf889807bc8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "nBI 35 410"
+      },
+      {
+        "id": "trn:rolling-stock:37aa25c4-2cb4-5842-9728-2473bc03041d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "BI 35 394"
+      }
+    ]
+  }
+}

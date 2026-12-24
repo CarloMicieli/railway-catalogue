@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2160",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2160",
+    "description": {
+      "it": "Castano/isabella, costruzione Breda CGE"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d0c1d5e1-67a1-5b58-b092-98efba840af5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E624",
+        "roadNumber": "E 624 011"
+      }
+    ]
+  }
+}

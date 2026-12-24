@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44701",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44701",
+    "description": {
+      "it": "Castano, seconda classe, ex Az 20000 (1964-1966)"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1986",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fca16cfb-ce5d-5f12-80f7-05f9ee677569",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "Bz 30.881"
+      }
+    ]
+  }
+}

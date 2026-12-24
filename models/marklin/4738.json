@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:4738",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "4738",
+    "description": {
+      "it": "Carro Interfrigo FS a 2 assi con scritte MIGROS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b4448eb1-88c7-52ce-9a33-c945a8ec7402",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 824 1 013-2 Ibbehs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

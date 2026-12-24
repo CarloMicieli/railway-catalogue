@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2138",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2138",
+    "description": {
+      "it": "Costruz. OM CGE-OCREN, pantografi 42 unificati, finestrini Klein, escl. CFB"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:980d40cf-a668-5e17-acc7-eb2f1777cd42",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 011"
+      },
+      {
+        "id": "trn:rolling-stock:89d9a261-644c-52be-8466-ecc83607aab5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 044"
+      }
+    ]
+  }
+}

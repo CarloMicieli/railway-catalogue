@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5843",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5843",
+    "description": {
+      "it": "Cisterna FS “Mobil”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:202f7467-50a3-5c95-a4c0-b158cdc0623a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "44 83 782 9 038-2 Uas",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6600088",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6600088",
+    "description": {
+      "it": "Set 2 carri aperti a 2 assi tipo L ex DRG, uno con garitta"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3bd21de9-553e-5a1b-a477-65fd31810244",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 042.423",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:67121f5c-6bdf-5ab8-aa99-eff3c8628a99",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 042.932",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:ff0adcc3-8d19-5ac0-af6f-11aa4eb5c66e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 042.905",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

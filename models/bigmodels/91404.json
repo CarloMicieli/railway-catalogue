@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:bigmodels",
+    "name": "BigModels"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:bigmodels:91404",
+    "manufacturerId": "trn:manufacturer:bigmodels",
+    "productCode": "91404",
+    "description": {
+      "it": "Prima serie, livrea giallo sabbia/rosso bordeaux, respingenti tradizionali, vetri Triplex, striscianti piatti, fanali sporgenti, fregi FS adesivi, motrice + rimorchiata pilota"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c5f401a9-24d7-5ca3-a641-2cdee02e1c56",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 803",
+        "roadNumber": "ALe 803 002"
+      },
+      {
+        "id": "trn:rolling-stock:4469ff06-dad7-5373-a169-f95e688fbde6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "roadNumber": "Le 803 006"
+      }
+    ]
+  }
+}

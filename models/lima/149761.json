@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149761",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149761",
+    "description": {
+      "it": "Convoglio n. 41 carrozze 3-7 (rimorchiata 1a cl. disabili, rimorchiata 2a cl.), bianco/rosso, logo XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:93ef40d6-cdf1-5bde-af69-690f366738c4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.511 RH"
+      },
+      {
+        "id": "trn:rolling-stock:630fb2c2-61e1-5ff6-bdd5-730388907997",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.311 RA"
+      }
+    ]
+  }
+}

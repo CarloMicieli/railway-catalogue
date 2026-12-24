@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58794",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58794",
+    "description": {
+      "it": "Carro cisterna FS a 2 assi “Esso”, livrea alluminio"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:73856a54-f2f1-5864-bbd6-f6191b2c8351",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mbe 990 036",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

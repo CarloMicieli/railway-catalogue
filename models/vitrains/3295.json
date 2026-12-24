@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3295",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3295",
+    "description": {
+      "it": "Trenitalia livrea DPR grigio fasce blu/arancio, 2a cl., finestrini fissi, illum. interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:47c6d3a1-24db-5594-9680-e04110f028ed",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21 87 107 -3 I-TI nB"
+      }
+    ]
+  }
+}

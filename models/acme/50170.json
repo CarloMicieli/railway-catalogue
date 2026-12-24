@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50170",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50170",
+    "description": {
+      "it": "Ristorante Bar Tipo ‘60R verde/grigio, carrelli ABM castano, boccole a rulli"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6912716e-321c-55a3-9565-45bfc4e4e811",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘55R / Tipo ‘56R / Tipo ‘60R",
+        "roadNumber": "ARz 601"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1082",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1082",
+    "description": {
+      "it": "FS Trenitalia Leonardo Express verde/bianco/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8b35add0-ffb9-5e92-8393-abbe067b8c17",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 501",
+        "roadNumber": "ALe 501.008"
+      },
+      {
+        "id": "trn:rolling-stock:be1a5dac-5597-5b9a-8a4e-3071c98964ca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 220",
+        "roadNumber": "Le 220.008"
+      },
+      {
+        "id": "trn:rolling-stock:6bcbc70b-1a2c-5aa2-b760-e2dce71d7198",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 502",
+        "roadNumber": "ALe 502.008"
+      }
+    ]
+  }
+}

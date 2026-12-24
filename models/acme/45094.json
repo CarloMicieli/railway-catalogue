@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45094",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45094",
+    "description": {
+      "it": "Set 3 carri Zagkk cisterna allungata, “GRP” bianco fascia arancio, carrelli Y25 + “HIMONT” bianco fascia arancio con copertura, carrelli ORE + “NCV AG” grigio fascia arancio, carrelli ORE"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:371a2222-2d12-53f1-9d20-33bdd31c03c0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 791 6 004-1 Zagkk",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:f1156161-f7b4-5903-9df2-38278329f9a5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 078-7 Zagkk",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:49dc6e74-ee3c-53c3-8a22-2cd2ae3e369f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 135-5 Zagkk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

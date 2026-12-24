@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2021-3021",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2021-3021",
+    "description": {
+      "it": "Automotrice panoramica, ultima livrea grigio/celeste"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7960bffa-5b22-53dc-8d08-0de6d5113cdc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALTn 444 3001"
+      }
+    ]
+  }
+}

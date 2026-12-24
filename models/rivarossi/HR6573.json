@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6573",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6573",
+    "description": {
+      "it": "Carro silos tipo Ucs “Ausiliare Milano”, livrea blu"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ef99da8b-dc33-5bc1-9b5d-cadf87743671",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "23 83 910 9 023-6 Ucs",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

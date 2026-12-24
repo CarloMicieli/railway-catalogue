@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel-safer",
+    "name": "Lineamodel/Safer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel-safer:LM-1828T",
+    "manufacturerId": "trn:manufacturer:lineamodel-safer",
+    "productCode": "LM-1828T",
+    "description": {
+      "it": "Livrea MDVC beige fasce arancio/viola"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:054b1829-765e-5f9f-ae11-9e22f772def3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "CARRI RISCALDO / GENERATORI",
+        "roadNumber": "60 83 99-79 907-1 nVDrec"
+      }
+    ]
+  }
+}

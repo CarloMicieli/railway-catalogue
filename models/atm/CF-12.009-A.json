@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-12.009-A",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-12.009-A",
+    "description": {
+      "it": "Set 2 carri tipo L 1959 senza garitta, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1c187e40-5346-5427-aba9-83c2a2266aff",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "20 83 511 5 072-6 Elo",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:db3d1895-a4cc-5221-9428-baa8c3c50df5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "20 83 511 5 323-3 Elo",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

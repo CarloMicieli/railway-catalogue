@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4026",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4026",
+    "description": {
+      "it": "Carro pianale FS Rhmms-x con 5 coils (3 grandi e 2 piccoli)"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:87bd3bc0-572e-5758-b029-321ed0bf56f0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "82 83 397 7 239-8",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:54008",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "54008",
+    "description": {
+      "it": "DR ex Hg FS, livrea bianca, pareti a doghe, passo corto"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e526cc1d-e4a2-5080-81b8-bf8943a5a582",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "17-52-56 Tnh",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

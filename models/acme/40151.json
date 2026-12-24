@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40151",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40151",
+    "description": {
+      "it": "Dm 98 livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4cd759e3-7c69-51a6-ab46-2cfc61650ec6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri bagagliai per treni merci",
+        "roadNumber": "Dm 98 891"
+      }
+    ]
+  }
+}

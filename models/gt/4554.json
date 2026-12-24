@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4554",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4554",
+    "description": {
+      "it": "Savigliano, entrambe motorizzate"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2a33cc0a-b044-545c-93c4-4920855b42f8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "roadNumber": "ALe 790 026"
+      },
+      {
+        "id": "trn:rolling-stock:95a7a895-f418-5dc5-9567-ab723633fce5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 047"
+      }
+    ]
+  }
+}

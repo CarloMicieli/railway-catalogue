@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2111",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2111",
+    "description": {
+      "it": "Grigio ardesia Breda CGE"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:89e0ba4a-0366-5dfe-a4d0-23b515fcdd4e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E623 e rimorchiate",
+        "roadNumber": "pABz 623 651"
+      }
+    ]
+  }
+}

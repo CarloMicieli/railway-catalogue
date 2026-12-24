@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M8100",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M8100",
+    "description": {
+      "it": "Carro tipo L con cassone in lamiera, con barra reggi telone"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d2ff8c42-6f57-5467-b4ff-770e75415085",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "Ltm 496 520",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

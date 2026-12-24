@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45056",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45056",
+    "description": {
+      "it": "Set 2 carri Mv trasporto vino con garitta, FERT & C livrea grigia tetto alluminio + S.I.O.S. Milano livrea grigio/nero tetto nero, riga verde obliqua"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1d0d2691-f1b3-5e30-9410-7724c1ba47de",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo M trasporto vino",
+        "roadNumber": "Mv 509 020",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:60a82d7f-e68d-55e1-b489-3167e5c53839",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo M trasporto vino",
+        "roadNumber": "Mv 559 837",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

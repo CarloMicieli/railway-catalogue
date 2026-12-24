@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:72801",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "72801",
+    "description": {
+      "it": "Spazzaneve FS S244 livrea rossa, telaio nero, logo televisore, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5b284753-e0db-5b11-89bd-7e82a6a97fce",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SPAZZANEVE",
+        "roadNumber": "S244 001",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

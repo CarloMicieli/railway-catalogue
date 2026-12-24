@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55068",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55068",
+    "description": {
+      "it": "Set “Riviera Express”, 2 cuccette X Tipo 1982 tetto cannellato, livrea rosso fegato/grigio beige + cuccetta X Tipo 1975 tetto liscio, livrea rosso fegato/grigio beige porte dorate + bagagliaio Dms 905 DB livrea blu oceano/beige"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d4249fd0-d833-5957-bbeb-9ecfea50b500",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 493-7 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:62487f00-afae-59d2-b96a-1ba81492874e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 506-6 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:777b28f0-5aab-55a2-a3ab-2a8d8a589e63",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 314-6 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:35026992-3a62-5086-af09-e0d29fdc3588",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 80 95-80 098-4 Dms"
+      }
+    ]
+  }
+}

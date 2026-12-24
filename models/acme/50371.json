@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50371",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50371",
+    "description": {
+      "it": "Az 51000 ex ABz, ex Az 11000, prima classe, livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:94c75040-f5da-5447-a3d0-3c39a65bc8e8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘31",
+        "roadNumber": "Az 51052"
+      }
+    ]
+  }
+}

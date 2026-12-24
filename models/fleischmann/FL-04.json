@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:FL-04",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "FL-04",
+    "description": {
+      "it": "Carro cisterna FS Italia a due assi tipo Mob grigio chiaro trasporto olii"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:89010445-b3e7-540a-9ea7-51fc6bafd9e6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mob 7500 903",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

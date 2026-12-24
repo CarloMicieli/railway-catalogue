@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2109",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2109",
+    "description": {
+      "it": "ALe 790 frontale aerodinamico, fine servizio, fanali moderni, senza RS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:50e6a9f4-624f-5eeb-ae1e-dd0eb0171d73",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "roadNumber": "ALe 790 049"
+      }
+    ]
+  }
+}

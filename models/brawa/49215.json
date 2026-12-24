@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:49215",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "49215",
+    "description": {
+      "it": "Set 3 cisterne FS Italia, due Mop AGIP Supercortemaggiore grigio, fascia nera, terrazzino + Mr M3 livrea alluminio con garitta"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b8a4e4c7-5ca8-5cf4-b0ad-856ad8797f71",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 588 348",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:1265b0fd-f331-5222-b6c1-e333d181aef5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 588 349",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:6c3e77ca-d5ce-5bf7-81c6-cf8863b4fe03",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mr 981 648",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

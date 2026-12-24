@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44678",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44678",
+    "description": {
+      "it": "DR Deutsche Reichsbahn, 2a classe livrea verde"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2b1bd222-120d-5125-b489-59b6f4ba71a0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "50 50 02-25 003-1 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

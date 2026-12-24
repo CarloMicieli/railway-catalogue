@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50259",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50259",
+    "description": {
+      "it": "Rapido R30/33, DUz 93100 + Az13000 + Bz23000 + Cz33000 Castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:56562188-9362-5237-9b8f-2186ac83f8b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 13058"
+      },
+      {
+        "id": "trn:rolling-stock:fe1a03f3-8293-55b5-bd14-40596a2f9431",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 23106"
+      },
+      {
+        "id": "trn:rolling-stock:97418b95-3608-53f6-a328-357826b4e06d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Cz 33571"
+      },
+      {
+        "id": "trn:rolling-stock:01172c97-e3ef-59ce-bf8a-5f1e18f3a22b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "DUz 93109"
+      }
+    ]
+  }
+}

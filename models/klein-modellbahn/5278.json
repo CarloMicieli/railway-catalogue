@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:5278",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "5278",
+    "description": {
+      "it": "Set 2 carri Eaos-t FS Trenitalia con testate rialzate"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a1e87e93-498e-556b-9143-b6c92eaa8e41",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 3 513-8 Eaos-t",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:2d968529-b7e2-57b8-a451-f3d14aaad82b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 3 528-6 Eaos-t",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

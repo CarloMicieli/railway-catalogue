@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3262",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3262",
+    "description": {
+      "it": "XMPR FS Trenitalia, 2a cl., tetto grigio, marcatura Trenord, illum. interna"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:35a22be8-f9fb-5217-aa4c-5ef151ec7afe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-86 113-2 I-TN"
+      }
+    ]
+  }
+}

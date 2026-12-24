@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55256",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55256",
+    "description": {
+      "it": "Set Biy 34.000 Tipo 1931R 2a classe + BDiy 67.000 Tipo 1931R 2a classe/bagagliaio, livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8d2e8f32-65ab-5bde-8fdd-819cd48d8279",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a 3 assi",
+        "roadNumber": "Biy 34 009"
+      },
+      {
+        "id": "trn:rolling-stock:e6cecdc2-3b6c-53cb-b472-13591bd82b3d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a 3 assi",
+        "roadNumber": "BDiy 67 032"
+      }
+    ]
+  }
+}

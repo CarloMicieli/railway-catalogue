@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3717",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3717",
+    "description": {
+      "it": "Set 4 carrozze MDVC livrea XMPR tetto bianco/grigio, mista + 2 2a classe + pilota, 2 con pubblicità Gazzetta dello Sport"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0c892631-0f00-5273-acbb-82eb0cf28006",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-79 151-9 nAB"
+      },
+      {
+        "id": "trn:rolling-stock:39f496cb-b74d-5c79-a658-47c67efdcf16",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 709-6 nB"
+      },
+      {
+        "id": "trn:rolling-stock:eab0bdb7-4697-5794-929d-7ff15394f5cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 047-1 nB"
+      },
+      {
+        "id": "trn:rolling-stock:a49f5088-fc10-5207-8ef7-82f9818eda2e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-78 103-9 npBD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50342",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50342",
+    "description": {
+      "it": "Bigrigio fasce gialle, logo XMPR giallo, prese d’aria sul tetto, 2a serie"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7ebbfb38-8b16-51db-a93d-f058d416296e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 175-6 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

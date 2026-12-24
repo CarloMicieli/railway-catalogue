@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1790",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1790",
+    "description": {
+      "it": "Castano/isabella, fascia rossa, stato d’origine"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1988",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cc47ea26-fe2b-5503-b63f-f274fe3edc61",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2011"
+      }
+    ]
+  }
+}

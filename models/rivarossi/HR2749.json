@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2749",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2749",
+    "description": {
+      "it": "Castano/isabella, fascia rossa grande, motorizzata + folle (S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bd507cfc-6c1f-55dc-a69a-a83e051399ed",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1207",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:e368a4f0-0b8c-5d36-8ddc-c90a5236317c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1241"
+      }
+    ]
+  }
+}

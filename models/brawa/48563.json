@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48563",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48563",
+    "description": {
+      "it": "MAV (Ungheria) ex Hg FS, livrea bianca, passo lungo"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b94436e0-7290-5c77-8d19-d0f68c27dc3b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "500 075",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51142",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51142",
+    "description": {
+      "it": "Carrozza a tre assi Tipo 1904 di 2a classe, livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d9aada07-0ac6-5a0a-8bc2-0c7b05c53436",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1904 a 3 assi ex Rete Adriatica",
+        "roadNumber": "BIy 34 610"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55269",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55269",
+    "description": {
+      "it": "Set 2 intermedie MDVC beige fasce arancio/viola, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d3705105-99bf-5010-ac2a-224d0bc6f61c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 380-4 nB"
+      },
+      {
+        "id": "trn:rolling-stock:95a278a2-bbcf-50e5-b1e9-f0fe720c21c7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 702-9 nB"
+      }
+    ]
+  }
+}

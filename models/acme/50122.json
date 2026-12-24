@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50122",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50122",
+    "description": {
+      "it": "AcBcz 64300 Tipo ’55, grigio ardesia marcatura UIC, carrelli 24"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1ecba173-5153-5dd3-9743-df72c58668cf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 44-80 001-7 AcBc"
+      }
+    ]
+  }
+}

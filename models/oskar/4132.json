@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4132",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4132",
+    "description": {
+      "it": "Carro porta container FS Sgns con 2 container 40’ “Triton” e 20’ “Quadrant”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6b1ce48a-91e6-512a-af53-41ec2ab8a57f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "35 83 455 8 805-9 Sgns",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

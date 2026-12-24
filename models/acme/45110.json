@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45110",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45110",
+    "description": {
+      "it": "Set di due carri merci Tipo Taems-x FS a tetto scorrevole per trasporto sale, uno con terrazzino, logo FS inclinato, fascia bianca"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dd4d5484-deb1-5ef9-9fec-bbf0cf13a24c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "82 83 585 2 138-7 Taems-x"
+      },
+      {
+        "id": "trn:rolling-stock:35a3ca6a-c997-5a7f-b7f4-21b77917f33e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "82 83 585 2 990-1 Taems-x"
+      }
+    ]
+  }
+}

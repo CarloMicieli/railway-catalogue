@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:5640",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "5640",
+    "description": {
+      "it": "Grigio ardesia con comparto ristoro (Euro-Scale art. 8306)"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1994",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d3ada093-230e-5921-8838-f98fc35e9fed",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "51 83 85-40 102-2 BRz"
+      }
+    ]
+  }
+}

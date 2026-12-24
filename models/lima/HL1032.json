@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:HL1032",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "HL1032",
+    "description": {
+      "it": "Start set Hobby Line 3 elementi, versione giocattolo (Hornby)"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "STARTER_SETS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Modello in scala 1:100"
+    },
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bdd8c7dd-a369-50cf-b654-77aaaf2c16d5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 401 / ETR 450 Scala 1:100"
+      }
+    ]
+  }
+}

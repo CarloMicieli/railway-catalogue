@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90152",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90152",
+    "description": {
+      "it": "Set “Treno Postale FS”, bagagliaio/posta a 2 assi DUI 96000 + carro postale UFF a passo lungo, livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f7766a2c-84b4-5e68-b65b-9d5fa90f6681",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "UFF 9050"
+      },
+      {
+        "id": "trn:rolling-stock:5798ca91-e042-5750-8c3a-4d902e48a547",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DUI 96 011"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55015",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55015",
+    "description": {
+      "it": "Set 3 carrozze Terrazzini BT 46000 castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fdf2d3d8-6bab-5a83-9a41-f23762e4fb73",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "BT 46003"
+      },
+      {
+        "id": "trn:rolling-stock:5d6170ff-0dde-5016-9451-c14e2ba45795",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "BT 46006"
+      },
+      {
+        "id": "trn:rolling-stock:2be21fe9-61a4-5079-ba26-66b31c110c9d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "BT 46007"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L136103",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L136103",
+    "description": {
+      "it": "Rincalzatrice Plasser & Theurer FS RFI, livrea gialla, DCC"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bd82c681-a32f-56d9-a86c-e0e29c6a9084",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RINCALZATRICI"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309211LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309211LK",
+    "description": {
+      "it": "Livrea originale blu/beige/rosso, vetri curvi, non motorizzata"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:388053b6-735f-5c56-bf6a-12d9ac6b6caf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3204",
+        "isDummy": true
+      }
+    ]
+  }
+}

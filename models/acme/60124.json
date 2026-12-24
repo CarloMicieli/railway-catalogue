@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60124",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60124",
+    "description": {
+      "it": "XMPR, fanali rossi e terzo faro, vomere rosso, fasce Cargo (69124 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fdf4013c-5c09-5c30-ae05-f82b32e11f13",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 371",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

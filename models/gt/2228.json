@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2228",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2228",
+    "description": {
+      "it": "OM, rimorchiata, livrea isabella con telaio rosso"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:da556bf9-36fd-51de-8198-d633288d7114",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 990",
+        "roadNumber": "Ln 990 3001"
+      }
+    ]
+  }
+}

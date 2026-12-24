@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:5017",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "5017",
+    "description": {
+      "it": "Livrea castano/isabella, carrelli 27, carenature, senza cabina di guida"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9e96d581-2eb8-569f-894b-9f7e9550314d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 680",
+        "roadNumber": "Le 680 003"
+      }
+    ]
+  }
+}

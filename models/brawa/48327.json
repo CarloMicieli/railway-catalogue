@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48327",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48327",
+    "description": {
+      "it": "Carro FS Ibes MIGROS SUISSE, disegni di ortaggi"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:91a977a7-97d8-5a92-8262-baccc6dcefbc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 7 635-1 Ibes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

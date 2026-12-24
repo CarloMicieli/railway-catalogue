@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48318",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48318",
+    "description": {
+      "it": "Set 3 carri FS Ibes/Ibeqs INTERFRIGO livrea argento, due con pezzature"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a178ca34-b557-5f40-8a07-f1761e213dec",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "01 83 803 7 193-2 Ibes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:8540be01-31ad-5600-887b-2deafebc88fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "01 83 803 5 576-0 Ibeqs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:7e922eca-969e-5869-8f42-688be513ef87",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "01 83 803 6 510-8 Ibes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

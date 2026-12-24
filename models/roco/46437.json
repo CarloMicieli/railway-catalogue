@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46437",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46437",
+    "description": {
+      "it": "Carro tramoggia trasporto ghiaia grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1995",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0be8a55d-d18f-5a7e-9947-f0ce2724b45b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "40 83 639 4 002-9",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

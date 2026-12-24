@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64611",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64611",
+    "description": {
+      "it": "Rosso fegato/grigio beige, porte dorate, carrelli MD50"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7ac1cc6c-93d1-58bb-bbb6-c8030075bfe1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-70 002-2 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

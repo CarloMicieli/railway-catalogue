@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2000---3000",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2000---3000",
+    "description": {
+      "it": "Ex 3004"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:68b84827-5df0-53f7-9a48-e163369447a7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2037"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:303205",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "303205",
+    "description": {
+      "it": "Carro refrigerante tipo Ibblps-V “Mele del Trentino”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:459c1096-dcd2-540e-8a29-1110f076fcbc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "23 83 910 9 313-1",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55255",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55255",
+    "description": {
+      "it": "Set 2 “Treno Diretto FS”, 2a classe Tipo 1957 + 2a classe Tipo 1946 (FIAT con aeratori doppi tondi) + cuccetta Tipo UIC-X 1968 con carrelli 24Au, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8564088b-71f6-54b7-80d4-ecc1d9aa01e5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "51 83 29-40 014-8 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:b270278c-e61b-5d6d-a64d-8ed73637e07b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "50 83 20-48 577-6 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:94d8bd79-4cdc-5249-8149-5d8756f593e8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "51 83 50-80 070-3 Bcz"
+      }
+    ]
+  }
+}

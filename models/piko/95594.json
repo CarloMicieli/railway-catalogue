@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95594",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95594",
+    "description": {
+      "it": "Carro cisterna FS a 2 assi “Wascosa” con garitta"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6b654471-0fcc-5507-989b-54e680ef3074",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 718 0 164-4 Ze",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:1626K",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "1626K",
+    "description": {
+      "it": "Carro pianale FS tipo Ks con 2 container “Italian Line”"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:de6f3bb6-e21b-57ba-8c6d-117a7e6cf837",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "01 83 332 0 028-7 Ks",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

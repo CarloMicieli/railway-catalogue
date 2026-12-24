@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149799",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149799",
+    "description": {
+      "it": "Verde/grigio, 1a/2a classe, condizionatori “Stone”, pittogrammi classe moderni"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1995",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:48076f49-0389-5daf-8bda-a539319f0681",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 234",
+        "roadNumber": "ETR 234"
+      }
+    ]
+  }
+}

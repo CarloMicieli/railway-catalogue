@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:1603",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "1603",
+    "description": {
+      "it": "Carro silos “Ausiliare Milano”"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:17bf9513-9afa-5637-846f-d6442e57d525",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "21 83 092 0 062-2 Us",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

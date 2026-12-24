@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45195",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45195",
+    "description": {
+      "it": "Set di due carri Taems FS, loghi inclinato + XMPR, marcatura I-MIR"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:839e3de6-08ac-5300-914e-d8d0a6213c45",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "31 83 085 5 186-6 Taems"
+      },
+      {
+        "id": "trn:rolling-stock:4a43a448-228b-5b09-9018-27b97c5c946b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "31 83 085 5 740-0 Taems"
+      }
+    ]
+  }
+}

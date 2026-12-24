@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:5002",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "5002",
+    "description": {
+      "it": "Rimorchiata livrea grigio azzurro/beige pergamena/rosso"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5cd13279-0b2a-5024-a10e-581f8f6089b3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 779",
+        "roadNumber": "Ln 779 3502"
+      }
+    ]
+  }
+}

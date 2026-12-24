@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:mgm",
+    "name": "MGM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:mgm:3018",
+    "manufacturerId": "trn:manufacturer:mgm",
+    "productCode": "3018",
+    "description": {
+      "it": "Carro cisterna VZkk tipo M3 petrolio benzina auto benzolo"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b1846748-8259-5bfd-a6e2-9ff1381b68d4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "40 83 707 6 316-0 VZkk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

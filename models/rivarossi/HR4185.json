@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4185",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4185",
+    "description": {
+      "it": "Set letti MU ’68 FS livrea TEN logo televisore tetto blu + letti M ’64 senza carenature livrea TEN logo inclinato tetto alluminio, carrelli Y24"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dd64cc2e-982f-51fd-bbf6-d3b2af181691",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-80 581-9 / 4810",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:ed473921-04ac-5088-bbb2-98d69ba650d2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-81 324-5 / 4754",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

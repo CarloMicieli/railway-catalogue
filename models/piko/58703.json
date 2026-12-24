@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58703",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58703",
+    "description": {
+      "it": "Cisterna ‘Agip’ a 2 assi FS, bianco fascia gialla"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ea964a2b-fde5-5b85-9e78-46171598b05a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 715 1 054-2 Z",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

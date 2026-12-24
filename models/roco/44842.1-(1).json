@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44842.1-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44842.1-(1)",
+    "description": {
+      "it": "TEN blu fascia bianca logo a televisore tetto bianco"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cfabd460-3824-59d1-88b4-47883a54e2ad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4592 / 71 83 71-70 762-8",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2431",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2431",
+    "description": {
+      "it": "Set E646 verde/grigio con modanature, scalette grandi, dep. Napoli Sm. + E645 castano/isabella con modanature, scalette grandi, dep. Ancona, entrambe motorizzate"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:11ab1cd4-b67e-56ac-823a-d3b95f2d91e3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 138"
+      },
+      {
+        "id": "trn:rolling-stock:03ae1920-9b71-54a9-b267-eabd9b414ae4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E645",
+        "roadNumber": "E645 080"
+      }
+    ]
+  }
+}

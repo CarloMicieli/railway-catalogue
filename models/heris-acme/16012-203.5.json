@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris-acme",
+    "name": "Heris/ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris-acme:16012-203.5",
+    "manufacturerId": "trn:manufacturer:heris-acme",
+    "productCode": "16012-203.5",
+    "description": {
+      "it": "XMPR Treno Notte, carrelli MD, altra numerazione"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:674a8093-0d5e-5f6f-978c-57834f4ab2ba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 75-71 439-0 WLABm",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45058",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45058",
+    "description": {
+      "it": "Set 2 carri isotermici Interfrigo FS, fiancate cannellate, tetto con rinforzi trasversali, logo moderno, scritte azzurre + scritte blu"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:86637362-c5bf-5c2c-b6f9-4cf821f2811e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 3 849-0 Ibbes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:928b1248-b8a4-52c9-80ca-78495885df21",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 3 754-2 Ibbes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

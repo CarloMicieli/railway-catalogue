@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50053",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50053",
+    "description": {
+      "it": "Set 2 intermedie 2a classe + intermedia mista 1a/2a classe + pilota grigio ardesia, porte grigie incassate, marcatura FS, carrelli 24au, fanali illuminati"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:98d8d148-b55e-5f57-922f-fc02abe12183",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "nBz 46143"
+      },
+      {
+        "id": "trn:rolling-stock:cdfb4b2e-192a-5056-bf14-c9c1888efc39",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "nBz 46224"
+      },
+      {
+        "id": "trn:rolling-stock:461dbeb1-1043-5589-840e-77fd80155f15",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "nABz 68601"
+      },
+      {
+        "id": "trn:rolling-stock:2f8b1ccc-f107-5831-8f7a-113883ae2bb7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "npBDz 68505"
+      }
+    ]
+  }
+}

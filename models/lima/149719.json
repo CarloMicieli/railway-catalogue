@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149719",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149719",
+    "description": {
+      "it": "Convoglio n. 3 carrozze 1-2-8-9 (pilota 1a classe, intermedia 1a classe con reostati, intermedia 2a classe con reostati, pilota 2a classe), livrea bianco/blu (159719 DCC)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:64b412af-399a-543f-ae1a-1e50dc08fff2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.003 BAC"
+      },
+      {
+        "id": "trn:rolling-stock:23f1d308-1620-547b-bb7a-7bee713213df",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.203 BB"
+      },
+      {
+        "id": "trn:rolling-stock:9dff15f8-7c4d-56c9-a9f6-59f86b310365",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.256 BB"
+      },
+      {
+        "id": "trn:rolling-stock:0bcec8b1-292e-5aeb-8bbb-286c0a617cb5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.053 BAC"
+      }
+    ]
+  }
+}

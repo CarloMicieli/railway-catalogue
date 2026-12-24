@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1138",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1138",
+    "description": {
+      "it": "Prototipo castano/isabella, fascia avorio, motorizz. + folle (1738 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7c1fc851-25e6-5d8c-920a-9f302dee0fbc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1401",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:859f4ae1-b7c6-5d8a-aa87-e1e1981878a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1402"
+      }
+    ]
+  }
+}

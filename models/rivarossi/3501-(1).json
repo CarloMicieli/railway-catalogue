@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3501-(1)",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3501-(1)",
+    "description": {
+      "it": "Rosso fegato/grigio"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:44e44940-e4d2-5f31-ae9c-e6af139b76b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "51 83 29-70 110-9 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

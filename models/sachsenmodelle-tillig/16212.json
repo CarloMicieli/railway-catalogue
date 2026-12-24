@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle-tillig",
+    "name": "Sachsenmodelle/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle-tillig:16212",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle-tillig",
+    "productCode": "16212",
+    "description": {
+      "it": "Cisterna a 2 assi Trasporto Olii Minerali"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ba07b7f7-52f9-5847-80ae-04f868e7f099",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "953 005 Mo",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90257",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90257",
+    "description": {
+      "it": "ETR500 monotensione, livrea pubblicitaria “Banca 121” arancio, confezione con 2 E404 prima serie (motorizzata + folle) + 4 carrozze intermedie, esclusiva Salento Railroad"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4e2f0cbd-1f9e-556d-b7be-84c134cb2874",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500"
+      }
+    ]
+  }
+}

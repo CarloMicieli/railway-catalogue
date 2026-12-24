@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3265",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3265",
+    "description": {
+      "it": "FER livrea bianco/verde/rosso, logo Trenitalia, escl. CFB (L illuminazione interna, DCC)"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:113b355a-bf48-540a-bd42-f520efab92ba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 882",
+        "roadNumber": "Ln 882 1501"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:exact-train",
+    "name": "Exact-Train"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:exact-train:EX23978",
+    "manufacturerId": "trn:manufacturer:exact-train",
+    "productCode": "EX23978",
+    "description": {
+      "it": "FS Italia, carro tipo E, marcatura UIC RIV EUROP"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:83480028-557f-52c5-a7fa-fc00e9fd0a52",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 0 243-4 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

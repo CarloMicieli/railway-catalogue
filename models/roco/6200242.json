@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6200242",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6200242",
+    "description": {
+      "it": "Set 2 carrozze Eurofima 2a classe, livrea Intercity Giorno bianca fascia rossa, tetto grigio"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c86b6f03-2e32-5e02-bef9-aee5994b83cf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima"
+      }
+    ]
+  }
+}

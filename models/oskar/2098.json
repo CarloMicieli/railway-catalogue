@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2098",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2098",
+    "description": {
+      "it": "Set ALe 880 motorizzata + folle, testate piatte, castano/isabella, fanali d’origine, trombe corte, ripetizione segnali, pittogrammi fumatori, pant. 42LR"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37dd1262-706b-50a3-940c-8096e371b235",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 023"
+      },
+      {
+        "id": "trn:rolling-stock:29613f48-8d8c-5a37-b766-f0554e4105c5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 011"
+      }
+    ]
+  }
+}

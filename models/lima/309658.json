@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309658",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309658",
+    "description": {
+      "it": "Rimorchiata con bagagliaio, livrea Alitalia bianca fascia verde"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1994",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a67e602b-fdeb-5dcf-a699-5dc6e2aa6eff",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 481",
+        "roadNumber": "Le 481 003"
+      }
+    ]
+  }
+}

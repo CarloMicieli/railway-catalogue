@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4219",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4219",
+    "description": {
+      "it": "Set 2 carrozze UIC-Z1 2a classe livrea bigrigio fasce gialle, presa d’aria lato corridoio, logo FS a destra, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8aadb671-db08-5388-92e0-ed0292b3ae02",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 476-4 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:697568a0-89a8-5ea6-b535-33556f381808",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 468-1 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

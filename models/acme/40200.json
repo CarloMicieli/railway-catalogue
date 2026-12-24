@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40200",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40200",
+    "description": {
+      "it": "Carro Sggmrss, 2 container 40’ Rasimelli-Coletti + Laziale Distribuzione"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4a397b8f-8850-54a5-a754-e7a257733f30",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 496 1 196-8 Sggmrss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

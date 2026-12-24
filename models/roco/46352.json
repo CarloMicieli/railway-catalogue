@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46352",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46352",
+    "description": {
+      "it": "Carro Sdkmmss FS con semirimorchio DANZAS (prodotto?)"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1988",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fe085d7b-4350-5cbc-b75f-99595b1ee5f9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 479 4 000-4",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

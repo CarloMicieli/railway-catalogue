@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle",
+    "name": "Sachsenmodelle"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle:78852",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle",
+    "productCode": "78852",
+    "description": {
+      "it": "Carro P grigio per trasporto pietrisco con terrazzino frenatore"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:981d14db-ea4b-5b2f-8a66-7f654ac2ae8d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "Pm 625 019",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

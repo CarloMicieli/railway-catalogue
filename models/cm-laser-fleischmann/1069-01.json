@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:cm-laser-fleischmann",
+    "name": "CM-Laser/Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:cm-laser-fleischmann:1069-01",
+    "manufacturerId": "trn:manufacturer:cm-laser-fleischmann",
+    "productCode": "1069-01",
+    "description": {
+      "it": "Carro tramoggia Falns, logo FS inclinato, Laser su base Fleischmann"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37d3ab7f-5945-50d0-b9e3-f30df9782935",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "31 83 665 0 107-6",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

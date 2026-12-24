@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67068",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67068",
+    "description": {
+      "it": "Set 2 carri INTERFRIGO blu fascia bianca delle FS"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2c189c11-3fdb-54a5-97bf-e34106ea44e2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 827 5 019-8",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:43bf9a91-18e9-5b36-8e41-4d674fa366e7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 827 5 069-3",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

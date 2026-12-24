@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4133.5",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4133.5",
+    "description": {
+      "it": "Carro porta container FS Sngs con 3 container 20’ Genstar, Maersk, Maritainer"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5485ce55-dc26-56b6-a850-e3539fd4041f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

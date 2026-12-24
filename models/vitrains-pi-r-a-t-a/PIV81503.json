@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "name": "ViTrains/Pi.r.a.t.a."
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains-pi-r-a-t-a:PIV81503",
+    "manufacturerId": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "productCode": "PIV81503",
+    "description": {
+      "it": "Set 2 carrozze MDVC mista 1a/2a cl. + 2a classe livrea pubblicitaria “To-Mi-To”"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4d017c8b-9466-5cce-adac-ec1334592a53",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-86 134-6 I-TI AB",
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:b4a8b803-cf24-54bf-ae84-93a882063ae8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-86 429-2 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

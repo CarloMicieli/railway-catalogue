@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:225810",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "225810",
+    "description": {
+      "it": "Cisterna a carrelli ‘GRP’ FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1cacda03-fb97-501a-a54a-bb9aa1711294",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "04 83 755 0 048-4",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

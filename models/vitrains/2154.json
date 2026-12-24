@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2154",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2154",
+    "description": {
+      "it": "FIAT, rimorchiata livrea isabella telaio castano, fascia rossa"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a54c581a-fb1d-5f64-8c57-5cb986ad7dc7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 990",
+        "roadNumber": "Ln 990 1004"
+      }
+    ]
+  }
+}

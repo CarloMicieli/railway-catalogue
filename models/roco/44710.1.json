@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44710.1",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44710.1",
+    "description": {
+      "it": "Grigio ardesia, prima classe, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6a4004ca-1884-527a-8463-ce0d36e85952",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "50 83 17-18 026-5 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

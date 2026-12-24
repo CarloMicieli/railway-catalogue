@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70117",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70117",
+    "description": {
+      "it": "Set “Intercity” nuova livrea, Gran Confort 1970 ex salone 1a classe + BRH 2a classe/disabili ex GC 1970 scomparti + Z1 2a classe ristrutturata, livrea grigio chiaro/azzurro/bianco/grigio scuro"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e1854dca-a1c8-51af-9780-a1c915abe91d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 203-6 I-TI A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:4ec7781f-66a1-514d-91af-fad0a20d5020",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 85-90 220-9 I-TI BRH"
+      },
+      {
+        "id": "trn:rolling-stock:7455c710-a485-51f8-bfa3-c7f0ba7ccbd4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 502-9 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

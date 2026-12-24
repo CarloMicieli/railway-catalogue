@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76525",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76525",
+    "description": {
+      "it": "Carro Ks livrea marrone, RIV EUROP"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ea51d62b-d00d-5624-8551-8cfdab65797d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "01 83 330 0 668-4 Ks",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

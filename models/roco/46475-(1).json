@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46475-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46475-(1)",
+    "description": {
+      "it": "Carro silos Kds 56 gestione veicoli VTG epoca"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:898683da-a1ac-5e17-9626-353bad0cd3c4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "Mou 560-185",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

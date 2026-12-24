@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4293",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4293",
+    "description": {
+      "it": "Set 3 carrozze UIC-Z1 Alex Netinera, ABbmdz 1a/2a classe con disegni su fiancate + 2 Bmz 2a classe, livrea grigio/bianco fascia gialla, marcatura I-DLB"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:00a58bc3-c964-5e97-8f6d-195c0c074971",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 211-5 Bmz"
+      },
+      {
+        "id": "trn:rolling-stock:dc81461f-60bb-5d90-89d0-337de2bbe496",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 101-8 Bmz"
+      },
+      {
+        "id": "trn:rolling-stock:98be1282-b734-5a93-a552-5c88c5f996f5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 181-0 ABbmdz"
+      }
+    ]
+  }
+}

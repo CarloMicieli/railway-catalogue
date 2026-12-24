@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55051",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55051",
+    "description": {
+      "it": "Set carrozza Z 2a classe 1a serie + Z BH 2a classe/disabili, livrea XMPR banda verde obliqua, logo FS Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:04d8123a-ea25-53b5-a600-971c6266b3b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 076-2 I-FS B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:ecf28df6-af1a-5fe3-bf57-5933f9d7a218",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 28-90 014-6 I-FS BH"
+      }
+    ]
+  }
+}

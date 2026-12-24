@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55007",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55007",
+    "description": {
+      "it": "Set “Italien-Osterreich Express” Az23000 1a classe + Bz45000 2a classe livrea castano logo televisore marcautra UIC, esclusiva Hobby Store"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f7caf2a9-adb4-5c5a-8c25-05c598872ec1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "51 83 19-40 500-8"
+      },
+      {
+        "id": "trn:rolling-stock:7b150e15-0dea-58eb-bab5-83b43a5fa415",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "51 83 29-40 089-0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:94017(4680)",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "94017(4680)",
+    "description": {
+      "it": "Carro refrigerante tipo Ifms a 2 assi con garitta, scritte HEINEKEN"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "1994",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37f4ecc8-9af0-5ed4-93b9-8bd77df97a71",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Ifms 804 5 675",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

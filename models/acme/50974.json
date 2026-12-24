@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50974",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50974",
+    "description": {
+      "it": "FS livrea TEN blu fascia bianca, logo a televisore, carenature ridotte, tubolari"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:49ddcf18-4f47-51a4-9822-d754dc416b37",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 71-81 560-5",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

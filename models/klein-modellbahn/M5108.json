@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M5108",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M5108",
+    "description": {
+      "it": "Carro E FS di servizio con traversine"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8d78fd1a-1ba1-567d-91d7-6d97d4ad077f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "40 83 951 2 302-6 Vud",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

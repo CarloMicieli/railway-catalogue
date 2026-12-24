@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3121",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3121",
+    "description": {
+      "it": "Intermedia 2a cl., nuova livrea DTR grigio/blu/arancio, porte verdi (3121L illum.)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:60e1ab91-c47b-57c8-969b-f399914902cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "50 83 26-78 340-6 I-TI nB"
+      }
+    ]
+  }
+}

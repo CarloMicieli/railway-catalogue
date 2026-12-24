@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1101",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1101",
+    "description": {
+      "it": "Set “Vivalto” CDPTR 2a serie, pilota 2a classe + 2 intermedie 2a classe, livrea TRENORD verde/grigio/bianco (1101L illuminazione interna)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:df38c2f6-e0dc-5c53-857a-599982e45241",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "nB 50 83 26-78 360-4 I-TN"
+      },
+      {
+        "id": "trn:rolling-stock:f7f71a1c-8fff-5c82-a821-053779f40c3c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "nB 50 83 26-78 361-2 I-TN"
+      },
+      {
+        "id": "trn:rolling-stock:1b6f9a42-a14e-57e5-8ae3-1e369b06360e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "npBH 50 83 86-78 095-3 I-TN"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67991",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67991",
+    "description": {
+      "it": "Set comprendente gli art. 67627, 67628, 67629, 67630, 67631, 67632"
+    },
+    "scale": "H0",
+    "epoch": "III/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2d934a10-a328-5785-82c8-e8e730f95c83",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

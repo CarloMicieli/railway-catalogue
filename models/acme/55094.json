@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55094",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55094",
+    "description": {
+      "it": "Set “Riviera Express”, Tipo ’37 2a classe castano/isabella + letti U-HANSA CIWL con mantici + Plan K NS 1a/2a classe livrea blu (Elotrains) + Tipo ’37 1a classe castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:167830a7-3228-5ed4-94bb-6f79845c812d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "Bz 32153"
+      },
+      {
+        "id": "trn:rolling-stock:3c57889b-99f0-53ef-8168-0263433551ee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "4608"
+      },
+      {
+        "id": "trn:rolling-stock:b5cf93e3-f955-553f-acef-370224b52a0e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "AB 7352"
+      },
+      {
+        "id": "trn:rolling-stock:442a3cde-6a10-5d9f-b23d-265dc19fdb7c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "Az 52122"
+      }
+    ]
+  }
+}

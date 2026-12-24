@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66680.1",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66680.1",
+    "description": {
+      "it": "Carro tipo Ks, logo FS Trenitalia bianco, con trattore coperto da telo nero"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4560cde7-0584-5edf-8511-b6a71f53ecbf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 330-1 473-4 Ks",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

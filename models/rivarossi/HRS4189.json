@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HRS4189",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HRS4189",
+    "description": {
+      "it": "Set BRz 2a classe/Servizio Ristoro livrea grigio ardesia + Bz 2a classe livrea grigio ardesia, marcatura UIC, servizio interno"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a2242aec-0be7-573b-a438-49ba82363a06",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "50 83 85-48 048-0 BR"
+      },
+      {
+        "id": "trn:rolling-stock:2b2ae194-c0d9-59dd-8c00-36f59cf7c257",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "50 83 29-48 139-6 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

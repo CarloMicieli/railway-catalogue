@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66414",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66414",
+    "description": {
+      "it": "Carro tipo E FS marcatura UIC logo XMPR bianco"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f9f08436-868b-5676-844a-e9665640a80a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "42 83 507 0 774-4 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4522",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4522",
+    "description": {
+      "it": "Castano/isabella, non motorizzata"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:160befbf-8225-5beb-89ee-855715171ce4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E621",
+        "roadNumber": "E621 002",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": true
+      }
+    ]
+  }
+}

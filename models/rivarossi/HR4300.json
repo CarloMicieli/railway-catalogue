@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4300",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4300",
+    "description": {
+      "it": "Set Corbellini a carrelli con aeratori + a 2 assi, 2a classe, livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e7130286-f0e0-5f20-8011-311baaa329e1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34.921"
+      },
+      {
+        "id": "trn:rolling-stock:7c664dfa-a38e-5474-a3fb-2f759c1a5959",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "BI 35.492"
+      }
+    ]
+  }
+}

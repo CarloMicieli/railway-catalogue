@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55165",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55165",
+    "description": {
+      "it": "Set “Accelerato” FS, Bz 44000 2a classe livrea castano/isabella + BDz 69000 2a classe/bagagliaio livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:84928fb7-23a3-5641-9427-4c6a428b30f9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "Bz 44 710"
+      },
+      {
+        "id": "trn:rolling-stock:7edb0ac5-ef45-5d04-b84f-4ef0a0698070",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "BDz 69 005"
+      }
+    ]
+  }
+}

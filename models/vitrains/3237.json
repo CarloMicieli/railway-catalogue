@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3237",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3237",
+    "description": {
+      "it": "MDVC beige/arancio/viola 1a/2a cl., fascia viola grande, logo FS XMPR, illum. int."
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ec9756f8-0f1a-5afc-8a83-de4032f60762",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-79 044-6 nAB"
+      }
+    ]
+  }
+}

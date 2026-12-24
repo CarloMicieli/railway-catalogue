@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46555-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46555-(1)",
+    "description": {
+      "it": "Carro frigo FS “Interfrigo”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c825e0cd-d169-5b9c-9ee8-9dc13f9baf4b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 827 5 011-5",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

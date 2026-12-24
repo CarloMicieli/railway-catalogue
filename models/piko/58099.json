@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58099",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58099",
+    "description": {
+      "it": "Set 2 carri Shimmns verde XMPR logo FS Trenitalia, marcatura D-FS"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b6abac81-1071-59ca-8cbd-186eecfb2dee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri telonati",
+        "roadNumber": "37 80 467 7 710-8",
+        "freightCarType": "SLIDE_TARPAULIN_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:bd7980ef-f478-59c0-9b9f-cf8bf4d0d012",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri telonati",
+        "roadNumber": "37 80 467 7 714-0",
+        "freightCarType": "SLIDE_TARPAULIN_WAGON"
+      }
+    ]
+  }
+}

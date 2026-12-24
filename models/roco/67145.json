@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67145",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67145",
+    "description": {
+      "it": "Set 3 carri L FS Italia a 2 assi, con carico di carbone"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ca7a6e2d-d03e-57a5-b751-ba3b487d6533",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 498 908",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:454ba698-b536-5a5b-9660-e6725c66b4a5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 498 910",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:0ccc7331-19ae-57e0-8836-048e4a25c328",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 499 522",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

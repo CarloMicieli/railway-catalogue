@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RT700013",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RT700013",
+    "description": {
+      "it": "Carro frigo Ibblps San Pellegrino"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:59b4ed7c-09a5-574f-9bab-393216c5de37",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 802 6 732-5",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

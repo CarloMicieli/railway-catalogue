@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M8106",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M8106",
+    "description": {
+      "it": "SEFTA Modena carro tipo L con cassone in lamiera, con barra reggi telone,"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d9f308ef-8bec-549c-b824-75a7aa11ff41",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "Ltm 454",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

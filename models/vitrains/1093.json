@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1093",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1093",
+    "description": {
+      "it": "FS Trenitalia, livrea XMPR, logo verde/rosso, SCMT"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:895b8f57-3fb1-5928-90a4-05ad2ce7bf61",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD 8 / ALn 501 008"
+      },
+      {
+        "id": "trn:rolling-stock:3512eea3-89d8-5034-add8-6bdb9effb58a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 220",
+        "roadNumber": "Ln 220 008"
+      },
+      {
+        "id": "trn:rolling-stock:298116b5-27f2-5020-884f-673ddc7b274e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 502",
+        "roadNumber": "ALn 502 008"
+      }
+    ]
+  }
+}

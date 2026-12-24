@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1785",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1785",
+    "description": {
+      "it": "XMPR FS Trenitalia, fascia rossa frontale, motorizzata + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9a0f8df6-a0cb-5362-a00d-ffc0ac6bf956",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1554",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:7bbd0c4d-693b-58c6-894f-34d617f514ca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1541"
+      }
+    ]
+  }
+}

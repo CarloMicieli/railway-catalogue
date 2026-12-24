@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS00038",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS00038",
+    "description": {
+      "it": "Set carro Uai FS grigio scuro + carro Kgps marrone con testate alluminio, con carico di escavatore Volvo smontato"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ea30787f-6d2f-55da-b064-db62fdfe09bd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

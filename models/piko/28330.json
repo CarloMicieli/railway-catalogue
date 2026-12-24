@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:28330",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "28330",
+    "description": {
+      "it": "Set 2 carri Z a 2 assi, “Agip” bianco con fascia gialla + “Ausiliare” blu con fascia bianca"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:47190ad7-e55c-5952-91d7-60f31247a6a3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 715 1 049-2 Z",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:78607192-9e73-5922-87e8-e4a07549df93",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 737 4 231-7 Z",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

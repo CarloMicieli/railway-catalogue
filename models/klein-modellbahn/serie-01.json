@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:serie-01",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "serie-01",
+    "description": {
+      "it": "Carro FS tipo E RIV-EUROP con ammaccature"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ccf82be6-3558-5ff6-a5db-139e69988e0f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 5 906-1",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

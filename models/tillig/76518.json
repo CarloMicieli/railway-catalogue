@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:76518",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "76518",
+    "description": {
+      "it": "Carro Eanos logo FS Trenitalia bianco, con carico di rottami"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:22804361-4053-55a0-8fd7-ea9ca3e77718",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 7 244-1 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

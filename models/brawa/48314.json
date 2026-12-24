@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48314",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48314",
+    "description": {
+      "it": "Carro Hgm FS Italia MIGROS SUISSE, disegni di ortaggi"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:21f4016a-9a4a-54de-9b7d-270d6ae2d53a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgm 563 946",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

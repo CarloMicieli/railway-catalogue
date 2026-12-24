@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55314",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55314",
+    "description": {
+      "it": "Treno periodico Direttissimo “Lombardia-Puglia” (LPS – PLS), Tipo 1946 Bz 33000 2a classe castano/isabella, cuccetta Tipo 1959 1a/2a casse castano + letti YU livrea CIWL + 2 carri trasporto auto PPAut livrea rosso vagone, uno con luci di coda funzionanti"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a6a72ff1-1cd6-5fcc-842b-9ca277fe3ec3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "AcBcz 64399",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:3fd0f6ec-29a0-5d68-b539-87c94f724b41",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "Bz 33695",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:b81152b9-673a-54ed-a81a-ac573818a330",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "3729",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:f4eb4380-4611-5874-82bd-7bc72bb6c6fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "PPAut 66105",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:3cd2c358-a391-5bef-857e-44a01dc01853",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "PPAut 66109",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

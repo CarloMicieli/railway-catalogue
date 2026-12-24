@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:codice-270-mdf",
+    "name": "Codice 270/MdF"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:codice-270-mdf:43011",
+    "manufacturerId": "trn:manufacturer:codice-270-mdf",
+    "productCode": "43011",
+    "description": {
+      "it": "Seconda classe rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6c5d23f3-31fa-5f66-95de-dea6d8226e57",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 59-70 213-2 Bc"
+      }
+    ]
+  }
+}

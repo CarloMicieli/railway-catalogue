@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50538",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50538",
+    "description": {
+      "it": "AcBcz cuccetta mista 1a/2a classe livrea grigio ardesia, carrelli 24"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:435e80c5-027e-5a8e-aa90-4379eefdaf68",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 44-80 251-8 AcBcz"
+      }
+    ]
+  }
+}

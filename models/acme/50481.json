@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50481",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50481",
+    "description": {
+      "it": "ABDI 65500 2 assi, 1a/2a classe con bagagliaio, castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0ff8e176-9339-535f-be81-c67b27437d8a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "ABDI 65507"
+      }
+    ]
+  }
+}

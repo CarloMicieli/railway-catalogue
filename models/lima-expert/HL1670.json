@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL1670",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL1670",
+    "description": {
+      "it": "FS Trenitalia treno 08, livrea “Frecciargento 2” argento fasce rosse, set 4 elementi (carrozza 1 di testa 1a classe motorizzata, marcatura CH-CIS + carrozze 4 e 5 2a classe con pantografi + carrozza 7 di coda 2a classe folle)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1aacbc86-b615-59e4-9bf9-c4bba973b301",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 108-8"
+      },
+      {
+        "id": "trn:rolling-stock:c0469541-cb30-5fbc-81a1-8ee131d4dad0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 408-2"
+      },
+      {
+        "id": "trn:rolling-stock:ae3b39ad-bac1-5c52-a9bb-cf37df260c5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 508-9"
+      },
+      {
+        "id": "trn:rolling-stock:e06b72b1-0298-53c0-89e7-08f5f6c2ca99",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 708-5"
+      }
+    ]
+  }
+}

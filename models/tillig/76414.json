@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:76414",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "76414",
+    "description": {
+      "it": "Carro cisterna FS Italia “L’Ausiliare Milano”"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aff16d57-e8c5-53d0-8739-b62b123a80aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Me 910 252",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

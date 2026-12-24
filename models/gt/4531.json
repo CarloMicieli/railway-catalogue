@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4531",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4531",
+    "description": {
+      "it": "Grigio nebbia/verde magnolia preservata GRAF"
+    },
+    "scale": "H0",
+    "epoch": "Vm",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7a700f60-e3a3-5c87-bcec-5dea59bb81a4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3516"
+      }
+    ]
+  }
+}

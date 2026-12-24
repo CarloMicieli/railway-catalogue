@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55108",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55108",
+    "description": {
+      "it": "Set “Rapido Aurora”, Eurofima 1a classe livrea arancio logo televisore + Eurofima 2a classe livrea arancio logo televisore, sezione Roma-Siracusa"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:76666c79-78ac-5473-811b-5325f196a3dc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 19-90 014-7 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:066adbf6-2d1b-52c7-9d16-5df620d7d074",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 047-3 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

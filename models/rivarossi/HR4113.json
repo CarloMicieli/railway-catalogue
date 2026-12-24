@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4113",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4113",
+    "description": {
+      "it": "Bigrigio fasce gialle, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9679ed6f-d330-5445-aa40-b5ff9aae434f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 118-6 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

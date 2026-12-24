@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50242",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50242",
+    "description": {
+      "it": "Bagagliaio posta DUz 93100 Treno Azzurro, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6a796391-d70a-5321-9498-1e6084cd5971",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DUz 93101",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

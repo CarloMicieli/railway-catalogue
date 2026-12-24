@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45922",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45922",
+    "description": {
+      "it": "Set TEE livrea rosso/beige, logo FS inclinato, salone + scompartimenti + ristorante + furgone"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:26dc7556-4daf-5e08-a252-9d4fe56b248a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 952-9 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:88af509b-f760-5a9b-ab1d-645c4cc041d6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 907-3 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:00f38c13-437d-59ea-a19e-68c6a040ad45",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 88-90 905-2 WR"
+      },
+      {
+        "id": "trn:rolling-stock:6a91f691-5f93-56b0-8cb0-b4016bb38c76",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 95-90 903-8 D"
+      }
+    ]
+  }
+}

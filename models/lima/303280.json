@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:303280",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "303280",
+    "description": {
+      "it": "Carro silos a 2 assi Ucs “Brambles”"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:66888d92-a136-517f-a971-aac1ddfc4522",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "23 83 910 9 313-1",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

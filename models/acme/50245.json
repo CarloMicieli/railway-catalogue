@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50245",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50245",
+    "description": {
+      "it": "Veicolo officina ex Bagagliaio posta DUz 93100, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aa321cf0-8d3d-586b-b0af-65d25ce14f4f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "60 83 99-39 710-8 Vofm"
+      }
+    ]
+  }
+}

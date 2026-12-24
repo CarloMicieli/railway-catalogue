@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2146",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2146",
+    "description": {
+      "it": "OM"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3b99888a-2655-5217-b52e-7cb2800346c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840 e rimorchiate",
+        "roadNumber": "Lebc 840 221"
+      }
+    ]
+  }
+}

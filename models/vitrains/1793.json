@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1793",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1793",
+    "description": {
+      "it": "FS Trenitalia, XMPR, logo verde/rosso, SCMT, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ee7c8a23-ad30-5fa5-9afb-e86c22cd2cac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD 8 / ALn 501 008",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:3e0d8e20-ecb2-5fdb-821f-b00b9038df04",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 220",
+        "roadNumber": "Ln 220 008"
+      },
+      {
+        "id": "trn:rolling-stock:839ab02f-1ef2-5d66-a893-9641e46d5cde",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 502",
+        "roadNumber": "ALn 502 008"
+      }
+    ]
+  }
+}

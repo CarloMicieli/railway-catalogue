@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2005---3005-ex-3002",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2005---3005-ex-3002",
+    "description": {
+      "it": "II serie"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:89d20c42-673e-5ba2-8e63-80949928086e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2011"
+      }
+    ]
+  }
+}

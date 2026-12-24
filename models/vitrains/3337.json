@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3337",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3337",
+    "description": {
+      "it": "Carro pianale Rgs con stanti, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7f440136-6c06-5be3-bd65-b09a5ab1979d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 392 0 007-9 Rgs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

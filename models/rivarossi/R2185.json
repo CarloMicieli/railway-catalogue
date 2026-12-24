@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R2185",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R2185",
+    "description": {
+      "it": "Set due carri tramoggia gruppo Talns-x, logo FS inclinato, fascia bianca"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bf3d913e-8dac-5ce3-9d8d-65c6387cb098",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "82 83 066 5 003-1 Talns-x",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:699ae781-7df5-5b3d-82b8-40242719c2d5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "82 83 066 5 000-7 Talns-x",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55023",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55023",
+    "description": {
+      "it": "\"Skandinavia-Italia Express\" 1 Az23000 cast./isa. + 1 Bz45000 castano + 1 AcBcz64300 cuccette castano/isabella carrelli 27 + 1 carrozza 2a cl. DSB (Heljan)"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ac350faa-841a-5671-8579-971b23c2b44a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 23021"
+      },
+      {
+        "id": "trn:rolling-stock:905c9471-c0c5-5bb5-8af0-93cb406cd50c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 45075"
+      },
+      {
+        "id": "trn:rolling-stock:fe4fb298-dbc6-53c9-b076-baa239d1d4b2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "AcBcz 64302"
+      },
+      {
+        "id": "trn:rolling-stock:74bd495f-741d-54be-a283-f62d858e2eb5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Cc 1140"
+      }
+    ]
+  }
+}

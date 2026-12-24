@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45011",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45011",
+    "description": {
+      "it": "Set 2 carri Sggnss FS, con 2 container 25’ “SCHMIDT GROUP” + “BUZZATTI” e “Trasporti Fradelloni” + “Intermodal Trasporti”"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bfdeff73-4b35-57ad-b088-f2efc5b35e0f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6 952-1 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:ffee1562-2923-5e78-8626-39b2fa2195c8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6 642-8 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

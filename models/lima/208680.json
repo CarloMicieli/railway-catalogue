@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208680",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208680",
+    "description": {
+      "it": "XMPR con fascia rossa frontale"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f8ad817d-f123-5ba4-ba70-83a0f400fe47",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1132"
+      },
+      {
+        "id": "trn:rolling-stock:4ded0cc7-0873-5f8a-b6f4-9206327d32b7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1106"
+      }
+    ]
+  }
+}

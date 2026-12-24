@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:KOF02",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "KOF02",
+    "description": {
+      "it": "Coppia carri porta container FS Sgns senza carico"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2f1f045a-139c-5eec-9974-0a3df6cfb248",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 455 8 698-2 Sgns",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:2489614e-595d-51f2-87ee-cbac1f4c82d6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 455 7 379-0 Sgns",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

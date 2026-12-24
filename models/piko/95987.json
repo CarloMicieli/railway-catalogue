@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95987",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95987",
+    "description": {
+      "it": "Carro Vsr di servizio nero/grigio per trasporto scorie"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f7be9306-f288-5c8e-be8f-5608a13cd580",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "30 83 511 0 840-9 Vsr",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

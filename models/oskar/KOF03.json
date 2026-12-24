@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:KOF03",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "KOF03",
+    "description": {
+      "it": "“Convoglio cantiere FS” 3 carri pianale di servizio Rgmms, livrea grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a0656765-d225-55c2-83af-a59cf16b206c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "80 83 369 9 481-5 VRgmms",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:4069f396-d32b-599f-903f-1923ce1c67b2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "80 83 369 9 470-3 VRgmms",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:a6b0fadd-0b02-5b83-9b3a-85e7f8c2a3d3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "80 83 369 9 450-0 VRgmms",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

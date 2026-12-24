@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1019",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1019",
+    "description": {
+      "it": "Verde lichene/giallo coloniale con mantice frontale, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:30fd8217-1344-56af-9b7c-3e85c2a4b89c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1449"
+      },
+      {
+        "id": "trn:rolling-stock:392e0b2f-f913-58d6-b86d-4ff0173f6b2f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1456"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2918",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2918",
+    "description": {
+      "it": "Casse d’acqua saldate, fanali elettrici illuminati, pompa grande, cerchioni bianchi (S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:454cd39d-8044-5c8f-89b8-f56bc7ac7a9a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 835",
+        "roadNumber": "835 222",
+        "locomotiveType": "STEAM_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

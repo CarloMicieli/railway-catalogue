@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR9007",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR9007",
+    "description": {
+      "it": "Draisina FIAT 500, gialla, senza griglia frontale, storica (D DCC, S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0a14500e-8d81-57c8-bf08-cd4ce7f50751",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DRAISINE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

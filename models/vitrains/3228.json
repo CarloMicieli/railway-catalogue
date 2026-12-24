@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3228",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3228",
+    "description": {
+      "it": "MDVC beige/arancio/viola, logo televisore, pittogrammi cl. vecchi, illum. interna"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d0a5f2ab-a03a-5ece-b54c-e474eabd07cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-79 801-7 npBDz"
+      }
+    ]
+  }
+}

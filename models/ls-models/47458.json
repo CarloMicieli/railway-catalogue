@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:47458",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "47458",
+    "description": {
+      "it": "XMPR FS Trenitalia, fascia obliqua verde, fascia blu interrotta, sottocassa nero"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cdac05fe-ba2c-5740-a169-71a5bf00731e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 063-0 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

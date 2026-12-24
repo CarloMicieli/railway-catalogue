@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97019",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97019",
+    "description": {
+      "it": "Carro cisterna a 2 assi livrea gialla, di servizio"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eeeb3bf2-3d49-5d65-9a29-b81210042b81",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "R.L.F. n.035 CS",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45047",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45047",
+    "description": {
+      "it": "Set 3 carri Interfrigo FS isotermici bianchi, due con fiancate cannellate"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7da7dc4d-6ba6-5f39-9b8c-7185429f8432",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 824 4 118-7",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:337b7ce6-6db0-5b28-afe7-58d6d9850e37",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 8239 091-3 Ibbehps",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:7bc5003c-5701-5ffb-998d-f1553fd3962b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 823 9 321-3 Ibbehps",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

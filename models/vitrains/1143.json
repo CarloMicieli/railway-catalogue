@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1143",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1143",
+    "description": {
+      "it": "ALe 840 + Le 840 castano/isabella, finestrini Klein (1743 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:03696a2f-aaac-5ad8-aa5c-b678bff72cd5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 011",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:1878de82-5674-517c-8a92-ea6d22d92463",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 044"
+      }
+    ]
+  }
+}

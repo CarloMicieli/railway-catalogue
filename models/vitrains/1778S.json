@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1778S",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1778S",
+    "description": {
+      "it": "Trentino Trasporti, bianco/grigio/bordeaux, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ddaf6203-ca05-5fbd-b51d-20952277cc45",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD-Tn03 / ALn 501 603",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:2d0912b2-28fe-573a-be47-2283ff320616",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 220",
+        "roadNumber": "Ln 220 603"
+      },
+      {
+        "id": "trn:rolling-stock:4f86b2bb-1865-5f27-b112-ca27eabc377b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 502",
+        "roadNumber": "ALn 502 603"
+      }
+    ]
+  }
+}

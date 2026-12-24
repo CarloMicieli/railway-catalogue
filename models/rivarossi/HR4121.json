@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4121",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4121",
+    "description": {
+      "it": "Rosso fegato/grigio beige, tetto liscio, carenature, porte dorate, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3813f93c-59a0-5e3a-bc99-07a8324da1f3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 004-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55373",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55373",
+    "description": {
+      "it": "Set due bagagliai a carrelli Tipo 1913, pareti verticali, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:02c8ba87-ce5e-5838-90e1-e9dcf03a03f5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "Dz 88.358"
+      },
+      {
+        "id": "trn:rolling-stock:3b45e93a-8f5c-52ad-af70-c818451ad8ea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "Dz 88.902"
+      }
+    ]
+  }
+}

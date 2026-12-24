@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3672-(1)",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3672-(1)",
+    "description": {
+      "it": "Tipo ‘70 grigio ardesia, carrelli MDfd, senza carenature"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8baaf9eb-6499-55b8-b0f6-25bfc82b31e2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "51 83 95-70 038-9 Dz"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55026",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55026",
+    "description": {
+      "it": "Cisalpino EC “Cinque Terre”, carrozza Z 1a classe 2a serie + carrozza Z 2a classe 2a serie + bagagliaio tipo Z, livrea grigia fascia blu"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ca4dacd8-4b43-57a4-b864-4c9335700418",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 179-8 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:78103f5b-61db-5c15-b5ef-21406c69edeb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 739-5 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:7af22fd5-b994-5356-88b6-f69cb3769ad5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "51 83 95-90 108-6 D"
+      }
+    ]
+  }
+}

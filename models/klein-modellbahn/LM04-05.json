@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:LM04-05",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "LM04-05",
+    "description": {
+      "it": "PKP Ferrovie Polacche ex FS, livrea marrone"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a5aff85a-d05e-5f7b-8793-ec02abdb2c7c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "484 823 Wddn",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

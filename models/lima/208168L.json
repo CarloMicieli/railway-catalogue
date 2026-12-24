@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208168L",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208168L",
+    "description": {
+      "it": "Livrea di origine beige/blu/rosso"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1985",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:87795caf-9529-5de3-b2d2-41cb3340d410",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1150"
+      },
+      {
+        "id": "trn:rolling-stock:c8a9acc1-540c-5515-80ff-e329f43ed622",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1106"
+      }
+    ]
+  }
+}

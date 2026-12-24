@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2224-S",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2224-S",
+    "description": {
+      "it": "OM, livrea isabella con telaio rosso"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d62726fa-cc6d-5425-bd02-1d446ff95580",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 990",
+        "roadNumber": "ALn 990 3052"
+      }
+    ]
+  }
+}

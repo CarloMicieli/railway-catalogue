@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40152S",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40152S",
+    "description": {
+      "it": "Dm 98 livrea grigio ardesia, residenza Faenza, esclusiva CFB"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4cb8c375-1853-5b2b-8399-ed6d15d681f0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri bagagliai per treni merci",
+        "roadNumber": "Dm 98908"
+      }
+    ]
+  }
+}

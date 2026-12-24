@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45024",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45024",
+    "description": {
+      "it": "Set di tre carri Taems FS di cui uno con terrazzino frenatore, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5aa8caf7-33fe-59a9-a86b-6fc0420ef93c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "31 83 085 5 063-7 Taems"
+      },
+      {
+        "id": "trn:rolling-stock:607bb726-8380-5402-aa1c-dd174540d6a1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "31 83 085 5 453-0 Taems"
+      },
+      {
+        "id": "trn:rolling-stock:adc78797-1366-5cff-aa2c-2140886c8f14",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "31 83 085 5 441-5 Taems"
+      }
+    ]
+  }
+}

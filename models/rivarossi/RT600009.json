@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RT600009",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RT600009",
+    "description": {
+      "it": "Bigrigio fasce gialle, logo XMPR, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:28d742db-211c-5d9a-a63d-38ba43734d43",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 114-1 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

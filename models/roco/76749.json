@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76749",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76749",
+    "description": {
+      "it": "Carro Sdgkkmss FS con semirimorchio “Transped”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5d337ccd-fc3c-577c-bc93-7629018fbf4b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "35 83 458 9 605-6",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

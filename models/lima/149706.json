@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149706",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149706",
+    "description": {
+      "it": "Set 4 carrozze MDVC “TRENONEVE”, livrea azzurro/bianco con figurini, scritte blu"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1997",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:494f133a-4622-53e4-86d3-424286a9a7da",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 300-4"
+      },
+      {
+        "id": "trn:rolling-stock:d2922af1-acd1-5d2b-aa45-c77aafe316f4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 383-0"
+      },
+      {
+        "id": "trn:rolling-stock:5852c1a4-3e66-5f62-969e-856244fbe29c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 364-0"
+      },
+      {
+        "id": "trn:rolling-stock:6ae99833-3f59-5296-85a3-9a773c533347",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 591-8"
+      }
+    ]
+  }
+}

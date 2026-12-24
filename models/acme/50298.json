@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50298",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50298",
+    "description": {
+      "it": "JZ (Ferrovie Jugoslave) carrozza 1a/2a classe, verde chiaro, ex Az52000 FS"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:677c5b11-4635-5d3a-9232-a9dce425570e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "ABa 14156"
+      }
+    ]
+  }
+}

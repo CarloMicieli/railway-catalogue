@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4129",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4129",
+    "description": {
+      "it": "Convoglio n. 38 carrozze 4-6-8 (ristorante, intermedia 2a cl. senza reostati, intermedia 2a cl. con reostati), livrea bianco/rosso, logo FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bc9d6df5-318a-5755-97b2-8da76fc20eee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.408 RB"
+      },
+      {
+        "id": "trn:rolling-stock:c8fbb367-ea65-5bb2-97f4-abc3f5188c9a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.108 BA"
+      },
+      {
+        "id": "trn:rolling-stock:c5f302db-d5bb-5561-a638-d7a3a024a7e2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.608 BB"
+      }
+    ]
+  }
+}

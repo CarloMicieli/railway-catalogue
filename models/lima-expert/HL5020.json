@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5020",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5020",
+    "description": {
+      "it": "Set 2 Gran Confort Tipo 1985 1a classe livrea XMPR fascia bianca, logo Trenitalia verde/rosso, scompartimenti + ristrutturata ex scomparti con pannello a LED"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:80afeb33-0694-5dd9-af6e-c27551406346",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "50 83 18-98 189-3 I-TI A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:2c9da2c2-f0f9-5d6d-9e96-40fe0f934e0c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 317-4 I-TI A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

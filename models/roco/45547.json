@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45547",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45547",
+    "description": {
+      "it": "Grigio ardesia, seconda classe, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bd5156d6-c13e-5f34-b04e-282a97f6ca51",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "50 83 27-08 102-4 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

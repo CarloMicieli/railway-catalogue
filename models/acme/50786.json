@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50786",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50786",
+    "description": {
+      "it": "Tipo ‘79 XMPR PAX Trenitalia, carenature, griglia centrale, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4f736b52-51e2-50b4-b823-40d5dd12bc5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "B 51 83 22-71 233-3"
+      }
+    ]
+  }
+}

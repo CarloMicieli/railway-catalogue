@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60644",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60644",
+    "description": {
+      "it": "Set 2 E402B Treni Turistici Italiani, livrea blu/azzurro con fasce tricolore frontali, entrambe motorizzate"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d4d4a152-3849-57b3-84b6-6a13146af32b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402",
+        "roadNumber": "E402 116",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "id": "trn:rolling-stock:ee64a421-7b45-5595-aa29-8d5f6dc8a98f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402",
+        "roadNumber": "E402 172"
+      }
+    ]
+  }
+}

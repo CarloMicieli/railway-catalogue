@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40071",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40071",
+    "description": {
+      "it": "Carro tipo Hg con garitta, passo corto, cassa a doghe in legno"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:81595125-38f6-5384-8e6e-12529d398983",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hg 300 872",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

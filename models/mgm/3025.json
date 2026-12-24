@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:mgm",
+    "name": "MGM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:mgm:3025",
+    "manufacturerId": "trn:manufacturer:mgm",
+    "productCode": "3025",
+    "description": {
+      "it": "Coppia cisterne a 2 assi ‘OLIO FIAT’ FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:930db63b-00b9-541f-ac9e-817cae791fab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "44 83 720 9 451-7",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:249e0187-dd76-55ed-9b73-fc9ddbb27254",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "44 83 720 9 431-9",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

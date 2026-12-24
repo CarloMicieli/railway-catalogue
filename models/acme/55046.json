@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55046",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55046",
+    "description": {
+      "it": "Set cuccetta X Tipo ’70 carrelli MD + cuccetta X Tipo ’75 carrelli FIAT ristrutturate, vetri fissi, livrea XMPR FS Trenitalia, ex Artesia"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:365ea32f-000a-5346-9c34-4aa8e25e46a1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 806-0 I-FS Bc"
+      },
+      {
+        "id": "trn:rolling-stock:785c2fb2-0e30-5306-897f-908d40fb9898",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 880-5 I-FS Bc"
+      }
+    ]
+  }
+}

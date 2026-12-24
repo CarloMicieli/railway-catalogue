@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45086",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45086",
+    "description": {
+      "it": "Set 2 carri Uai grigio cenere FS Trenitalia, con parti di mezzo agricolo CLAAS smontato"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8601bed9-cbf3-5d4b-84fb-aaef2ff00ad5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "82 83 991 5 038-6 Uai",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:ed68ba0a-7e4b-55d0-82cf-eaeb4483ed2b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "82 83 991 5 031-7 Uai",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

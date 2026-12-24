@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1100",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1100",
+    "description": {
+      "it": "FS Trenitalia nuova livrea DTR grigio/blu, fasce arancio, porte verdi (1700 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:26c572c4-bacc-5552-a01c-b55709799cb5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 501/502 “Minuetto”",
+        "roadNumber": "ME 073 / 94 83 3501 073-2 I-TI",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:ad9e1ce8-6b33-5e49-bf7b-b0f6a9957810",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 501/502 “Minuetto”",
+        "roadNumber": "94 83 0220 073-8 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:b50efd83-b530-5203-a891-d358d007006a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 501/502 “Minuetto”",
+        "roadNumber": "94 83 4502 073-9 I-TI"
+      }
+    ]
+  }
+}

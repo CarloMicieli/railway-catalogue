@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1647",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1647",
+    "description": {
+      "it": "Fanali elettrici, pompa freno a doppio stadio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ed86de32-42b4-561c-b1c9-6fc7de5e5943",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 640",
+        "roadNumber": "640 115",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

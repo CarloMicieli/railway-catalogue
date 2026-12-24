@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2982",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2982",
+    "description": {
+      "it": "Livrea Intercity Notte blu/azzurro/grigio (S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c75fd505-eafe-5cd9-9b42-747d7b8c3ca5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402",
+        "roadNumber": "E402 135",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

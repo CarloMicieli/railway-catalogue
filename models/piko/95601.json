@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95601",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95601",
+    "description": {
+      "it": "Carro pianale per manutenzione a 2 assi sponde basse, giallo, CLF"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0c2c0d0a-6434-577e-8020-bf2040c61e6c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

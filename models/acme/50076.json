@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50076",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50076",
+    "description": {
+      "it": "Pilota MDVC beige fasce arancio/viola con scomparto disabili, fanali illuminati"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4951ce5d-ac9f-5d08-8acb-f5787ea48152",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 82-39 093-0 npBDH"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5001",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5001",
+    "description": {
+      "it": "GC 88 livrea Bandiera d’origine, logo inclinato, tetto cannellato, CCR bordato rosso"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:867858bf-5ff4-51fa-b929-31e3e775a96b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 201-6 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

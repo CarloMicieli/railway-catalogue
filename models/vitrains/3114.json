@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3114",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3114",
+    "description": {
+      "it": "Intermedia 2a cl., livrea bianca fasce verde/blu, logo TI verde/rosso (3114L illum.)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:768914e9-b3fa-50fe-9b7e-5adc21f1a34c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "50 83 26-78 336-4 I-TI nB"
+      }
+    ]
+  }
+}

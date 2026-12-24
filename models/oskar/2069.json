@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2069",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2069",
+    "description": {
+      "it": "Set ALe 540 3a serie senza modanature + rimorchiata pilota Le 760 2a classe, livrea castano/isabella/rosso"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5837d90a-e48f-52d4-a2b3-06c7934baae9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 027"
+      },
+      {
+        "id": "trn:rolling-stock:b1c8e55a-e14f-55d7-9758-0b66e9b1e8be",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 760",
+        "roadNumber": "Le 760 018"
+      }
+    ]
+  }
+}

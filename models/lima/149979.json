@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149979",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149979",
+    "description": {
+      "it": "Verde/grigio, 1a classe"
+    },
+    "scale": "H0",
+    "epoch": "IVb/Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:af7ec8ff-e75f-5f8f-93b3-e8317ac6b756",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 242",
+        "roadNumber": "ETR 242"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6091",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6091",
+    "description": {
+      "it": "Carro pianale Rgmms FS con stanti, con carico di 2 blocchi di marmo"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:78fd2a0d-122f-55fa-bc8e-6aca34e9b577",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 8 803-4",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

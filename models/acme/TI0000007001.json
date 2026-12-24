@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:TI0000007001",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "TI0000007001",
+    "description": {
+      "it": "Set E402A + Z 1a cl. + Z 2a cl. XMPR Intercity Plus, esclusiva Emporio Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:306c987b-492c-5ae2-9d56-dbd6c39a282d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1"
+      }
+    ]
+  }
+}

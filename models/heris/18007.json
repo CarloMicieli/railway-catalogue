@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris",
+    "name": "Heris"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris:18007",
+    "manufacturerId": "trn:manufacturer:heris",
+    "productCode": "18007",
+    "description": {
+      "it": "Tipo P CIWL inox, gestione FS, mantici a soffietto"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:74fa3a7d-436f-59a1-be57-044fcfca4acc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4552",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

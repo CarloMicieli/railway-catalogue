@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:201029-(1)",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "201029-(1)",
+    "description": {
+      "it": "Carrozza intermedia BB"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Modello in scala 1:100"
+    },
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:52749d10-5cef-59a4-8062-0a0eb9ea9a24",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.206 BB"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:543713",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "543713",
+    "description": {
+      "it": "Carro cisterna FS Italia, grigio/nero, trasporto olio combustibile"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b52b8a8d-680b-58a3-85ed-a1010d18a720",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mo 935.209",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

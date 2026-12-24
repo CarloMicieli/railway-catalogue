@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1771",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1771",
+    "description": {
+      "it": "Grigio azzurro/beige pergamena/rosso, motorizzata + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:01aab9ef-3892-5633-8254-d3b0251acfc7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1501",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:faa14f13-456e-5458-9c27-c0d9cc615d5c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1510"
+      }
+    ]
+  }
+}

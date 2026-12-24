@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5842",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5842",
+    "description": {
+      "it": "Cisterna FS \"VTG\" bianco fascia arancio"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ebfd5331-b092-54fe-8908-6ba5ec4f0233",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 780 9 034-8 Zagns",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

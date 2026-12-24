@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70096",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70096",
+    "description": {
+      "it": "Set Intercity Giorno, E401 + BRH multiservizi GC ’70 ex scomparti + pilota Z1 2a serie con frontale modificato, livrea bianca fascia rossa, fascia grigia su finestrini (79096 DCC Sound); Set E401 + BHR ex Gran Confort 70 scomparti + pilota Z1 2a serie, livrea Intercity Giorno bianco con fasce rosse e grigie (79096 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dbba1844-2832-5ed8-b949-fdd135304789",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E401",
+        "roadNumber": "E401 009",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:499b69e2-13bb-546b-84e0-de1f38b98606",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 85-90 224-1 I-TI BRH"
+      },
+      {
+        "id": "trn:rolling-stock:9e850f1b-ec62-58d4-9169-a468a53adae2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "50 83 80-98 121-9 I-TI npB"
+      }
+    ]
+  }
+}

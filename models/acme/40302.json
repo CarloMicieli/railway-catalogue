@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40302",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40302",
+    "description": {
+      "it": "Riscaldo Vrz in livrea grigio ardesia, marcatura FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6df1d7ad-0417-5a42-bf13-69ab18ce7f4b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "CARRI RISCALDO / GENERATORI",
+        "roadNumber": "Vrz 808 846"
+      }
+    ]
+  }
+}

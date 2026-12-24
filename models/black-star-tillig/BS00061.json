@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star-tillig",
+    "name": "Black Star/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star-tillig:BS00061",
+    "manufacturerId": "trn:manufacturer:black-star-tillig",
+    "productCode": "BS00061",
+    "description": {
+      "it": "Set 2 carri Mop FS, garitta tipo FS + tipo Ansaldo, AGIP grigio/nero"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eb72fda3-9a9f-5f38-af5a-f755c043a71f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 599-870",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:9e9b785c-87fd-57b7-b731-cb531978ae76",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 599-423",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5059",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5059",
+    "description": {
+      "it": "Set pilota 2a classe + 2 intermedie 2a classe, nuova livrea “Regionale” Trenitalia verde/giallo/nero"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d09fa46e-2f08-5983-9489-8ac2ba46866c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”"
+      }
+    ]
+  }
+}

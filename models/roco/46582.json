@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46582",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46582",
+    "description": {
+      "it": "Carro Sdgkkmss FS con 2 container 20’ “Stracciari”"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:28548db1-949c-526c-9b4a-71115170a9e6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "85 83 458 9 812-7",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

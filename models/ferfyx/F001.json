@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ferfyx",
+    "name": "Ferfyx"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ferfyx:F001",
+    "manufacturerId": "trn:manufacturer:ferfyx",
+    "productCode": "F001",
+    "description": {
+      "it": "Carro soccorso FS tipo Vs (Lineamodel/Safer LMS F001.2 con assi Lineamodel)"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c0975f93-2245-59ee-8d9d-15681c493e6e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri in kit"
+      }
+    ]
+  }
+}

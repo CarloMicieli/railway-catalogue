@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67021",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67021",
+    "description": {
+      "it": "Set 3 carri L a 2 assi, marcatura UIC RIV"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7a4acf55-90e1-5b81-90ec-58c83ab4a3e9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 537 3 464-1 Elmo",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:e34ab64e-31bd-5a6a-a4f2-2afbd2fea426",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 537 3 723-0 Elmo",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:6ee84e13-d0a9-57d5-803d-4adb969f8258",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 537 5 038-1 Elmo",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

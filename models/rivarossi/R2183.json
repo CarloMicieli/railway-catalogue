@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R2183",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R2183",
+    "description": {
+      "it": "Carro frigo trasporto mele ‘MARLENE SUDTIROL’ FS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d5678ce7-86e9-555b-8863-24fbe66ea5d6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 802 6 790-6",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

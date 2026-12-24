@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2487",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2487",
+    "description": {
+      "it": "Serie 1900 XMPR Trenitalia, vetri piani, condizionatori, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce75b547-205f-5e3b-9828-f02d933f3600",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1904"
+      },
+      {
+        "id": "trn:rolling-stock:0f53520b-d36c-5aa8-8c9b-d63e222958dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1917"
+      }
+    ]
+  }
+}

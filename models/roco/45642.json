@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45642",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45642",
+    "description": {
+      "it": "Livrea Bandiera, logo FS a televisore, 4 portatabella"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:63f07913-e244-5b95-bd10-071ef99e1e83",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 032-5 Az",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

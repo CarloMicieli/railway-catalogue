@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2031-3031",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2031-3031",
+    "description": {
+      "it": "Breda"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3926b309-ee7c-57a5-94a3-5cfe1a08095f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 066"
+      },
+      {
+        "id": "trn:rolling-stock:526d8308-55e2-5363-b8dd-50bd422b8cd0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 640",
+        "roadNumber": "Le 640 026"
+      }
+    ]
+  }
+}

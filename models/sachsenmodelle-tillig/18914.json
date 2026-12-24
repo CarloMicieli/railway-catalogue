@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle-tillig",
+    "name": "Sachsenmodelle/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle-tillig:18914",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle-tillig",
+    "productCode": "18914",
+    "description": {
+      "it": "Cisterna a 2 assi \"Hobby Model Expo 93\""
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b3b5c8e4-4652-5e37-b1ef-c3c63e95b53f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "20 83 068 0 708-1 Uh",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

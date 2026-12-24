@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2003---3003-ex-3000",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2003---3003-ex-3000",
+    "description": {
+      "it": "benzina - radiatori sporgenti"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d393f030-ae86-5704-8c3e-f53ea1fccc9b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56 / ALn 556 Breda",
+        "roadNumber": "ALb 56 201"
+      }
+    ]
+  }
+}

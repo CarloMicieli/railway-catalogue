@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris",
+    "name": "Heris"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris:16524",
+    "manufacturerId": "trn:manufacturer:heris",
+    "productCode": "16524",
+    "description": {
+      "it": "Carro privato trasporto vetro immatricolato FS, grigio"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b53cc788-46c2-5877-9cce-0a7afd43487d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

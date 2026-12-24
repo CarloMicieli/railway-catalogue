@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44702",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44702",
+    "description": {
+      "it": "Castano/isabella, seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1986",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7decd73b-0057-5663-9f69-93b613d670ac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "Bz 20.085"
+      }
+    ]
+  }
+}

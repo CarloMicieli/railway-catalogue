@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2106",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2106",
+    "description": {
+      "it": "Set “Treno del Sud 1958”, ALe 400 motorizzata + ALe 790 frontale aerodinamico folle, castano/isabella, porte castano, fanali d’origine, dep. Roma S.L."
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c1415f6f-bd64-5026-bf90-40f05d0fcf6c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 400",
+        "roadNumber": "ALe 400 007"
+      },
+      {
+        "id": "trn:rolling-stock:bd20ea56-7fe8-5315-ba7d-3d90f5851f9e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "roadNumber": "ALe 790 030"
+      }
+    ]
+  }
+}

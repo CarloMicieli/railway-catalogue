@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50516",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50516",
+    "description": {
+      "it": "Tipo ’82 ristrutturata, livrea THELLO rossa fasce bianche, finestrini fissi"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:374f307b-48de-50a0-ab3c-4f2d27b56143",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 528-0 I-TI Bc"
+      }
+    ]
+  }
+}

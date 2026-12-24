@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1006",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1006",
+    "description": {
+      "it": "Set 2 intermedie + pilota livrea XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:93b65565-ff3b-5b83-86d6-cc4a696a1919",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 130-9 nB"
+      },
+      {
+        "id": "trn:rolling-stock:0b9cd79a-fd7d-53ae-911a-556f8266a87c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 122-6 nB"
+      },
+      {
+        "id": "trn:rolling-stock:6ca4ad2c-be16-51c3-b010-221a0691cc36",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 848-6 npBH"
+      }
+    ]
+  }
+}

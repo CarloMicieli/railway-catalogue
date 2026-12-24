@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:5013",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "5013",
+    "description": {
+      "it": "Livrea grigio nebbia/verde magnolia, tromba lunga, carrelli 27 castano"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fe76185a-b36d-5bed-b456-6679f5819500",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 664",
+        "roadNumber": "Ln 664 3515"
+      }
+    ]
+  }
+}

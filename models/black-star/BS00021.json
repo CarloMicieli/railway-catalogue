@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS00021",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS00021",
+    "description": {
+      "it": "Set carro Hg passo lungo, scritte “Gelati Motta” + furgone Citroen tipo H"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bc584958-ba84-5dc9-9d07-f65772288685",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hg 309 533",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

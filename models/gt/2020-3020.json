@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2020-3020",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2020-3020",
+    "description": {
+      "it": "Automotrice panoramica, livrea verde d'origine"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:794d93de-efe7-5c87-88e0-1d316f4bf1ad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALTn 444 3001"
+      }
+    ]
+  }
+}

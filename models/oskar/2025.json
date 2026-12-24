@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2025",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2025",
+    "description": {
+      "it": "OM livrea azzurro/beige/rosso/bianco panna, trombe corte, dep. Verona"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6955af0f-f7c2-5b7d-bfbc-5318d79e6456",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3552"
+      },
+      {
+        "id": "trn:rolling-stock:84762b31-b00c-5a9d-bf11-9ed73d9ae423",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3535"
+      }
+    ]
+  }
+}

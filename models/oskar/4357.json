@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4357",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4357",
+    "description": {
+      "it": "Set 2 carri VEdm delle FS, livrea grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e4000a42-8281-59cc-9965-59a4825a70a0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "30 83 545 3 180-5 VEdm",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:bc27ed97-b292-5280-8917-22bbccf4f9be",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "30 83 545 3 110-2 VEdm",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

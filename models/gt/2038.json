@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2038",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2038",
+    "description": {
+      "it": "Savigliano"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5606ee88-083e-5bb9-8938-ef95eb35aaeb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "roadNumber": "ALe 790 025"
+      },
+      {
+        "id": "trn:rolling-stock:04892d69-823b-5f2a-941e-38711a992e92",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 027"
+      },
+      {
+        "id": "trn:rolling-stock:3fc148cb-bcb0-5b78-950a-c2b23d05ca44",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 038"
+      }
+    ]
+  }
+}

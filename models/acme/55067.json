@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55067",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55067",
+    "description": {
+      "it": "Set “Il Treno della Rinascita”, 6 carrozze Corbellini per mostre itineranti, livrea grigio chiaro con fasce tricolore, pannelli su finestrini"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0b757d51-8b87-5e50-9b51-1acec0d47f76",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Cz 38340"
+      },
+      {
+        "id": "trn:rolling-stock:200b94ae-fe75-513e-89d3-5a10e67664d2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Cz 38345"
+      },
+      {
+        "id": "trn:rolling-stock:a4f78b71-343e-54b7-b03f-fab5741ed7c9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R"
+      },
+      {
+        "id": "trn:rolling-stock:ff8d5e19-451f-5d00-a0e2-ab1a543ab24b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R"
+      },
+      {
+        "id": "trn:rolling-stock:c141f0c3-42ff-5227-9144-b67385aeb48e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R"
+      },
+      {
+        "id": "trn:rolling-stock:c0ab6012-2ec7-5292-95c0-e6b564266c66",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R"
+      }
+    ]
+  }
+}

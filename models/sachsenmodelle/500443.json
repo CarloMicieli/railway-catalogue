@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle",
+    "name": "Sachsenmodelle"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle:500443",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle",
+    "productCode": "500443",
+    "description": {
+      "it": "Carro P con terrazzino rosso vagone marcatura FS ITALIA"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:715ea738-d524-5af1-8ec8-8d91f6b1bb1d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "P 657 200",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

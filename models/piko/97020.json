@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97020",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97020",
+    "description": {
+      "it": "Carro cisterna FS a 2 assi “Cosfer” grigio chiaro"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d005aa50-9632-59fd-8014-35adf43dbf12",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 715 0 428-9 Z",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

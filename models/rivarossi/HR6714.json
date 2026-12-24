@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6714",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6714",
+    "description": {
+      "it": "Carro pianale Rgs a carrelli con stanti, con 2 container 20’ Interfrigo"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7f3658ca-85de-5c19-9789-3282afa1a569",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

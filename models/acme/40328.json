@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40328",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40328",
+    "description": {
+      "it": "Carro Kgps-x FS verde XMPR, sponde alluminio, con 2 trattori verdi"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:70784981-35c9-52b5-ac34-5b457943996a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 345 8 763-9 Kgps-x",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

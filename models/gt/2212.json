@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2212",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2212",
+    "description": {
+      "it": "Breda, due testate aerodinamiche, castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7a8bd3ee-4125-5e39-8516-b11bfc14161e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 402",
+        "roadNumber": "ALe 402 001"
+      }
+    ]
+  }
+}

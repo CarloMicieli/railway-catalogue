@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3693",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3693",
+    "description": {
+      "it": "Livrea TEN blu fascia bianca, tetto grigio, logo inclinato, carrelli Y24 (L)"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d985c1af-72af-5275-9aec-6c16e3dcfd33",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-81 320-3 / 4750",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

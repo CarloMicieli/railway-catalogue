@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6331",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6331",
+    "description": {
+      "it": "Set 2 carri Eaos FS, senza logo, marcatura I-FS, con volantino, con carico di rottami"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a0ba69e4-4222-5b15-926b-c568544fede4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 532 0 345-4 Eaos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:578c3e0c-8dec-547a-9f8f-d624107c44d9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 532 0 326-4 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

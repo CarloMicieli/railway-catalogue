@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:106500T",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "106500T",
+    "description": {
+      "it": "Start set ETR450 4 elementi motore G, versione giocattolo"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "STARTER_SETS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Modello in scala 1:100"
+    },
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1faf1baf-a90d-5373-939a-4b2e9d98b9db",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.008"
+      }
+    ]
+  }
+}

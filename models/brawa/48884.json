@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48884",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48884",
+    "description": {
+      "it": "Set 3 cisterne tipo M3 FS Italia con garitta, trasporto petrolio-benzina, due in livrea alluminio con fascia nera + uno livrea grigia, pannelli neri"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ae81fa85-6c6b-5001-a896-53cc01f9f74b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "M3 981 600",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:39e7184a-ba50-52ce-a805-48118896a422",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "M3 981 649",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:d0d6bd27-82b6-58f2-a248-ac070b0ecf99",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "M3 981 608",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149939-1",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149939-1",
+    "description": {
+      "it": "Convoglio n. 3 carrozze 4-7 (ristorante, rimorchiata 2a classe con pantografi DB e SBB), livrea bianco/blu"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4e993b8c-09e8-5f03-afa6-d5907f88e18e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.403 RB"
+      },
+      {
+        "id": "trn:rolling-stock:54382bdc-0bd2-5c37-ac19-c1a9b531903f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.303 RA"
+      }
+    ]
+  }
+}

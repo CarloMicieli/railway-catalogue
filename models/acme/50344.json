@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50344",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50344",
+    "description": {
+      "it": "Cisalpino EC “Canaletto” grigio fascia azzurra, prese d’aria sul tetto, 2a serie"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8d58f19b-4d80-5bf7-ae68-fce3e3f3f083",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 176-4 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

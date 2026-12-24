@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55175",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55175",
+    "description": {
+      "it": "Set 2 cuccette T4 Treno Notte Comfort ‘98R livrea XMPR, tetto liscio"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5370fb65-c713-5fed-8a0f-a715a360d313",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 59-90 055-1 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:78cee278-c383-58fb-ad9f-6c226167dbfa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 59-90 144-3 I-TI Bc"
+      }
+    ]
+  }
+}

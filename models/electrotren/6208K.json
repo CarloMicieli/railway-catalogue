@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:6208K",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "6208K",
+    "description": {
+      "it": "Set 2 carri Ks 2 assi, ciascuno con 2 container 20\" Grimaldi Group + Maritainer"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:247ba243-e50c-553e-9112-d94683bfa9f4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "01 83 330 0 832-6",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:cd04fa7c-75f4-5826-a509-f5db92845d65",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "01 83 330 0 588-4",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

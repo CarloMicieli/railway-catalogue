@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:comofer",
+    "name": "Comofer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:comofer:200604",
+    "manufacturerId": "trn:manufacturer:comofer",
+    "productCode": "200604",
+    "description": {
+      "it": "Intermedia 2a cl. MDVC beige fasce arancio/viola, tetto grigio, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f16674bc-667a-5b27-9edc-677f163d6841",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 077-2 nB"
+      }
+    ]
+  }
+}

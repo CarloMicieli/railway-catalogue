@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95592",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95592",
+    "description": {
+      "it": "Carro cisterna FS “Ausiliare Milano” 2 assi"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d8ce2377-73a7-514c-8c6b-05bbb33f2708",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 737 4 221-8 Z",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

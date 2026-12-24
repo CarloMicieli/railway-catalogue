@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6513",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6513",
+    "description": {
+      "it": "Set 2 carri cisterna Zags+Zas “Sogetank”, livrea bianca, uno con fascia arancio, testate cisterna piatte"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d95f2bc7-fa6c-5394-b24c-a6686040cbdd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 781 6 049-7 Zags",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:ac01dae6-7dc3-5e17-b4a2-c4080f4585ba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 795 0 062-6 Zas",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

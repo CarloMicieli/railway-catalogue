@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50613",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50613",
+    "description": {
+      "it": "Carrozza tipo Z 2a classe EuroStar City Italia, livrea bigrigia con fasce rosse"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a28d32f8-11ad-57df-8dca-60c5eb7eb44e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 127-5 I-FS B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46670.3",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46670.3",
+    "description": {
+      "it": "Carro cisterna a 2 assi VTG blu"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:19904a82-19fc-52f9-9fae-33c17bd50d0b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 735 0 212-5 Zs",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

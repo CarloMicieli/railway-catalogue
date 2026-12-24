@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle",
+    "name": "Sachsenmodelle"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle:78851",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle",
+    "productCode": "78851",
+    "description": {
+      "it": "Carro pianale a 2 assi con garitta FS"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8f6068c9-477d-54fa-adf3-35bb6ef7dd45",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "Pf 624 021",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2012",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2012",
+    "description": {
+      "it": "FS livrea verde oliva"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4d76f072-4939-5805-8cba-c3846e2358bf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALtn 444 3001"
+      }
+    ]
+  }
+}

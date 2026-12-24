@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309271S",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309271S",
+    "description": {
+      "it": "MDVC beige fasce arancio/viola, mista 1a/2a classe, fascia viola 1a cl. piccola"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7971a155-a626-5f93-a932-87c3bbf86336",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-79 080-0 nAB"
+      }
+    ]
+  }
+}

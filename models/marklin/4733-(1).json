@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:4733-(1)",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "4733-(1)",
+    "description": {
+      "it": "Carro frigo FS a 2 assi “Rapelli”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "1995",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:df4f619c-81da-5b26-96be-c92a3488e79c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 827 2 923-4",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

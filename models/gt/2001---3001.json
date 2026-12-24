@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2001---3001",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2001---3001",
+    "description": {
+      "it": "Ex 3005"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ba8b5c96-963a-5720-8dad-d18512e2cdc5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2334"
+      },
+      {
+        "id": "trn:rolling-stock:a0b02617-b63b-5286-9ac5-ec97906bca05",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2205"
+      }
+    ]
+  }
+}

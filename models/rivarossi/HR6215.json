@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6215",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6215",
+    "description": {
+      "it": "Carro cisterna a due assi tipo FS Italia “ESSO” grigio scuro"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b6aa2a33-a691-5bf1-ae68-021f3955e352",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 551 705",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

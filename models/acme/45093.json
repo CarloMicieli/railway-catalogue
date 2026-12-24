@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45093",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45093",
+    "description": {
+      "it": "Set 2 carri cisterna Zagkk BUTANGAS, livrea gialla fascia arancio, carrelli ORE"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:23b2e880-96b3-57ac-80bb-ffbf67894ed0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 152-0 Zagkk",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:01c110d2-b237-5014-a20c-c6012b27eac3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 145-4 Zagkk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

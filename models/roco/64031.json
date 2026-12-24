@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64031",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64031",
+    "description": {
+      "it": "Set 1 “Riviera Express”, 2 carrozze Bm 232 DB 2a classe livrea verde + Tipo ’21 serie 60200/273 ex 50500 FS mista 1a/2a classe livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a5873a31-bdf7-5c83-bd19-48043ce754ad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "18 169 Hmb"
+      },
+      {
+        "id": "trn:rolling-stock:9571ce0e-a7b3-51f3-85ce-75d79f3711b7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "18 107 Hmb"
+      },
+      {
+        "id": "trn:rolling-stock:b10514d6-0ea1-5e20-b6a6-bfde43c33078",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "ABz 60 210"
+      }
+    ]
+  }
+}

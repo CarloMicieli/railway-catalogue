@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:47879",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "47879",
+    "description": {
+      "it": "Set “Italienische Klassik III”, 1 carro pianale P con 2 Fiat 500 res. Domodossola + 1 carro coperto F + 1 carro SBB-CFF per vino italiano con garitta res. Berna"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "TRAIN_SETS",
+    "powerMethod": "AC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b5fd411b-a155-5c71-9fb9-85f0a513fedd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "P 661993"
+      },
+      {
+        "id": "trn:rolling-stock:f2acce3b-1ec0-5128-acf2-de593087638b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "F 1136339"
+      },
+      {
+        "id": "trn:rolling-stock:3a800009-f693-5d97-8347-f6545b13b207",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "524 553 (P)"
+      }
+    ]
+  }
+}

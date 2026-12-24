@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lenz-blackstar",
+    "name": "Lenz / Blackstar"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lenz-blackstar:30155-04",
+    "manufacturerId": "trn:manufacturer:lenz-blackstar",
+    "productCode": "30155-04",
+    "description": {
+      "it": "FS livrea verde vagone, panconi rossi, corrimani gialli, cabina aperta, DCC, ganci digitali"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:af7fbd78-dc9b-5cf3-9015-c8ed74479ec4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "213 Köf II ex DB",
+        "roadNumber": "213 908",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309537-1",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309537-1",
+    "description": {
+      "it": "Livrea Bandiera grigio/avorio fasce blu, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d5a2f46-21d8-5bc8-a8ce-16b101731c16",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 246-1 B / 61 83 21-90 281-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

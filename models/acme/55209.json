@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55209",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55209",
+    "description": {
+      "it": "Set Rapido R954/955 “Tergeste”, due carrozze UIC-X 1970 1a classe con carenature grandi, livrea rosso fegato/grigio beige + grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:93c50ba0-38ef-53d4-bbed-2416c3222a7b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "50 83 10-78 054-1 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:47d51b20-9131-5b09-b4fe-344f2fdaa4cd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 197-5 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

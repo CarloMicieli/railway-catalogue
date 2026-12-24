@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:TG0002",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "TG0002",
+    "description": {
+      "it": "Carro Ealos con sopralzo (esclusiva Trenogheno)"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:489267fd-de0c-54a6-8bd1-52c7242c39a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 592 7 031-7",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

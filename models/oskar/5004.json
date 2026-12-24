@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:5004",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "5004",
+    "description": {
+      "it": "Livrea castano/isabella versione museale, fiancate lisce"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ef2d88f9-920d-5e04-a2c5-30cf9faf25e2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 333"
+      }
+    ]
+  }
+}

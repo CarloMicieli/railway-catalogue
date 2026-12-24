@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90078",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90078",
+    "description": {
+      "it": "Set D 383 “Hermann Hesse”, Eurofima 1a classe livrea C1 arancio logo inclinato + 2 Eurofima 2a classe livrea C1 arancio logo inclinato + bagagliaio UIC-X ’75 livrea C1 arancio logo inclinato, esclusiva reisezugwagen.eu"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e4dfc2e6-b24d-55d6-8ec3-e4e9d2580abf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 19-90 018-8 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:10d5b911-c7b1-5233-a81a-ccff05862655",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 021-8 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:f40697cd-6f96-53cb-85e2-24ab58266f5f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 028-3 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:f4c224b3-1796-55f0-abcb-d84dda292588",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "51 83 95-70 054-6 D"
+      }
+    ]
+  }
+}

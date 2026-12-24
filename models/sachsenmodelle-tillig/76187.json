@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle-tillig",
+    "name": "Sachsenmodelle/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle-tillig:76187",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle-tillig",
+    "productCode": "76187",
+    "description": {
+      "it": "Cisterna a 2 assi con garitta Vermouth RADICATI Torino"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6c68fe31-11a0-56c7-8929-00b9acf9819c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "21 83 070 8 216-2 Uh",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

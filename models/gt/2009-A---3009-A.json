@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2009-A---3009-A",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2009-A---3009-A",
+    "description": {
+      "it": "stato d'origine"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a36c6be4-768e-5c87-a252-e4307346f534",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2238"
+      },
+      {
+        "id": "trn:rolling-stock:8b64df86-a52d-5262-bf39-ffe1cde6540c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2333"
+      },
+      {
+        "id": "trn:rolling-stock:86e478f0-ee62-523d-af3c-43b84520861c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 323"
+      }
+    ]
+  }
+}

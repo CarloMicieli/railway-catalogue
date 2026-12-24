@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50228",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50228",
+    "description": {
+      "it": "OΣE-CH Ferrovie Greche, 2a cl., verde, carrelli 27, serv. internaz., ex Bz33000"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bb03a743-8f84-5e78-aaa6-9a974f71c14b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "51 73 22-20 489-5"
+      }
+    ]
+  }
+}

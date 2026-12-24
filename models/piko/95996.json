@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95996",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95996",
+    "description": {
+      "it": "Carro refrigerante a 2 assi tipo Ifms FS bianco con fascia rossa"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:84154570-2d5a-55e8-8d00-b82afb7cb199",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 804 5 428-8 Ifms",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

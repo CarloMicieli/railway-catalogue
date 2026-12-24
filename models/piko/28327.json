@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:28327",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "28327",
+    "description": {
+      "it": "Set 2 carri tipo E FS, marcatura RIV EUROP, con graffiti"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fe45e204-1cfa-5a05-b960-bb8fc058a24c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 507 2 582-8 E",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:98daf665-5bfb-5bcc-bb0d-917acfef6a8b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 501 5 106-6 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

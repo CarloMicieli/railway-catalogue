@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208373LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208373LK",
+    "description": {
+      "it": "Livrea di origine beige/blu/rosso, deposito Siena"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a14bab07-faed-5844-af89-e059094a9111",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1142"
+      },
+      {
+        "id": "trn:rolling-stock:4bb348c7-6cf4-5f8d-9c50-15f21ba0470b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1174"
+      }
+    ]
+  }
+}

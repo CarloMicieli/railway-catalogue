@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50544",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50544",
+    "description": {
+      "it": "Tipo ’70 1a/2a cl. XMPR fascia blu chiaro, carenature ridotte, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:95945f0c-689f-5592-be1d-6dc6be65dba3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "50 83 40-78 029-7 AC BC"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95998",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95998",
+    "description": {
+      "it": "Carro Vud di servizio, marrone con riquadri grigi, OMV Ancona, res. Falconara"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:76597f0c-2242-5e76-ac9e-15b4e598788c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "40 83 951 2 205-9 Vud",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309400",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309400",
+    "description": {
+      "it": "Grigio ardesia, seconda classe, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ee543121-65bb-5118-a613-87b5297fe7af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "50 83 29-08 047-7 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

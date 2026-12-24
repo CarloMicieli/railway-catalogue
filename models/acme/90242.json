@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90242",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90242",
+    "description": {
+      "it": "Set Tipo 1949R 2a cl. grigio ardesia con pezzature + bagagliaio/posta DUz 95000, grigio ardesia, escl. Essemme"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:781732ca-e79d-5bda-aa9e-72a26c5dee5c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica"
+      }
+    ]
+  }
+}

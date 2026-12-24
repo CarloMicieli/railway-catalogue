@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2019-3019",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2019-3019",
+    "description": {
+      "it": "stato d'origine OM"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:43f058ac-9a06-564e-b253-2e7b25492c9e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3424"
+      },
+      {
+        "id": "trn:rolling-stock:67e9c839-bbd7-5790-9190-8aa89da98ae5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 304"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL1660",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL1660",
+    "description": {
+      "it": "SBB treno 10, livrea ICN bianco/rosso/nero, logo frontale, marcatura CH-SBB / I-TI, set 4 elementi (carrozza 1 di testa 1a classe motorizzata + carrozze 4 e 5 2a classe con pantografi + carrozza 7 di coda 2a classe folle)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f0f4f537-e344-5f85-8e6c-dc332301d726",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 110-4"
+      },
+      {
+        "id": "trn:rolling-stock:f73883c8-51f1-5664-a2e4-18038abe4d88",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 410-8"
+      },
+      {
+        "id": "trn:rolling-stock:5396f8fc-477f-5dbb-9e94-7d43cf8d2f55",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 510-5"
+      },
+      {
+        "id": "trn:rolling-stock:85665382-f507-5f55-8ad9-96a707fb0a93",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 710-1"
+      }
+    ]
+  }
+}

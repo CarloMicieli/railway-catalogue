@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1108",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1108",
+    "description": {
+      "it": "Provincia Autonoma di Trento/FS Trenitalia livrea verde/celeste/blu/grigio chiaro"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e2da6ab6-35d5-585a-aee6-b2310f3b1d1e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD-Tn608 / 95 83 3501 608-4"
+      },
+      {
+        "id": "trn:rolling-stock:afec2581-38f0-5029-89b7-0e1ab4eae728",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "95 83 0220 608-0"
+      },
+      {
+        "id": "trn:rolling-stock:753f2e0f-8a12-5dd0-900f-107a93d6a0aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "95 83 4502 608-1"
+      }
+    ]
+  }
+}

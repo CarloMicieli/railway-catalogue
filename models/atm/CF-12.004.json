@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-12.004",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-12.004",
+    "description": {
+      "it": "Set 3 carri Elo ex L Tipo 1959 senza garitta, base fiancate arrotondata"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:55e1aded-800a-5aac-ae86-83442429fa18",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "20 83 511 5 402-1 Elo",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:6da2da06-11df-531d-b007-400a415cf5b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "20 83 511 5 454-4 Elo",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:fe89beed-2fac-5880-a61c-217bc21851b7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "20 83 511 5 554-4 Elo",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

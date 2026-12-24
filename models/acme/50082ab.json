@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50082ab",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50082ab",
+    "description": {
+      "it": "Set 2 intermedie, XMPR, una con pubblicità TRIS"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e018e17e-83e6-57de-8c74-dd7c467ae47c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 551-0 nB"
+      },
+      {
+        "id": "trn:rolling-stock:72356f9a-f5b6-517e-a52a-640150675492",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 006-5 nB"
+      }
+    ]
+  }
+}

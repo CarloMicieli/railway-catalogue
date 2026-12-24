@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55006",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55006",
+    "description": {
+      "it": "Diretto 639, 1 carrozza X ABm mista 1a/2a classe ÖBB livrea C1 (RailTop) + 1 23000 ricostruita 1a classe + 1 Bz33000 + 1 Bz45000 grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1cf39b37-2400-56d8-9b9e-3dc6e19c4509",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "51 81 31-80 013-9"
+      },
+      {
+        "id": "trn:rolling-stock:31ce93ab-c150-51a2-8ca0-4d8c074ba4ac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 19-38 066-5"
+      },
+      {
+        "id": "trn:rolling-stock:529a3615-3d24-58c6-be9f-2d1c8c10a8f2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 20-48 675-8"
+      },
+      {
+        "id": "trn:rolling-stock:b269fd31-69d8-506b-8752-abe973cfa46b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "51 83 29-40 020-5"
+      }
+    ]
+  }
+}

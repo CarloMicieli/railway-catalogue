@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:AT2245",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "AT2245",
+    "description": {
+      "it": "Grigio/beige/rosso, senza pittogrammi, Exp 137 NA-PE, escl. Arte del Treno"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d2c73887-d649-5708-887c-9c1f0d02cae0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1809"
+      }
+    ]
+  }
+}

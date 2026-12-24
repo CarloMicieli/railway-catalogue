@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6028",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6028",
+    "description": {
+      "it": "Carro cisterna a due assi tipo Ze GTS General grigio chiaro"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:83f67d9b-4a28-53db-94d8-0449c132106a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 718 0 420-0 Ze",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

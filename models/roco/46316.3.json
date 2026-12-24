@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46316.3",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46316.3",
+    "description": {
+      "it": "Carro pianale FS Ks con carico di coils"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8a3b28e5-a8dd-5749-a4de-aa0b7aee3d81",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:303559K",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "303559K",
+    "description": {
+      "it": "Carro tramoggia tipo Tadns FS, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:74a0aff2-4c0a-539b-a96a-07e1cb056aed",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "31 83 083 9 167-7 Tadns",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

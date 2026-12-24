@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4290",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4290",
+    "description": {
+      "it": "Set Tipo ’59 1a/2a cl. + 2a cl., carrelli, 27, livrea Treno Azzurro blu/azzurro"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aa579ae9-1dad-51b7-9dce-0d0c6fcb2bc9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Bz 45200"
+      },
+      {
+        "id": "trn:rolling-stock:09db167b-d84b-58a2-bb37-a43211d6673a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "ABz 64526"
+      }
+    ]
+  }
+}

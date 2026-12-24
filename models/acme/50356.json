@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50356",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50356",
+    "description": {
+      "it": "Livrea Bandiera grigio/avorio fasce blu, 1a serie, “IC Croce”"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e7536496-a2fa-5646-b596-e4ba11b17b9d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 183-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

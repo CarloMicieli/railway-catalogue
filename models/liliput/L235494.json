@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L235494",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L235494",
+    "description": {
+      "it": "Cisterna a 3 assi FS Italia trasporto catrame, con garitta, DOC Models"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d4f8ed35-0841-590a-bf9a-7601b7c662d1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mby 913 001",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

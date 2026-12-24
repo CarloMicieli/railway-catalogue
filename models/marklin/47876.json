@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:47876",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "47876",
+    "description": {
+      "it": "Set treno cantiere, 1 carro coperto Va grigio res. UD + 1 carro a sponde alte a 2 assi E + 1 carro a pianale con sponde basse a 2 assi VKkkm res. FI C.M. grigio con carico di profilati d’acciaio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "TRAIN_SETS",
+    "powerMethod": "AC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8267d6ba-82a2-57c0-9819-95e9dc170e93",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "40 83 951 0 191-3 Va"
+      },
+      {
+        "id": "trn:rolling-stock:b9909cda-1813-5d74-9ec8-abcc9ac360de",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "42 83 500 9 441-6 E"
+      },
+      {
+        "id": "trn:rolling-stock:6df9b9a1-8259-5394-b1f4-8c7539ef98fb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SET MISTI",
+        "roadNumber": "40 83 320 5 373-0 VKkkm"
+      }
+    ]
+  }
+}

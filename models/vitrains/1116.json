@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1116",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1116",
+    "description": {
+      "it": "Set “Freccia del Tigullio”, ALe 840 + Le 840 + Lebc 840 pantografi trifase + ALe 840 non motorizzata, livrea castano/isabella, esclusiva Navitren"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:20e32213-85c4-525e-9b83-3f0f8bcf7e95",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 026"
+      },
+      {
+        "id": "trn:rolling-stock:aa8617a3-d9e3-5c20-99ab-17c25363cf53",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 035"
+      },
+      {
+        "id": "trn:rolling-stock:645ca82c-8894-5c1a-8a3f-bad632569be4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840 e rimorchiate",
+        "roadNumber": "Lebc 840 213"
+      },
+      {
+        "id": "trn:rolling-stock:dece2898-25bb-5dc8-bdc3-9a76f6ab2adf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 070"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6572",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6572",
+    "description": {
+      "it": "Carro cisterna tipo Us “Ausiliare”, livrea blu"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bf5a3bca-1f2a-5c7b-a9f2-1a0ae5cb8d54",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "21 83 077 0 023-5 Us",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

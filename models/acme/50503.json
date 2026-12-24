@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50503",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50503",
+    "description": {
+      "it": "Tipo ’70 2a cl. grigio ardesia porte dorate, carenature piccole, carrelli MD"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4ecb4172-9ca5-5801-98f6-7e97b36edff3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "50 83 50-78 011-2 Bcz"
+      }
+    ]
+  }
+}

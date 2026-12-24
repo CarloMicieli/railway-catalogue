@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2656",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2656",
+    "description": {
+      "it": "FSF “Freccia Orobica” azzurro/argento, vetri curvi, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:30034d37-1b87-5586-9cfe-e0b7654851c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 017"
+      },
+      {
+        "id": "trn:rolling-stock:82d120f9-9761-508d-a26f-ef56d2f4c81e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 015"
+      }
+    ]
+  }
+}

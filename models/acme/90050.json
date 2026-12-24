@@ -1,0 +1,55 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90050",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90050",
+    "description": {
+      "it": "Set “Tuttoletti” Milano-Roma (via Genova), bagagliaio Tipo ’46 grigio ardesia + letti tipo Ub blu fascia bianca, carrelli MD, tubolari (LS Models) + letti tipo MU FIAT ’64 con carenature livrea ex CIWL blu fasce gialle senza stemma + letti tipo MU ’73 livrea TEN logo inclinato tetto blu, esclusiva Pi.r.a.t.a."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:edb9fd44-92b5-5c4a-af79-b6466f124a78",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "50 83 92-48 076-2 Dz",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:c9b4f2b1-efdb-5f20-898a-d7fbf6b2c217",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 71-41 635-4 / 3878",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:f16a733f-6cd3-5b40-95a0-c38c2b8e79cd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 71-80 614-2 / 4764",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:4c7fd999-8294-5a0a-acca-c38552b9b18e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-71 755-2 / 4864",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

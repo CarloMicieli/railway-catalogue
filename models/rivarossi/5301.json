@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:5301",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "5301",
+    "description": {
+      "it": "Set Treno Azzurro, telaio e carrelli grigio scuro, 1 carrozza 1a classe + 2 carrozze 2a classe + 1 carrozza mista 1a/2a classe, serie Galletto"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bd76d830-4fcf-5b94-aa4d-5066b6f15e8c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Az 23675 +ABz 64230"
+      },
+      {
+        "id": "trn:rolling-stock:d323d29c-a928-550c-a69d-354f19a539d7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Bz 45340"
+      },
+      {
+        "id": "trn:rolling-stock:f11a8c49-6c67-5617-93b8-bc75b66c7682",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Bz 45341"
+      }
+    ]
+  }
+}

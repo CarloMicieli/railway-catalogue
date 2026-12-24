@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4051.2",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4051.2",
+    "description": {
+      "it": "Carro pianale FS Rgmms di servizio grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:28339a1c-0c03-5720-93f8-79c28c270821",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "80 83 396 9 854-3",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

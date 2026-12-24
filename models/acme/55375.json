@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55375",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55375",
+    "description": {
+      "it": "Set 3 carrozze UIC-X 1997R, 1a classe + 2 2a classe, livrea XMPR di origine"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:165507f9-80b3-5a9d-928b-2ce36cdb564d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X ricostruite"
+      }
+    ]
+  }
+}

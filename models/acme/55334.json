@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55334",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55334",
+    "description": {
+      "it": "Set Bz 38000 Tipo ‘51R “Corbellini” + ABz 67.500 Tipo 1949R, grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a793dd36-0fcf-5785-8921-16c681bb5808",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Bz 38071"
+      },
+      {
+        "id": "trn:rolling-stock:cb86e063-0011-5ddf-aafc-84fffcf1b452",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "ABz 67 602"
+      }
+    ]
+  }
+}

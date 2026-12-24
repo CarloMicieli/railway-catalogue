@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HRS4421",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HRS4421",
+    "description": {
+      "it": "Tipo ’70 senza carenature, per mostre, livrea blu/giallo, Rivarossi Club 2025"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bfde01d2-022a-5fc8-8375-a94033de4da0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "60 83 99-70 000-4 Vmos"
+      }
+    ]
+  }
+}

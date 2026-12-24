@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2064",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2064",
+    "description": {
+      "it": "Rimorchiata pilota Le800, livrea isabella telaio castano fascia rossa"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f50beeea-b7a3-5453-a601-f1ad4ac43bdd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 800",
+        "roadNumber": "Le 800.010"
+      }
+    ]
+  }
+}

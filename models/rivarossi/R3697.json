@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3697",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3697",
+    "description": {
+      "it": "Set 3 bagagliai Tipo ‘70 rosso fegato/grigio beige Omnia Express, senza carenature"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b9470ce8-7bb0-5f6c-a58e-165c7e60150e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 92-78 214-2 D"
+      },
+      {
+        "id": "trn:rolling-stock:e9cf631d-e179-5f11-af34-51ac10a62665",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 92-78 212-6 D"
+      },
+      {
+        "id": "trn:rolling-stock:9cc88b84-d802-5b5d-bfac-1f7d55cd2438",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 92-78 221-7 D"
+      }
+    ]
+  }
+}

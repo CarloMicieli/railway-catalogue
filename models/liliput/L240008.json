@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L240008",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L240008",
+    "description": {
+      "it": "Set di 2 carri a tramoggia gialli trasporto ghiaia di proprietà CLF - Costruzioni Linee Ferroviarie Bologna"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37e2a3fa-73c1-54aa-b1ee-ffe7e7ebbce3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 54 699 2 905-3",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:603438f8-b337-54f0-83a4-df068619a488",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 54 699 2 908-7",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

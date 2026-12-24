@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4071.1",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4071.1",
+    "description": {
+      "it": "Carro pianale FS Rgmms con carico d’escavatore ‘VOLVO’ in metallo FS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:82961f00-6b38-5476-aee4-aa7a76a272cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 9 152-2",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

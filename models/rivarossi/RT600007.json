@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RT600007",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RT600007",
+    "description": {
+      "it": "XMPR logo Trenitalia, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:908585e5-e897-51e7-ae22-e7aa4944bc7b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 146-7 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

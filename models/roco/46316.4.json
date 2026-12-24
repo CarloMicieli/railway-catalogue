@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46316.4",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46316.4",
+    "description": {
+      "it": "Carro pianale FS Kkkms con carico di rotoli di rete metallica"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b4140df4-3d7e-509e-8438-ba4e7f3b3fb4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 340 5 042-2 Kkkms",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

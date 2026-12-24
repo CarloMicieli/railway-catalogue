@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2677",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2677",
+    "description": {
+      "it": "Livrea rossa pubblicitaria KIMBO, vetri curvi"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:26979193-58ec-5bd8-b81a-626f085e9ef8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3310"
+      }
+    ]
+  }
+}

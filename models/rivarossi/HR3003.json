@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR3003",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR3003",
+    "description": {
+      "it": "ETR 450 treno 14, set 3 carrozze intermedie, BAP 2a classe con castelletto pantografo vuoto (carrozza 4) + rimorchiata R 2a classe (carrozza 5) + BAP 2a cl. con pantografo (carrozza 6), strisciante piano, livrea bianco/rosso, logo FS Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:df8b9fbf-b7f0-5730-a0de-4505472dff67",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.319 BA"
+      },
+      {
+        "id": "trn:rolling-stock:5979e494-082d-5aa8-9587-bf823bf02283",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.514 R"
+      },
+      {
+        "id": "trn:rolling-stock:41c7cd63-91ca-5c96-9d1c-b1f98f6fde97",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.318 BA"
+      }
+    ]
+  }
+}

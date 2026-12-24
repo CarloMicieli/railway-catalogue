@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40204",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40204",
+    "description": {
+      "it": "Carro Sggmrss rosso vagone, 2 container 40’ Messina"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c614eb35-4a11-5439-9a17-769fd3a2ceea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 496 1 110-9 Sggmrss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2009-B---3009-B",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2009-B---3009-B",
+    "description": {
+      "it": "ALn 56 / ALn 556 Breda ALn 556 2238 + ALn 556 2333 + LDn 24 333"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37481d51-0715-591d-9c0d-fe7989df1518",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2238"
+      },
+      {
+        "id": "trn:rolling-stock:a73d15af-95d7-5ec6-8dc2-1f8b91e978dc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2333"
+      },
+      {
+        "id": "trn:rolling-stock:f96ed4d0-2711-52b9-8bd7-6082d797b143",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 333"
+      }
+    ]
+  }
+}

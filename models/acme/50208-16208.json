@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50208-16208",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50208-16208",
+    "description": {
+      "it": "Grigio ardesia, 2a classe, marcatura UIC, aeratori sul tetto, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e346564-936b-58ac-848c-7cd7fe4bdc8f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 20-48 269-0 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

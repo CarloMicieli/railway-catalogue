@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66496",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66496",
+    "description": {
+      "it": "Carro a pianale a carrelli Rlmmp FS, con carro armato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4e499773-114e-573e-95d5-ea1ece5e1b3f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "52 83 389 1 003-4 Rlmmp",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2244",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2244",
+    "description": {
+      "it": "Livrea nera, telaio rosso, fanali elettrici"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e752abd5-7954-56a4-ac22-abe6f3332566",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E431",
+        "roadNumber": "E431 033",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

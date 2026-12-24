@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE15220",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE15220",
+    "description": {
+      "it": "Verde/grigio, vetri Triplex, carrozza 3 con servizi, pittogrammi fumatori, “Genova Sprint”"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c5c3e96e-160b-5a17-947e-957c2c282238",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 221",
+        "roadNumber": "ETR 221"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40485",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40485",
+    "description": {
+      "it": "Carro Klmm-t ex P, con garitta, con trattore Fiat 750 Special (Artitec)"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8605635b-22f4-5db1-9d29-a9d7b986e0b6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 316 5 067-9 Klmm-t",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

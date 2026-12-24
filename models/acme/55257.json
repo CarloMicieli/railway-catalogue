@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55257",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55257",
+    "description": {
+      "it": "Set “Tuttoletti” Milano-Roma 1965-1966, carrozza letti tipo M + carrozza letti tipo YC + carrozza letti tipo Y con 2 vestiboli, livrea CIWL"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d9f467b5-36c7-5359-94df-b82c5e8aca15",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4743",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:680ae62b-2bea-5ae1-bb83-b7602424d4bc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4628",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:9cbaa9d2-df47-5ed8-81cd-4c0a4c812755",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "3886",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

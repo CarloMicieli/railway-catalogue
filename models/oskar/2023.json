@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2023",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2023",
+    "description": {
+      "it": "OM livrea grigio nebbia/verde magnolia, trombe lunghe"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:72befbb6-3b55-53f9-9949-77ad140d6cb7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3527"
+      },
+      {
+        "id": "trn:rolling-stock:1a83e086-bd33-5fc5-8cba-1bc09dc14d33",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3558"
+      }
+    ]
+  }
+}

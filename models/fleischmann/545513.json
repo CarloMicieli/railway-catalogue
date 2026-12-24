@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:545513",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "545513",
+    "description": {
+      "it": "Rete Adriatica/SFM carro trasporto vino “Jean Mesmer” livrea grigia, con garitta"
+    },
+    "scale": "H0",
+    "epoch": "I",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:99aa3fd9-7c13-5cd6-ae17-71ff82e219cc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 070401",
+        "roadNumber": "Le 070401",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

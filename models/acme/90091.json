@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90091",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90091",
+    "description": {
+      "it": "Carroo Sggnss FS livrea rosso vagone, con 2 container 25’ Lugo Terminal"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:be61c5c9-a9cb-5720-be62-eec1f08c3e8f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6 384-7 Sggnss (?)",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1004",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1004",
+    "description": {
+      "it": "Trentino Trasporti, livrea bianco/grigio/bordeaux"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:66d3e772-223f-5130-ba20-6ea5447e5d7c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD-Tn02 / ALn 501 602"
+      },
+      {
+        "id": "trn:rolling-stock:ee579b07-8c06-5fad-b2ea-646c23c99025",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 220",
+        "roadNumber": "Ln 220 602"
+      },
+      {
+        "id": "trn:rolling-stock:63c62261-8e42-5e12-8c9d-65d11355aea2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 502",
+        "roadNumber": "ALn 502 602"
+      }
+    ]
+  }
+}

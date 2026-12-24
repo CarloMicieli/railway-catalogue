@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50713",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50713",
+    "description": {
+      "it": "Grigio ardesia, carenature ridotte, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8f23d893-5816-5d98-9765-05c7945a2ba7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "50 83 10-78 026-9 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

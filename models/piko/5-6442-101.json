@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:5-6442-101",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "5-6442-101",
+    "description": {
+      "it": "Carro L FS EUROP, senza ganci NEM"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1db4bf57-0f33-510d-94ac-472bc9bb9fa0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4433972",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

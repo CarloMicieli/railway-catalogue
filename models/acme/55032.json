@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55032",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55032",
+    "description": {
+      "it": "Set 3 elementi, mista 1a/2a classe con aeratori sul tetto + 2a classe + furgone “Carnera” livrea verde"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d18c05cd-5a24-59a2-ad7c-0250b853e250",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "ABIcrz 59507"
+      },
+      {
+        "id": "trn:rolling-stock:0f33e395-f7ae-5c85-b309-29b5b572e124",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "BIcrz 28102"
+      },
+      {
+        "id": "trn:rolling-stock:8f15b396-3929-5563-83ef-a2300898f522",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "FDIz 149 013"
+      }
+    ]
+  }
+}

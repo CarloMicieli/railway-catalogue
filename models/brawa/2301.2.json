@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:2301.2",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "2301.2",
+    "description": {
+      "it": "Doppio carro pianale Sffggmss FS blu con container “Pasinetti” e “T.T.S.”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7ecaeb0f-b9a0-5070-8e74-28a59eecf269",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 490 9 227-6",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

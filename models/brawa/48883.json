@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48883",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48883",
+    "description": {
+      "it": "Cisterna tipo M3 FS, livrea alluminio, pannelli neri, con garitta"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0ec323da-f934-560d-a5ee-135df3964b9f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "40 83 703 1 380-6 VZek",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

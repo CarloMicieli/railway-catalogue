@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L238DOC",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L238DOC",
+    "description": {
+      "it": "Draisina Matisa FS concessione CLF Costruzioni Linee Ferroviarie (comp.to Bologna)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d6c17805-1829-5f58-ac19-cef4b6361e89",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DRAISINE",
+        "roadNumber": "G 3714"
+      }
+    ]
+  }
+}

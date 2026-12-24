@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95520",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95520",
+    "description": {
+      "it": "Carro a stanti tipo Rgs con 3 containers ‘DEUTSCHE POST’ FS ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6cc248c3-89e3-5a3a-844b-833d35cf7456",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 8 223-6",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

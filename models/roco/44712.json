@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44712",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44712",
+    "description": {
+      "it": "Castano, prima classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1988",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:125e8c0e-c27e-5870-9973-2b72f4faadf8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "Az 10.035"
+      }
+    ]
+  }
+}

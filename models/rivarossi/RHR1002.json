@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RHR1002",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RHR1002",
+    "description": {
+      "it": "E444R XMPR + 3 tipo X XMPR PAX + bagagliaio XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:181b102b-8759-5457-b115-52b7521118dc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "HR2014"
+      },
+      {
+        "id": "trn:rolling-stock:79b82b82-4883-5969-b7e7-8e749b5d01b3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "HR4000"
+      }
+    ]
+  }
+}

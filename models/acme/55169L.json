@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55169L",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55169L",
+    "description": {
+      "it": "Set UIC-Y mista 1a/2a classe + seconda classe, livrea grigio ardesia, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:96214c5b-8322-5e1c-966d-2f48452cc3e3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Y",
+        "roadNumber": "50 83 39-70 400-1 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:fc4d8ca9-b6db-5731-a298-e36ae176ceac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Y",
+        "roadNumber": "51 83 20-70 400-2 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95497",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95497",
+    "description": {
+      "it": "Cisterna ‘ESSO’ (logo rettangolare) a carrelli FS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a1ad55f1-6946-54b0-b5eb-f768ecef4b92",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 786 0 174-8 Zaes",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

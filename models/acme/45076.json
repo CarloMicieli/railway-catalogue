@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45076",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45076",
+    "description": {
+      "it": "Set 3 carri Interfrigo immatricolati FS; sagoma inglese, fiancate lisce, logo moderno blu scuro + fiancate lisce, logo in stampatello + sagoma inglese, fiancate e tetto cannellato, logo in stampatello"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cf1114bc-8c45-50f0-97ad-1f3fb1b2a06e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 088 7 719-9 Ibefs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:19d0a527-a2fd-5734-b452-23d38a8aba00",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 3 134-7 Ibbces",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:5b432138-ef6b-5d8f-92fb-d16b877530c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 3 610-6 Ibbes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

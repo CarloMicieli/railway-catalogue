@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40008",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40008",
+    "description": {
+      "it": "Set carro Uai grigio cenere, carrelli Y25 + carro Kgps livrea marrone, con carico di mietitrebbiatrice e accessori"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:24495c39-e50d-535d-9bb7-47ad8412c35f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 991 5 049-5 Uai",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:4974f8b0-b28b-55fd-83a1-2c00bfee47cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "21 83 345 8 870-2 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

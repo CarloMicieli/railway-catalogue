@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:526002",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "526002",
+    "description": {
+      "it": "Carro FS Italia aperto a 2 assi ex DRG tipo O 10, ruote a razze, pareti a doghe"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:07873976-d373-55c6-9487-9781ffd81eb9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 7 400 154",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

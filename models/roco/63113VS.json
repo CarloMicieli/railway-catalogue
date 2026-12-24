@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:63113VS",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "63113VS",
+    "description": {
+      "it": "TEE Mont Cenis livrea rosso/beige, con 24 personaggi Preiser"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6e3d5188-96af-560b-9f39-e903596bcc81",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 448",
+        "roadNumber": "ALn 448 203"
+      },
+      {
+        "id": "trn:rolling-stock:b5802a4f-e42c-526e-8be7-87037a99dcc8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 442",
+        "roadNumber": "ALn 442 203"
+      }
+    ]
+  }
+}

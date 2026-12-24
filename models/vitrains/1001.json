@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1001",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1001",
+    "description": {
+      "it": "FS Trenitalia livrea XMPR"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:23f25bff-f0de-5d83-b0f1-aee290e96882",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 501/502 “Minuetto”",
+        "roadNumber": "ME 30 / ALe 501 030"
+      },
+      {
+        "id": "trn:rolling-stock:84e41545-ff1c-5626-9b62-74a56aac83e5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 220",
+        "roadNumber": "Le 220 030"
+      },
+      {
+        "id": "trn:rolling-stock:befca5f4-6a96-5bbb-95dc-6104868ab3fb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 502",
+        "roadNumber": "ALe 502 030"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208376LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208376LK",
+    "description": {
+      "it": "“Suburbana” FBP Bologna-Budrio-Portomaggiore livrea beige fasce rosso/blu"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1994",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2fe25a71-ea6a-5b84-9148-c6b17a5134bc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 105"
+      }
+    ]
+  }
+}

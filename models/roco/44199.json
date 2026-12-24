@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44199",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44199",
+    "description": {
+      "it": "Confezione di 3 carri tipo E con telone"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d5f7977a-0f32-59e1-aff2-59507ab838e7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 0 743-3",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:c6ea69b9-825f-54a7-a64e-30dee317dd84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 3 612-7",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:4dbec714-79cd-5e41-a4ad-f2566faf05dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 0 228-5",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

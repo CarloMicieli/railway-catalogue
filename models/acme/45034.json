@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45034",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45034",
+    "description": {
+      "it": "Set 3 carri refrigeranti tipo HgF con garitta FS Italia, passo corto, due con saracinesche rosse"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:afa5c96f-6a52-51bf-a266-11d6423aff57",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "HgF 587 216",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:c1e54e68-3b3c-592e-b647-e6024fc570b4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "HgF 587 051",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:73ba2b70-bb29-5460-880b-a21004c03eb6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "HgF 380 800",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1739",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1739",
+    "description": {
+      "it": "FS Trenitalia livrea XMPR, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d3bf7860-bf5c-5476-a650-9785205468cc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 501/502 “Minuetto”",
+        "roadNumber": "ME 074 / ALe 501 074",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:130025ef-b6f8-5bb2-b89d-882aacc63e51",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 220",
+        "roadNumber": "Le 220 074"
+      },
+      {
+        "id": "trn:rolling-stock:20781890-c54a-5191-ae63-327657bf6e5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 502",
+        "roadNumber": "ALe 502 074"
+      }
+    ]
+  }
+}

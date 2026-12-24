@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:bigmodels",
+    "name": "BigModels"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:bigmodels:91451",
+    "manufacturerId": "trn:manufacturer:bigmodels",
+    "productCode": "91451",
+    "description": {
+      "it": "Rimorchiate intermedie, giallo sabbia/rosso bordeaux, porte di origine + in lega"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c67c8de4-5f7e-5855-a236-00a8e609180f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "roadNumber": "Le 803 112"
+      },
+      {
+        "id": "trn:rolling-stock:10f02b27-e407-544d-a074-645cc2160ac2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "roadNumber": "Le 803 120"
+      }
+    ]
+  }
+}

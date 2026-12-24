@@ -1,0 +1,55 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55034",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55034",
+    "description": {
+      "it": "EuroNight “Luna” Roma-Zurigo-Ginevra, 2 carrozze MU 1988 XMPR FS Trenitalia ristrutturate carrelli FIAT + 2 cuccette tipo Z SBB ristrutturate"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f1297d4b-7642-5e4b-ad09-c7680d2a21ec",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-90 035-6 WLABm",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:5a5e34fc-551a-53e8-821f-96d1876fa3dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-90 009-1 WLABm",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:2ba3f67f-9375-5376-b974-1ec8d1ee4d90",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "Bcm 61 85 50-90 111-9",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:f6e45d05-bf6f-5960-8045-52779666a35b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "Bcm 61 85 50-90 114-3",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

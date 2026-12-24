@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50294",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50294",
+    "description": {
+      "it": "ABz 52000, 1a/2a classe, castano/isabella, numeri classe in caratteri romani"
+    },
+    "scale": "H0",
+    "epoch": "IIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:db769272-b7ce-59d6-8b1b-195fdc31e754",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "ABz 52004"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45036",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45036",
+    "description": {
+      "it": "Set carro L 1959 a passo lungo con garitta + carro LL 1933 a sponde alte, con stanti"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5e3b0c1e-c05d-54c6-8a43-117bc0b06d40",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 512 0 247-6 Elo",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:d242f895-fb33-58e0-849d-1b7fdb5b26b8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "20 83 513 0 094-1 Elo-v",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

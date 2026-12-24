@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40436",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40436",
+    "description": {
+      "it": "Ferrovia Udine Cividale, I-FUC, livrea blu, con carico di bramme"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a2974b5f-5829-562d-9d32-ddfcf86ca45c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "33 83 4575 326-7 Sgnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

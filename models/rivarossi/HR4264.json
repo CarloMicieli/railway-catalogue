@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4264",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4264",
+    "description": {
+      "it": "Set Bz 2a classe con comparto ristoro, livrea grigio ardesia con fascia avorio + Az 1a classe livrea grigio ardesia, logo FS Italia sperimentale, marcatura FS"
+    },
+    "scale": "H0",
+    "epoch": "IIIb/IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b8d86de3-d838-518e-a6e2-068e4cbfd44d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Bz 45.287"
+      },
+      {
+        "id": "trn:rolling-stock:f68104af-aef4-575c-bd0c-435a009110a1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Az 23 691"
+      }
+    ]
+  }
+}

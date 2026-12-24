@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1015",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1015",
+    "description": {
+      "it": "Set 2 intermedie + pilota livrea MDVC beige fasce arancio/viola, logo FS inclinato, nuove numerazioni"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eb65ce17-de41-5e3d-8ac5-9fa4acaad56e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 261-2 nB"
+      },
+      {
+        "id": "trn:rolling-stock:bd4641ac-35bb-5bdf-a7c9-f03dd4065cf0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 255-4 nB"
+      },
+      {
+        "id": "trn:rolling-stock:89be5db9-5c0d-5cc4-8510-dc7225f2d3cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 851-0 npB"
+      }
+    ]
+  }
+}

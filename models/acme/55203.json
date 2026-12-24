@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55203",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55203",
+    "description": {
+      "it": "Set Direttissimi “Freccia del Sud” / “Treno del sole”, Az 20500 1a cl. + Bz 33000 2a cl./ristoro, carrelli ABm + Bz 32000 2a cl, livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce30ad5e-a1d9-5060-96b0-c71c51b94c16",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 20537"
+      },
+      {
+        "id": "trn:rolling-stock:159c0da8-5f60-5dcd-a882-2b76d2d6ee63",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 32412"
+      },
+      {
+        "id": "trn:rolling-stock:fabe1a84-776e-58c8-8675-0e0f3d21c148",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 33044"
+      }
+    ]
+  }
+}

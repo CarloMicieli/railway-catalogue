@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6511",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6511",
+    "description": {
+      "it": "Set 2 carri cisterna Zagkks trasporto gas “Autogas”, uno con logo Ermewa, livrea bianca fascia arancio, testate cisterna sferiche"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6a7f6327-8ae7-55ba-8bb2-7c2957ecdb7c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 791 6 002-5 Zagkks",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:69fde783-d0a4-5e25-ab26-a3a4c4fefd52",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 791 6 003-3 Zagkks",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

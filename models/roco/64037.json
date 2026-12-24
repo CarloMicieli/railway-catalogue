@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64037",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64037",
+    "description": {
+      "it": "Set 2 carrozze X Tipo ’64 livrea grigio ardesia porte grigie, mista 1a/2a cl. + 2a cl., carrelli MD50"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1b2b60de-0e8c-587f-a033-eb9efec92c2a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-80 018-6 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:3bd46f3e-3d02-5714-83cf-9a93c0ff245a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-80 057-5 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

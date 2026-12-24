@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:3040",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "3040",
+    "description": {
+      "it": "Rimorchiate Le 680 013"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:93c31190-14ad-5c5b-ada6-c759331b8b40",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 680",
+        "roadNumber": "Le 680 013"
+      }
+    ]
+  }
+}

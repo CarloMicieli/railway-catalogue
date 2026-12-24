@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55022",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55022",
+    "description": {
+      "it": "EN “Palatino”, 1 cuccetta X tipo ’75 carrelli FIAT + MU 1988 SOCIMI ristrutturata + MU 1981 FIAT ristrutturata, livrea Artesia bianco/viola/giallo"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:91c0322e-5573-547e-813b-c10deb1df5f2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 878-9 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:9901c3d7-0799-5e88-b594-897f8e531532",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-90 010-9 WLABm"
+      },
+      {
+        "id": "trn:rolling-stock:3c4a5477-4887-5236-a23a-0e05d7132c6b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-71 785-9 WLABm"
+      }
+    ]
+  }
+}

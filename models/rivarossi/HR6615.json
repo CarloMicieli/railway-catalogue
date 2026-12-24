@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6615",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6615",
+    "description": {
+      "it": "Sgnss CEMAT invecchiato con pezzature, con 2 coil container 20’ Nizzi"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d13b825b-d5c7-56d1-ae2c-6b79ed8f391a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "33 83 4575 624-5 I-TI Sgnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

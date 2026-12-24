@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95481",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95481",
+    "description": {
+      "it": "Carro a stanti tipo Rgs con 3 containers ‘FRANS MAAS’ FS ep. IV"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:67baca7a-62ae-5568-8a7a-4e42d1eb987c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 6 594-2",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1719",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1719",
+    "description": {
+      "it": "Verde lichene/giallo coloniale, mantice, motorizzata + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:437aed60-5cb6-596e-be3c-0f812d216599",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1449",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:3eda6767-fb2c-51dd-971b-69acaf07f087",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1456"
+      }
+    ]
+  }
+}

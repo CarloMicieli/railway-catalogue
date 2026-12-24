@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4133",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4133",
+    "description": {
+      "it": "Livrea Bandiera grigio/avorio fasce blu, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:92f4fe37-ac80-5f5a-a026-73853bbfaec8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 201-6 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

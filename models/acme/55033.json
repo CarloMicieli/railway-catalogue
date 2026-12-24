@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55033",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55033",
+    "description": {
+      "it": "Set Treno Notte XMPR FS Trenitalia, cuccetta X Tipo ’70 carrelli MD + cuccetta X Tipo ’75 carrelli FIAT + letti MU Tipo 1981 carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cd9242e5-18f1-53cf-8b23-d0a367a27bc1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "50 83 50-78 044-3 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:b3956da7-dae1-5d22-abb1-d1d447d800ef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 312-1 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:49347039-e686-55ba-b8d5-82c2726cbd9b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-71 848-5 WLABm"
+      }
+    ]
+  }
+}

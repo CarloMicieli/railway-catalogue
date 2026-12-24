@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1080",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1080",
+    "description": {
+      "it": "Set pilota TE non passante + 2 carrozze MDVE 2a classe, livrea XMPR FS Trenitalia, tetto grigio, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6da6f187-b873-59d0-9a70-4976988579d8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-87 454-9 nB"
+      },
+      {
+        "id": "trn:rolling-stock:ab2612e7-db4e-5500-bd85-d6639585360b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-87 299-8 nB"
+      },
+      {
+        "id": "trn:rolling-stock:0a91b543-036f-5d9e-a334-7ff1920633c7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-87 027-9 npBD"
+      }
+    ]
+  }
+}

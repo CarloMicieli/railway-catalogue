@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6167",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6167",
+    "description": {
+      "it": "Carro pianale Rgs a carrelli con stanti, con carico di traversine in cemento"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:efcedd47-0d89-5c4e-b98b-b996dba23dd4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 355 8 162-1 Rgs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

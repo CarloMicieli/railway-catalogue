@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4275",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4275",
+    "description": {
+      "it": "Set Rapido R30 / R33 “Treno Azzurro”, bagagliaio/posta ’49, carrelli 27 + 2a classe ’59, carrelli 27 + 2 carrozze 1a classe ’59, carrelli 24, livrea blu/azzurro"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f000d074-e498-5a6d-9df6-fd96fd09f056",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "DUz 93103"
+      },
+      {
+        "id": "trn:rolling-stock:3a1918c5-f675-5e48-a225-7fe956862994",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Az 23679"
+      },
+      {
+        "id": "trn:rolling-stock:6749365b-acd9-5009-b0b5-6510f3f7c01d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Az 23681"
+      },
+      {
+        "id": "trn:rolling-stock:42597712-1b2e-5c5b-a0ef-872942f16a39",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Bz 45207"
+      }
+    ]
+  }
+}

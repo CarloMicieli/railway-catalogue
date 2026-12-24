@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3224",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3224",
+    "description": {
+      "it": "Livrea XMPR, illuminazione interna, DCC"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5a2c6a98-3742-5fdc-83bb-f59637e9b8cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 882",
+        "roadNumber": "Ln 882 1521"
+      }
+    ]
+  }
+}

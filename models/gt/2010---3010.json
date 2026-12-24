@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2010---3010",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2010---3010",
+    "description": {
+      "it": "stato d'origine - serbatoio acqua sul tetto"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5024914b-e67d-5a41-bc4a-f768905532a5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2203"
+      },
+      {
+        "id": "trn:rolling-stock:cfba8705-1dd8-5deb-a8c1-68807f6c184b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2204"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55052",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55052",
+    "description": {
+      "it": "Set 2 carrozze Tipo Cz 44000 a salone, 3a classe, livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:35b432fd-c32d-58b4-bac1-0ef19f44e928",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "Cz 44.821"
+      },
+      {
+        "id": "trn:rolling-stock:cb1ed35c-5aac-5546-9e9c-7385ea7bbf33",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "Cz 44.758"
+      }
+    ]
+  }
+}

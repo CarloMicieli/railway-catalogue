@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50811",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50811",
+    "description": {
+      "it": "Grigio ardesia, carrelli MD50, 140 km/h, servizio internazionale"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a6d273f3-7ab8-510c-8680-469818336846",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-40 032-1 Az",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

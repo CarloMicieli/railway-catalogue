@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45090",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45090",
+    "description": {
+      "it": "Set di due carri cisterna Zagkk Agip, cisterna allungata, livrea bianco/giallo fascia arancio, telaio nero, carrelli ORE"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a42308b7-97af-55ca-88fc-f4bc44303ef9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 115-7 Zagkk",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:24082010-3029-50d8-99d5-2e688386308f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 176-9 Zagkk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

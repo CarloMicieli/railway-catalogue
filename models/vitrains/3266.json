@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3266",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3266",
+    "description": {
+      "it": "DTR Friuli Venezia Giulia trasporto bici grigio/bianco/blu porte arancio, illum. int."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:01c27ce9-57d5-5992-905f-aa3f65a25884",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 89-86 370-7 I-TI nd"
+      }
+    ]
+  }
+}

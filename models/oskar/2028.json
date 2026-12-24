@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2028",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2028",
+    "description": {
+      "it": "OM livrea definitiva azzurro/beige/rosso/bianco panna, set motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f5d27e09-252c-5090-a2fe-a4b78fa7c1b1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773 / ALn 873"
+      }
+    ]
+  }
+}

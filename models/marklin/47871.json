@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:47871",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "47871",
+    "description": {
+      "it": "Set 2 carri Hbbillns FS Trenitalia, livrea verde XMPR/alluminio + marrone/alluminio + carro Shimmns telonato livrea verde XMPR"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cff8b850-ce5a-5d5c-981f-7ce0e11248cf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a 2 assi",
+        "roadNumber": "21 83 245 7 487-3 Hbbillns",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      },
+      {
+        "id": "trn:rolling-stock:9ac98a39-d024-5bbf-865e-60e221fde848",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a 2 assi",
+        "roadNumber": "21 83 245 7 403-4 Hbbillns",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      },
+      {
+        "id": "trn:rolling-stock:91bb7527-63f5-5548-96e8-73e6402b40fe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a 2 assi",
+        "roadNumber": "31 83 467 7 800-0 Shimmns",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

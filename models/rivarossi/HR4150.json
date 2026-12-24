@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4150",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4150",
+    "description": {
+      "it": "Grigio ardesia, seconda classe, aeratori sul tetto, riscaldamento elettrico"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7ef3a03d-f50d-5aa1-a582-9fd8fd3342c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "51 83 29-80 134-5 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

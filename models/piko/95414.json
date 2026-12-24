@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95414",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95414",
+    "description": {
+      "it": "Carro refrigerante a 2 assi tipo Ifms FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b75c7eb1-c471-527a-ad91-dda0b25cef52",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 104 5 245-3",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

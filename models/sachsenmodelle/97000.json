@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle",
+    "name": "Sachsenmodelle"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle:97000",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle",
+    "productCode": "97000",
+    "description": {
+      "it": "Pianale a carrelli tipo Rlmmp"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bf5e7460-32c8-5861-9adc-324b19611601",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "55 83 389 1 004-2",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

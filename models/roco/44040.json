@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44040",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44040",
+    "description": {
+      "it": "Trasporto infermi, 4 Centoporte serie 36000 grigio ardesia con croce rossa"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:65ff1cec-3ff4-5a7e-82b2-c30482c377a9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "50 83 80-21 006-4 BMz"
+      },
+      {
+        "id": "trn:rolling-stock:39651cc6-0d7d-51f9-89b3-2416ae1162a5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "50 83 80-21 005-6 BMz"
+      },
+      {
+        "id": "trn:rolling-stock:0327ef36-d7ea-5390-8cbf-0d335ab6d66e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "50 83 80-21 001-5 BMz"
+      },
+      {
+        "id": "trn:rolling-stock:d42790ef-6b2f-5e3f-9c72-fdda33a80c54",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "50 83 80-21 003-1 BMz"
+      }
+    ]
+  }
+}

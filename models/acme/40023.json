@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40023",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40023",
+    "description": {
+      "it": "Carro Vaz di servizio ex FDIz livrea grigio cenere, res. comp. Roma"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6a4087c7-43f9-51cd-a4d0-ba78f8f3f670",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "30 83 971 0 020-4"
+      }
+    ]
+  }
+}

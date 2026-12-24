@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4007",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4007",
+    "description": {
+      "it": "XMPR logo Trenitalia, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:16b09eca-947c-5b07-ace5-9c752dbc96a0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 412-9 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

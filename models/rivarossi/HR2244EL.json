@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2244EL",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2244EL",
+    "description": {
+      "it": "Set E431 livrea nera, telaio rosso, fanali elettrici + decoder + e-Link + RailMaster"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7323e973-34af-59fc-a923-46e2f5a3acdf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E431",
+        "roadNumber": "E431 033",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

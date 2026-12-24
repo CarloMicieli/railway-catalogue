@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4071.3",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4071.3",
+    "description": {
+      "it": "Carro pianale FS Rgmms con carico di travi in cemento “Gecofin”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a818d6b1-af1d-5d4f-82ba-6756a17b4bfa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 9 200-2",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

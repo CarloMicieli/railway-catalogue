@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66957-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66957-(1)",
+    "description": {
+      "it": "Carro Eaos-t FS Trenitalia con testate rialzate"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a16f51f8-19c0-5db9-a795-556e4a79f4d9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 3 540-1 Eaos-t",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

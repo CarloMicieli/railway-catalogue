@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149939",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149939",
+    "description": {
+      "it": "Convoglio n. 3 carrozze 3-7 (rimorchiata 1a classe con pantografi DB e SBB, rimorchiata 2a classe con pantografi DB e SBB), livrea bianco/blu"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:abfbedde-8e14-54fb-9536-42615035b592",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.503 RA"
+      },
+      {
+        "id": "trn:rolling-stock:37ed84a1-d37f-50c3-86e1-74f02a0d5e85",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.303 RA"
+      }
+    ]
+  }
+}

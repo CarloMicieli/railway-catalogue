@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2095",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2095",
+    "description": {
+      "it": "Le 884 rimorchiata, livrea MDVC con pubblicità KIMBO"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e63ef020-f4e8-563b-a68a-681281a4869e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 724 e rimorchiate"
+      }
+    ]
+  }
+}

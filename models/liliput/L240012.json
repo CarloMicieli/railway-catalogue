@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L240012",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L240012",
+    "description": {
+      "it": "Set di 2 carri a tramoggia gialli trasporto ghiaia di proprietà Valditerra Lavori Ferroviari SpA"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:12ef5c22-19ff-54c0-8b12-c148e54b1330",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 54 699 2 925-1",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:6afbe39d-66e9-586e-893b-2bbeca25c2b9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 54 699 2 923-6",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

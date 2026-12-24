@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6485",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6485",
+    "description": {
+      "it": "Res livrea verde XMPR FS Trenitalia, con volantino freno"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:919482dc-48c2-541b-983d-c0876c284c6f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 393 6 106-1 Res",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

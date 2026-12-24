@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5831",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5831",
+    "description": {
+      "it": "Cisterna FS “Eridania”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b701dd5d-cdfa-5078-b8f1-62238593c9dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "44 83 782 1 950-4 Uahs",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

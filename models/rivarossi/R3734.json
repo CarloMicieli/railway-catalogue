@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3734",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3734",
+    "description": {
+      "it": "Set 4 Corbellini castano/isabella (2 a 2 assi + 2 a carrelli)"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6ad35de8-267a-5be1-b275-cf1a5cd4cb53",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "BI 35849"
+      },
+      {
+        "id": "trn:rolling-stock:400c2f3b-6c33-5ab6-8217-1870f8df057f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "BI 35803"
+      },
+      {
+        "id": "trn:rolling-stock:32323045-8450-570f-83b5-b5b9e79531f7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34727"
+      },
+      {
+        "id": "trn:rolling-stock:67bb3593-620a-5982-8f9a-f65059e32a2e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34718"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4021",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4021",
+    "description": {
+      "it": "Set 3 carrozze Treno Azzurro, telaio e carrelli castano, 1a classe carrelli 24 + 2a classe carrelli 27 + mista carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c648816f-f8ed-5704-8cb7-96f5751be8a0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Az 23694"
+      },
+      {
+        "id": "trn:rolling-stock:2950fde8-c4f8-5eb4-87c4-e3e05409ebae",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Bz 45215"
+      },
+      {
+        "id": "trn:rolling-stock:5a0e7ffd-d902-5349-9828-71ff828bdcc1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "ABz 64524"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55224",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55224",
+    "description": {
+      "it": "Set Thello nuova livrea, cuccetta UIC-X ’82 ristrutturata livrea rossa fasce bianche + letti T3 ristrutturata livrea turchese fasce bianche"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:99d85c73-3edb-5b9e-aa32-919fe1768a83",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 578-5 I-TI Bc"
+      },
+      {
+        "id": "trn:rolling-stock:f82b1d90-4666-5571-9c5d-9055a08e9d5c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 70-71 464-3 I-TI WLAbm"
+      }
+    ]
+  }
+}

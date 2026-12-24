@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2008-A---3008-A",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2008-A---3008-A",
+    "description": {
+      "it": "stato d'origine"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eab80e23-793c-5174-aeb5-30436c21143e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2032"
+      },
+      {
+        "id": "trn:rolling-stock:60b93731-7263-5166-9ed1-74e66d40fcae",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 323"
+      }
+    ]
+  }
+}
