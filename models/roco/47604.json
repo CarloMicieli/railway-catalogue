@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:47604",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "47604",
+    "description": {
+      "it": "Carro telonato FS a carrelli tipo Rils telo grigio scuro logo FS rosso"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b86f1b4e-a00d-57d3-b5cf-b68fcbd28891",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri telonati",
+        "roadNumber": "31 83 354 0 212-5",
+        "freightCarType": "SLIDE_TARPAULIN_WAGON"
+      }
+    ]
+  }
+}

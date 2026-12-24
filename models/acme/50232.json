@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50232",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50232",
+    "description": {
+      "it": "Bagagliaio Dz 83000 grigio ardesia, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1b2668d6-71e0-5fc4-a0e0-90f74da7f235",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 92-38 001-2 D",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:415",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "415",
+    "description": {
+      "it": "Carro a sponde basse a 2 assi, per trasporto tronchi, ganci NEM"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:90b6f5bc-a461-50e5-93cd-7e08abef8d57",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "Q 752 110",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

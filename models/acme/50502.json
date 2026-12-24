@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50502",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50502",
+    "description": {
+      "it": "Tipo ’70 2a cl. livrea XMPR sperimentale fascia blu chiara, carrelli MD"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f1b30cd0-9026-50f4-8c30-c3de59dc0937",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "50 83 50-78 040-1 BC"
+      }
+    ]
+  }
+}

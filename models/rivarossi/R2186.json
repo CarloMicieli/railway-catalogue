@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R2186",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R2186",
+    "description": {
+      "it": "Set due carri tramoggia gruppo Ualns-x, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:30d9a12f-1a30-52da-afa6-fbe9726b00e7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "31 83 936 8 812-8 Ualns-x",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:9228c38e-24d4-52b4-acd1-120c73add6ea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "31 83 936 8 068-7 Ualns-x",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

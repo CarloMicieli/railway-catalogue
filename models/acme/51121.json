@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51121",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51121",
+    "description": {
+      "it": "Az 53000 1a classe, livrea castano, carrelli tipo 27"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8de27960-177c-5458-83b5-b3f202d14ba6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46"
+      }
+    ]
+  }
+}

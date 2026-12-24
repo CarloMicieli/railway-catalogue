@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:49260",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "49260",
+    "description": {
+      "it": "Tipo M CIWL blu fasce gialle, marcatura di origine, carrelli L"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:699471a3-f67d-550a-b9ad-48fa26044571",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

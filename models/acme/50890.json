@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50890",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50890",
+    "description": {
+      "it": "Pilota Z1A livrea Intercity Giorno bianco fasce rosso/grigio"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bfd2a584-311a-52bc-838b-0fb0c9ebeb04",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "50 83 80-98 104-5 I-TI npB"
+      }
+    ]
+  }
+}

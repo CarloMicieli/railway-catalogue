@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:5222",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "5222",
+    "description": {
+      "it": "Carro Gabs porte e tetto alluminio, logo televisore"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:435ca1a2-9782-533c-b0e2-776308c2609f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a carrelli",
+        "roadNumber": "31 83 181 4 108-8",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

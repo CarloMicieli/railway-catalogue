@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76600",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76600",
+    "description": {
+      "it": "Carro di servizio ex Ghks-w grigio cenere, 4 aeratori per fiancata"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:013e4dee-0844-5f66-a382-1a134ebbb5cd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "40 83 951 0 810-8 VVa",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

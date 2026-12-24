@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:47870",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "47870",
+    "description": {
+      "it": "Set 3 carri tipo F FS Italia a cassa metallica, passo lungo, due in livrea rosso vagone + uno in livrea grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ada72cd0-7754-5aaa-9eaf-5cde3fd82678",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "F 1126 142",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:c0a09982-8a01-5002-ab8c-31d5e5bd4703",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "F 1121 259",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:f6eb15d0-5d2e-5015-bd93-f1b0a30e8c20",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "F 1132 047",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

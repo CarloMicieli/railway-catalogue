@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50316",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50316",
+    "description": {
+      "it": "Bigrigio con fasce gialle"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6923a767-d2fc-595e-b9c7-28b0b7f7f1ce",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "61 83 95-90 116-7 D"
+      }
+    ]
+  }
+}

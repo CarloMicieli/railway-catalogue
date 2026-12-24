@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4242",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4242",
+    "description": {
+      "it": "MU 1973 livrea XMPR Treno Notte Class, logo FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:704d63cd-a649-561a-95b6-da8216e00ac9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-71 722-2 WLABm",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

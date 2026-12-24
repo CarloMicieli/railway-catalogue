@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:bigmodels",
+    "name": "BigModels"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:bigmodels:91403",
+    "manufacturerId": "trn:manufacturer:bigmodels",
+    "productCode": "91403",
+    "description": {
+      "it": "Prima serie, livrea giallo sabbia/rosso bordeaux, respingenti tradizionali, vetri Triplex, portellone frontale di origine con vetro grande, scaricatori a corna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:57e8cc96-ed47-50da-b07e-9b994ec5044d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 803",
+        "roadNumber": "ALe 803.014"
+      },
+      {
+        "id": "trn:rolling-stock:b104ad78-cb90-5069-a4b9-75255181d371",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "roadNumber": "Le 803.104"
+      },
+      {
+        "id": "trn:rolling-stock:4b5d7f78-638a-531b-909c-2ac177785917",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "roadNumber": "Le 803.001"
+      }
+    ]
+  }
+}

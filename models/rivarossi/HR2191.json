@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2191",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2191",
+    "description": {
+      "it": "Livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:59a7a651-dcd9-50d1-8351-5b3178b9e457",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E432",
+        "roadNumber": "E432 033",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

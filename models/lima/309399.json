@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309399",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309399",
+    "description": {
+      "it": "Grigio ardesia, seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1994",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:78e35a0e-5efc-5036-a525-935350e27103",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "Bz 34920"
+      }
+    ]
+  }
+}

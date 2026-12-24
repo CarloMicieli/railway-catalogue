@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50712",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50712",
+    "description": {
+      "it": "Grigio ardesia con filetto rosso “alta velocità”, 180 km/h, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f6c1c066-4a9b-511c-8b36-d1a7a0ca72ef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 203-1 Az",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2242EL",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2242EL",
+    "description": {
+      "it": "Set E431 castano/isabella, dep. Alessandria + decoder + e-Link + RailMaster"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c9e6e663-41b2-57e6-96f9-584591a11302",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E431",
+        "roadNumber": "E431 027",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

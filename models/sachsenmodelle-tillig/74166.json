@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle-tillig",
+    "name": "Sachsenmodelle/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle-tillig:74166",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle-tillig",
+    "productCode": "74166",
+    "description": {
+      "it": "Set due carri cisterna FS Italia “Olio Fiat”, uno con garitta"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f140ac50-cf45-565b-a54e-af6cc697044f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "44 83 702 8 447-5",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:0a5815af-5798-5659-b4a4-4679aaac82da",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

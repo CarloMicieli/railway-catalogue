@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4103",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4103",
+    "description": {
+      "it": "Carro Gabs FS, logo inclinato tetto marrone porte alluminio"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c8375aa9-45dd-5310-a465-1ced6ca08cc7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a carrelli",
+        "roadNumber": "31 83 181 4 950-3",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

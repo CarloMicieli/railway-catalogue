@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149712-(1)",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149712-(1)",
+    "description": {
+      "it": "Set ETR 401 4 elementi, motore G, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Modello in scala 1:100"
+    },
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a5837067-4514-5a21-8542-70bebf0a29cc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 401",
+        "roadNumber": "ETR 401"
+      }
+    ]
+  }
+}

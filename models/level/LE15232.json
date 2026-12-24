@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE15232",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE15232",
+    "description": {
+      "it": "Verde/grigio, vetri doppi di origine, griglie modificate, cabina telefonica, Rapido MN"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8da890c0-4754-53b6-9fa3-1deb65bcfd8d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 225",
+        "roadNumber": "ETR 225"
+      }
+    ]
+  }
+}

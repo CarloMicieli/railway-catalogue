@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66409",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66409",
+    "description": {
+      "it": "Carro merci a 2 assi Vud ex tipo E livrea grigio cenere di servizio"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e1a963c6-25ef-5854-b7be-45c56c69c327",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "40 83 951 2 355-2",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

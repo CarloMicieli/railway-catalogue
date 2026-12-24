@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6214",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6214",
+    "description": {
+      "it": "Carro chiuso tipo Rils con scritte “San Pellegrino”"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8e0cb3d1-5edd-5af9-b9f8-7a7cf4d37a3c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri telonati",
+        "roadNumber": "31 83 354 0 020-2",
+        "freightCarType": "SLIDE_TARPAULIN_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:6209",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "6209",
+    "description": {
+      "it": "Set 2 carri Ks FS a 2 assi, ciascuno con 2 container 20\" FIAT + Tarros"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:074a922e-bad5-55ca-b166-6218558e1e04",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "PP 686547",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:ece9ec1b-76fc-5f61-8f57-26f9e0c08f12",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "PP 686532",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

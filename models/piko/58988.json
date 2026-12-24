@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58988",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58988",
+    "description": {
+      "it": "Cisterna trasporto gas “Butangas” livrea gialla fascia verde"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a308b02f-630d-5b9c-a4da-5a635c9e11b1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "Mbpz 500 308",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

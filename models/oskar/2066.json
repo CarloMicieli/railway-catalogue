@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2066",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2066",
+    "description": {
+      "it": "ALe 540 1a serie, 1a classe, con RS, livrea castano/isabella/rosso"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:de6508c3-527f-54e2-a9ca-fd473eef9e5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 005"
+      }
+    ]
+  }
+}

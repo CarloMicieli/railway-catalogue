@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3437",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3437",
+    "description": {
+      "it": "Trenord intermedia 2a classe, livrea XMPR ex Trenitalia, illlum. interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fa785cb7-ad2d-53d9-85fb-263402a8e736",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 26-39 069-9 I-TN nB"
+      }
+    ]
+  }
+}

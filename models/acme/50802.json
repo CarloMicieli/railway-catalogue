@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50802",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50802",
+    "description": {
+      "it": "DI 90000 livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0ce22b86-4c82-508f-8e61-66cdd08ad2ab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DI 90068"
+      }
+    ]
+  }
+}

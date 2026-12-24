@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55289",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55289",
+    "description": {
+      "it": "Set Az 23000 1a classe + Bz 33000 2a classe + Bz 33000 2a classe con comparto ristoro con aeratori sul tetto, livrea grigio ardesia, senza pittogrammi"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:804dabd3-fa95-529d-93e5-ab51f8d1c642",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 19-48 062-2 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:dbf42f87-81ab-5f26-84ea-968669fbd834",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 20-48 370-6 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:1f2fe66b-5f57-5a02-83c8-c68dda0850ec",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "BRz 33038"
+      }
+    ]
+  }
+}

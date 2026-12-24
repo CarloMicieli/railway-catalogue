@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55066",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55066",
+    "description": {
+      "it": "Set Bz 41000 2a classe + BDz 69000 2a classe/bagagliaio, livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a53cb525-f7b7-5f73-bbf1-fd201da9da3c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "Bz 41831"
+      },
+      {
+        "id": "trn:rolling-stock:1d4245e1-ca52-5ac5-acb3-898f2a8a9209",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "BDz 69016"
+      }
+    ]
+  }
+}

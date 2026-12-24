@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:mgm",
+    "name": "MGM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:mgm:3015",
+    "manufacturerId": "trn:manufacturer:mgm",
+    "productCode": "3015",
+    "description": {
+      "it": "Carro chiuso tipo F con garitta di servizio giallo"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5f971e89-b8d4-5107-9e0b-835465842d93",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "21 83 161 6 891-1 Ghkkms",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

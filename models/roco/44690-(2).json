@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44690-(2)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44690-(2)",
+    "description": {
+      "it": "Castano/isabella, seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aacfab44-709f-500d-b6d6-3b8f4fd0f796",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Bz 37076"
+      }
+    ]
+  }
+}

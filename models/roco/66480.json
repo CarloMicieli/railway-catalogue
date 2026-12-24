@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66480",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66480",
+    "description": {
+      "it": "Carro pianale FS Italia a sponde basse con stanti tipo Ks"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f3091d63-ed21-58c8-b08f-015b98045132",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "PP 632 154",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

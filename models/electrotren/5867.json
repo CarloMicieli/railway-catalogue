@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5867",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5867",
+    "description": {
+      "it": "Carro cisterna FS “SNIA”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:93ab22f1-6b5a-5ff4-b8ad-9d888a744404",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "21 83 077 1 010-1 Uahs",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

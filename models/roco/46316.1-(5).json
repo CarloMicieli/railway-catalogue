@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46316.1-(5)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46316.1-(5)",
+    "description": {
+      "it": "Carro tipo Ks FS"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b9e5143a-0fc5-5da3-a3c1-435efbf3faee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "PP 631 518",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

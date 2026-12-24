@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3605",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3605",
+    "description": {
+      "it": "Livrea CIWL blu fasce gialle, tetto bianco, logo a televisore, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:65088cec-af5e-53d2-bf06-3b60efdde38d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-71 764-4",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

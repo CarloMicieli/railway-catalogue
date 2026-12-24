@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309394",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309394",
+    "description": {
+      "it": "Castano/isabella, seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1994",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:46a4d986-ba35-5c3f-8bae-526de873558c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1947",
+        "roadNumber": "BI 35528"
+      }
+    ]
+  }
+}

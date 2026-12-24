@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40141",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40141",
+    "description": {
+      "it": "Carro tipo F FS Italia, con garitta, cassa in legno a doghe verticali, passo corto"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:098d9e8d-65e6-5b3d-9b1e-2da28af0ae91",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "F 1 013 022",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

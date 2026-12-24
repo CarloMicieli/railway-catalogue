@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55197",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55197",
+    "description": {
+      "it": "Set carro DDm seconda serie, ponti mobili + carro DDm terza serie, livrea grigio ardesia, logo televisore, carrelli 24, con 8 auto Wiking"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:98b5586c-9bb4-5d7b-9a73-fc63a23850a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DDm Trasporto auto al seguito",
+        "roadNumber": "51 83 98-30 046-8 DD"
+      },
+      {
+        "id": "trn:rolling-stock:82ae61eb-211c-5b0c-9b49-9364b8c70156",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DDm Trasporto auto al seguito",
+        "roadNumber": "51 83 98-30 097-1 DD"
+      }
+    ]
+  }
+}

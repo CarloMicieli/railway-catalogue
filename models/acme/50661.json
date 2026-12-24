@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50661",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50661",
+    "description": {
+      "it": "Castano/isabella, mista 1a/2a classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:593d141a-05c0-5c78-974e-7375226f7903",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "ABz 54.534"
+      }
+    ]
+  }
+}

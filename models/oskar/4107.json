@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4107",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4107",
+    "description": {
+      "it": "Carro Gabs FS, logo XMPR, porte e tetto alluminio"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0399a254-88cc-5fa8-8217-d84d4ce9eaa0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a carrelli",
+        "roadNumber": "31 83 181 1 144-0",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

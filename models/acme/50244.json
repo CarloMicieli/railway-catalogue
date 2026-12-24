@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50244",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50244",
+    "description": {
+      "it": "Bagagliaio posta DUz 93100 castano/isabella, carrelli AM"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ae2f44b3-267b-5e36-9272-afc607689f8c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DUz 93110",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

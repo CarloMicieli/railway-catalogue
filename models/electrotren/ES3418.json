@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:ES3418",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "ES3418",
+    "description": {
+      "it": "RENFE ALn 668 0099 + 0100, ex FS, livrea blu/beige, tetto panna"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f89228df-5ee0-5b14-9681-2aebd436c28d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "668 001-1"
+      },
+      {
+        "id": "trn:rolling-stock:99edf8fc-daa4-59a5-8649-2f9c74015813",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "668 002-9"
+      }
+    ]
+  }
+}

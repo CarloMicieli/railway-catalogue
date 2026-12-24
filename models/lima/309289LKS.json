@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309289LKS",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309289LKS",
+    "description": {
+      "it": "Pilota TE MDVE rosso/grigio fascia arancio"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:80286682-41a1-5e56-a119-e5228438254c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-78 049-4 npBD"
+      }
+    ]
+  }
+}

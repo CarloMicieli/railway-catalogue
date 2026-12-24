@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "name": "ViTrains/Pi.r.a.t.a."
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains-pi-r-a-t-a:PIV81507",
+    "manufacturerId": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "productCode": "PIV81507",
+    "description": {
+      "it": "Set “IR Bologna-Brennero”, 2 carrozze MDVE 2a classe, livrea MDVE, logo XMPR, esclusiva Minimondo/CFB"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:64032551-784e-51cb-bb3a-5f2fc85f81b9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 481-3 nB"
+      },
+      {
+        "id": "trn:rolling-stock:f98b97ae-3528-57ef-86ea-ea63f2bbdf11",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 537-2 nB"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90189",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90189",
+    "description": {
+      "it": "Dm livrea grigio ardesia, residenza Bologna S. Donato, esclusiva CFB"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:acdf4bca-9911-5743-8049-a187c94aba9d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri bagagliai per treni merci",
+        "roadNumber": "Dm 99668"
+      }
+    ]
+  }
+}

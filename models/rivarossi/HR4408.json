@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4408",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4408",
+    "description": {
+      "it": "Set 2 carrozze 2a classe Z1 ristrutturate ex 2a classe scomparti “Easy”, nuova livrea “Intercity Notte” blu/azzurro/grigio scuro, pannello LED"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1dd876b3-3d8c-53f1-a879-7f291186c897",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 288-5 I-TI B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:4699d3c3-c675-52d5-9d59-aa291cafc0ce",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 713-2 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

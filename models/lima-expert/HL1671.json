@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL1671",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL1671",
+    "description": {
+      "it": "SBB RABe 503 022 2a serie livrea “Italia-Svizzera-Germania”, marcatura CH-SBB, set 4 elementi (carrozza 1 di testa 1a classe motorizzata + carrozze 4 e 5 2a classe con pantografi + carrozza 7 di coda 2a classe folle)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8cc26c03-abc1-5dc2-8e33-7bd911b4a5fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 1 503 022-0"
+      },
+      {
+        "id": "trn:rolling-stock:b8420605-f746-5209-8271-eee3664d7ebd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 503 022-1"
+      },
+      {
+        "id": "trn:rolling-stock:9bd58466-071c-5423-95e2-c61b72989310",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 4 503 022-4"
+      },
+      {
+        "id": "trn:rolling-stock:21789774-4a1c-55aa-b889-e81b4d4b5883",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 2 503 022-8"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:47208",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "47208",
+    "description": {
+      "it": "Carro tipo Eaos, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:99890870-d9a1-5459-a650-0ba6197b0b3a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "11 83 532 0 106-4 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

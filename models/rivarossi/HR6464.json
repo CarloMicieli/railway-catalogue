@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6464",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6464",
+    "description": {
+      "it": "Carro articolato tipo Laais a 2+2 assi, con insegne Ariston"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:23aa57af-c6e2-59cf-bc62-28039b4f39df",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri telonati",
+        "roadNumber": "23 83 420 7 800-0",
+        "freightCarType": "SLIDE_TARPAULIN_WAGON"
+      }
+    ]
+  }
+}

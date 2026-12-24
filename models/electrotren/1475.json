@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:1475",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "1475",
+    "description": {
+      "it": "Carro refrigerante Ibefhs con porte scorrevoli “TRANSFESA” FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:178f6857-ed37-5306-9617-6abec84b1552",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "06 83 808 3 738-2",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

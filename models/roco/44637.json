@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44637",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44637",
+    "description": {
+      "it": "Arancio fascia grigia, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b724ab9c-048e-5c13-967e-f90bc5d76845",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 069-7 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

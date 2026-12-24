@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:47431",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "47431",
+    "description": {
+      "it": "Tipo M ex TEN blu fascia bianca, logo televisore, carenature, carrelli L"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c11aac30-06b9-5d79-901c-0f66b648d37d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

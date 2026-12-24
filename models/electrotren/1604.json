@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:1604",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "1604",
+    "description": {
+      "it": "Carro silos “GRP”"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:008cef6b-3ad2-5f3f-8498-b3335070d104",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "23 83 910 9 055-8 Ucs",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

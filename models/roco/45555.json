@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45555",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45555",
+    "description": {
+      "it": "Verde vagone, mista 1a/2a classe, servizio internazionale"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:87be1b67-6532-5407-9275-7f1997ab650e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "ABIcrz 50 318"
+      }
+    ]
+  }
+}

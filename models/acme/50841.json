@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50841",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50841",
+    "description": {
+      "it": "WR83 livrea Bandiera, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2e8a5986-03fc-5628-8c0c-3c42913433b0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ristorante/Self Service",
+        "roadNumber": "61 83 88-90 809-6 WR"
+      }
+    ]
+  }
+}

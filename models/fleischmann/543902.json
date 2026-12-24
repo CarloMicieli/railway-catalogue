@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:543902",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "543902",
+    "description": {
+      "it": "Carro cisterna FS Italia, grigio/nero, trasporto soda caustica"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b9f49df7-110c-5631-97c5-f8cb5e8fd889",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Msc. 902.832",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

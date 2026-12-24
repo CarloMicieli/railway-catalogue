@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:3061",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "3061",
+    "description": {
+      "it": "semipilota beige verde lichene"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5dffe575-ce03-5f4d-8ccd-e1cbc8f05493",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 664",
+        "roadNumber": "Ln 664 1415"
+      }
+    ]
+  }
+}

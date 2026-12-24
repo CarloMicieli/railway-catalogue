@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50875",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50875",
+    "description": {
+      "it": "T4 Comfort ‘95R XMPR Trenitalia, tetto cannellato, porte scorrevoli"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4d312c78-b622-5f73-8074-fb2a2a199a4c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "50 83 59-78 026-1 I-TI Bc"
+      }
+    ]
+  }
+}

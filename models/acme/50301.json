@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50301",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50301",
+    "description": {
+      "it": "Bigrigio fasce gialle, salone BH attrezzata per disabili"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f4fe817c-cff6-5135-b364-99de2575458b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 28-90 061-7 BH"
+      }
+    ]
+  }
+}

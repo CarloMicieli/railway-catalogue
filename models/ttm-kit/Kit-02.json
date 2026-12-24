@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ttm-kit",
+    "name": "TTM Kit"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ttm-kit:Kit-02",
+    "manufacturerId": "trn:manufacturer:ttm-kit",
+    "productCode": "Kit-02",
+    "description": {
+      "it": "Carro frigo H"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5a8cafee-e18a-5f51-8116-4f36fddfe676",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri in kit"
+      }
+    ]
+  }
+}

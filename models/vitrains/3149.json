@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3149",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3149",
+    "description": {
+      "it": "MDVC beige fasce arancio/viola, logo FS inclinato, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2342c8b1-d753-5e3f-8bb6-ded812ca97c7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 626-2 nB"
+      }
+    ]
+  }
+}

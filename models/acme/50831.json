@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50831",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50831",
+    "description": {
+      "it": "Grigio ardesia, comp. ristoro grande, carrelli MD50, 140 km/h, serv. internazionale"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bdb0dda9-c46d-5a62-9ae9-21d284c13ddd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 85-40 002-4 BRz"
+      }
+    ]
+  }
+}

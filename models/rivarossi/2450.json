@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:2450",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "2450",
+    "description": {
+      "it": "Grigio ardesia, grate sui finestrini, carrelli 24D"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1991",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c087b589-f281-582d-93d2-1c5aa5a10403",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 90-48 017-8 UIz"
+      }
+    ]
+  }
+}

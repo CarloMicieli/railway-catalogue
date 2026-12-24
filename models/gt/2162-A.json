@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2162-A",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2162-A",
+    "description": {
+      "it": "Grigio ardesia, costruzione Breda CGE"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1d803667-1237-5ef8-9ba8-649ee2844fa6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E624",
+        "roadNumber": "E 624 012"
+      }
+    ]
+  }
+}

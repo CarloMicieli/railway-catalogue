@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3200",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3200",
+    "description": {
+      "it": "XMPR tetto bianco, mista 1a/2a classe, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9162025c-6c72-563e-b1bb-d256493d1fb1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-79 001-6 nAB"
+      }
+    ]
+  }
+}

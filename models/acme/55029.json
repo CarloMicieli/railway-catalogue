@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55029",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55029",
+    "description": {
+      "it": "Set 2 carrozze intermedie piano ribassato \"TILO\""
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:138a8398-27ad-58b4-87a7-191b83f3aa5f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 20-39 014-1 nB"
+      },
+      {
+        "id": "trn:rolling-stock:4fc16130-ade4-5187-bb99-7be777b8be28",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 015-8 nB"
+      }
+    ]
+  }
+}

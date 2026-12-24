@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50720",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50720",
+    "description": {
+      "it": "Grigio ardesia, carenature grandi, condizionamento Friedmann/Luwa"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4a5faab4-b413-5c30-8896-59259874adf2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 420-7 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

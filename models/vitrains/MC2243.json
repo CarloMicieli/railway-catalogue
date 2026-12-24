@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:MC2243",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "MC2243",
+    "description": {
+      "it": "Circumsalernitana, livrea FS con disegni, escl. Model Center"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0ddc5235-68b5-5fb3-b108-7ba757c2504a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1880"
+      }
+    ]
+  }
+}

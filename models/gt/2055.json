@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2055",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2055",
+    "description": {
+      "it": "Livrea grigio/azzurro/bianco panna seconda serie"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ea5d839e-ce3d-5aeb-94da-8b887e2556f7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3565"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5030",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5030",
+    "description": {
+      "it": "Set 2 carrozze Gran Confort Tipo 1985 ristrutturate ex scompartimenti livrea “Frecciabianca” bianco/grigio scuro fasce rosse, tetto cannellato, 1a + 2a classe"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a3804e10-f2ae-5f23-a81d-63663eb4f830",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 291-1 I-FS A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:bbd6486b-e488-56bd-babe-e0767c567237",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 000-4 I-FS nB"
+      }
+    ]
+  }
+}

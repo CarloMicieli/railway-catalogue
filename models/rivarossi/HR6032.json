@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6032",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6032",
+    "description": {
+      "it": "Carro chiuso Gs marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:999288af-b1f9-5ffa-a414-b3007a46f97d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo G e H",
+        "roadNumber": "01 83 120 3 726-2 Gs",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

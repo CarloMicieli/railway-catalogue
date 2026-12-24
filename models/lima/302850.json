@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:302850",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "302850",
+    "description": {
+      "it": "Carro merci aperto tipo Eaos logo XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:821bfe19-5cb7-5bfa-9860-09841206838b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "11 83 538 1 631-4",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

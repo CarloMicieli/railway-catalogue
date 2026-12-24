@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:walschaert",
+    "name": "Walschaert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:walschaert:M0405.3",
+    "manufacturerId": "trn:manufacturer:walschaert",
+    "productCode": "M0405.3",
+    "description": {
+      "it": "Carro bagagliaio per treni merci livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:06665f69-4272-517a-b8e2-580f66b7d634",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri bagagliai per treni merci",
+        "roadNumber": "Dm 99.804"
+      }
+    ]
+  }
+}

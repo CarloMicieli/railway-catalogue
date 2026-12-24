@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50084",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50084",
+    "description": {
+      "it": "Intermedia 2a classe livrea XMPR, nuovo logo Trenitalia, sedili moderni"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:702cadb7-7502-5230-9a5a-3463aabf4be4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 379-6 nB"
+      }
+    ]
+  }
+}

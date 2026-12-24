@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95012",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95012",
+    "description": {
+      "it": "Carro FS tipo E"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1995",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:31bbd975-dbcc-54b4-9e73-5126a4d6f144",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 6 289-1 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

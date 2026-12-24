@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6093",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6093",
+    "description": {
+      "it": "Carro pianale Rgs con stanti, con 3 container 20’ Maersk, MSC, CGM"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bae1a70b-2b30-5684-9eba-d2460a0e2947",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 355 7 597-9 Rgs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

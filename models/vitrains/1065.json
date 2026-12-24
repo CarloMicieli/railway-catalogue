@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1065",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1065",
+    "description": {
+      "it": "FS Trenitalia ETR 425 treno 005 livrea DTR grigio/blu/arancio, set 4 elementi, decals per ETR 324 (1765 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4777149c-29e0-5d25-9158-517132ece2eb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 425 / ETR 324 “JAZZ” Trenitalia, Trenord / Coradia Meridian Trenord",
+        "roadNumber": "94 83 4425 021-2 I-TI",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:b74a6dae-03ac-5c96-8efd-4d93b9bae0da",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 425 / ETR 324 “JAZZ” Trenitalia, Trenord / Coradia Meridian Trenord",
+        "roadNumber": "94 83 0425 023-6 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:37d4d3fc-6bea-582a-86e9-073ff896af5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 425 / ETR 324 “JAZZ” Trenitalia, Trenord / Coradia Meridian Trenord",
+        "roadNumber": "94 83 0425 024-4 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:5d7db928-70a7-5af4-ae5c-8dcf1b54d6e9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 425 / ETR 324 “JAZZ” Trenitalia, Trenord / Coradia Meridian Trenord",
+        "roadNumber": "94 83 4425 025-3 I-TI"
+      }
+    ]
+  }
+}

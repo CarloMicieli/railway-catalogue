@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4221",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4221",
+    "description": {
+      "it": "Rosso fegato/grigio beige, porte in lega, predellini ribaltabili, aeratori, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:83aa06b0-2bf8-57be-a300-72d6a1fdbba0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 119-9 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

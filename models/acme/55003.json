@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55003",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55003",
+    "description": {
+      "it": "Cisalpino EC “Canaletto”, Z 2a classe 1a serie + Z 2a classe BH + ristorante/self service, livrea grigia fascia blu"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:12d9be1e-eec1-5726-accb-eb50be40e245",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 340-2 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:43f92c68-f180-51c2-98b1-50af94dbe07b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 28-90 043-5 BH"
+      },
+      {
+        "id": "trn:rolling-stock:98c4456a-bb7f-5556-8973-8cf3a716b20c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 88-90 117-4 WR"
+      }
+    ]
+  }
+}

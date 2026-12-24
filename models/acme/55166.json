@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55166",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55166",
+    "description": {
+      "it": "Set \"Riviera Express\", bagagliaio Stalen D IV NS blu (Artitec) + Bz 45000 2a classe FS livrea castano + AcBcz 64300 cuccetta mista 1a/2a classe FS castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:65d6d87c-48ab-5fcb-b8a8-8221b19ea499",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "D 7524"
+      },
+      {
+        "id": "trn:rolling-stock:d4dbc282-10d2-5d01-8611-9359c385e5c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "Bz 45020"
+      },
+      {
+        "id": "trn:rolling-stock:b74cfdb7-ad94-5804-a6f1-d3d1261a19e0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "AcBcz 64310"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trix",
+    "name": "Trix"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trix:24500",
+    "manufacturerId": "trn:manufacturer:trix",
+    "productCode": "24500",
+    "description": {
+      "it": "Set di 3 carri tramoggia Uagpps Transcéréales CTC SNCF, Transcéréales SNCB, Monfer FS (Märklin art. 46321)"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8206e7ac-6bd7-5973-8591-255357eea207",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 87 933 2 097-3 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:f1a1b7d8-dc87-5f21-9a37-6e38425a30c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 88 934 1 044-3 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:6446a3ed-5e96-5d9e-b9bc-141bf64da096",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 205-0 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

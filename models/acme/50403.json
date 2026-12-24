@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50403",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50403",
+    "description": {
+      "it": "XMPR, logo Trenitalia verde/rosso, tetto cannellato"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5a49346d-0d5a-58b9-a782-fa62c0bb3fde",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 189-3 I-FS A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

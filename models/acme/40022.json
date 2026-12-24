@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40022",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40022",
+    "description": {
+      "it": "FDIz rosso vagone carrelli ABM"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b57fe801-0340-566d-88d0-534fb0ab1efa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "FDIz 149 095"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:jouef",
+    "name": "Jouef"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:jouef:661200",
+    "manufacturerId": "trn:manufacturer:jouef",
+    "productCode": "661200",
+    "description": {
+      "it": "Carro cisterna FS a carrelli inox COSFER"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:34709d97-5624-56f5-9b38-f91fbe0d65f9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 788 0 014-2 Zaes",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

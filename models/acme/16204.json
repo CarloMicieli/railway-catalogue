@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:16204",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "16204",
+    "description": {
+      "it": "Castano, 2a classe, carrelli tipo 27"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:74b1e57f-64bb-5a0e-8787-9e01efe7276b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 33779"
+      }
+    ]
+  }
+}

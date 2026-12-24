@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2037",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2037",
+    "description": {
+      "it": "Ansaldo"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5d6e4e64-83d5-5f54-a136-3c503d2bc5bb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "roadNumber": "ALe 790 053"
+      }
+    ]
+  }
+}

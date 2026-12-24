@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50431",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50431",
+    "description": {
+      "it": "XMPR fascia verde chiaro, scritta Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c45682ea-abaf-5016-819b-c6730cd4f782",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ristorante/Self Service",
+        "roadNumber": "61 83 88-90 011-0 WR"
+      }
+    ]
+  }
+}

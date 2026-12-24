@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:minimondo",
+    "name": "Minimondo"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:minimondo:MN001",
+    "manufacturerId": "trn:manufacturer:minimondo",
+    "productCode": "MN001",
+    "description": {
+      "it": "Carro a 2 assi trasporto auto FS Italia, elaborazione ACME su base Os.Kar"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:75d45def-6cb7-5d09-b1eb-b80ca3338bbb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo G e H",
+        "roadNumber": "HHe 347 102",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

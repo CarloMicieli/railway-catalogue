@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "name": "ViTrains/Pi.r.a.t.a."
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains-pi-r-a-t-a:PIV83000",
+    "manufacturerId": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "productCode": "PIV83000",
+    "description": {
+      "it": "MDVE livrea pubblicitaria “Arance di Sicilia”, telaio verde, porte blu"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d5d1622e-cdf8-54b8-bee5-ff9e729415e7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE"
+      }
+    ]
+  }
+}

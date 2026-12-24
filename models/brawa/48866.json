@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48866",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48866",
+    "description": {
+      "it": "Cisterna tipo M4 FS Italia, trasporto nafta, livrea grigia"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f2e345fa-8ef7-59c5-877d-5fa2142c34f5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "M4 7920 002",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

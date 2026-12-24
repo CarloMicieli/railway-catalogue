@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2120",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2120",
+    "description": {
+      "it": "Castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3497798d-bc4f-5d26-8637-55e152ed0727",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E623 e rimorchiate",
+        "roadNumber": "EABz 623 615"
+      }
+    ]
+  }
+}

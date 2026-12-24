@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55057B",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55057B",
+    "description": {
+      "it": "Set 2 carri FI rosso vagone con intercomunicante e pareti a doghe, Hcks-y a passo corto con boccole a rulli + Hckrs-uy a passo lungo"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7fa7dd5a-47be-5e0d-bf39-939386643e9e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "21 83 218 0 709-9",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:a1006883-56a0-559b-ba00-d4e14539dda8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "20 83 218 1 556-4",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

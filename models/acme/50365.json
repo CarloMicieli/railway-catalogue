@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50365",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50365",
+    "description": {
+      "it": "Bagagliaio postale DUz 95000 grigio ardesia, carrelli tipo 31, marcatura FS"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:85db5ebe-465b-5430-ac76-915a522ef77a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DUz 95018",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

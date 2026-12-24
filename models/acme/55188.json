@@ -1,0 +1,60 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55188",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55188",
+    "description": {
+      "it": "Set TEE 84/85 “Mediolanum” Milano-Monaco, furgone generatore + 2 scomparti + ristorante + salone, livrea rosso/beige, tetto grigio cenere, numeri di classe"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:92cf866c-75dd-5871-91b4-547512ab58cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 910-7 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:e851f91b-27fd-54d8-851c-58c41e0b1435",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 904-0 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:f69c7d27-c0ef-56cd-912b-c0e63223705b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 953-7 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:e446b16f-79fb-5706-808b-1f2943ea90c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 88-90 902-9 WRz"
+      },
+      {
+        "id": "trn:rolling-stock:70fe0f9d-510f-5559-941e-11c92f1f7f51",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 95-90 902-0 Dz"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50560",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50560",
+    "description": {
+      "it": "Tipo MU 1981 blu righe gialle logo FS televisore, tetto alluminio, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:35a7c025-0b99-5eef-a09c-96356eb4b512",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-71 764-4 WLABm",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

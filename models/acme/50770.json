@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50770",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50770",
+    "description": {
+      "it": "Tipo ‘79, livrea grigio ardesia, carenature, griglia centrale, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c61a9947-148d-5ba2-9c1a-2dadbd7965c8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 433-4 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3267",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3267",
+    "description": {
+      "it": "DTR Friuli Venezia Giulia trasporto bici, logo FVG coperto, illum. interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d5ecdead-3b95-5815-b72f-cf8e0892c38a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 89-86 866-4 I-TI nd"
+      }
+    ]
+  }
+}

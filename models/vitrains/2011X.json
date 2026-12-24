@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2011X",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2011X",
+    "description": {
+      "it": "FER bianco/rosso/verde con loghi Trenitalia, respingenti, luci in cabina (2711X DCC Soun)"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d75153c-362b-555b-9675-1105f85f9cf7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E464",
+        "roadNumber": "E464 903 ER",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

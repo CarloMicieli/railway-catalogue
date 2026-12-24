@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46555.1-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46555.1-(1)",
+    "description": {
+      "it": "Carro Interfrigo a 2 assi FS bianco con motogeneratore"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2b9f98ec-19c8-52ea-aa47-c2d4b207074a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 827 5 117-0",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

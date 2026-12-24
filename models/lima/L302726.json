@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:L302726",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "L302726",
+    "description": {
+      "it": "Carro cisterna a due assi tipo Ze giallo trasporto prodotti diserbanti"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1741d414-2182-520b-bb2e-f4175b6d6dd9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "6404",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

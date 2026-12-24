@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50277",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50277",
+    "description": {
+      "it": "PKP (Ferrovie Polacche) carrozza 3a classe, verde scuro, ex Bz32000 FS"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8cab9524-817d-5d65-9ee6-33b37313fd34",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "019 367 Chxz"
+      }
+    ]
+  }
+}

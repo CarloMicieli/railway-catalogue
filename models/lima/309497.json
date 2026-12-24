@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309497",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309497",
+    "description": {
+      "it": "XMPR, due numeri di classe, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5a8f0402-ca04-5c48-b289-cbfa98092353",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 394-9 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45825",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45825",
+    "description": {
+      "it": "Rosso fegato/grigio beige, porte in lega, carrelli MD50"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2ec7d40f-6091-544c-8982-1e19cb2ad7ea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 009-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40310",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40310",
+    "description": {
+      "it": "Carro Elo (Tipo L 1959) a passo lungo con garitta"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4105df91-c1af-5476-8b71-d449847564e0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "20 83 512 2 182-4 Elo",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CP-22.004",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CP-22.004",
+    "description": {
+      "it": "Livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:346403b7-ce36-504b-b2da-74fd1c4c59e9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozza cellulare Tipo 1953R"
+      }
+    ]
+  }
+}

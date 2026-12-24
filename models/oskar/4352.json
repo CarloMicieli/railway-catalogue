@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4352",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4352",
+    "description": {
+      "it": "Set 2 carri VT delle FS, livrea grigio cenere, residenza Genova Sestri P."
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:731b977f-9006-5b53-98f4-9f2d1b942cdb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "Vt 827 300",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:913942d1-17e9-598d-b1df-ee6b7795a245",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "Vt 827 534",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

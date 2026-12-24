@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:340-FS",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "340-FS",
+    "description": {
+      "it": "Carro Eaos FS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:af8b3895-ccf5-51b2-918a-affd2dcea62e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "11 83 530 2 601-6 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

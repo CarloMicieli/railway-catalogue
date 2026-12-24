@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RT700062",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RT700062",
+    "description": {
+      "it": "Kit carro cisterna tipo Vz con decals per FS, DB o SNCF, epoca III o IV"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:20bfd621-d473-5d09-bf40-86b7421f0e27",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri in kit"
+      }
+    ]
+  }
+}

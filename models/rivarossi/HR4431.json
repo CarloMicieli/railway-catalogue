@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4431",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4431",
+    "description": {
+      "it": "Tipo ‘70 rosso fegato/grigio beige “Omnia Express”, logo XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:44471487-7d3c-5969-858c-8242d8f9b10b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 92-78 208-4 D"
+      }
+    ]
+  }
+}

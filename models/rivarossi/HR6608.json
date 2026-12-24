@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6608",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6608",
+    "description": {
+      "it": "ÖBB, carro cisterna a 2 assi 27m3 ex FS, livrea grigio scuro, “ÖMV”"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:353e11f0-740c-527d-8307-5166f339e874",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "ÖBB 5532 141 [P]",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

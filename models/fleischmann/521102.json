@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:521102",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "521102",
+    "description": {
+      "it": "Carro FS Italia aperto a 2 assi ex DRG"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d4b70046-f4d4-5ec1-81b5-73876e457eef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 042-922",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

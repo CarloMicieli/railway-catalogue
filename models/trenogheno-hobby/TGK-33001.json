@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trenogheno-hobby",
+    "name": "Trenogheno Hobby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trenogheno-hobby:TGK-33001",
+    "manufacturerId": "trn:manufacturer:trenogheno-hobby",
+    "productCode": "TGK-33001",
+    "description": {
+      "it": "Kit carrozza Bz 33000 castano/isabella, varie numerazioni, carrelli 27 o ABM"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:af944974-c1f9-59c0-a2dc-c5988b15a080",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:03",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "03",
+    "description": {
+      "it": "Castano/isabella con telaio rosso, livrea semplificata, porta frontale"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f63b978e-467b-57f7-a03e-2476d3f2827b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D342",
+        "roadNumber": "D342 3002",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

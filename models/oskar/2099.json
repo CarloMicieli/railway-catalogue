@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2099",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2099",
+    "description": {
+      "it": "ALe 880 testate piatte, castano/isabella, fanali moderni, pittogrammi, pant. 42LR"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3f418b5e-5f14-51f7-a6f9-0419e05d71c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 027"
+      }
+    ]
+  }
+}

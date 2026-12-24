@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:jouef-hornby",
+    "name": "Jouef/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:jouef-hornby:HJ6329",
+    "manufacturerId": "trn:manufacturer:jouef-hornby",
+    "productCode": "HJ6329",
+    "description": {
+      "it": "Sgnss CEMAT livrea verde vagone, con container 45’ Safmarine blu"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b60d9806-6662-542c-b518-5189e5c7e47c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "33 83 4575 739-1 I-TI Sgnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

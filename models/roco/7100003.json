@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:7100003",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "7100003",
+    "description": {
+      "it": "FS nero telaio rosso"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d59545be-1fae-559b-b8e3-9f58b7dae301",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Prede belliche / Costruzione estera",
+        "roadNumber": "999 003",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55272",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55272",
+    "description": {
+      "it": "Set Az 23000 2a cl. + Bz 33000 3a cl., livrea castano/isabella, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:491de29f-1af9-514c-b8ad-a87930642439",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 23018"
+      },
+      {
+        "id": "trn:rolling-stock:ef511906-8bf0-5182-9638-bab0ec21895c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Bz 33649"
+      }
+    ]
+  }
+}

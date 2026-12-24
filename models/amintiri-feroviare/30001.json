@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:amintiri-feroviare",
+    "name": "Amintiri Feroviare"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:amintiri-feroviare:30001",
+    "manufacturerId": "trn:manufacturer:amintiri-feroviare",
+    "productCode": "30001",
+    "description": {
+      "it": "Carro Rfwz CFR Romania ex Hg, bianco telaio nero"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:acd5d40b-b476-5d5d-b636-5b976a271d9c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Rfwz 3822112",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

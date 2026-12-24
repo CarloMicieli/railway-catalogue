@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:225808",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "225808",
+    "description": {
+      "it": "Carro cisterna “Ausiliare” bianco fascia blu, con terrazzino"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5a54f61b-d7cd-5822-a111-11395f8e24ae",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "01 83 078 7 001-6 Uahs",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

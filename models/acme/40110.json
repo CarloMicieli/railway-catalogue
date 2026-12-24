@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40110",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40110",
+    "description": {
+      "it": "Carro refrigerante tipo Hg, livrea alluminio, passo corto, con garitta"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:970e8247-8460-5044-83d6-f3199f4b8aa2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 813 4 720-0 Ims",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

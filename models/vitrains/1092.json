@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1092",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1092",
+    "description": {
+      "it": "Livrea XMPR FS Trenitalia, con graffiti, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3612a75d-b867-5681-9aa9-4a72585122aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1529"
+      },
+      {
+        "id": "trn:rolling-stock:4a946820-6078-5217-91f5-9e780812fb15",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1514"
+      }
+    ]
+  }
+}

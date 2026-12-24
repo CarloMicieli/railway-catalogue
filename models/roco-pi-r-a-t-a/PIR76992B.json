@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco-pi-r-a-t-a",
+    "name": "Roco/Pi.r.a.t.a."
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco-pi-r-a-t-a:PIR76992B",
+    "manufacturerId": "trn:manufacturer:roco-pi-r-a-t-a",
+    "productCode": "PIR76992B",
+    "description": {
+      "it": "Carro trasporto auto FS Italia “SITFA”, livrea rosso vagone"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:676e2524-b78b-5460-8847-0cbe7a2bb7de",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri trasporto auto/furgoni",
+        "roadNumber": "Pay 535 903",
+        "freightCarType": "AUTO_TRANSPORT_CARS"
+      }
+    ]
+  }
+}

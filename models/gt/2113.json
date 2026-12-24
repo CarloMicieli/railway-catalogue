@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2113",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2113",
+    "description": {
+      "it": "Castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37ede2d3-094c-5691-ae1c-34c2e3e0d52e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E623",
+        "roadNumber": "E 623 615"
+      }
+    ]
+  }
+}

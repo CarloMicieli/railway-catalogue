@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149715",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149715",
+    "description": {
+      "it": "Verde/grigio, 1a/2a classe, dep. Ancona, pantografi di plastica"
+    },
+    "scale": "H0",
+    "epoch": "IVb/Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1990",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0aceb3d2-451c-538d-abd3-d4b6603cf8aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 228",
+        "roadNumber": "ETR 228"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46069.1",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46069.1",
+    "description": {
+      "it": "Carro Gqs FS a 2 assi cassa in lamiera logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:02daad14-9865-5841-a3fc-ee837235acde",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo G e H",
+        "roadNumber": "21 83 130 5 631-7 Gqs-w",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

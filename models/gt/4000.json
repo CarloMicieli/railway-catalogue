@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4000",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4000",
+    "description": {
+      "it": "“Campagna Antinfortunistica” livrea bianca con decorazioni"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e91cfac0-314b-5ac1-b537-d25a92f616b2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2037"
+      }
+    ]
+  }
+}

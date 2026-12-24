@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48320",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48320",
+    "description": {
+      "it": "Carro FS Italia Hg Interfrigo livrea argento"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:15b00572-c2b2-5bc6-9ff0-b9c1581d4cdc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hg 324 764",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

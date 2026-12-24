@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6491",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6491",
+    "description": {
+      "it": "Set 2 carri cisterna da 27m3 2 assi tipo Mbe, uno con garitta, loghi Esso"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f14e3325-9d31-51cc-baf2-c57213fd087d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mbe 942 115",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:31d0ca0e-5a33-5d99-942d-d5ca2b431fb2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mbe 941 081",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

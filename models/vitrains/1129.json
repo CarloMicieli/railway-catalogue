@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1129",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1129",
+    "description": {
+      "it": "JZ Ferrovie Jugoslave, serie 813 livrea rosso/beige, motorizzata + folle, DCC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e9f1b070-3596-5cc8-bb80-461c21d66ecf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668"
+      }
+    ]
+  }
+}

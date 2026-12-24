@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4017",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4017",
+    "description": {
+      "it": "Pilota TE XMPR tetto bianco, fascia rossa frontale, comparto bar"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1c86854a-60b1-5724-a602-7d0994ba1ce9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 87-78 004-4 npBDHR"
+      }
+    ]
+  }
+}

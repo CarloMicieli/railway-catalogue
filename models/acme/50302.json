@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50302",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50302",
+    "description": {
+      "it": "XMPR fasce verde/blu, logo FS Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4acc0bb9-787b-5385-81bc-b4a5218c6fc0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 28-90 011-2 I-TI BH"
+      }
+    ]
+  }
+}

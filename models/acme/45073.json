@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45073",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45073",
+    "description": {
+      "it": "Set 2 carri isotermici Interfrigo a carrelli, immatricolati FS, scritte in danese"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2ab9a43b-eab9-5287-8c07-25b5fbd086c8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 087 6 503-1 Iaess",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:0b1d0ed5-59d7-587e-8806-bc749b01fe34",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 087 6 501-5 Iaess",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

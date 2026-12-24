@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40006",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40006",
+    "description": {
+      "it": "Uai per trasporti eccezionali con carico di una trave per edilizia"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7f59266d-f62e-5dc8-8814-7ed8fbcc77dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "Pvz 697 909",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

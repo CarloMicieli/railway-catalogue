@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64982",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64982",
+    "description": {
+      "it": "Grigio ardesia, mista 1a/2a classe"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:17b633c4-344a-5f92-a943-0956a6eee20f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "50 83 38-19 022-8 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

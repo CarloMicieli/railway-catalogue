@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1065-1",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1065-1",
+    "description": {
+      "it": "FS Trenitalia carrozza intermedia A42 per ETR 425 treno 005, livrea DTR grigio/blu/arancio"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bfea9140-27b0-573f-905a-cbcc2fbb5b07",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 425 / ETR 324 “JAZZ” Trenitalia, Trenord / Coradia Meridian Trenord",
+        "roadNumber": "94 83 0425 022-8 I-TI"
+      }
+    ]
+  }
+}

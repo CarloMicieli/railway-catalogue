@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90241",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90241",
+    "description": {
+      "it": "Set Corbellini 1951R mista 1a/2a classe + Tipo 1931 2a classe, livrea grigio ardesia, escl. Essemme"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:212c4dab-f505-5941-82fd-3714932ed842",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R"
+      }
+    ]
+  }
+}

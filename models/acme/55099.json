@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55099",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55099",
+    "description": {
+      "it": "Set Ciy 35000 Tipo 1931R 3a classe + CDiy 67000 Tipo 1931R 3a classe/bagagliaio, livrea verde vagone"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:659c8db7-7d9b-5e26-9c73-6fe49ce6c33c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a 3 assi",
+        "roadNumber": "CDcriy 67 060"
+      },
+      {
+        "id": "trn:rolling-stock:b1815603-cad2-5f15-8cff-bf58959fb9c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a 3 assi",
+        "roadNumber": "Ccriy 35 013"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star-tillig",
+    "name": "Black Star/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star-tillig:BS00063",
+    "manufacturerId": "trn:manufacturer:black-star-tillig",
+    "productCode": "BS00063",
+    "description": {
+      "it": "Carro Mbe FS “Esso”, garitta tipo FS, grigio/nero"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:995ed28f-81a8-5c28-8cf6-1587e5e1ebb5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mbe 541-422",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

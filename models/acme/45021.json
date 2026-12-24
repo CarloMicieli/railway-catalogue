@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45021",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45021",
+    "description": {
+      "it": "Set 3 carri Hg, passo corto con garitta + passo lungo + passo lungo Interfrigo"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:67e3ffe5-2780-58c0-8246-0c91514c34fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 813 4 712-7 Ims",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:a5be07ad-b119-5166-9c3c-d37f12a3df58",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 813 2 617-0 Ims",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:dbfe26e9-d008-56a7-8cde-2c2296281027",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 813 1 192-7 Ims",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

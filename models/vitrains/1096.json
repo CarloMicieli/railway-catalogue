@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1096",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1096",
+    "description": {
+      "it": "Set 3 carrozze MDVE rosso/grigio fascia arancio, pilota TE non passante + 2 carrozze MDVE 2a classe, con illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:20746386-80d8-5cd8-a0a3-f33c891bf707",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 385-6 nB"
+      },
+      {
+        "id": "trn:rolling-stock:31d62de1-1bc2-536b-b773-d7b979b84c5a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 500-0 nB"
+      },
+      {
+        "id": "trn:rolling-stock:9d732a59-95f1-58c6-9cf1-3cd77a5bcfbc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-78 112-0 npBD"
+      }
+    ]
+  }
+}

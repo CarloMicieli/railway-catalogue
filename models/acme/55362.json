@@ -1,0 +1,61 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55362",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55362",
+    "description": {
+      "it": "Set treno storico “TEE - Bandiera” Fondazione FS, 3 carrozze Gran Confort 1985 salone, livrea “Bandiera”, logo FS inclinato + ristorante GC 1969 livrea TEE + scomparti GC TEE"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f7335ed6-af85-5553-bd3c-5792128e6b82",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 531-6 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:91d134eb-37be-518e-a7d2-3c96fd91342b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 534-0 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:475b5c7d-bb82-5419-8f85-ad60f750929e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 548-0 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:b02d13c7-833a-5014-bb39-9ed63c4fe549",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 029-1 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:de32413e-e429-515a-a8dd-769c02ac3720",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 88-90 902-9 WRz"
+      }
+    ]
+  }
+}

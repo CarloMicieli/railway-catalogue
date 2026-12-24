@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90162",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90162",
+    "description": {
+      "it": "Set CDiy 67.000 Tipo 1931R 3a classe + carro riscaldo Tipo 1935, livrea castano/isabella, escl. Model Center"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f7b47313-842b-531b-9382-439b9260edc9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a 3 assi",
+        "roadNumber": "CDiy 67.446"
+      },
+      {
+        "id": "trn:rolling-stock:ef99eaad-acf9-5bc6-865d-690566db0faa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a 3 assi",
+        "roadNumber": "Vrz 808 850"
+      }
+    ]
+  }
+}

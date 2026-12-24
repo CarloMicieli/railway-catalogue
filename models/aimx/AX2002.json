@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:aimx",
+    "name": "AIMX"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:aimx:AX2002",
+    "manufacturerId": "trn:manufacturer:aimx",
+    "productCode": "AX2002",
+    "description": {
+      "it": "Cast./isa., porta metallica, prese aria su avancorpo post., tamponi in gomma, vomere, dep. Mestre (S Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:703f0f85-facd-5466-a61d-f26f04c7a69d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E428",
+        "roadNumber": "E428 029",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

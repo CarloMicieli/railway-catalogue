@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149889",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149889",
+    "description": {
+      "it": "Set carrozza MDVE 1a classe + carrozza MDVE 2a classe + pilota npBDHR con comparto bar, livrea XMPR tetto grigio senza fascia verde superiore"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1997",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a5b97654-d008-5bc7-bc2c-ea37e28bb015",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 11-78 136-5 nA"
+      },
+      {
+        "id": "trn:rolling-stock:702112eb-ac17-56bb-bc28-763ca6f0b415",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 284-1 nB"
+      },
+      {
+        "id": "trn:rolling-stock:43d4fc11-47d6-531f-ac90-df60c9e2ffdb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 87-78 001-0 npBDHR"
+      }
+    ]
+  }
+}

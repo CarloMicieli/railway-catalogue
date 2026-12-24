@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:48673",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "48673",
+    "description": {
+      "it": "Carro a pianale a 6 assi Salmmp, caricato con profilati d’acciaio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c80038af-76eb-5d29-94d5-052b0767b53f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 482 3 001-8",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

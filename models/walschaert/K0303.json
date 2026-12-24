@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:walschaert",
+    "name": "Walschaert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:walschaert:K0303",
+    "manufacturerId": "trn:manufacturer:walschaert",
+    "productCode": "K0303",
+    "description": {
+      "it": "Carro M a 6 serbatoi"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c41e87ae-ed96-5634-bee2-c26d7d8ed316",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri in kit"
+      }
+    ]
+  }
+}

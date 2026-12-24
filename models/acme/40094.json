@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40094",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40094",
+    "description": {
+      "it": "Carro refrigerante tipo Hg PKP ex FS, bianco telaio nero, passo lungo"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0e7ae0e2-abcf-573d-801a-09a11f34129d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

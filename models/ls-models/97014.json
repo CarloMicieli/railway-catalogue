@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:97014",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "97014",
+    "description": {
+      "it": "Set EC 53/56 “Rossini”, Am 1a cl. SBB livrea C1 arancio fascia grigia + 2a cl. FS livrea C1 arancio fascia grigia, logo inclinato, 200 km/h, escl. Pi.r.a.t.a."
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1f822422-a3e2-536a-aa71-04b8be66c135",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 061-4 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:cd3e4ef0-4df6-5582-b898-7df2a5905106",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 85 19-70 509-8 Am"
+      }
+    ]
+  }
+}

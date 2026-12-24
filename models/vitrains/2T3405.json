@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2T3405",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2T3405",
+    "description": {
+      "it": "XMPR 1a cl., loghi “Marche Bellezza Infinita”, finestrini fissi, ill. int., escl. 2T"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e5ead2ff-e0cd-5ef8-ab0c-a93ac3fb210d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 11-87 227-1 I-TI nA"
+      }
+    ]
+  }
+}

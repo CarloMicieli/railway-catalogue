@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3404",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3404",
+    "description": {
+      "it": "XMPR 2a cl., logo TI verde/rosso, porte verdi, finestrini fissi, illuminaz. interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:35646983-e092-5d90-9b8a-4b889e91ccbb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-87 621-3 I-TI nB"
+      }
+    ]
+  }
+}

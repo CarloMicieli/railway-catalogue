@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50891",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50891",
+    "description": {
+      "it": "Pilota Z1A livrea XMPR verde/bianco, fascia blu obliqua"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a65b9f7f-7f2d-5101-a775-aa53739d9e15",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "50 83 80-98 108-6 I-TI npB"
+      }
+    ]
+  }
+}

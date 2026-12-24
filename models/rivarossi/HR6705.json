@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6705",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6705",
+    "description": {
+      "it": "Sgnss Mercitalia Intermodal, livrea blu, container 45’ Codognotto"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:43f7d973-7bb8-5f90-b698-b63a9228994e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "33 83 4575 719-3 I-CEMAT Sgnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

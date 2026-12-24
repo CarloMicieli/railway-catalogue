@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:24430",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "24430",
+    "description": {
+      "it": "Carro Eaos FS, senza logo"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fee202bc-5d96-58b1-922f-bf98e69a67ef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 596 7 179-5 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

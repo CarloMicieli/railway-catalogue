@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2435",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2435",
+    "description": {
+      "it": "XMPR, nuovo logo Trenitalia, condizionatori, motorizzata + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2cceb76b-9181-5c20-8670-ca42d9a8277c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1122",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:ac188186-0f84-5721-84ab-ca7cedd65baf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1117"
+      }
+    ]
+  }
+}

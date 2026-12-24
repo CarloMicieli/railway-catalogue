@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:45641",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "45641",
+    "description": {
+      "it": "Carrozza Cu FS Italia ex ferrovia leggera di Vienna k.k.St.B., cassa in legno"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:85a93cc3-9711-5f5b-8822-88a1ca7ff036",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere"
+      }
+    ]
+  }
+}

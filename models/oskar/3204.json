@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:3204",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "3204",
+    "description": {
+      "it": "Castano/isabella, terza classe, carrelli tipo 27"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:62e36d5b-746b-5a46-8778-325e39286202",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Cz 33588"
+      }
+    ]
+  }
+}

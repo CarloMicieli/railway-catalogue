@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66726",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66726",
+    "description": {
+      "it": "Carro tipo Shimmns, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1aabb4cf-bbf3-5ac6-a1e6-41cc6f0bc2d6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 466 8 242-6 Shimmns",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64082",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64082",
+    "description": {
+      "it": "Set Gran Confort salone tetto liscio + Eurofima 1a classe, livrea XMPR con fascia verde obliqua, logo FS Trenitalia verde/blu"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:552ca386-2ac0-5e80-8b3b-9f9c7ab4400f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 523-3 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:9a20c6e5-0007-5a12-acdc-eb79a2383da3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 19-90 029-5 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

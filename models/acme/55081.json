@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55081",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55081",
+    "description": {
+      "it": "Set letti tipo P inox FS, mantici tubolari + letti tipo Ub livrea blu fascia bianca, logo TV, 1 vestibolo, tubolari, carrelli MD"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e1b97426-cf4b-5b3a-950b-65113e73e4f0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4557 / 61 83 75-41 755-4",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:179f6a35-6649-54c2-ae7f-c9834b63733f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "3949 / 61 83 71-41 641-2",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

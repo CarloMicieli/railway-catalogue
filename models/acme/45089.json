@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45089",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45089",
+    "description": {
+      "it": "Set 2 carri Kgps FS, livrea marrone, sponde anteriori alluminio + marroni, con carico di escavatore militare + 2 container 20’ militari, marcatura I-FS"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:463f3fb6-8f49-5259-a475-beb46b668aec",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 335 8 901-6 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:5010a0c7-b221-5265-84cf-b79c95d96d84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 335 8 678-0 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

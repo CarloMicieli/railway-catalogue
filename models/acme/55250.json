@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55250",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55250",
+    "description": {
+      "it": "Set UIC-X 1968 1a classe livrea sperimentale rosso fegato/grigio beige + UIC-X 1975 2a classe livrea sperimentale azzurro/grigio"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:42814eb7-59bd-52dd-8c11-cf92cbffd0ad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "50 83 10-70 116-6 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:f817a341-28b6-5099-a906-1e60f28a952b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 825-7 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

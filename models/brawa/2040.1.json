@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:2040.1",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "2040.1",
+    "description": {
+      "it": "Set di 3 carri FS Italia Interfrigo"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:54ca0bbf-d79b-5469-909b-321d8546d34d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Ies 582586",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:5901a528-7599-516a-be89-20c5d6800678",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgm 320572",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:94280a8f-6a06-5547-b4c8-ab58eeedd086",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Ices 577366",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2007---3007-ex-3003",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2007---3007-ex-3003",
+    "description": {
+      "it": "stato d'origine"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:89a2a768-a2ab-511c-b3d5-d48e8345c32e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2218"
+      },
+      {
+        "id": "trn:rolling-stock:7ba24861-b7de-5961-9592-0f6d5d550f89",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2230"
+      }
+    ]
+  }
+}

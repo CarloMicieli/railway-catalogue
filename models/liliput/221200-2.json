@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:221200-2",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "221200-2",
+    "description": {
+      "it": "Pianale a 6 assi con mezzo anfibio E. I. Battaglione S. Marco"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ca0e75f8-0dee-5afd-b467-ef9a47e98ff9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 482 3 771-1 SSyms",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

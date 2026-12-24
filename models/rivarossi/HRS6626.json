@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HRS6626",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HRS6626",
+    "description": {
+      "it": "Carro Hgb a cassa in legno, bianco, pubblicità “Birra WÜRHER”, RR Club"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f1c30ba9-29be-5beb-b5ce-5061d643ecb5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgb 390 123 [P]",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

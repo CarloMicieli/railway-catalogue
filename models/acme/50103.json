@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50103",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50103",
+    "description": {
+      "it": "Tipo P CIWL immatricolata FS, intercomunicanti tubolari"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fe241e1b-4ef4-5662-9041-6a1f6820571d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4566 / 61 83 75-41 764-8",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:timishoara",
+    "name": "Timishoara"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:timishoara:785",
+    "manufacturerId": "trn:manufacturer:timishoara",
+    "productCode": "785",
+    "description": {
+      "it": "Rimorchiata pilota livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:14d8ff47-7e23-5077-adff-5fe94d2f99af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E624 e rimorchiate",
+        "roadNumber": "pBiz 620-002"
+      }
+    ]
+  }
+}

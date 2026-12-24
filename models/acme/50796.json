@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50796",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50796",
+    "description": {
+      "it": "XMPR PAX blu/bianco/verde, 1996R porte scorrevoli, tetto liscio, nuovo logo TI"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:64227356-4da6-5246-97a9-bee9dad76403",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X ricostruite",
+        "roadNumber": "61 83 22-72 929-3 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

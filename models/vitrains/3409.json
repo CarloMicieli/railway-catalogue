@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3409",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3409",
+    "description": {
+      "it": "ALe 840 castano/isabella, pantografi 42 strisc. curvo, non motorizzata, DCC"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:385e1d4b-a7c8-5eb2-aced-379f9f53600a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 013",
+        "isDummy": true
+      }
+    ]
+  }
+}

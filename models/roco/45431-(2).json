@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45431-(2)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45431-(2)",
+    "description": {
+      "it": "XMPR, logo Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:93a71fed-8c8f-53c4-9eb2-81525fb1dc88",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 528-2 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66661",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66661",
+    "description": {
+      "it": "Carro tipo E FS marcatura UIC, maniglie gialle"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:569fcae1-c16f-5b94-8b95-f12c82473c09",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "42 83 501 9 048-7 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

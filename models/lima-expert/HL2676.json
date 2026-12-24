@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2676",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2676",
+    "description": {
+      "it": "Livrea blu/beige/rosso, marmitte sul tetto, vetri piani, motrice + folle"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:755b7dac-7829-5a46-bdfa-0e46c7384c44",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1226"
+      },
+      {
+        "id": "trn:rolling-stock:a3d1254c-6b30-5cf9-bbe8-2aa2f65ec47f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1209"
+      }
+    ]
+  }
+}

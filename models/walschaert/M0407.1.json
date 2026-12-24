@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:walschaert",
+    "name": "Walschaert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:walschaert:M0407.1",
+    "manufacturerId": "trn:manufacturer:walschaert",
+    "productCode": "M0407.1",
+    "description": {
+      "it": "Carro bagagliaio per treni merci livrea grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d0ef695-214a-5909-8d45-529d745d561b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri bagagliai per treni merci",
+        "roadNumber": "Dm 99.992"
+      }
+    ]
+  }
+}

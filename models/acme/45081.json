@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45081",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45081",
+    "description": {
+      "it": "Set 3 carri Kgps FS, livrea marrone, sponde anteriori alluminio, con container Lloyd Triestino (2x40’ + 2x20’)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d228ff25-08ee-576c-bd63-25517954f992",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 345 8 480-0 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:149bcd01-9701-560b-97e0-884a093fac29",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 345 8 286-1 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:d900d6e8-ed49-57a4-bf78-69b33dc484f6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 345 8 067-5 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

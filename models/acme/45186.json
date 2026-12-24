@@ -1,0 +1,69 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45186",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45186",
+    "description": {
+      "it": "Set 6 carri L a sponde alte a doghe o in lamiera, con o senza garitta, tipi 1910, 1940 e 1945"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dc4b0538-9739-5a6b-90c8-1f20749d830d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 480 054",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:18c9962c-6d83-5abd-9871-e8e31372d7b6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 444 104",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:196a5ade-7a31-5730-83ba-37caa999c3d3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4417349",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:5f32fd9c-0b99-5ae6-acaf-61bb7db8eaa4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 415 163",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:fb95cdc7-3e02-52a6-8e47-041e92516a73",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 414 674",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:7794d13f-fd7d-5665-bd1e-e7c570d20921",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 440 122",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50032",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50032",
+    "description": {
+      "it": "Postale Tipo ‘76 XMPR, 200 km/h, deflettori su finestrini, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f0616dd3-6600-5353-9e39-2f6de615276b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 90-98 063-1 UMI"
+      }
+    ]
+  }
+}

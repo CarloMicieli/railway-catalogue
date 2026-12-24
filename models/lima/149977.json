@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149977",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149977",
+    "description": {
+      "it": "Livrea MDVE, treno n. 1 (159977 Digitale)"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a3d19da4-2bc8-59ee-a54a-b706633a7019",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 841",
+        "roadNumber": "ALe 841 001"
+      },
+      {
+        "id": "trn:rolling-stock:48be23d4-2394-55be-9b45-fab92703f06f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 581",
+        "roadNumber": "Le 581 001"
+      },
+      {
+        "id": "trn:rolling-stock:8fc1a254-0c6e-5bd7-9040-496377c5ee7e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 761",
+        "roadNumber": "Le 761 001"
+      },
+      {
+        "id": "trn:rolling-stock:ab6c0fb9-5acf-5703-92f8-e54130ad8ae3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 841",
+        "roadNumber": "ALe 841 002"
+      }
+    ]
+  }
+}

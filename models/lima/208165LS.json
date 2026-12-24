@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208165LS",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208165LS",
+    "description": {
+      "it": "Verde/grigio con riga rossa, finestrini frontali piccoli"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1991",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eb02a6f8-7b80-512e-a798-3d18495a4e66",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 052"
+      },
+      {
+        "id": "trn:rolling-stock:af45d506-375f-5805-b006-a2cb2a11de20",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 601",
+        "roadNumber": "Le 601 025"
+      }
+    ]
+  }
+}

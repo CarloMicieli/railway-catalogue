@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48319",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48319",
+    "description": {
+      "it": "Carro FS Ibeqs INTERFRIGO livrea argento"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ad95f1ce-0eb2-5d65-9982-c22b59fd903b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "01 83 803 5 661-0 Ibeqs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

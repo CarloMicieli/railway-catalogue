@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208599",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208599",
+    "description": {
+      "it": "XMPR con condizionatori centrali"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:07888abf-18b6-5321-964d-8985d2cd9fc8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1139"
+      },
+      {
+        "id": "trn:rolling-stock:832e2bf7-e293-57bb-b1a7-5677ccbedabf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1151"
+      }
+    ]
+  }
+}

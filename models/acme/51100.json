@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51100",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51100",
+    "description": {
+      "it": "Castano/isabella, 1a classe, aeratori sul tetto, fascia gialla, carrelli tipo 27"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fabf1122-3bec-5698-ab5f-52ba7287b49d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Az 13051"
+      }
+    ]
+  }
+}

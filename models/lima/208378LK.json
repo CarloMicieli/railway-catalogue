@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208378LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208378LK",
+    "description": {
+      "it": "FP Ferrovie Padane, verde/grigio chiaro, fasce giallo/blu, tetto verde"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:34c0b0c9-ae88-5599-a0e0-5b402220f547",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1014"
+      }
+    ]
+  }
+}

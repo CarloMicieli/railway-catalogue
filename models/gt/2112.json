@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2112",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2112",
+    "description": {
+      "it": "Grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e989a260-7ef8-5a49-a7c9-c99183edf86a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E623",
+        "roadNumber": "E 623 629"
+      }
+    ]
+  }
+}

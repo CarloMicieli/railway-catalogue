@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46000-4300",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46000-4300",
+    "description": {
+      "it": "Carro merci chiuso a due assi FF rosso vagone, senza ganci NEM; Carro merci chiuso a due assi FF rosso vagone"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1973",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2d6dd936-7afd-5fba-a333-3953cf831e5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "EE 114 230",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:e5c857d8-ff57-57bd-b174-bafebbcaca6b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo F",
+        "roadNumber": "EE 114 232",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

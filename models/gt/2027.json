@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2027",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2027",
+    "description": {
+      "it": "Portabiciclette livrea verde"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7498cda0-fb68-5483-a501-88d51925126a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 334"
+      }
+    ]
+  }
+}

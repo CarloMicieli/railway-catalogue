@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trheingold",
+    "name": "Trheingold"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trheingold:108331.02",
+    "manufacturerId": "trn:manufacturer:trheingold",
+    "productCode": "108331.02",
+    "description": {
+      "it": "Terza serie, grigio ardesia, logo inclinato, carrelli tipo 24"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b5f47fa5-20b5-546c-b8ab-ccb22d63cc77",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DDm Trasporto auto al seguito",
+        "roadNumber": "51 83 98-30 084-9"
+      }
+    ]
+  }
+}

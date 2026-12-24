@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-hornby",
+    "name": "Lima/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-hornby:HL6016",
+    "manufacturerId": "trn:manufacturer:lima-hornby",
+    "productCode": "HL6016",
+    "description": {
+      "it": "Carro aperto tipo E con carico di carbone, Hobby Line"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fe46ac65-7aff-51bd-a137-944fa3051c84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 6 305-5 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

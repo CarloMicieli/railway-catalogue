@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4533",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4533",
+    "description": {
+      "it": "ALe 782 / ALe 792 / ALe 882 ALe 792 011 + ALe 882 009"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:be356010-18f1-5b56-a738-d2a6688a363b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 792",
+        "roadNumber": "ALe 792 011"
+      },
+      {
+        "id": "trn:rolling-stock:a74399eb-6171-5e74-96d2-57dc891516e2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 882",
+        "roadNumber": "ALe 882 009"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:SoSe41-00",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "SoSe41-00",
+    "description": {
+      "it": "Pianale a carrelli ex US-ATC, residuato bellico"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:11574c7d-19b8-54e9-a900-294848c8bb06",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "Poz 677 034",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

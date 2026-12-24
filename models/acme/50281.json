@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50281",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50281",
+    "description": {
+      "it": "ABz 61000 di 1a e 2a classe livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:24014dad-764b-533d-b34f-1c377b8b259a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "ABz 61014"
+      }
+    ]
+  }
+}

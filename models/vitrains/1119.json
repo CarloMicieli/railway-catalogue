@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1119",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1119",
+    "description": {
+      "it": "Set pilota TE MDVC non passante + 2 carrozze MDVE 2a classe, nuova livrea Trenitalia DPR grigio fasce blu/arancio, finestrini fissi, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6a110e7a-0dd0-539b-a511-2c720262a9d8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-87 322-8 I-TI nB"
+      },
+      {
+        "id": "trn:rolling-stock:00d2a843-a355-57ca-a4b2-5f4e0edef153",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-87 047-1 I-TI nB"
+      },
+      {
+        "id": "trn:rolling-stock:fe014c77-e364-57ff-94a8-4da70b667189",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-87 132-7 I-TI npBDH"
+      }
+    ]
+  }
+}

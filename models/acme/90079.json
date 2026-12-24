@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90079",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90079",
+    "description": {
+      "it": "Set D 383 “Hermann Hesse”, Eurofima 1a classe livrea C1 arancio logo inclinato + Eurofima 2a classe livrea C1 arancio logo televisore, esclusiva reisezugwagen.eu"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:514f2ab8-0360-5ee6-878b-10aeae1f5863",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 19-90 020-4 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:108a6eb3-ae63-5fc6-b472-d8216436fd61",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 010-1 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

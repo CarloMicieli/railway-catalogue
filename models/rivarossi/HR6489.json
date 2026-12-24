@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6489",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6489",
+    "description": {
+      "it": "Set 3 carri cisterna da 27m3 a 2 assi tipo Mbe, M3 senza garitta, pannelli di origine + Mr4 senza garitta, pannelli grandi, fascia nera, serpentina 4 elementi + Mr-7 con garitta, pannelli di origine, serpentina 2 elementi"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fc58a5f2-b9c4-54a9-83f0-abffb2be387b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "M3 941 759",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:439376c6-53c4-55e1-a0b1-26be62e822aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mr4 941 374",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:58b0f519-a270-5710-bafc-9d08f2dbe8f7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mr-7 939 807",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

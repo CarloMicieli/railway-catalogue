@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:303245",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "303245",
+    "description": {
+      "it": "Set 2 carri chiusi con mantici “Treno del risparmio energetico”"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1995",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e7d52be4-b715-5fcd-ab8c-aebe65f04d6a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo G e H",
+        "roadNumber": "4",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:d6fcfd3a-c0b0-5e6f-998f-8fed300facb6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo G e H",
+        "roadNumber": "8",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

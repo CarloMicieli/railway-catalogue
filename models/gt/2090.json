@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2090",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2090",
+    "description": {
+      "it": "I serie"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e2407487-3877-56a8-b47a-4ccff8421d61",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 007"
+      },
+      {
+        "id": "trn:rolling-stock:dfd9f31b-2684-5e85-9cd0-17f3b0e90d4c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 005 (?)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HRS2556",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HRS2556",
+    "description": {
+      "it": "ALn 668 Genio Ferrovieri, livrea mimetica, 2 vestiboli, vetri piani"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:caf7aad5-5480-5576-a2e1-d374925318cf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "-"
+      }
+    ]
+  }
+}

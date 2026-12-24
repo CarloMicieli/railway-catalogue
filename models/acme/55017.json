@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55017",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55017",
+    "description": {
+      "it": "IC “Alfieri”, GC salone tetto cannellato + Z BH + 2 Z 2a classe 1a serie, XMPR logo Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:89e16a17-0a9a-5dc6-81d7-846ee9c9310c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "50 83 18-98 547-2 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:65e90723-3226-5af3-8b5d-b17ff6a80253",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 28-90 063-3 BH"
+      },
+      {
+        "id": "trn:rolling-stock:16c0e870-569b-5b37-8069-16ead63e9bf1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 172-9 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:f0835de0-e4e4-5f38-9265-86027804948c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 292-5 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

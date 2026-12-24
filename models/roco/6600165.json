@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6600165",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6600165",
+    "description": {
+      "it": "Carro tipo Ks FS con stanti, marcatura UIC RIV EUROP"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:75ccd7d3-fbd5-5679-a615-080bcf2a3144",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "01 83 330 0 217-0 Ks",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

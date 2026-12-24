@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4280",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4280",
+    "description": {
+      "it": "Set 2 carrozze UIC-Z1 2a classe livrea Bandiera grigio/avorio fasce blu, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:72dfd10f-96b6-52b4-bae3-73da8203e5f7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 175-2 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:91f486b3-7d8c-553a-b0be-a6d7f97bb88d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 159-6 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

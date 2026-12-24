@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:24565",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "24565",
+    "description": {
+      "it": "MAV ex Hg FS, livrea bianca, pareti a doghe, passo corto"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:177c17c2-301b-58ca-bdb7-f7b8ff9d5546",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

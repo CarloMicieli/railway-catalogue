@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R2184",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R2184",
+    "description": {
+      "it": "Carro chiuso Ibblps-v birra Menabrea"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0a3c510b-c44f-5ad5-ba58-0f99f04e0258",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 802 6 833-0",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3151",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3151",
+    "description": {
+      "it": "XMPR logo Trenitalia verde/rosso, mista 1a/2a cl., revamping, illuminaz. interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aaf4aa3e-03a3-5ebc-8def-4f6aa65b4ee6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-86 155-1 I-FS nAB"
+      }
+    ]
+  }
+}

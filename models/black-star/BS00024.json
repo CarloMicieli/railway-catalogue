@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS00024",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS00024",
+    "description": {
+      "it": "Set 2 carri cisterna FS a carrelli “OTS” livrea grigio chiaro"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3d897825-e09e-50ff-ba00-49b6498dd211",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 792 9 613-4",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:49e7db45-d1c5-5d20-99ab-b8a2aae4eaf6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 792 9 617-5",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

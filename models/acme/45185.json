@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45185",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45185",
+    "description": {
+      "it": "Set di tre carri FS a sponde, Tipo L 1959 + Tipo L 1945 con garitta + Tipo L 1940 con sponde di testa bloccate"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0a84e561-ef6c-58b9-bfed-7405ea0fc8e8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 440 301",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:62733380-69c5-56cd-858e-f7477af34938",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 413 147",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:3aab2c91-9861-5d17-adb7-669f98ea73f4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 412 213",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

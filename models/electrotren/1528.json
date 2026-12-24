@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:1528",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "1528",
+    "description": {
+      "it": "Carro Hbis FS con pareti scorrevoli"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:847f12e5-222f-565f-813d-bab1fc15fb35",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a 2 assi",
+        "roadNumber": "21 83 237 2 004-3",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

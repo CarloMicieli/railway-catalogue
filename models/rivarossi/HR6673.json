@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6673",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6673",
+    "description": {
+      "it": "Set 2 carri Habils FS, pareti alluminio con pezzature, telaio marrone, riga gialla obliqua, logo FS inclinato + a televisore con volantino freno"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:67f98242-70e4-53ef-84d8-56e01ab2f748",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a carrelli",
+        "roadNumber": "31 83 276 4 090-6 Habils",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      },
+      {
+        "id": "trn:rolling-stock:3e87691a-62c1-51c9-a1b4-0b60913c7905",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a carrelli",
+        "roadNumber": "31 83 276-4 923-8 Habils",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

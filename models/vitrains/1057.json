@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1057",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1057",
+    "description": {
+      "it": "Blu/beige/rosso con mantice frontale, con graffiti, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f6be6391-3415-5cc4-860f-2f28462b1e5b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1420"
+      },
+      {
+        "id": "trn:rolling-stock:3af6da58-9dc1-53ee-9290-43d9a3d2553d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1425"
+      }
+    ]
+  }
+}

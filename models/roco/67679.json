@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67679",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67679",
+    "description": {
+      "it": "Carro pianale Rgs a carrelli con stanti, carico di legno (da set Roco 61416)"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7360c0ff-25ac-57ff-9fca-e8c256871d72",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 8 635-1 Rgs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

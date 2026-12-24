@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:49261",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "49261",
+    "description": {
+      "it": "Tipo M CIWL blu fasce gialle, marcatura UIC, monogramma, carrelli L"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d04a793c-878d-5773-86db-dcd7b9c34748",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

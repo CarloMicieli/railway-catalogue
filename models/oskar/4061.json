@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4061",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4061",
+    "description": {
+      "it": "Carro pianale FS Rgmms con carico di 3 tubi"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:add30fca-622b-5058-8b72-2f729a67e175",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 8 876-0",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

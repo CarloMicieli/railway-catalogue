@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2452",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2452",
+    "description": {
+      "it": "Serie 1000, livrea beige/grigio azzurro, porta cabina beige, pittogrammi fumatori, vetri curvi, motorizzata + folle (HR2452/I tetto invecchiato)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4567ca82-5ae6-5add-bf7e-9813df1a2883",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1112"
+      },
+      {
+        "id": "trn:rolling-stock:8f036661-e1c5-5b43-8363-5776fd67927b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1100"
+      }
+    ]
+  }
+}

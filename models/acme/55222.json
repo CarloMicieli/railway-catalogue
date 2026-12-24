@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55222",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55222",
+    "description": {
+      "it": "Set Thello nuova livrea, 2 carrozze letti MU ristrutturate livrea turchese fasce bianche + cuccetta UIC-X ’82 ristrutturata livrea rossa fasce bianche, tetto cannellato"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:20efce9b-1d8a-592c-83ca-fada0d637890",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-90 025-7 I-TI WLABm"
+      },
+      {
+        "id": "trn:rolling-stock:0020dca3-53d6-57e3-81f8-7d5e82007f4b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-90 017-4 I-TI WLABm"
+      },
+      {
+        "id": "trn:rolling-stock:b33dbd9c-86cf-57ab-8b78-637f918a8dfe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 538-9 I-TI Bc"
+      }
+    ]
+  }
+}

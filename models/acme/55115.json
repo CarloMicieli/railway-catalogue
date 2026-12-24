@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55115",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55115",
+    "description": {
+      "it": "Set cuccetta mista 1a/2a classe + cuccetta 2a classe Tipo ’59T risanate, livrea rosso fegato/grigio beige, finestrini ritirate di origine"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c78529b3-43bd-5297-9663-afc1783f0536",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "50 83 44-78 122-6 AcBc"
+      },
+      {
+        "id": "trn:rolling-stock:3755a13d-233f-51fc-acfb-b396c4201a1d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 59-70 131-6 Bc"
+      }
+    ]
+  }
+}

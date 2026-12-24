@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L136118",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L136118",
+    "description": {
+      "it": "Rincalzatrice FS \"Matisa\", Residenza compartimentale Genova"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4c8a61e4-5c8d-50d3-9cba-cf18d1a58608",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RINCALZATRICI",
+        "roadNumber": "B242"
+      }
+    ]
+  }
+}

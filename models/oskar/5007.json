@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:5007",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "5007",
+    "description": {
+      "it": "Livrea castano/isabella porte castano, fiancate ondulate"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9c6da4d2-f467-53d2-a41b-589bc68c3b41",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 309"
+      }
+    ]
+  }
+}

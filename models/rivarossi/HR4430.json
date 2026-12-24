@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4430",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4430",
+    "description": {
+      "it": "Tipo ‘68 grigio ardesia, porte di origine, serrande alluminio, carrelli 24Au"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d18511e2-2a57-5093-a49a-9be2b60587fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 95-78 006-9 Dz"
+      }
+    ]
+  }
+}

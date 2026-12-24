@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67038",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67038",
+    "description": {
+      "it": "Set 3 carri Eaos-t FS Trenitalia con testate rialzate"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ad6035a8-6045-52d3-90c7-fe352048b5d4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 3 805-8 Eaos-t",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:7265aacc-2f2c-59b7-a9f5-c5944e8dfdf4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 3 807-4 Eaos-t",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:a789ca31-c1ef-5f36-80b4-ebfa03f2e56e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 3 539-3 Eaos-t",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

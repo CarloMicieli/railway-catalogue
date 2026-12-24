@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:201025-(1)",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "201025-(1)",
+    "description": {
+      "it": "Carrozza di estremità BA motorizzata, motore G, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Modello in scala 1:100"
+    },
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0388812a-de20-5048-a26f-e6a6a9c9fc63",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 401",
+        "roadNumber": "ETR 401"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4359",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4359",
+    "description": {
+      "it": "Set 2 carri Fcc di RFI, livrea grigio cenere + giallo segnali"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fbb460c4-5577-5313-af21-c98516620d92",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "42 83 639 1 034-3 Fcc",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:c7b921a7-3616-5859-a2de-040392f3a438",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "42 83 639 1 238-0 FCC AI",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

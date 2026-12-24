@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5005",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5005",
+    "description": {
+      "it": "Set 2 carrozze Gran Confort 1988 livrea XMPR1, filetto rosso + filetto blu, logo FS XMPR primo tipo, tetto cannellato"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:284b7ac7-c09e-5692-9d56-482927a01a7e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 175-2 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:09847bd2-d80e-579d-a883-a566559c7095",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 183-6 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

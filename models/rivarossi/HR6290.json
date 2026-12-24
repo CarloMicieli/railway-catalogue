@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6290",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6290",
+    "description": {
+      "it": "Set 2 carri Habillss FS livrea XMPR alluminio/verde, con volantino, marcature I-TI e I-FS"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4a95d6b1-db2f-5370-b48b-da72f395f2d1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a carrelli",
+        "roadNumber": "31 83 285 2 802-7 Habillss",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      },
+      {
+        "id": "trn:rolling-stock:e37be6dc-98a7-5fd2-9f1e-29210fdcfa8d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a carrelli",
+        "roadNumber": "31 83 285 2 816-7 Habillss",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

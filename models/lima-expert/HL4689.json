@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL4689",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL4689",
+    "description": {
+      "it": "FS Trenitalia, ETR 610 nuova livrea “Eurocity” verde/bianco/nero, set aggiuntivo 3 elementi intermedi (carrozza 2 1a classe + carrozza 3 1a classe/ristorante con pantografo + carrozza 6 2a classe con pantografo)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b541135f-d55b-555f-a7e0-a9ab677eee0b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610"
+      }
+    ]
+  }
+}

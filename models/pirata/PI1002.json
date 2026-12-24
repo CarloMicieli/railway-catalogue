@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PI1002",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PI1002",
+    "description": {
+      "it": "Set 2 carri tipo Em a sponde alte, livrea rosso vagone"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:be78740c-c749-5c01-9dcc-5a324ef93fda",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

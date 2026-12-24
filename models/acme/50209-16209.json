@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50209-16209",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50209-16209",
+    "description": {
+      "it": "Grigio ardesia, 2a cl., cassa risanata senza coprigiunti, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:76058658-855c-5722-8a7a-a84268b02af7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 20-48 450-6 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

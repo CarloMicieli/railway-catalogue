@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50701",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50701",
+    "description": {
+      "it": "Rosso fegato/grigio beige, porte dorate, carenature grandi centrali, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7abf386c-13a3-5a8d-9392-b18ccb19c80d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 85-70 014-2 BR"
+      }
+    ]
+  }
+}

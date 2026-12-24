@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45009",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45009",
+    "description": {
+      "it": "Set di tre carri pianali Sggns ognuno con 2 container 25’ \"FS Cargo Chemical\""
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8bfdd868-5115-54cd-99ee-d9684ff55441",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6 303-7 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:f7c6bd51-e0e6-5934-9842-9de529043adb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6 348-2 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:e6450054-cf99-555a-817e-6e1667dbf01b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6 908-3 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

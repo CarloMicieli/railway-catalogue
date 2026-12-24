@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50165",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50165",
+    "description": {
+      "it": "Bz30800 2a classe livrea castano/isabella, finestrini piccoli di origine, carrelli ABM"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7d8a2ae1-004b-5a84-9953-98c9dfef8c0a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘55R / Tipo ‘56R / Tipo ‘60R",
+        "roadNumber": "Bz 30800"
+      }
+    ]
+  }
+}

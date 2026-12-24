@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:12011",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "12011",
+    "description": {
+      "it": "Set 2 carri Eanos, uno con logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f15fc208-3854-5b90-b59e-902369655bdb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 123-8 Eanos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:a795c324-843a-5bfc-98fe-c0731b533fc8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 051-1 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

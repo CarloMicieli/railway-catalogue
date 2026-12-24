@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:711",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "711",
+    "description": {
+      "it": "Livrea verde fasce gialle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2c263937-bc0e-5673-83c8-ea42bd598c5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D143",
+        "roadNumber": "D143 3041",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

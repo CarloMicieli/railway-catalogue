@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55353",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55353",
+    "description": {
+      "it": "Set treno navetta, Corbellini Tipo 1951R 2a classe + Tipo 1936 a 2 assi 1a/2a classe, livrea grigio ardesia."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce05a1bc-a428-52f3-9997-989bcc7ece52",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "nBz 38265"
+      },
+      {
+        "id": "trn:rolling-stock:f2fff4f6-b011-5f28-8474-1f3a4bc79c8d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "nAB 65019"
+      }
+    ]
+  }
+}

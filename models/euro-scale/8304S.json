@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:euro-scale",
+    "name": "Euro-Scale"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:euro-scale:8304S",
+    "manufacturerId": "trn:manufacturer:euro-scale",
+    "productCode": "8304S",
+    "description": {
+      "it": "Cisterna FS Zagkks “GRP” su base Jouef, invecchiato"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:82eb25d4-0689-5982-99d7-9eb377785e5e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 791 6 141-9 Zagkks",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

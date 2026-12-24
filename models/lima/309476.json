@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309476",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309476",
+    "description": {
+      "it": "Bigrigio fasce gialle, logo XMPR giallo, presa d’aria lato corridoio, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1997",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9f0907b3-662b-50f7-83f9-d924f13e228d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 577-9 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

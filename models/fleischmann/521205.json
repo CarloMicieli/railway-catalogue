@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:521205",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "521205",
+    "description": {
+      "it": "Carro FS Italia aperto a 2 assi ex DRG tipo O 02 con garitta"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5f96bcb0-ea7b-5cca-8385-f3ea0fc8ca04",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 042-415",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

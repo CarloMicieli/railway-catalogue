@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40201",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40201",
+    "description": {
+      "it": "Carro Sggmrss-x CEMAT verde, container 40’ DANZAS + 2 tanktainer 20’"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0a04320f-2455-5698-bfe6-cf71451885fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "33 83 496 1 958-9 Sggmrss-x",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1791",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1791",
+    "description": {
+      "it": "“Campagna Antinfortunistica” livrea bianca con decorazioni"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1989",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3c356a45-d261-54f9-865f-520c0f8fd313",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2037"
+      }
+    ]
+  }
+}

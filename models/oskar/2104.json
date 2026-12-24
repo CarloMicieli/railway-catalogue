@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2104",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2104",
+    "description": {
+      "it": "ALe 400 ristorante, fanali di origine, trombe lunghe, pantografi 42LR"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0b9ae48c-c4ee-5c02-9654-4d5474145f47",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 400",
+        "roadNumber": "ALe 400 004"
+      }
+    ]
+  }
+}

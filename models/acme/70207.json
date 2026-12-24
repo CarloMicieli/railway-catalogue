@@ -1,0 +1,76 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70207",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70207",
+    "description": {
+      "it": "Set Iryo Frecciarossa 1000 treno 109-015, Madrid-Barcellona, composto da otto elementi (79207 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:add2ab8d-e7d1-57b9-bba5-33f818574223",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 71 1 109 015-8 E-IRY",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:3c083ff5-5177-5c8d-a4e0-3e96434facaa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 71 2 109 015-6 E-IRY"
+      },
+      {
+        "id": "trn:rolling-stock:b7cd1694-c47e-51de-9358-57483e3c32a2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 71 3 109 015-4 E-IRY"
+      },
+      {
+        "id": "trn:rolling-stock:7d987251-3f20-560f-98d5-52a8b8066a9a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 71 4 109 015-2 E-IRY"
+      },
+      {
+        "id": "trn:rolling-stock:b07c5b82-50ee-5f2f-a462-0850651fb205",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 71 5 109 015-9 E-IRY"
+      },
+      {
+        "id": "trn:rolling-stock:9518d1e1-a6fc-5c4d-9a4e-55c0225a6940",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 71 6 109 015-7 E-IRY"
+      },
+      {
+        "id": "trn:rolling-stock:f3b1a060-e34e-522d-bb61-d2088c8d0b72",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 71 7 109 015-5 E-IRY"
+      },
+      {
+        "id": "trn:rolling-stock:5b75cf38-94fe-5100-933e-50c66fe773de",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 71 8 109 015-3 E-IRY"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44707",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44707",
+    "description": {
+      "it": "Grigio ardesia, seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1987",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ab64a596-4b54-54bf-ac41-9ed0b546dcd8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "Bz 30361"
+      }
+    ]
+  }
+}

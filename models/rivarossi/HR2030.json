@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2030",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2030",
+    "description": {
+      "it": "Verde/grigio, 1a classe, sottocassa modificato (Hornby)"
+    },
+    "scale": "H0",
+    "epoch": "IVb/Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:be57cc56-f80d-550f-9240-9712e8fe8696",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 242",
+        "roadNumber": "ETR 242"
+      }
+    ]
+  }
+}

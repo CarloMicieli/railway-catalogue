@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4250",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4250",
+    "description": {
+      "it": "Set 2 carrozze X 2a classe tipo ’82 rosso fegato/grigio filetto rosso “alta velocità”, deflettori, 200 km/h, tetto liscio + tetto cannellato, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6e2becf1-7fd9-5507-a924-fe67139e9e54",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 295-2 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:28596a6e-2582-5f92-900e-9b1a19282d56",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 568-2 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

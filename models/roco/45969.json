@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45969",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45969",
+    "description": {
+      "it": "Confezione di 3 carri FS Vfcck tramoggia trasporto ghiaia Tipo Talbot in livrea grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fd1237cb-6570-5ba5-bd06-40a5d8e2b056",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "40 83 639 4 012-8",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:bc4ca1ee-0760-56f6-b96f-ce67940cc8a3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "40 83 639 4 008-6",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:6a186ab7-47a5-5aad-9757-8a4333d3cbfb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "40 83 639 4 021-9",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3298",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3298",
+    "description": {
+      "it": "Trenitalia nuova livrea DPR grigio/blu/giallo, finestrini fissi, SCMT, illum. interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1b1cd20e-428b-531c-b882-23f081c6076f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-86 343-1 I-TI npBDH"
+      }
+    ]
+  }
+}

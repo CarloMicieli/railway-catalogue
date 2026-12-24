@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45182",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45182",
+    "description": {
+      "it": "Set di due carri merci FS Tipo Ekklm con fondo di carico in metallo per carichi vari"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8d7fc060-a637-50bf-a343-d057e8341fe6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "42 83 527 5 275-5 Ekklm",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:1145f0ec-016d-5aa1-98c0-43989ab84842",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "42 83 527 5 305-0 Ekklm",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

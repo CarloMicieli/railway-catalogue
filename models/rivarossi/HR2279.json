@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2279",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2279",
+    "description": {
+      "it": "Livrea di origine beige/blu/rosso, set motorizzata + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ad99f0d2-94c5-5615-83c0-699dc0576aea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1107",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:43db72f7-0ec7-5f80-94be-12613acb0f83",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1136"
+      }
+    ]
+  }
+}

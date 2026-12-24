@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50981",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50981",
+    "description": {
+      "it": "UIC-X ’68, carrelli 24au, livrea grigio ardesia, logo TV, porte di origine"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d31b1f46-cd74-5ffa-bcb1-e7b8a1928b82",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 133-1 Bcz"
+      }
+    ]
+  }
+}

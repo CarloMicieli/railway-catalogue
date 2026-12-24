@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2174",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2174",
+    "description": {
+      "it": "XMPR FS Trenitalia, condiz., vetri piani, motrice + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d3f9c6c-a700-5aea-b998-557b89c2bab3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3211",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:1fd53772-f599-5cc9-aa9a-71aff1508fce",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3214"
+      }
+    ]
+  }
+}

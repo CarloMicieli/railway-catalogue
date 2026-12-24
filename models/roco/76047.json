@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76047",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76047",
+    "description": {
+      "it": "Set 2 carri Shimmns con terrazzino, logo FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7f187275-6162-5c9f-a897-f6a81374c0ab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 466 8 961-1 Shimmns",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      },
+      {
+        "id": "trn:rolling-stock:524a4b2a-fa3d-5625-baa9-10fc9f2e8e86",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 466 8 967-8 Shimmns",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      }
+    ]
+  }
+}

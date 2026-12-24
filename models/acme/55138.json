@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55138",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55138",
+    "description": {
+      "it": "Set bagagliaio DI 90000 a 2 assi + Corbellini ‘51R 2a classe + Corbellini ‘51R 2a classe ex mista, livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b03cc357-5e5a-573d-8329-9e1e7ee9207d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "DI 90209"
+      },
+      {
+        "id": "trn:rolling-stock:59b3072b-8a93-55bb-a08a-6d2817df001e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38 381"
+      },
+      {
+        "id": "trn:rolling-stock:00b529be-4be4-52bf-8a6b-6640f866a237",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38 602"
+      }
+    ]
+  }
+}

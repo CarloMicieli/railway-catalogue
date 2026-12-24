@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:FL-03",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "FL-03",
+    "description": {
+      "it": "Carro aperto a 2 assi ex DRG, ruote a razze"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eb3b6f1f-85bf-57bf-8f5e-e7f5210ecbb3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 7403 359",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

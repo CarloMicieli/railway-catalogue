@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ttm-kit",
+    "name": "TTM Kit"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ttm-kit:Kit-07",
+    "manufacturerId": "trn:manufacturer:ttm-kit",
+    "productCode": "Kit-07",
+    "description": {
+      "it": "Carro Fma a monta alta con garitta, passo corto"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4b079cb9-7275-58ba-807f-952c3b52d737",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri in kit"
+      }
+    ]
+  }
+}

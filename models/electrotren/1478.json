@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:1478",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "1478",
+    "description": {
+      "it": "Carro refrigerante Ibefhs con porte scorrevoli “INTERFRIGO” FS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:40f3f7e2-3b97-5297-9920-ca3f01e36cfe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "06 83 808 9 207-5 Ibefhs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55274",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55274",
+    "description": {
+      "it": "Set Z1 2a classe scomparti 2a serie + Gran Confort ’70 ex scomparti ristrutturata, livrea “IC Notte Basic” blu con fascia rossa"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:deafc732-2749-55bb-a0fa-ef3df91538c8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 21-90 753-6 I-TI B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:8ac476f9-22e3-50f7-b8fc-04c7b0dde373",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 470-9 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

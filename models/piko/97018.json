@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97018",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97018",
+    "description": {
+      "it": "Carro pianale per manutenzione a 2 assi sponde basse, giallo"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:19dfa7a4-7a39-5d89-8611-d016deaf23d4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "R.L.F. n.012",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

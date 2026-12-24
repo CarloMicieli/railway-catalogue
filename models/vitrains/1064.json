@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1064",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1064",
+    "description": {
+      "it": "Set pilota TE non passante livrea MDVE rosso/grigio/arancio + 2 carrozze MDVC 2a classe livrea beige fasce arancio/viola, logo FS inclinato, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9fb7383e-fc4e-58c9-8eb8-c02afa9532f1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 334-3 nB"
+      },
+      {
+        "id": "trn:rolling-stock:48b1941e-be2a-5297-8f59-43652bb73a83",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 422-6 nB"
+      },
+      {
+        "id": "trn:rolling-stock:4faa69ff-9e57-5c6c-b4bd-0fa980da9e10",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-78 114-6 npBD"
+      }
+    ]
+  }
+}

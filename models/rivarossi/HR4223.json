@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4223",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4223",
+    "description": {
+      "it": "Tipo ’70 con carenature grandi, livrea “Bandiera”, 200 km/h, carrelli MD"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f70c911f-c339-52d3-be46-51ca026e3c48",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "51 83 95-80 244-1 Dz"
+      }
+    ]
+  }
+}

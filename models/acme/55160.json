@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55160",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55160",
+    "description": {
+      "it": "Set Tipo ’55 Az 23500 1a classe con fiancate risanate + Tipo ’46 Bz 33000 2a classe con fiancate risanate, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7bd2b328-7b6a-55e4-8cf6-b01e0a5dd6d2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "51 83 19-40 069-4 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:ffcd56f4-5518-5418-aea3-8a7c8cb95739",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "50 83 20-48 563-6 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4172",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4172",
+    "description": {
+      "it": "Castano, ricasco del tetto castano, carrelli 27, riscald. elettrico, servizio interno"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7887d9de-d57f-5633-8c9e-a1c7c51cdb5b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "Bz 45104"
+      }
+    ]
+  }
+}

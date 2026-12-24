@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1142",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1142",
+    "description": {
+      "it": "Cast./isa., pant. 42 strisc. curvo, pittogrammi, motrice + rimorchiata (1742 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a1f5c966-fc03-5a9f-877e-6dc9e023c8d7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 840",
+        "roadNumber": "ALe 840 004",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:c5c955ad-1cbf-5c27-8a8d-3ca8f3c0034b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 840",
+        "roadNumber": "Le 840 034"
+      }
+    ]
+  }
+}

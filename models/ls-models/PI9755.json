@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:PI9755",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "PI9755",
+    "description": {
+      "it": "XMPR Treno Notte Class, logo FS Trenitalia, carrelli MD"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:661ff306-7601-582a-9c7e-09e541c3cf1d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

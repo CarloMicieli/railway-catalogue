@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4111",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4111",
+    "description": {
+      "it": "Rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:943b1911-1250-56f6-82e4-9f7706ef3267",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "50 83 39-38 112-3 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

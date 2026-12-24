@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2197",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2197",
+    "description": {
+      "it": "Livrea nera, telaio rosso, fanali elettrici"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9a6b8d6e-c227-57ba-8901-9f8bee092ee4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E432",
+        "roadNumber": "E432 031",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

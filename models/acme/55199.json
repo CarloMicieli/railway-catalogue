@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55199",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55199",
+    "description": {
+      "it": "Set ALX “Západní expres” München-Praha, Z1 Bmz ex FS 2a classe Alex grigio/bianco fascia gialla + Z1 ABbmdz ex FS Alex grigio/bianco fascia bianca, con disegni su fiancate + Bmz 2a cl. CD blu/azzurro/bianco"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:90deccf2-b54b-599b-ad18-19244a7a3a7c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 618-1 Bmz"
+      },
+      {
+        "id": "trn:rolling-stock:48fc8d98-eccb-51f9-a45a-0976af80386d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 181-0 ABbmdz"
+      },
+      {
+        "id": "trn:rolling-stock:7ca45bb3-016d-5ef8-bb67-ad65ed6b439f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 81 21-90 117-6 Bmz"
+      }
+    ]
+  }
+}

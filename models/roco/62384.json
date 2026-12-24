@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62384",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62384",
+    "description": {
+      "it": "Livrea castano/isabella, deposito Cuneo"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d109d6ae-52e8-52e9-aa81-304d1a6a1d5c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E432",
+        "roadNumber": "E432 022",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

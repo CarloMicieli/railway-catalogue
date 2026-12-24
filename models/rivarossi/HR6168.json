@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6168",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6168",
+    "description": {
+      "it": "Carro Mop Agip Supercortemaggiore, grigio scuro, FS Italia"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:10bfd610-90ed-5722-8f60-8bcaf25f2182",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 551373",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

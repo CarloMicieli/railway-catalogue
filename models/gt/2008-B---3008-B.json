@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2008-B---3008-B",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2008-B---3008-B",
+    "description": {
+      "it": "ALn 56 / ALn 556 Breda ALn 56 2032 + LDn 24 333"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cd52a3b6-173b-5baa-aa5a-e07515330b88",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2032"
+      },
+      {
+        "id": "trn:rolling-stock:28ef7261-b0e8-56f1-9c45-402b6392c33a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 333"
+      }
+    ]
+  }
+}

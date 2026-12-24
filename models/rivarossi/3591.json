@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3591",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3591",
+    "description": {
+      "it": "Grigio ardesia, marcatura FS"
+    },
+    "scale": "H0",
+    "epoch": "IIIb/IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e169d1bf-2475-58b8-a468-15ed84bc01ec",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "ABz 64615"
+      }
+    ]
+  }
+}

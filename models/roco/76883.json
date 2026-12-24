@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76883",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76883",
+    "description": {
+      "it": "Carro Tms con copertura scorrevole FS, RIV-EUROP"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f44a81d6-ca94-5f15-bfaf-b0a09e3602da",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "01 83 575 6 409-7 Tms"
+      }
+    ]
+  }
+}

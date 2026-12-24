@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-12.005",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-12.005",
+    "description": {
+      "it": "Carro Tipo L 1959 a passo lungo con garitta, balestre doppie"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fcddee2d-5a77-520e-b0a3-c05ff519c07a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4450009",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

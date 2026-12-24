@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2103",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2103",
+    "description": {
+      "it": "ALe 880 front. aerodinamico, fanali moderni, trombe corte, IR + RS, pant. 42LR"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:252120ae-20fa-5279-8673-21c26db89df3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 058"
+      }
+    ]
+  }
+}

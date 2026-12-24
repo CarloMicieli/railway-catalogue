@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:47103",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "47103",
+    "description": {
+      "it": "Carro pianale Rmms FS con stanti, con carico di tubi Sicam"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a9129bc1-1c61-5e11-9a7f-00712b8bd1d4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 395 9 306-9",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

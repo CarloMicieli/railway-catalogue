@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40433",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40433",
+    "description": {
+      "it": "Mercitalia Intermodal, CH-CEMAT, blu scuro, 2 container 30’ Intermodaltrasporti"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7c41a04e-0343-5c17-a02a-ccc830146d40",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 85 4552 429-6 Sgnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55254",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55254",
+    "description": {
+      "it": "Set 1 “Treno Diretto FS”, bagagliaio FS Tipo UIC-X 1968 per servizio interno + 1a classe Tipo 1955 Az 23.500 + 2a classe Tipo UIC-X 1968 carrelli MD50, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:83c2b541-cfcf-5fb0-8ad4-fbb9eab4a531",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "50 83 95-78 007-7 Dz"
+      },
+      {
+        "id": "trn:rolling-stock:e133f6ab-8a1f-5277-b7dc-f2a87a53196a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 19-40 098-3 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:016985e0-2a00-5b3f-914f-acddb5325cd1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 086-6 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

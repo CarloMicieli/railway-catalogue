@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3263",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3263",
+    "description": {
+      "it": "Livrea grigio azzurro/beige/rosso, fascia telaio lunga, illuminazione interna, DCC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:463a4b74-5354-58e5-be31-d72f27fb1a94",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 882",
+        "roadNumber": "Ln 882 1503"
+      }
+    ]
+  }
+}

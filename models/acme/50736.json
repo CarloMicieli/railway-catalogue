@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50736",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50736",
+    "description": {
+      "it": "Tipo ‘68 grigio ardesia, porte di origine, servizio internazionale, carrelli 24au"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c12c2a28-4d61-520f-bc1a-eae5a3d85b7c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "51 83 95-70 002-5 D"
+      }
+    ]
+  }
+}

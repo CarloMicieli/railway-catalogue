@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58238",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58238",
+    "description": {
+      "it": "Set 2 carri tipo Eaos FS, logo FS Trenitalia, marcatura I-FS, con carico di sabbia"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a4fc32ff-5713-5fc7-9a1b-08fbea555390",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 3 035-2 Eaos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:b4b066bc-71c1-54f9-9d1f-cc805abe8f70",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 2 418-1 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

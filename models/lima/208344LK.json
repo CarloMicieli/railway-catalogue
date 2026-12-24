@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208344LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208344LK",
+    "description": {
+      "it": "Ferrovia FPS, Parma-Suzzara, livrea beige/blu fasce rosse"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:414f5a50-7ea9-5042-a4be-7b3cc4171b58",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "Adn 612"
+      }
+    ]
+  }
+}

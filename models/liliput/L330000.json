@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L330000",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L330000",
+    "description": {
+      "it": "Set carrozza a 2 assi a terrazzini 2a classe + carrozza a 2 assi a terrazzini 3a classe + bagagliaio a 3 assi, FS livrea verde, ex austriache"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:13863625-2055-56ea-8420-36d5262a8010",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "BTcr 72.820"
+      },
+      {
+        "id": "trn:rolling-stock:52f17ae4-0901-5914-a498-dd8c99d28033",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "CTcr 73.612"
+      },
+      {
+        "id": "trn:rolling-stock:93470d80-ec53-53b2-9df4-15bd5a211ed0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "Dy 78.023"
+      }
+    ]
+  }
+}

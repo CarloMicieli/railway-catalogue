@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:3063",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "3063",
+    "description": {
+      "it": "Livrea grigio/azzurro/bianco panna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:01611d50-0163-558d-9c65-f003d879fa38",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 664",
+        "roadNumber": "Ln 664 3530"
+      }
+    ]
+  }
+}

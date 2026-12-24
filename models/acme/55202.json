@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55202",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55202",
+    "description": {
+      "it": "Set Direttissimi “Freccia del Sud” / “Treno del sole”, letti CIWL Tipo YC + bagagliaio DUz 95000 + cuccetta mista ‘55 AcBcz 64300 castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:45add426-3708-5adb-b972-f1559fc34514",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4630",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:086cc80c-c121-5d01-bfb0-4b0c754fd822",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "DUz 95015",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:f12e700f-1bce-58e8-8b46-f949162562e5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "AcBcz 64301",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

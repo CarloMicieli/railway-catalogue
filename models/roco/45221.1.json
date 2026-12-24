@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45221.1",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45221.1",
+    "description": {
+      "it": "Bigrigio, fasce bianche, logo XMPR giallo, pittogrammi classe gialli"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a1af5943-093b-5771-9df6-01d8e5270db8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 059-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

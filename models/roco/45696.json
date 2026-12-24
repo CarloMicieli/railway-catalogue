@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45696",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45696",
+    "description": {
+      "it": "Castano/isabella 1a/2a cl., sottoserie ABz60050/68, tetto chiodato, casse d'acqua"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e54ec6d6-a66d-5733-bd39-2d9230a7cae9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "ABz 60052"
+      }
+    ]
+  }
+}

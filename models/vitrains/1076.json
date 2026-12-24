@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1076",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1076",
+    "description": {
+      "it": "FS Trenitalia, livrea XMPR, non motorizzato"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f64f80e6-0135-50d0-9cc8-0e807d738bcb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD 053 / ALn 501 053"
+      },
+      {
+        "id": "trn:rolling-stock:459f6752-b988-5c49-9758-5f393e4205c7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 220",
+        "roadNumber": "Ln 220 053"
+      },
+      {
+        "id": "trn:rolling-stock:fbb0d62f-ad7e-55e0-8dd4-6db3cd2925a8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 502",
+        "roadNumber": "ALn 502 053"
+      }
+    ]
+  }
+}

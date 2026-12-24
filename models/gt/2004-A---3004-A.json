@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2004-A---3004-A",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2004-A---3004-A",
+    "description": {
+      "it": "numerazione d'origine"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a62c466a-700b-5fe2-9ed9-a2c40683b10a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 302"
+      }
+    ]
+  }
+}

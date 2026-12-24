@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme-heris",
+    "name": "ACME/Heris"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme-heris:16506",
+    "manufacturerId": "trn:manufacturer:acme-heris",
+    "productCode": "16506",
+    "description": {
+      "it": "Uais trasporto vetro telonato, residenza Pisa C.le raccordo Fabbrica Pisana"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2f1cc988-3755-50b6-9f9f-e06da6a6152c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "33 83 992 2 814-1 Uais",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

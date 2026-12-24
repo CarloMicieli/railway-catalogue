@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208672",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208672",
+    "description": {
+      "it": "Livrea originale blu/beige/rosso, vetri piani, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:674275e7-3c9f-5705-9c6e-aabeaeda6a7d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3103"
+      },
+      {
+        "id": "trn:rolling-stock:bd4b3488-2b71-5ad5-a023-e44ee97d9fab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3185"
+      }
+    ]
+  }
+}

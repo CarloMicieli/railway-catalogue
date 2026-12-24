@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:62383",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "62383",
+    "description": {
+      "it": "Livrea nera, telaio rosso, fanali elettrici, deposito Genova"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9d256358-a2f0-5aa8-a978-11d89bfb9197",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E432",
+        "roadNumber": "E432 031",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

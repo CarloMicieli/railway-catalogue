@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1134",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1134",
+    "description": {
+      "it": "XMPR FS Trenitalia, vetri piani, fascia rossa frontale e blu laterale, dep. Benevento"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d29a1de6-7d9f-5f5b-b75e-4740c963c58a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D345",
+        "roadNumber": "D345 1112",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

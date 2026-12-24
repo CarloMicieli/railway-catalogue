@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle",
+    "name": "Sachsenmodelle"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle:76413",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle",
+    "productCode": "76413",
+    "description": {
+      "it": "Carro chiuso grigio cenere C.L.F. Cooperativa Lavoratori Ferroviari"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3d4d7c0b-b67c-573c-8fe0-2abd2e51e34a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo G e H",
+        "roadNumber": "2",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

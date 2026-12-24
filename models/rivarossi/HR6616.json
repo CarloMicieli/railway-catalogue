@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6616",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6616",
+    "description": {
+      "it": "Sgnss CEMAT livrea verde, con 2 coil container 20’ Dani Trasporti"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:29b9dc20-87dd-5d74-b051-c07d6575a162",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "33 83 457 5 749-0 Sgnss [P]",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

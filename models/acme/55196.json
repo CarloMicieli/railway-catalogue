@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55196",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55196",
+    "description": {
+      "it": "Set IC Giorno livrea bianca fascia rossa, GC70 ex scomparti 2a classe tetto grigio + Z 2a classe ristrutturata tetto grigio, pannello LED"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:af432e86-261c-5bd8-bc24-38fb2512d7d5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 455-0 I-TI B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:e352773a-4daa-5cb8-a51c-d4eb5a92462a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 304-0 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

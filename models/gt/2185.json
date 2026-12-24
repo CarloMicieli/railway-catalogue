@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2185",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2185",
+    "description": {
+      "it": "Pozzuoli OCREN"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bf1ed357-7c6c-5f01-9e91-d155ef401ec3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 800",
+        "roadNumber": "Le 800 002"
+      }
+    ]
+  }
+}

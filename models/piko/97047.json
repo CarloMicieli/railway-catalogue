@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97047",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97047",
+    "description": {
+      "it": "Carro cisterna FS Italia a 2 assi ELF livrea bianca"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a9163192-e28f-5990-9bb2-77ba46834b2c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mbe 940 116",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

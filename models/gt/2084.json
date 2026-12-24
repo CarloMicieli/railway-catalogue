@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2084",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2084",
+    "description": {
+      "it": "Livrea azzurro/crema"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5ca5a470-8110-5e79-b078-752688c4bcab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 873",
+        "roadNumber": "ALn 873 3519"
+      }
+    ]
+  }
+}

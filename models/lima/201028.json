@@ -1,0 +1,36 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:201028",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "201028",
+    "description": {
+      "it": "Carrozza di estremità BA non motorizzata, logo televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Modello in scala 1:100"
+    },
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3cbe47a6-6f8c-570a-9a12-258ac358a240",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 401",
+        "roadNumber": "ETR 401",
+        "isDummy": true
+      }
+    ]
+  }
+}

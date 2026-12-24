@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris-acme",
+    "name": "Heris/ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris-acme:16018",
+    "manufacturerId": "trn:manufacturer:heris-acme",
+    "productCode": "16018",
+    "description": {
+      "it": "Grigio ardesia, porte in lega alluminio, carrelli 24, tetto modificato"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5cf4c59b-5986-51d9-853c-9ce4c5a2816c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 003-6 Bc"
+      }
+    ]
+  }
+}

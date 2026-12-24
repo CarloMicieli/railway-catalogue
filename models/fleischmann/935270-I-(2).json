@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:935270-I-(2)",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "935270-I-(2)",
+    "description": {
+      "it": "Carro Saadkms a 8 assi con 2 traverse di testa, marrone, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c6ba0fbc-9f8b-57a9-a15e-74bab2813514",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "82 83 498 2 801-6",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

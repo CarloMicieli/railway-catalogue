@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70092",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70092",
+    "description": {
+      "it": "Set “Frecciabianca”, carrozza BHR 2a classe/disabili/ristoro ex ristorante WR87 + 2 carrozze 2a classe ex tipo Z1, livrea bianca fasce rosse, telaio grigio scuro, porte rosse"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e65fd704-8aaf-5873-bbd6-70a87d21cde6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 85-90 063-3 I-TI BRH"
+      },
+      {
+        "id": "trn:rolling-stock:4aff7839-0f6d-5162-b277-5513d2ff218f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 114-3 I-TI B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:60e75b59-7b64-554f-b002-99e7cea74571",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 156-4 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

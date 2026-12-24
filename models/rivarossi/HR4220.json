@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4220",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4220",
+    "description": {
+      "it": "Set carrozza X tipo ’75 2a classe ex 1a declassata, tetto liscio + carrozza X tipo ‘82 2a classe tetto cannellato nuovo logo, livrea XMPR PAX FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:52cde255-a990-5da8-8459-c880e1cd7d18",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 20-70 037-1 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:f3829a01-23e6-5337-ab38-dfab893804f1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 569-0 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

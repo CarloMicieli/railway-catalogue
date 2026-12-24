@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95449",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95449",
+    "description": {
+      "it": "Carro refrigerante a 2 assi tipo Hg FS bianco con fascia rossa"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c43e86d5-a10d-5765-992f-f76ae3ec4d9d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hg 390 592",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

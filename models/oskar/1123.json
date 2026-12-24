@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1123",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1123",
+    "description": {
+      "it": "XMPR 2 terza serie, logo Trenitalia verde/rosso, dep. Cremona, regione Toscana, antenne SSC"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fb6ff5b3-8606-5402-93f7-66875147d929",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D445",
+        "roadNumber": "D445 1113",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

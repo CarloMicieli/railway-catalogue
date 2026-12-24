@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6715",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6715",
+    "description": {
+      "it": "Set carro pianale VRgs + carro chiuso VGhs con aeratori bassi, livrea grigia di servizio"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a7a6ad98-f334-5391-980e-d8a43e73e8f7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

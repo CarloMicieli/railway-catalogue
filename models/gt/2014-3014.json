@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2014-3014",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2014-3014",
+    "description": {
+      "it": "FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4bbf8e78-50af-5ed2-a8ea-44b3d8aa6f01",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1007"
+      },
+      {
+        "id": "trn:rolling-stock:f20ec585-8188-5b70-8c50-bfc040f8ace0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1066"
+      }
+    ]
+  }
+}

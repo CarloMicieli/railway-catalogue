@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55275",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55275",
+    "description": {
+      "it": "Set letti tipo MU ’81 ristrutturata + 2 cuccette T4 Comfort ‘98R tetto liscio, livrea Intercity Notte blu fascia rossa"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3beb8c2d-8f3d-5fec-8c5f-28f2102af876",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-71 826-1 I-TI WLABm"
+      },
+      {
+        "id": "trn:rolling-stock:d2105128-4030-5208-af98-76ca98da7049",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 59-90 019-7 I-TI Bc"
+      },
+      {
+        "id": "trn:rolling-stock:fe3564e1-75ed-5e67-95e4-1b89064e3d44",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 59-90 141-9 I-TI Bc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:6025",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "6025",
+    "description": {
+      "it": "Carro porta auto FS “SITFA” grigio"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d3c52ec0-0fb8-57c1-a00c-2ffca2ce017c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri trasporto auto/furgoni",
+        "roadNumber": "43 83 425 4 333-4",
+        "freightCarType": "AUTO_TRANSPORT_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208232L",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208232L",
+    "description": {
+      "it": "FSF Suzzara-Ferrara livrea bordeaux fasce gialle, corrimani gialli, telaio nero, panconi rossi"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:79c99d50-24a8-5c15-8c50-95042edc1cd4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D236 ex V36 DB",
+        "roadNumber": "LD 62",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

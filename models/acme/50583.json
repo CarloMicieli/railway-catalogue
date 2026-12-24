@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50583",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50583",
+    "description": {
+      "it": "MU 1973 CIWL livrea blu fasce gialle, immatricolata FS, carrelli MD M6"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:02b25ee6-e979-5915-a076-f79742f92c3d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-81 749-3 / 4828",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

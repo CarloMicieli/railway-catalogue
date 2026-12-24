@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4509",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4509",
+    "description": {
+      "it": "ALn 56 / ALn 556 Breda ALn 56 2012"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9a4e9f03-3a9e-5f79-b7d5-11c52da86d97",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2012"
+      }
+    ]
+  }
+}

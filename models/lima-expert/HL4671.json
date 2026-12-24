@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL4671",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL4671",
+    "description": {
+      "it": "SBB RABe 503 022 livrea “Italia-Svizzera-Germania”, marcatura CH-SBB, set 3 elementi intermedi (carrozza 2 1a classe + carrozza 3 1a classe/ristorante con pantografo + carrozza 6 2a classe con pantografo)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4e0f805e-d2bf-5335-b69d-8e3c9e9d7b50",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 7 503 022-7"
+      },
+      {
+        "id": "trn:rolling-stock:a546d9ef-2d94-5e8b-b8c4-31f9d3f6492f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 6 503 022-9"
+      },
+      {
+        "id": "trn:rolling-stock:1779248a-b1b4-583b-a369-f53c1f9cab66",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 3 503 022-6"
+      }
+    ]
+  }
+}

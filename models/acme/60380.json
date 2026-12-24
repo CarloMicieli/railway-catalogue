@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60380",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60380",
+    "description": {
+      "it": "Livrea d’origine grigio fascia verde, logo XMPR primo tipo (69380 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0e70cbd6-0aee-56dc-8988-7ca58093bdcf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402",
+        "roadNumber": "E402 113",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

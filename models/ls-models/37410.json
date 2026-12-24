@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:37410",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "37410",
+    "description": {
+      "it": "Set 2 carri Icefs livrea bianca, scritte INTERFRIGO piccole, derrate alimentari"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0550f916-7378-5afa-b1bb-5e342086c059",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

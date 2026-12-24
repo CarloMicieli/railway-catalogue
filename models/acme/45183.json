@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45183",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45183",
+    "description": {
+      "it": "Set di tre carri a sponde Tipo L (1919, 1940 e 1945), con e senza garitta, con marcatura EUROP"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eb1564ca-a450-54ca-be6c-7f8b2188b91c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 405 364",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:e7da3bda-0ffb-52b4-aadd-68e5f2881b71",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 417 111",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:1cbd7317-b94b-5f51-b16b-e244afa60d05",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 4 410 297",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

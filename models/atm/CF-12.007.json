@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-12.007",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-12.007",
+    "description": {
+      "it": "Set 2 carri LL tipo 1936 FS Italia"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9a0f0a47-1516-5b39-8371-601701d405c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "LL 448-102",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:7f42b65d-27e5-5930-8615-09986f176149",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "LL 449-112",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

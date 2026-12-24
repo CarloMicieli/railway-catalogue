@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90240",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90240",
+    "description": {
+      "it": "Set IC “Lemano”, scomparti GC TEE + salone GC TEE rosso/beige, logo FS televisore + Eurofima 2a classe FS livrea C1 arancio fascia grigia, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c871efb7-f409-510a-bec9-08b07201e50c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 909-9 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:42836453-07dd-5425-9a50-76ec0ec05ddc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 954-5 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:8f25a52a-eb3a-5bcc-9b28-8e27ca289cf0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 21-90 051-5 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45077",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45077",
+    "description": {
+      "it": "Set 3 carri Interfrigo immatricolati FS, due con logo moderno bianco/azzurro + uno con logo moderno blu/azzurro"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:47ec97f4-59db-5d29-a0c8-67828fedc68d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 808 9 256-2 Ibefhs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:9e7ffb46-6769-579a-9b43-f51c7a39d816",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 808 9 066-5 Ibefhs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:60a85afb-dc21-541d-a51b-3f08f487dd2b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 808 9 021-0 Ibefhs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

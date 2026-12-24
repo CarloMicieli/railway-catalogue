@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4547",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4547",
+    "description": {
+      "it": "FIAT, nuova motorizzazione"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0f361583-d953-52c9-b5cf-86b84c0aaf05",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1015"
+      }
+    ]
+  }
+}

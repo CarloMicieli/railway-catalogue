@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4429",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4429",
+    "description": {
+      "it": "Set “Rapido 904/905”, UIC-X ’68 1a + 2a classe tipo ’68, livrea grigio ardesia, filetto rosso “alta velocità”, 180 km/h, carrelli MD50"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:70b781eb-8689-5b1d-bc73-3a762484dfc9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 028-2 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:3e48927d-0b23-5085-a84b-88f8bdb62b74",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 204-5 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2186",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2186",
+    "description": {
+      "it": "ALe 540 / ALe 660 e rimorchiate Le 760 002 + Le 540 001"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1f191841-fb5e-5cf6-acd8-181edbd1f216",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 760",
+        "roadNumber": "Le 760 002"
+      },
+      {
+        "id": "trn:rolling-stock:e050c567-b547-5a67-bfd3-02024968b503",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 540",
+        "roadNumber": "Le 540 001"
+      }
+    ]
+  }
+}

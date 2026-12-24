@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star-hobbytrain",
+    "name": "Black Star/Hobbytrain"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star-hobbytrain:BS10041",
+    "manufacturerId": "trn:manufacturer:black-star-hobbytrain",
+    "productCode": "BS10041",
+    "description": {
+      "it": "Carro Hbbillns livrea argento/marrone, logo FS inclinato rosso, Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:470c3e42-8079-5594-a404-5a9a44028682",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a pareti scorrevoli a 2 assi",
+        "roadNumber": "21 83 245 9 630-1 I-TI Hbbillns",
+        "freightCarType": "SLIDING_WALL_BOXCARS"
+      }
+    ]
+  }
+}

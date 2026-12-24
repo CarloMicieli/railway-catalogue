@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4271",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4271",
+    "description": {
+      "it": "Set 3 carrozze Gran Confort a scomparti Tipo 1985 tetto cannellato, 2 con doppio portatabella + Ristorante GC Tipo 1987 tetto cannellato, livrea Bandiera, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bf6fcf59-f462-549e-b9e9-643a48bd6295",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 170-3 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:6f25bd30-c4d3-5bb7-adf8-8e414f3fb338",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 120-8 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:eb6e2434-a553-5b71-9c4a-50ca4dae8b6b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 121-6 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:6e13bd5f-958d-514f-b1c4-88db10d4b237",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 88-90 814-6 WR"
+      }
+    ]
+  }
+}

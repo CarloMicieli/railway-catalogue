@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67207",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67207",
+    "description": {
+      "it": "Carro Saadkms a 8 assi senza traverse di testa, verde XMPR, FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b8c26808-ccba-50b7-bcd4-ae1c0e9ade58",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 498 2 910-6",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

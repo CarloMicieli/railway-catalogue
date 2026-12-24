@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2175",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2175",
+    "description": {
+      "it": "Ex ALe 790, demotorizzata"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e85e065e-f344-5561-b526-200ec36e95c2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 790",
+        "roadNumber": "Le 790 013"
+      }
+    ]
+  }
+}

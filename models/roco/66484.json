@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66484",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66484",
+    "description": {
+      "it": "Carro pianale FS con stanti tipo Ks, carico di rotoli di filo d’acciaio"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2a83d9ad-6041-5130-a57a-fb85d1c87943",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 330 0 021-2",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:5303",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "5303",
+    "description": {
+      "it": "Castano/isabella/rosso anni ‘50, due motori"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1998",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1423201e-1614-500c-92f2-c5e4ab96ae05",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 213",
+        "roadNumber": "ETR 213"
+      }
+    ]
+  }
+}

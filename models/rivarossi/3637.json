@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3637",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3637",
+    "description": {
+      "it": "Set carrozza X 1a classe + 2 carrozze X 2a classe livrea rosso fegato/grigio beige, testate interamente rosso fegato con triangoli bianchi, con carenature, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1998",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c30ec3c5-2a8e-5591-8cc2-fd7a6a82f7fc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 355-9 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:514b92ea-2e52-5648-a7ff-003f9f2ea7f4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 120-2 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:06847b59-03ce-5233-83e8-7da4cb8ef044",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 986-7 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

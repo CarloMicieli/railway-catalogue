@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90024",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90024",
+    "description": {
+      "it": "Set Corbellini mista 1a/2a classe + 2a classe, castano/isabella, esclusiva CFB"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4081514a-c5bd-5466-abbf-e0d5213417c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "ABz 69264"
+      },
+      {
+        "id": "trn:rolling-stock:8603c309-b64b-5486-b91a-33e5b8b92fc8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38283"
+      }
+    ]
+  }
+}

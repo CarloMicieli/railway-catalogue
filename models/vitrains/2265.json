@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2265",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2265",
+    "description": {
+      "it": "Livrea XMPR FS Trenitalia, trasporto bici, illum. interna (2765 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2a2fd8a5-a379-533c-98a4-159df0b24f2e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1615",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

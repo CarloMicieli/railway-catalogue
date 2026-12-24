@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6246",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6246",
+    "description": {
+      "it": "Set 2 carri porta auto Laekks FS “SITFA” blu"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1957e6f5-023a-5ce1-85ad-d169611c3365",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri trasporto auto/furgoni",
+        "roadNumber": "43 83 425 3 785-1",
+        "freightCarType": "AUTO_TRANSPORT_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:45f844a9-ff60-526f-b1bc-3ce49ff8840d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri trasporto auto/furgoni",
+        "roadNumber": "43 83 425 3 822-2",
+        "freightCarType": "AUTO_TRANSPORT_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3230",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3230",
+    "description": {
+      "it": "Pilota TD MDVC beige fasce arancio/viola, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5007c073-d7de-5c85-8135-d9dcb0deeca5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-79 369-6 npBD"
+      }
+    ]
+  }
+}

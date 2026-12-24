@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64341",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64341",
+    "description": {
+      "it": "Grigio ardesia, telaio nero, mista prima/seconda classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIb/IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37739566-e1bb-5136-96d2-edf28499f038",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "ABz 66 518"
+      }
+    ]
+  }
+}

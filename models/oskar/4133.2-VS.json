@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4133.2-VS",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4133.2-VS",
+    "description": {
+      "it": "Carro porta container FS Sgns con container 40’ “Merzario”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:783a9496-56d6-5d7b-a96e-5ddf706ea32e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "35 83 455 7 201-2 Sgns",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

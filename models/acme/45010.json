@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45010",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45010",
+    "description": {
+      "it": "Set 2 carri Sggnss FS, con 2 container 25’ “P” + “COGEFRIN” e “Guido Bernardini + “UBC Bulk”"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d59a9d3a-b8d5-5142-a7c8-cc56522d8286",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6 075-1 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:6f309e91-855d-58fb-bfbb-20196cdca07d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 457 6 110-6 Sggnss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

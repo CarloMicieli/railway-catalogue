@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2053",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2053",
+    "description": {
+      "it": "Grigio nebbia/verde magnolia prima serie"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8486f538-6459-529f-909b-b841fecfb2de",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3520"
+      }
+    ]
+  }
+}

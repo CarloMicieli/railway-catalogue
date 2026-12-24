@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6711",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6711",
+    "description": {
+      "it": "Carro Hgb con cassa metallica, livrea alluminio, pubblicità “Gelati Motta”"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5f66223d-01cd-5c2e-9da0-dd52af9f05b1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hgb 391 939",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

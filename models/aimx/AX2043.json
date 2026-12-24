@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:aimx",
+    "name": "AIMX"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:aimx:AX2043",
+    "manufacturerId": "trn:manufacturer:aimx",
+    "productCode": "AX2043",
+    "description": {
+      "it": "Cast./isa., TIBB, vetri Triplex, carrelli Ap 1110, tamponi in gomma, dep. Bologna S.D. (S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:abd41c5b-4f60-5a80-984d-26609ce56376",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E428",
+        "roadNumber": "E428 217",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

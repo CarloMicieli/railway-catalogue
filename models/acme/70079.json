@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70079",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70079",
+    "description": {
+      "it": "Set “Rapido 905”, bagagliaio/posta DUz ’70 + UIC-X 1970 2a classe con carenature grandi, grigio ardesia con filetto rosso “alta velocità”, 180 km/h"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e1bdb538-8e85-57ff-9072-e349b8998ec4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 530-3 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:c8f0c99d-f386-58ea-8ab4-227a7df4a664",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "50 83 91-88 111-9 DUz"
+      }
+    ]
+  }
+}

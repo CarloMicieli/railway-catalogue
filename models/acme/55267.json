@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55267",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55267",
+    "description": {
+      "it": "Set “Treno Diretto FS”, postale UIz 1050 a cassa in legno + Bz 32000 2a classe, boccole a rulli, IEA + UIC-X mista 1a/2a classe tipo ‘64, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:50895afc-b9e8-5532-b5da-b80da059f262",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "Uz 1097"
+      },
+      {
+        "id": "trn:rolling-stock:a11815bb-a912-54d0-8271-f3a27d06797b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "50 83 20-08 002-3 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:0364903b-f481-5c17-bed7-0ef7e4a5f117",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "51 83 31-80 022-8 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

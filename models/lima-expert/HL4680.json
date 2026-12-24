@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL4680",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL4680",
+    "description": {
+      "it": "SBB RABe 503 018 2a serie livrea “München - Zürich”, marcatura CH-SBB, set 3 elementi intermedi (carrozza 2 1a classe + carrozza 3 1a classe/ristorante con pantografo + carrozza 6 2a classe con pantografo)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:272eaf36-80fd-571a-b051-dd1e82a8d136",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 7 503 018-5"
+      },
+      {
+        "id": "trn:rolling-stock:4259e0f1-a151-548b-8ad2-89e92d5c040c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 6 503 018-7"
+      },
+      {
+        "id": "trn:rolling-stock:f060548b-20c2-5570-8d10-a61f900fd05f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 3 503 018-4"
+      }
+    ]
+  }
+}

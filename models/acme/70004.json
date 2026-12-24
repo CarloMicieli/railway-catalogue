@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70004",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70004",
+    "description": {
+      "it": "TEE Lemano livrea rosso/beige, confezione con libro monografia"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aa4524ba-c1a5-5801-873e-ca20298d1050",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 448",
+        "roadNumber": "ALn 448 203"
+      },
+      {
+        "id": "trn:rolling-stock:c0accb45-1a70-564a-925d-ed57d150cd53",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 442",
+        "roadNumber": "ALn 442 203"
+      }
+    ]
+  }
+}

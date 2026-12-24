@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5868",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5868",
+    "description": {
+      "it": "Cisterna FS “Montedison”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b92686a7-98b1-572f-b2e6-070d925e59c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "44 83 782 9 002-8 Uas",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

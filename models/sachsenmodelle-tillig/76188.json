@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle-tillig",
+    "name": "Sachsenmodelle/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle-tillig:76188",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle-tillig",
+    "productCode": "76188",
+    "description": {
+      "it": "Cisterna a 2 assi con garitta, trasporto acque reflue"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37c3093b-c53f-5991-b3f9-46acda28168a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "40 83 730 4 710-4 VZk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

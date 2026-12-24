@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:309526",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "309526",
+    "description": {
+      "it": "MDVE rosso/grigio fascia arancio, 1a classe, logo XMPR (anche art. 309527)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:944e9032-0631-5dbe-ab78-e2091ebbaa23",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 11-78 149-8 nA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90272",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90272",
+    "description": {
+      "it": "Set Eurocity “Monteverdi” Basel SBB - Venezia S. L., UIC-Z1 1a classe livrea bigrigio + UIC-Z1 2a classe livrea bigrigio + UIC-Z1 2a classe livrea Bandiera + UIC-Z Eurofima 1a classe livrea C1 arancio fascia grigia, logo FS inclinato + 2 UIC-Z Eurofima 2a classe livrea C1 arancio fascia grigia, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e47a4d52-d46e-59e9-a864-c1aa46a82c66",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1"
+      },
+      {
+        "id": "trn:rolling-stock:1c20f8e7-b871-51e8-a136-d72185c7a60b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1"
+      },
+      {
+        "id": "trn:rolling-stock:93c58d09-f3ae-5630-8df6-3c0ff9e5fd5b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1"
+      },
+      {
+        "id": "trn:rolling-stock:1a0199dd-b121-5758-b0d3-8585e2016f4b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1"
+      },
+      {
+        "id": "trn:rolling-stock:0214d5d3-50d4-5e0f-8051-d235b9a6e99d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1"
+      },
+      {
+        "id": "trn:rolling-stock:f136652a-8c64-5ff1-a48c-d24bf1e15b97",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1"
+      }
+    ]
+  }
+}

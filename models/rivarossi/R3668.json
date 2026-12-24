@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3668",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3668",
+    "description": {
+      "it": "XMPR Treno Notte senza scritta Class, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:573283e3-ee4c-5690-a7a9-a97d46ea9c46",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-71 806-3",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

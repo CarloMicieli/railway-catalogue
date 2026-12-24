@@ -1,0 +1,69 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:75973",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "75973",
+    "description": {
+      "it": "Set display 6 carri tipo Eanos delle FS, logo XMPR bianco, marcatura I-TI, con invecchiamento"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d6008a67-8a92-5c86-bb49-ceb1162a2b23",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 202-0 Eanos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:18333602-f1b5-5447-b8a1-8ae9bea4989c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 167-5 Eanos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:2fa5fe4d-e9f9-55fa-9e0d-bc3e4a5b1594",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 081-8 Eanos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:a2f0ea1f-b0be-59f3-9a83-ffa8d9a5efd8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 111-3 Eanos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:66122885-e142-563a-996f-fea93aed1a68",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 073-5 Eanos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:e509191e-1e61-5944-a9eb-cc54bcf5314f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 6 023-0 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:1622",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "1622",
+    "description": {
+      "it": "Carro Ks con carico di container ‘GRIMALDI GROUP’ FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:edb6529c-a42e-56fa-8934-a6d12b0c2492",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "01 83 330 0 457-2",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

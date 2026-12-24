@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:3046",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "3046",
+    "description": {
+      "it": "Ansaldo"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:afbdbc73-617e-542d-9150-2092270b338e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 880",
+        "roadNumber": "Le 880.014"
+      }
+    ]
+  }
+}

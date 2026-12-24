@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149946",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149946",
+    "description": {
+      "it": "Livrea XMPR, treno n. 7 (159946 Digitale)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1999",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dafd4c0c-8fc9-5ef1-9885-4342d9ea545c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 841",
+        "roadNumber": "ALe 841 013"
+      },
+      {
+        "id": "trn:rolling-stock:d8cec4a3-44df-568d-b560-d043066de591",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 581",
+        "roadNumber": "Le 581 007"
+      },
+      {
+        "id": "trn:rolling-stock:2855fce8-fc79-5db5-ab33-6f87eb8322f1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 761",
+        "roadNumber": "Le 761 007"
+      },
+      {
+        "id": "trn:rolling-stock:f28287d4-09b2-52e2-92dc-8b7207a19da7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 841",
+        "roadNumber": "ALe 841 014"
+      }
+    ]
+  }
+}

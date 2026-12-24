@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4060",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4060",
+    "description": {
+      "it": "Set carrozza MDVE 1a classe + 2 carrozze MDVE 2a classe, livrea MDVE rosso/grigio"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:92780664-79a5-5769-93ae-76898790be87",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 11-78 091-2 nA"
+      },
+      {
+        "id": "trn:rolling-stock:47d195c7-bd7a-518f-862a-db220ff25e82",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 295-7 nB"
+      },
+      {
+        "id": "trn:rolling-stock:30d7e953-a5ed-5257-87db-4df3ffe71a05",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-78 301-3 nB"
+      }
+    ]
+  }
+}

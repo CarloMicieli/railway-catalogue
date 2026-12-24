@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE15231",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE15231",
+    "description": {
+      "it": "Verde/grigio, vetri Triplex, Stone, appoggi trifase, corrimani sul tetto, “Freccia Atesina”"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7ac349aa-26fc-5ef0-ad11-0955e2466148",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 234",
+        "roadNumber": "ETR 234"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:SoSe40-00",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "SoSe40-00",
+    "description": {
+      "it": "Società Veneta (SV Italia) carro tipo L cassone in doghe di legno, livrea verde"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:31828b0c-fc81-5d89-b3cf-6fa6d6789055",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "Mt 5764",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

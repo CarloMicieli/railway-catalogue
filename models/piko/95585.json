@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95585",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95585",
+    "description": {
+      "it": "Carro cisterna FS “BP” verde a carrelli con garitta"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5bd957f3-ca09-5f9b-b405-430408504658",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "Mpz 635 286",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

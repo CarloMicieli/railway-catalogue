@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-12.008",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-12.008",
+    "description": {
+      "it": "Carro LLk tipo 1959 a sponde alte con sopralzo a griglie"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1d076158-e440-5d8c-afaa-7cf5c9be9cd0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "LLk 439900",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95973",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95973",
+    "description": {
+      "it": "Carro cisterna FS “SIT” bianco fascia arancio"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ad4365f5-7359-55f3-85ae-d34bea3e3923",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 781 6 192-5 Zags",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

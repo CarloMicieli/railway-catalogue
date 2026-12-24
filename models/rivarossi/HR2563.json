@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2563",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2563",
+    "description": {
+      "it": "FSF “Freccia Orobica” verde lichene/giallo coloniale, mot. + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5c07e1e5-f6cb-577d-a2da-b68aefad7d13",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 014",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:4dd5a63d-a0b2-578b-81ff-25dd9ae3d83b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 016"
+      }
+    ]
+  }
+}

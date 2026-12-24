@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44695",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44695",
+    "description": {
+      "it": "Postale Uz 1300 livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1991",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:64b39263-605e-5d46-9568-5c1cbcebdeaf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "Uz 1.301"
+      }
+    ]
+  }
+}

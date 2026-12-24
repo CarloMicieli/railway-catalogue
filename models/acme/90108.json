@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90108",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90108",
+    "description": {
+      "it": "Set carro Uai grigio cenere, carrelli Y25 + carro Kgps livrea marrone, con mietitrebbiatrice Claas Lexion 770 e accessori, esclusiva Kieskemper"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f887825d-a682-52f6-a873-7b2ef083c5cf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "82 83 991 5 033-7 Uai",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:f7bc70d7-7b81-5bd9-8a93-af0a41311376",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "21 83 335 8 758-0 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

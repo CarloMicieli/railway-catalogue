@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2057",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2057",
+    "description": {
+      "it": "ALDn 32 con bagagliaio, castano/isabella, respingenti, radiatore laterale"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7ab0cfe5-d3c3-5aa9-8b83-8f80f600e352",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALDn 32",
+        "roadNumber": "ALDn 32 2026"
+      }
+    ]
+  }
+}

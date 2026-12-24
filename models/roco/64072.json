@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64072",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64072",
+    "description": {
+      "it": "Set “Lemano”, TEE salone + ristorante + furgone beige/rosso, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:59b6b0bd-5216-5ae1-b46f-d55616c8469b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 18-90 953-7 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:e89c41c3-23aa-558f-958c-120a95173ff7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 88-90 900-3 WR"
+      },
+      {
+        "id": "trn:rolling-stock:437d2f28-1c7e-5bf9-895b-61b52d73ee45",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 95-90 901-2 D"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55058",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55058",
+    "description": {
+      "it": "Set EC 88 Milano/Monaco, 1a classe GC ex scomparti + 2 Z 2a classe, livrea ESCI bigrigia con fasce rosse"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:48f1bbe1-4884-50d9-98bb-cb9c0cc63283",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 266-3 I-FS A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:48cf5a5d-2a0c-555e-84cc-acc91732054d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 293-5 I-FS B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:b9347dbe-f669-501a-808a-79515ea44351",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 495-6 I-FS B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

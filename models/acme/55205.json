@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55205",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55205",
+    "description": {
+      "it": "Set postale UM 7000 a 2 assi, livrea castano + Corbellini 1951R Bz 38400 2a classe ex mista + Corbellini 1951R Bz 38000 2a classe, livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8668a9d2-d14b-51e4-8eb5-627080d3960f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "UM 7 005"
+      },
+      {
+        "id": "trn:rolling-stock:491921ac-18b1-516a-af9d-9f333b231f5c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38 403"
+      },
+      {
+        "id": "trn:rolling-stock:b8bc7b05-fadd-5768-88de-9ecb23dbf469",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38 002"
+      }
+    ]
+  }
+}

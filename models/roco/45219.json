@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45219",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45219",
+    "description": {
+      "it": "XMPR, due numeri di classe per fiancata, senza pittogrammi fumatori"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1998",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f0cbcf6e-078c-5138-924d-ecd001b43160",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 065-5 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

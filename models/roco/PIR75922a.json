@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:PIR75922a",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "PIR75922a",
+    "description": {
+      "it": "Carro Zagkks FS “Drachen Gas” bianco fascia arancio, I-BTG"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5be5282f-6af3-5bcf-ae80-9f51cd0b6177",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 791 6 231-0 Zagkks",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

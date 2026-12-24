@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:528314",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "528314",
+    "description": {
+      "it": "Carro tipo Eanos logo FS inclinato, con terrazzino frenatore"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:df6ddc4f-8fa9-56aa-886f-cba370401c55",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 7 943-8 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel-safer",
+    "name": "Lineamodel/Safer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel-safer:LMS-F004",
+    "manufacturerId": "trn:manufacturer:lineamodel-safer",
+    "productCode": "LMS-F004",
+    "description": {
+      "it": "Serie 2021-2062, kit non motorizzato, decal 4 numerazioni, vernici Lineamodel"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:87bf4e59-4cc8-53ed-9a2c-22fcb1dcbbdc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D145",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "isDummy": true
+      }
+    ]
+  }
+}

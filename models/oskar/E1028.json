@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:E1028",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "E1028",
+    "description": {
+      "it": "RALn 60 FS folle, costruzione FIAT, castano/isabella"
+    },
+    "scale": "H0m",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:92c27d18-b189-58ac-949f-6e9317be1166",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RALn 60",
+        "roadNumber": "RALn 60.09",
+        "isDummy": true
+      }
+    ]
+  }
+}

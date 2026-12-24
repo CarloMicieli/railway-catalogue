@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL2674",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL2674",
+    "description": {
+      "it": "Set due E464 Trenitalia livrea “Intercity” azzurro/grigio/blu, entrambe motorizzate"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:699e5fcd-0bae-5050-9427-0b5fe486b31a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E464",
+        "roadNumber": "E464.210",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "id": "trn:rolling-stock:a9b8d26f-8d65-55c1-a16f-fbed68375f90",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E464",
+        "roadNumber": "E464.252"
+      }
+    ]
+  }
+}

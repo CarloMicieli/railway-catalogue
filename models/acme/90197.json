@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90197",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90197",
+    "description": {
+      "it": "Set UIC-X ’64 mista 1a/2a cl. + Corbellini ‘51R 2a cl., marcatura FS + Corbellini ‘51R mista 1a/2a cl., marcatura FS, per linea Cadore + bagagliaio/posta a 2 assi DUI 1909 a cassa in legno, marcatura FS, livrea grigio ardesia, escl. Minimondo"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:112be73c-0007-5cf0-be0a-caf24dcab851",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "51 83 31-80 014-5 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:79323567-91e1-5be5-8d22-1fc8f783f734",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38369"
+      },
+      {
+        "id": "trn:rolling-stock:ef37af7c-1344-59a3-a9d0-804dd855bbc9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "ABz 69277"
+      },
+      {
+        "id": "trn:rolling-stock:0c9758f8-8ead-5754-af53-ac128f81527f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "DUI 96411"
+      }
+    ]
+  }
+}

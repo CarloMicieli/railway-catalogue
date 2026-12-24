@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:47434",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "47434",
+    "description": {
+      "it": "Carro tipo Shimms con terrazzino a copertura telescopica FS"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7151f65d-0cb7-5a29-adf3-ef46e9f0c2c5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 466 9 871-7 Shimms",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      }
+    ]
+  }
+}

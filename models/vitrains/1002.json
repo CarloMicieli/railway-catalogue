@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1002",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1002",
+    "description": {
+      "it": "FS Trenitalia, livrea XMPR"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4cf4952b-3d5c-5959-9d3d-f987ea496b4c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD 029 / ALn 501 029"
+      },
+      {
+        "id": "trn:rolling-stock:f41ce2c7-a27d-5f41-8d8e-6531e5ca019b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 220",
+        "roadNumber": "Ln 220 029"
+      },
+      {
+        "id": "trn:rolling-stock:156606af-f79b-5634-9d4e-076508a0f1ca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 502",
+        "roadNumber": "ALn 502 029"
+      }
+    ]
+  }
+}

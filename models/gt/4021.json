@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4021",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4021",
+    "description": {
+      "it": "S.I.F. Siena Monte Antico"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:83872497-afca-5425-8d53-1bf5877bed9f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 101"
+      },
+      {
+        "id": "trn:rolling-stock:5e70b9aa-1275-5773-89c7-c54ef657592b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 86",
+        "roadNumber": "Ln 86 101"
+      }
+    ]
+  }
+}

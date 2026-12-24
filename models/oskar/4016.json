@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4016",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4016",
+    "description": {
+      "it": "Carro pianale FS Rgmms con carico di granito"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:92ab34db-13ed-5def-b946-22ea1cd6adfb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 8 745-3",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

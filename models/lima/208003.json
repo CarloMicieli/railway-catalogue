@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208003",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208003",
+    "description": {
+      "it": "Livrea rossa pubblicitaria KIMBO, dep. Sulmona"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:33c53bd9-04e3-530d-b7b9-7aca86ea6d9d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3313"
+      }
+    ]
+  }
+}

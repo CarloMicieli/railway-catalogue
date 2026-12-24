@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1631",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1631",
+    "description": {
+      "it": "Fanali elettrici, tender 3 assi, ruotino a razze, deposito Roma Trastevere"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:60ff76c3-c34a-5cf6-90d8-918c257a1596",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 625",
+        "roadNumber": "625 075",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

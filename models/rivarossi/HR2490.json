@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2490",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2490",
+    "description": {
+      "it": "Serie 1000, livrea di origine beige/blu/rosso, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f1a9a8cb-2346-5cbb-9896-1c384e3c0089",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1010"
+      },
+      {
+        "id": "trn:rolling-stock:06409b9e-ca4c-593b-8841-a27fe34d9842",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1004"
+      }
+    ]
+  }
+}

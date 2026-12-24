@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2575",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2575",
+    "description": {
+      "it": "ETR 450 treno 14, set 4 elementi, BAC 1a classe (carrozza 1) + 2 intermedie BBPc con pantografo e cucina 2a classe (carrozze 3 + 7) + BAC 2a classe (carrozza 9), livrea bianco/rosso, logo FS Trenitalia verde/rosso, antenne su BAC, SCMT, striscianti piani (HR2576 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:01d1a6bd-405d-516e-9c3d-6b48a2154db8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.027 BAC",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:6512a978-a7e3-59ff-9e2f-4c452204ed58",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.470 BB"
+      },
+      {
+        "id": "trn:rolling-stock:47feb19e-a091-5a43-8db4-e626bd923548",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.468 BB"
+      },
+      {
+        "id": "trn:rolling-stock:bf4fd66e-ee37-57f4-95ce-84e1bf30dab8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.028 BAC"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2003",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2003",
+    "description": {
+      "it": "OM tromba corta, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f6fb5f49-2abe-571a-bb47-b7e822d4e974",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3286"
+      },
+      {
+        "id": "trn:rolling-stock:c34844cf-1dad-5ca8-b35f-9122e44c2070",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3337"
+      }
+    ]
+  }
+}

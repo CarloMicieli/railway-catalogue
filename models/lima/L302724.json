@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:L302724",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "L302724",
+    "description": {
+      "it": "Carro cisterna a due assi tipo Ze GTS grigio chiaro"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d62891f3-6751-571d-a386-517e24979465",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 718 0 422-6 Ze",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

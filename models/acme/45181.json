@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45181",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45181",
+    "description": {
+      "it": "Set di tre carri merci FS Tipo Em con fondo di carico in metallo per carichi vari, uno con volantino freno"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bb39b1e4-db21-580e-9ecf-d41fe7604ae1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 520 0 199-2 Em",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:f4e9262d-2c6c-5af7-978a-594d06973e99",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 520 0 218-0 Em",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:7eb96c83-cb48-54d9-8aaa-0113ce7ce425",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 527 0 001-5 Em",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40005",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40005",
+    "description": {
+      "it": "Set 2 carri cisterna BUTANGAS, livrea gialla, telaio nero, carrelli ORE"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:16477fc1-44d1-5df0-ba85-7a84d012a0b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "Mbpz 500 341",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:caee57dd-891e-54e3-a7e1-0b75ac5b73e4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "Mbpz 500 342",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51002",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51002",
+    "description": {
+      "it": "CIWL blu fasce gialle, gestione FS, carenature di origine, mantici a soffietto"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:373a6728-6fdb-58aa-a59d-4d8f7eca5bfe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4606",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

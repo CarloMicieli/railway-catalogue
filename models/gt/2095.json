@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2095",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2095",
+    "description": {
+      "it": "Motrice + rimorchiata"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a04a7149-e5fb-5d7c-ac9f-2d3047ab8330",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 004"
+      },
+      {
+        "id": "trn:rolling-stock:cab0117d-1374-5c15-ba28-dedbdb8ffb80",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 600",
+        "roadNumber": "Le 600 003"
+      }
+    ]
+  }
+}

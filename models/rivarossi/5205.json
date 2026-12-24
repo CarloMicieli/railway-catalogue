@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:5205",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "5205",
+    "description": {
+      "it": "Livrea verde, corrimani e fasce gialle, motorizzata + 2 folli, serie Galletto"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:839cffda-4eb8-5ee9-8521-439f84ccb94a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E321",
+        "roadNumber": "E321 203",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      },
+      {
+        "id": "trn:rolling-stock:dfe53462-9b90-5cc8-a7fa-5e6b7fa84b90",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E322",
+        "roadNumber": "E322 206"
+      },
+      {
+        "id": "trn:rolling-stock:97edde8a-ba29-5f34-8406-cb4c36cca4b6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E322",
+        "roadNumber": "E322 203"
+      }
+    ]
+  }
+}

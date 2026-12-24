@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:timishoara",
+    "name": "Timishoara"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:timishoara:709",
+    "manufacturerId": "trn:manufacturer:timishoara",
+    "productCode": "709",
+    "description": {
+      "it": "Livrea verde fasce gialle, nuovi dettagli in fotoincisione"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:50fc64a0-31ee-58cc-9720-b349cf92145c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D143",
+        "roadNumber": "D143 3001",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

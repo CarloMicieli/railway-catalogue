@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L136110CLF",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L136110CLF",
+    "description": {
+      "it": "Rincalzatrice delle CLF Costruzioni Linee Ferroviarie (Spectrum/Bachmann BCS16947CLF)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e5206704-86ec-557b-b01a-59e38b2a03a8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RINCALZATRICI",
+        "roadNumber": "C 333"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46366.1",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46366.1",
+    "description": {
+      "it": "Carro Sdkmmss FS con 2 casse mobili Panalpina"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4152e948-bf45-5ee4-ba20-5a960a477430",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 458 9 271-6",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

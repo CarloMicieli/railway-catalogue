@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3232",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3232",
+    "description": {
+      "it": "MDVC beige/arancio/viola 1a/2a cl., fascia viola piccola, logo FS inclinato, illum. int."
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2bd1a85c-ac03-5621-b6a3-9369c0cba9ff",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 31-79 085-9 nAB"
+      }
+    ]
+  }
+}

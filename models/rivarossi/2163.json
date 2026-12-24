@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:2163",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "2163",
+    "description": {
+      "it": "Carro tramoggia Uagpps Ausiliare scritte piccole"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1997",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2b7b8774-21ad-5243-9483-423906db34ad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 322-3 Uaggps",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

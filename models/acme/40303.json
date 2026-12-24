@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40303",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40303",
+    "description": {
+      "it": "Riscaldo Vrz in livrea grigio ardesia, marcatura UIC, res. Alessandria"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d52f273-9cb9-5a9b-a1af-1448b9c8ff56",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "CARRI RISCALDO / GENERATORI",
+        "roadNumber": "60 83 99-25 988-6 Vr"
+      }
+    ]
+  }
+}

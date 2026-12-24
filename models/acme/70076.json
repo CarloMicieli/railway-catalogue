@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70076",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70076",
+    "description": {
+      "it": "Set 2 UIC-X ’70 2a classe grigio ardesia con filetto rosso “alta velocità”, 180 km/h, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f0c8a779-550b-5390-8806-62e0795917c5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 532-9 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:f382925d-ea63-55c0-b7ca-157969a7acf6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 559-2 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

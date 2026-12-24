@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50361",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50361",
+    "description": {
+      "it": "Bagagliaio postale DUz 95000 castano, carrelli tipo 31"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:becefca5-c0ad-5453-8ab2-c4a49a41594f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DUz 95008",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

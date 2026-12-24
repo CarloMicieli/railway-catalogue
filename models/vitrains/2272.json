@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2272",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2272",
+    "description": {
+      "it": "XMPR Trenitalia, captatori SSC, condizionatori su cabine (2772 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:97664835-9a3e-59c1-b1c7-6e67a0159979",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1812",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:28301",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "28301",
+    "description": {
+      "it": "Set 2 carri di servizio Treno Soccorso, Vud ex E + Vs ex F a doghe, livrea gialla fasce blu"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3b8cea7b-7bd8-5574-9cc1-e2fb536b6bf1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "40 83 951 2 202-6 Vud",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:9388f58c-6bd2-57fe-8c9d-ed7ae6e885cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "Vs 40 83 941 1 062-6",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

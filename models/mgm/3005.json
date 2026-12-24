@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:mgm",
+    "name": "MGM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:mgm:3005",
+    "manufacturerId": "trn:manufacturer:mgm",
+    "productCode": "3005",
+    "description": {
+      "it": "Carro refrigerante tipo Hg, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:57f43e1f-ae46-55da-b696-b1a0e42d4f17",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 813 1 857-4 Ims",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

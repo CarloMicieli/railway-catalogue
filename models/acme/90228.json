@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90228",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90228",
+    "description": {
+      "it": "Set carri scudo per traghettamento, bagagliaio Tipo 1931 grigio ardesia, logo FS inclinato + pianale Vud ex P rosso vagone + pianale VKklmm ex P grigio cenere, esclusiva Model Center"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6e97cdd5-789e-52f7-a451-83c5fa706e1a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "50 83 93-08 009-8 DIm",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:3fc4bad3-c5c8-53f7-b341-8b6c5c497ff8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "40 83 940 2 985-2 Vud",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:bd712196-1214-5819-8ccb-33acc7defb3b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "30 83 316 1 604-2 VKklmm",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

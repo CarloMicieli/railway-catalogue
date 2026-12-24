@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44933",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44933",
+    "description": {
+      "it": "DR Deutsche Reichsbahn, 2a classe livrea verde, ex serie 30000 FS"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d5797c4-f34e-5e8e-a5fb-6672ead4c630",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "B4üp 203-203"
+      }
+    ]
+  }
+}

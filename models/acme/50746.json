@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50746",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50746",
+    "description": {
+      "it": "Rosso fegato/grigio beige, senza carenature centrali, scalette carenate, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bbac5809-47f1-54f0-93a1-9d85f367b480",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-70 080-8 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

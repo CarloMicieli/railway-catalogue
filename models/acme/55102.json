@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55102",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55102",
+    "description": {
+      "it": "Set “Treno pellegrini”, 2 carrozze BM barellate livrea bianca fasce blu/azzurro, logo televisore + bagagliaio tipo ’75 rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:438143d4-5f04-516e-ab72-0bda5d7d167d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 80-80 005-3 BM"
+      },
+      {
+        "id": "trn:rolling-stock:7c52ab4d-9327-5890-9a5d-aeb62a6ceeca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 80-80 007-9 BM"
+      },
+      {
+        "id": "trn:rolling-stock:29912e56-9450-503c-98ec-be41c78affdd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 95-70 046-2 D"
+      }
+    ]
+  }
+}

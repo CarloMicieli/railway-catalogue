@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40434",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40434",
+    "description": {
+      "it": "GTS livrea nera, CZ-GTSL, con container 45’ Codognotto"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eab55615-6d7c-5dc1-90f1-b3b2a5d0bc58",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "33 54 4575 560-6 S nss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

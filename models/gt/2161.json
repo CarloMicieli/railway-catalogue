@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2161",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2161",
+    "description": {
+      "it": "Castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:803564ec-a428-54b7-9e10-2cc584c26397",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E624",
+        "roadNumber": "E 624 011 (018)"
+      }
+    ]
+  }
+}

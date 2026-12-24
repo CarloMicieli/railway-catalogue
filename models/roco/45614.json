@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:45614",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "45614",
+    "description": {
+      "it": "TEN blu fascia bianca logo TV tetto bianco scritta Trans Euro Nacht ex DB"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e2432ac2-487b-5e7a-b5c4-024664ea0923",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4605 / 71 83 71-80 752-7",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

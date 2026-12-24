@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:97022",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "97022",
+    "description": {
+      "it": "Vettura Alloggio Dormitorio a 2 assi per treni cantiere, livrea gialla, ex DR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:84390fcf-4c26-5f85-bf23-52269cd735c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "R.L.F. 02 VAD"
+      }
+    ]
+  }
+}

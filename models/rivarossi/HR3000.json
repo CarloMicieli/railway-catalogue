@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR3000",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR3000",
+    "description": {
+      "it": "ETR 450 treno 4, set 2 carrozze intermedie, BB + BBc con cucina, livrea di origine bianco/rosso, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e31950e9-9772-5d68-94f2-153ecb8eeaf2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.208 BB"
+      },
+      {
+        "id": "trn:rolling-stock:ff5f5a7d-cfa2-5a88-a9a5-df472949d9fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.255 BBc"
+      }
+    ]
+  }
+}

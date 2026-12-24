@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4001.1VS5",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4001.1VS5",
+    "description": {
+      "it": "Carro pianale FS Rgmms con carico di lamiere in acciaio ossidato"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c73fbf4d-df87-57e6-96a7-8dc08f588e90",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 9 743-1",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

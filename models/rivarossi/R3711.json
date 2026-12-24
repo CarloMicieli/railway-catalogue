@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3711",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3711",
+    "description": {
+      "it": "Convoglio n. 27 carrozze 3-7 (rimorchiata 1a classe disabili, rimorchiata 2a classe), bianco/rosso, logo XMPR FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1461591b-6224-5697-973c-0dd29b7e1175",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.507 RH"
+      },
+      {
+        "id": "trn:rolling-stock:29a429f4-5fa8-5b3e-8159-806701371acd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.307 RA"
+      }
+    ]
+  }
+}

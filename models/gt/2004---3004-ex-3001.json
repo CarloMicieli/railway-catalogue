@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2004---3004-ex-3001",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2004---3004-ex-3001",
+    "description": {
+      "it": "I serie"
+    },
+    "scale": "H0",
+    "epoch": "II/III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d98ea5a1-e369-5480-9553-0e23d5c2b2f0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2010"
+      }
+    ]
+  }
+}

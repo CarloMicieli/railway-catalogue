@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:37401",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "37401",
+    "description": {
+      "it": "Cisterna Zags SIT, bianca fascia arancio, parasole, testate normali"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2f32eb64-6583-5dd6-b495-f5930dcac3a0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 781 6 332-7 Zags",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

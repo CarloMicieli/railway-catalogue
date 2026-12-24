@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:5000",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "5000",
+    "description": {
+      "it": "Prima serie"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f6cb2033-89c6-5807-a464-9857890077af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3507"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1702",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1702",
+    "description": {
+      "it": "FS Trenitalia, livrea XMPR, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1290d9c1-0678-55c0-84c4-03e1b872b8ef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD 029 / ALn 501 029",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:d99d8107-7551-5b5b-ab29-b7228b0cadb2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 220",
+        "roadNumber": "Ln 220 029"
+      },
+      {
+        "id": "trn:rolling-stock:21441288-304b-5652-8de9-a5e6c4f641ee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 502",
+        "roadNumber": "ALn 502 029"
+      }
+    ]
+  }
+}

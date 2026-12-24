@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2070",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2070",
+    "description": {
+      "it": "Set ALe 540 3a serie (motorizzata) senza modanature + ALe 540 1a serie (folle), fanali moderni, DTR Friuli Venezia Giulia"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:be0f225d-211a-5fce-86bc-8e17575812b5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 030"
+      },
+      {
+        "id": "trn:rolling-stock:d286645a-28c8-5222-bd94-0d5c12d745d9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 540",
+        "roadNumber": "ALe 540 010"
+      }
+    ]
+  }
+}

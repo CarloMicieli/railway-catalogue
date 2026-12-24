@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:level",
+    "name": "LEVEL"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:level:LE15221",
+    "manufacturerId": "trn:manufacturer:level",
+    "productCode": "LE15221",
+    "description": {
+      "it": "Verde/grigio, vetri Triplex, carrozza 3 con servizi, corrimani sul tetto di origine, “Rialto”"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1c273258-f713-5134-bb73-66dca09109ae",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 226",
+        "roadNumber": "ETR 226"
+      }
+    ]
+  }
+}

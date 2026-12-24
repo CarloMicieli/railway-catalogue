@@ -1,0 +1,52 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70035",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70035",
+    "description": {
+      "it": "Set “Rapido d’Italia”, due ALe 601 1a serie (motorizzata + folle), vetri Triplex + Le 780 1a serie, vetri Triplex + Le 700 1a serie, vetri di origine (79035 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9fb8d7b4-5c9d-5269-ba68-718cfca44eae",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 001",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:d8bd2ca9-3584-5fc9-b1fa-760c17b3a367",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 780",
+        "roadNumber": "Le 780 012"
+      },
+      {
+        "id": "trn:rolling-stock:36913911-9680-512b-a918-b147bc6b9779",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 700",
+        "roadNumber": "Le 700 006"
+      },
+      {
+        "id": "trn:rolling-stock:35bf871a-acb0-5cff-a041-3b700ce71315",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 012"
+      }
+    ]
+  }
+}

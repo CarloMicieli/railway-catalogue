@@ -1,0 +1,54 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55142",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55142",
+    "description": {
+      "it": "Set 4 carrozze IC270, 1a classe ex Gran Confort ’70 scomparti + BHR 2a classe/disabili ex WR83 + 2 carrozze 2a classe Tipo Z1, livrea XMPR fascia bianca, senza pannello a LED"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:83e6f974-9f3d-5dba-86d0-d1a738ee52fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 506-2 I-TI A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:06274ee7-e86d-573a-8d18-d88938101e58",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 85-90 200-1 I-TI BHR"
+      },
+      {
+        "id": "trn:rolling-stock:30376aad-cb87-5099-9f3d-d89f2d360814",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 837-9 I-TI B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:7fe7c495-d3c8-5e89-a984-1aed72669ca3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 852-8 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

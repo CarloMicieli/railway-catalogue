@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L238106",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L238106",
+    "description": {
+      "it": "Draisina FS MATISA con gru"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:67066d08-348d-55c2-8608-97be326ac80a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DRAISINE",
+        "roadNumber": "VM 170 S"
+      }
+    ]
+  }
+}

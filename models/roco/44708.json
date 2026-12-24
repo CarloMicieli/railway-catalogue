@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44708",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44708",
+    "description": {
+      "it": "Verde vagone, prima classe"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1988",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ddd15cd2-c0b8-5775-a303-4090e0c9d419",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "AIcrz 10.096"
+      }
+    ]
+  }
+}

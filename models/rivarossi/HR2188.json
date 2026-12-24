@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2188",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2188",
+    "description": {
+      "it": "Livrea originale blu/beige/rosso, vetri curvi, marmitte, motrice + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:402a4079-d139-57b7-bc09-5ad6baebdf9d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1219"
+      },
+      {
+        "id": "trn:rolling-stock:b78afe46-0289-5b84-b6c7-30d97fe8f4bc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1231"
+      }
+    ]
+  }
+}

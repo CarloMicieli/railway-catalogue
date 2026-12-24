@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:16947",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "16947",
+    "description": {
+      "it": "Rincalzatrice FS \"Matisa\", logo FS RFI, Spectrum/Bachmann/DOC Models"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b7eab85e-4c5e-5a66-9404-b17a58b46ea4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RINCALZATRICI"
+      }
+    ]
+  }
+}

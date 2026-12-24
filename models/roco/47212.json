@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:47212",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "47212",
+    "description": {
+      "it": "Carro tipo Eaos, logo FS XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aa994f43-2da5-5e2e-9a7b-8e1c1b7368fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "11 83 530 0 009-4 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

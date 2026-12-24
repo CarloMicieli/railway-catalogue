@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle-tillig",
+    "name": "Sachsenmodelle/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle-tillig:16213",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle-tillig",
+    "productCode": "16213",
+    "description": {
+      "it": "Cisterna a 2 assi Trasporto Acqua Potabile"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a38cfcbd-6c4f-5ec4-850c-16db7393ae81",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "30 83 711 2 410-5 Vuhk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

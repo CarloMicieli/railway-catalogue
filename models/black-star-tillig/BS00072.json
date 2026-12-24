@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star-tillig",
+    "name": "Black Star/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star-tillig:BS00072",
+    "manufacturerId": "trn:manufacturer:black-star-tillig",
+    "productCode": "BS00072",
+    "description": {
+      "it": "Set 2 carri Mp Consorzio Utenti Nafta, trasp. nafta e benzina, graritta Ansaldo, livrea alluminio fascia verde, telaio nero"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ebdfb6e1-3333-5653-a22a-9abe5e0f4033",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mp 973.022",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:25cc7842-1670-5a9a-82a9-e209ee3d829f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mp 973.023",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

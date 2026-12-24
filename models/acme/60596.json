@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:60596",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "60596",
+    "description": {
+      "it": "MDVC beige/arancio/viola tetto grigio scuro, portelloni AT bassi (69596 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cd9aa8fd-2eb0-5dd8-ac48-04f66f699681",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 050",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

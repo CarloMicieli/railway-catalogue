@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2081-3081",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2081-3081",
+    "description": {
+      "it": "Livrea verde/grigio, prese aria e scappamento originari, finestrini Klein"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5e173138-cb05-5a57-825b-e91e157681bd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 873",
+        "roadNumber": "ALn 873 3501"
+      }
+    ]
+  }
+}

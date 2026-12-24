@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40452",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40452",
+    "description": {
+      "it": "DDm 1a serie, ponti mobili bloccati, grigio ardesia, carrelli 24, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bcf38e85-4f26-552e-919a-7d1983ea517c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DDm Trasporto auto al seguito"
+      }
+    ]
+  }
+}

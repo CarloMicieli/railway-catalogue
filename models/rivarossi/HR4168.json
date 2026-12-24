@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4168",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4168",
+    "description": {
+      "it": "XMPR, banda bianca obliqua, logo FS Trenitalia verde/rosso, 1a serie"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:60a66a17-d502-59d1-a95a-6f0c1e6656cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 421-0 I-FS B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

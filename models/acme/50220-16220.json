@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50220-16220",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50220-16220",
+    "description": {
+      "it": "Grigio ardesia, 1a classe, marcatura UIC, carrelli tipo 27"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:feacf8ca-2e5a-5ee8-be0c-31713a38c491",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 18-38 040-1 Az",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

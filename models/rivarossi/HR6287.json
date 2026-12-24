@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6287",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6287",
+    "description": {
+      "it": "Set 2 carri pianale Rgs FS con stanti, pannelli neri, con carico di barre metalliche"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7a4bb53e-e98c-5057-b6b9-8a00f2c02934",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 9 256-5 Rgs",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:483ca202-3134-58a7-91ce-6a54d1a841a3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 7 835-2 Rgs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

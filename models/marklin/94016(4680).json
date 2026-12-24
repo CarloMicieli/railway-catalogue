@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:94016(4680)",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "94016(4680)",
+    "description": {
+      "it": "Carro refrigerante tipo Ifms a 2 assi con garitta, scritte WÜRHER"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "1994",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:93f474b6-c4fa-56d3-a57f-073787a75ba0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Ifms 804 5 676",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149940",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149940",
+    "description": {
+      "it": "Convoglio n. 3 carrozze 4-5-6 (ristorante, intermedia 2a classe con reostati, intermedia 2a classe senza reostati comparto disabili), livrea bianco/blu"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a1951c5c-4568-5ed4-9191-af50ab589526",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.403 RB"
+      },
+      {
+        "id": "trn:rolling-stock:70024683-6be1-5fcd-a5e5-3b8aefb2a5e5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.255 BB"
+      },
+      {
+        "id": "trn:rolling-stock:a6f5de14-4548-5670-86ea-6a2deb8a624a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.103 BAH"
+      }
+    ]
+  }
+}

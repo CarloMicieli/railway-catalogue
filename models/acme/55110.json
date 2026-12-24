@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55110",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55110",
+    "description": {
+      "it": "Set 2 carrozze “Giubileo” 160 km/h, 2a classe, porte a battente, finestrini fissi, tetto cannellato + tetto liscio, XMPR PAX blu/bianco/verde, logo FS Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a6c9c443-96aa-5211-99a7-ba926efaa967",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X ricostruite",
+        "roadNumber": "61 83 22-72 840-2 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:421a527f-9739-50d3-b66c-fdf92ccc8936",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X ricostruite",
+        "roadNumber": "61 83 22-72 903-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

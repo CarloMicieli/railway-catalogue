@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55167",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55167",
+    "description": {
+      "it": "Set intermedia 2a classe + intermedia mista 1a/2a classe, livrea grigio ardesia, porte grigie incassate, carrelli 24au, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3e99b015-9193-55af-8137-12a3f3321778",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-38 001-7 nBz"
+      },
+      {
+        "id": "trn:rolling-stock:0b6f966b-d7e8-523b-8fa0-f14a7cdcf1a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 32-38 016-3 nABz"
+      }
+    ]
+  }
+}

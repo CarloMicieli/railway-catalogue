@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3035",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3035",
+    "description": {
+      "it": "Carrozza 2 piani intermedia livrea XMPR tetto grigio mista 1a/2a classe"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8d4407c6-b652-51e1-ba10-93b9a7b7d3c2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 36-39 063-0 nB"
+      }
+    ]
+  }
+}

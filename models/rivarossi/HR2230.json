@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2230",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2230",
+    "description": {
+      "it": "Convoglio n. 38 carrozze 1-2-7-9 (pilota 1a classe, intermedia 1a classe con reostati, intermedia 2a classe senza reostati, pilota 2a classe), livrea di origine bianco/rosso, logo FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2f29a3ed-fe64-575e-8770-86b43b1589d3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.008 BAC"
+      },
+      {
+        "id": "trn:rolling-stock:22704384-e5a3-5a01-965d-3983bc026df0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.208 BB"
+      },
+      {
+        "id": "trn:rolling-stock:477a7186-e40c-5e88-ad74-164c3415a414",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.308 RA"
+      },
+      {
+        "id": "trn:rolling-stock:17abc541-2c70-5901-860f-bd1a08a999ce",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.058 BAC"
+      }
+    ]
+  }
+}

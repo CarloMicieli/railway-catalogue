@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:5019",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "5019",
+    "description": {
+      "it": "Livrea XMPR, carrelli 27, modificato per ALn 668"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:04f1f4d3-1e55-5047-8a71-88feee981e3a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 664",
+        "roadNumber": "Ln 664 3528"
+      }
+    ]
+  }
+}

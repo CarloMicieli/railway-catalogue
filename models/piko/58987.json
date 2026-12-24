@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58987",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58987",
+    "description": {
+      "it": "Cisterna trasporto gas “Pibigas” livrea bianca fascia verde"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fac28daf-678b-5ddd-9ab6-fa288e1b8443",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "Mbpz 500 161",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

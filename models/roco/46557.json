@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46557",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46557",
+    "description": {
+      "it": "Carro interfrigo “MIGROS Express”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f25b8271-b4a4-5d4a-ad3e-e4c04eb8d062",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 827 5 119-6",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95975-2",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95975-2",
+    "description": {
+      "it": "Carro Vud di servizio, appoggio carro gru Milano Sm., livrea gialla fasce blu"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4d5187c9-9505-54ca-ab8d-8f5850a32c57",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "40 83 951 2 208-3 Vud",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

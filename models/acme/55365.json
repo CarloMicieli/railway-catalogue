@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55365",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55365",
+    "description": {
+      "it": "Set cuccetta UIC-X 1975 2a classe + UIC-X 1968 2a classe, carrelli 24au, predellini ribaltabili, livrea XMPR con logo Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:10a97fac-844b-5ffd-9267-ddd2f733f7f0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 291-7 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:9db38bb2-8b58-5353-8c81-76cfd8d663b8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 50-70 999-5 Bc"
+      }
+    ]
+  }
+}

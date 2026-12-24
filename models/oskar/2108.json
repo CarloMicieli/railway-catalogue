@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2108",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2108",
+    "description": {
+      "it": "ALe 781, castano/isabella, fanali moderni, pittogrammi, tromba lunga, dep. Bologna"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:46d1c953-8b0e-5535-a654-a4082770e824",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 781",
+        "roadNumber": "ALe 781 001"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208377LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208377LK",
+    "description": {
+      "it": "Livrea blu/beige/rosso, marmitte, vetri curvi, dep. Treviso, motrice + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:33f59f5d-91ea-565d-9e1c-d8c24c9e48a4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1223"
+      },
+      {
+        "id": "trn:rolling-stock:3aa5b64a-33a8-5c84-a87e-674052632b43",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1236"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50042",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50042",
+    "description": {
+      "it": "Prima classe, livrea castano, logo FS televisore, servizio internazionale"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:446a5fa9-e269-5098-9b9d-bf2ba0364aca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo UIC-Y",
+        "roadNumber": "51 83 19-40 402-7 Az",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

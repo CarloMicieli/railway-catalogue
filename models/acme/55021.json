@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55021",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55021",
+    "description": {
+      "it": "EN “Palatino”, 2 cuccette X tipo ’70 carrelli MD + ristorante, livrea Artesia bianco/viola/giallo"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:97050750-60df-5a5e-803b-ee200849e194",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 815-1 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:dd1453d5-582d-5502-a28a-12004e5f78f3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 804-5 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:fa6f9625-0368-570f-88dc-a87c76e802da",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 88-90 169-5 WR"
+      }
+    ]
+  }
+}

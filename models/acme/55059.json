@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55059",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55059",
+    "description": {
+      "it": "Set “Diretto 479” Venezia-Bologna-Roma, 3 carrozze Tipo ’31 livrea verde vagone, Az 11000 1a classe + Bz 21000 2a classe + Cz 31000 3a classe"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2f01b700-a9a3-5eb3-b1b1-c99497050ee7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘31",
+        "roadNumber": "Az 11.003"
+      },
+      {
+        "id": "trn:rolling-stock:3d74756f-3baf-5ed7-97a7-630c9bdaf213",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘31",
+        "roadNumber": "Bz 21.039"
+      },
+      {
+        "id": "trn:rolling-stock:011c35b8-db67-5e96-a9a7-0df43e183eca",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘31",
+        "roadNumber": "Cz 31.022"
+      }
+    ]
+  }
+}

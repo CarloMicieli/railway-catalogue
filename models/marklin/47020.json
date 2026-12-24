@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:marklin",
+    "name": "Märklin"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:marklin:47020",
+    "manufacturerId": "trn:manufacturer:marklin",
+    "productCode": "47020",
+    "description": {
+      "it": "Rgs con stanti, elicottero militare Bell-Augusta Aeronautica Militare, 4MFOR"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "AC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:36657247-202a-510b-b085-77445a5e6a63",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 7 791-3 Rgs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

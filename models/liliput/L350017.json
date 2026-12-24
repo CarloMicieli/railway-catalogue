@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L350017",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L350017",
+    "description": {
+      "it": "Set tre carrozze FS livrea verde ex svizzere"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c684ced7-1d15-5852-996b-e989e3fee574",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "Cf 42.009"
+      },
+      {
+        "id": "trn:rolling-stock:531bd452-8f9f-5f75-be27-f1e16125718f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "ABT 59.832"
+      },
+      {
+        "id": "trn:rolling-stock:ba2f23b2-0d48-5919-844a-53b74e373e8a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "DUIy 97.008"
+      }
+    ]
+  }
+}

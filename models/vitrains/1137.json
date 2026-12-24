@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1137",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1137",
+    "description": {
+      "it": "Grigio azzurro/beige/rosso, ALn + rimorchiata Ln 882 (1737 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1003a48f-cae4-581b-9599-8eb25002be65",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1505",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:6fe02d7a-b0bb-55e8-a2ea-5c0aee29f250",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 882",
+        "roadNumber": "Ln 882 1508"
+      }
+    ]
+  }
+}

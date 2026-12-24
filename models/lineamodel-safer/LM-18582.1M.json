@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel-safer",
+    "name": "Lineamodel/Safer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel-safer:LM-18582.1M",
+    "manufacturerId": "trn:manufacturer:lineamodel-safer",
+    "productCode": "LM-18582.1M",
+    "description": {
+      "it": "Kit ALe 582 + Le 562 livrea MDVE + kit Faulhaber LM 19582M"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:86fec863-18da-5f68-ab67-1edc06602357",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 582",
+        "roadNumber": "ALe 582 068"
+      },
+      {
+        "id": "trn:rolling-stock:48887721-fd49-540d-a088-0ff1f07f0e41",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 562",
+        "roadNumber": "Le 562 024"
+      }
+    ]
+  }
+}

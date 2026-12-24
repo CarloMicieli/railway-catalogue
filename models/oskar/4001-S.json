@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4001-S",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4001-S",
+    "description": {
+      "it": "Carro pianale FS Rgmms, serie speciale Trenogheno"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c1b740a6-1158-55e7-a38b-cfb60401d621",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 9 703-5",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

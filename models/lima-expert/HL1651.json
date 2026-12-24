@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL1651",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL1651",
+    "description": {
+      "it": "SBB treno 13, livrea ex Cisalpino grigio fascia blu, set 4 elementi (carrozza 1 di testa 1a classe motorizzata + carrozze 4 e 5 2a classe con pantografi + carrozza 7 di coda 2a classe folle)"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c4e8545d-5ff0-5cf5-8c61-1c3fe118d999",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 113-8"
+      },
+      {
+        "id": "trn:rolling-stock:641d5ece-50c8-5d86-9400-59f8f915f29f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 413-2"
+      },
+      {
+        "id": "trn:rolling-stock:006f387c-1b82-5143-b2b6-5152e6cb2470",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 513-9"
+      },
+      {
+        "id": "trn:rolling-stock:40b5276a-84a8-5a5e-ae64-b3b6bab2e8f1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 713-5"
+      }
+    ]
+  }
+}

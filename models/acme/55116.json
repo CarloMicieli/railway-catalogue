@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55116",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55116",
+    "description": {
+      "it": "Set cuccetta mista 1a/2a classe + cuccetta 2a classe Tipo ’59T risanate, livrea XMPR, logo FS Trenitalia, finestrini ritirate di origine"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2387f003-1d6c-5579-9a6d-08ead409d5c5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "50 83 44-78 118-4 AcBc"
+      },
+      {
+        "id": "trn:rolling-stock:77370606-c64b-58de-b0ab-4163ea389e5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 59-70 180-3 Bc"
+      }
+    ]
+  }
+}

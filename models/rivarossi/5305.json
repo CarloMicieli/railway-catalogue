@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:5305",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "5305",
+    "description": {
+      "it": "Serie Galletto, livrea bianca fascia rossa, 2 elementi"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:35c219f0-1db3-5f37-b022-7f9d57ac36b7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ATR 410",
+        "roadNumber": "ATR410"
+      }
+    ]
+  }
+}

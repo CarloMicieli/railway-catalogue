@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50380",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50380",
+    "description": {
+      "it": "Bz 21000 seconda classe, livrea verde vagone"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:26e3e97e-f68f-5801-84b3-a0a90fc7efb8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘31",
+        "roadNumber": "Bz 21 030"
+      }
+    ]
+  }
+}

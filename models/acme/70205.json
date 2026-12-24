@@ -1,0 +1,76 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70205",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70205",
+    "description": {
+      "it": "Set Frecciarossa 1000 “Milano-Parigi”, treno 48, livrea “Il piacere di un nuovo viaggio / Le plaisir d’un voyage nouveau” con bandiera italiana e francese su carrozze di testa, composto da otto elementi, pantografi aggiuntivi per circolazione in Francia su carrozze 2 e 7 (79205 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:40935a9e-dbaf-513f-99ad-8074f5dfbbaa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 83 3400 148-5 I-TI",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:ab1c8c7e-1b5f-524f-8cfe-17e395ef70b8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 83 0400 248-9 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:2a98eef5-31fc-5c85-b3f1-6ca10e6638e0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 83 5400 348-6 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:2e353464-0500-579b-8a82-00e552c82d15",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 83 0400 448-5 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:764fd484-f1ec-5442-a135-6aa3264dfea4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 83 0400 548-3 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:86599753-547a-5e91-95ae-25d9e4a416c7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 83 6400 648-7 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:52ff9abb-5c4b-516b-91f9-6c203f9c9c2d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 83 0400 748-8 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:9bd48f4b-4deb-561a-a49d-693b3eafc368",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 1000 “Frecciarossa 1000”",
+        "roadNumber": "93 83 4400 848-8 I-TI"
+      }
+    ]
+  }
+}

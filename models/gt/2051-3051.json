@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2051-3051",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2051-3051",
+    "description": {
+      "it": "Livrea rosso/crema prima serie"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e2ef84bf-e366-5efd-9a55-9a8871f1349b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3501"
+      }
+    ]
+  }
+}

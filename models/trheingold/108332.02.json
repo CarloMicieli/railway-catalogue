@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trheingold",
+    "name": "Trheingold"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trheingold:108332.02",
+    "manufacturerId": "trn:manufacturer:trheingold",
+    "productCode": "108332.02",
+    "description": {
+      "it": "Quarta serie, grigio beige fasce rosso fegato, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1e9d0bc3-f897-5418-b147-5789fc9da202",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DDm Trasporto auto al seguito",
+        "roadNumber": "51 83 98-70 008-9"
+      }
+    ]
+  }
+}

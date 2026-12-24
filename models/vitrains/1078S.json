@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1078S",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1078S",
+    "description": {
+      "it": "Trentino Trasporti, bianco/grigio/bordeaux, motorizzato"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:48fc20dc-a37f-51ef-9340-282a30d9426d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 501/502 “Minuetto”",
+        "roadNumber": "MD-Tn03 / ALn 501 603"
+      },
+      {
+        "id": "trn:rolling-stock:8f06a311-02b3-5c15-8dde-a694de9c69ba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 220",
+        "roadNumber": "Ln 220 603"
+      },
+      {
+        "id": "trn:rolling-stock:d069473b-546f-5f08-86d3-07bfbdd1d79d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 502",
+        "roadNumber": "ALn 502 603"
+      }
+    ]
+  }
+}

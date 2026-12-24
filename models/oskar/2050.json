@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2050",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2050",
+    "description": {
+      "it": "ALn 56 castano/isabella, respingenti, radiatore laterale + rimorchio LDn 24 beige/castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8650e317-cd0d-5236-8a12-233c1cf5b285",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 56",
+        "roadNumber": "ALn 56 2059"
+      },
+      {
+        "id": "trn:rolling-stock:8a920282-bd14-59fd-b4bf-b3c8ecefb88e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "LDn 24",
+        "roadNumber": "LDn 24 325"
+      }
+    ]
+  }
+}

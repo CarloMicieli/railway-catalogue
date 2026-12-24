@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:2124",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "2124",
+    "description": {
+      "it": "Carro pianale Rgs a carrelli con stanti pannelli neri"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ae85a6b0-cb0a-5743-8f80-f2c9e894e086",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 391 9 824-0",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

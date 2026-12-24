@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50299",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50299",
+    "description": {
+      "it": "JZ (Ferrovie Jugoslave) 1a classe, livrea verde, carrelli tipo 31, ex Az52000 FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d25091bf-c3fc-53ad-a7db-b0c3eb8a761f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "50 72 18-20 700-3 Aaggkns"
+      }
+    ]
+  }
+}

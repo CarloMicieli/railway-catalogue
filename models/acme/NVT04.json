@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:NVT04",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "NVT04",
+    "description": {
+      "it": "Castano, 2a classe, 45 anni Sede Gruppo Ferroviario Mestrino, escl. Navitren"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:58c7f873-8aae-53c5-a2eb-4f032d889e29",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "Bz 44094"
+      }
+    ]
+  }
+}

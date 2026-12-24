@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4356",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4356",
+    "description": {
+      "it": "Set 2 carri ex VFcc FS, Valsecchi Armamento Ferroviario, livrea gialla"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2276f747-777d-5ee1-ba39-686c8cdaae2f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "E D CTR MI 7878 F",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:a644dca3-c653-50ee-b96c-7f940f732094",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "-",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

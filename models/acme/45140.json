@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45140",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45140",
+    "description": {
+      "it": "Set 3 carri tipo R / Smm per trasporto rotoli di lamiera, livrea grigio cenere, uno con garitta"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f0367460-dc8d-53c3-85bb-ca4920c7e910",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "21 83 035 0 044-9 R",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:f7649f7b-d018-59cc-adce-1ab8b3d60f23",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "21 83 035 0 036-5 R",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:422b2f09-8966-583b-bc04-b005ab418bd8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "21 83 035 0 040-7 Smm",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

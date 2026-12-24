@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:221200",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "221200",
+    "description": {
+      "it": "Pianale a 6 assi Salmmp FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a56060fc-2204-5415-a8f6-36da4e73cf70",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 482 3 011-7",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

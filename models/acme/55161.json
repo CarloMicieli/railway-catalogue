@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55161",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55161",
+    "description": {
+      "it": "Set Corbellini “lunga” Tipo 57R Bz 38900 2a classe + Tipo 33 ABz 61000 1a/2a classe + Corbellini Tipo 51R Bz 38200 2a classe, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3f84f63b-88a4-56f9-8b1b-73cc6fbb1ead",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "ABz 61156"
+      },
+      {
+        "id": "trn:rolling-stock:843161d3-34cc-5e67-a972-cbfbb6b2b53c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38919"
+      },
+      {
+        "id": "trn:rolling-stock:b45812d2-3d3f-5774-aad1-31db5b488c8e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "Bz 38374"
+      }
+    ]
+  }
+}

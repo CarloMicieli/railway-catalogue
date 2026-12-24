@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50970",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50970",
+    "description": {
+      "it": "YC livrea CIWL immatricolata FS, carenature di origine, mantici a soffietto"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9c4a6198-70cf-598a-90fb-bca2f53569c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4621",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

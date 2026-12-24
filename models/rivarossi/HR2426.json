@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2426",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2426",
+    "description": {
+      "it": "XMPR, nuovo logo Trenitalia, condizionatori, set motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:71ff84f6-4c5a-5ce9-bd07-4f169d791121",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1122"
+      },
+      {
+        "id": "trn:rolling-stock:42855fea-07f7-5917-b69a-8ae50a2a677e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1117"
+      }
+    ]
+  }
+}

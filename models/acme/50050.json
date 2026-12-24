@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50050",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50050",
+    "description": {
+      "it": "Set 3 intermedie + pilota, livrea grigio ardesia, porte a filo cassa"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e50f69c-68c1-54d7-860a-e82586d63706",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-79 015-7 nBz"
+      },
+      {
+        "id": "trn:rolling-stock:08e2df99-b33a-52bf-a74b-e0184fe54b1a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-79 042-3 nBz"
+      },
+      {
+        "id": "trn:rolling-stock:e3aca0f3-1310-587b-bb0f-a1507b6ad2d5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-79 251-8 nBz"
+      },
+      {
+        "id": "trn:rolling-stock:e64b08bf-ecca-5782-9a55-989f69fff786",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 82-79 001-4 npBDz"
+      }
+    ]
+  }
+}

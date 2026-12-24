@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44039",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44039",
+    "description": {
+      "it": "Trasporto infermi, 4 Centoporte serie 36000 (2 verde vagone, 2 castano/isabella) con croce rossa"
+    },
+    "scale": "H0",
+    "epoch": "II/IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9fa3a3ec-c11a-595d-ac86-51116458b982",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Cz 36.404"
+      },
+      {
+        "id": "trn:rolling-stock:359f50f6-cd9b-5ebc-a531-416451fe1c52",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Cz 36.208"
+      },
+      {
+        "id": "trn:rolling-stock:bdadef15-e81e-56c1-97f9-b3c8f9ae92e5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Cz 36.303"
+      },
+      {
+        "id": "trn:rolling-stock:280d2acf-dc18-508e-a75c-4315df0de278",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Cz 36.238"
+      }
+    ]
+  }
+}

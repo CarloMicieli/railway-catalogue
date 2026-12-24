@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2072",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2072",
+    "description": {
+      "it": "Set ALe 642 + rimorchiata Le 764 + rimorchiata pilota Le 682, livrea XMPR, condizionatori"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6821083a-8c36-52d2-b35b-0bf90000d41b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 642",
+        "roadNumber": "ALe 642 005"
+      },
+      {
+        "id": "trn:rolling-stock:f78ce0bb-0301-51fc-98d3-307ac3f9ca03",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 764",
+        "roadNumber": "Le 764 114"
+      },
+      {
+        "id": "trn:rolling-stock:c7cd4fe5-ba38-51a8-b213-25796f3ae784",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 682",
+        "roadNumber": "Le 682 014"
+      }
+    ]
+  }
+}

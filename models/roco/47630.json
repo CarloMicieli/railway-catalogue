@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:47630",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "47630",
+    "description": {
+      "it": "Carro Sdkmmss FS con semirimorchio FERCAM"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3bf0333c-220a-5af9-b3a7-d5b1e7ef1e7a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "85 83 458 8 893-8",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

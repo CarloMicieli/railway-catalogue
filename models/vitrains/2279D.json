@@ -1,0 +1,35 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2279D",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2279D",
+    "description": {
+      "it": "Trenitalia nuova livrea Intercity blu/azzurro/grigio/bianco, non motorizzata"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ebc443ce-fa51-54d8-b91f-6ad8d483d5f0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E464",
+        "roadNumber": "E464.344",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "isDummy": true
+      }
+    ]
+  }
+}

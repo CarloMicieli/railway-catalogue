@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:22036",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "22036",
+    "description": {
+      "it": "XMPR2 1a serie, antenne SSC (22037 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b531fa3e-b415-575c-aa0a-f093481b3588",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D445",
+        "locomotiveType": "DIESEL_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

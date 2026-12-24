@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-02.003",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-02.003",
+    "description": {
+      "it": "Riscaldo VVr 1976R in livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d84f2df2-43f1-53c1-b90f-e22c7f4e76c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "CARRI RISCALDO / GENERATORI"
+      }
+    ]
+  }
+}

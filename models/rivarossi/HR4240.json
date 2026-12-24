@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4240",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4240",
+    "description": {
+      "it": "MU 1973 livrea ex CIWL blu scuro fasce gialle, senza stemma"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cce7886c-6756-522e-973f-ac298a03eb4a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-80 644-5 / 4867",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

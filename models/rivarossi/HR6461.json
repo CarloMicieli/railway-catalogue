@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6461",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6461",
+    "description": {
+      "it": "Set 2 carri Rgmms FS con stanti, uno con carico di blocchi di marmo"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:44baf61f-d95f-5d56-83cd-33a76a19b5ee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 9 815-7 Rgmms",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:da33013a-f477-5ed0-8bb5-f9dc0d1003f1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 9 596-3 Rgmms",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

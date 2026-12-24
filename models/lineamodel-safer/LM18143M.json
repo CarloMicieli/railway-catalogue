@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel-safer",
+    "name": "Lineamodel/Safer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel-safer:LM18143M",
+    "manufacturerId": "trn:manufacturer:lineamodel-safer",
+    "productCode": "LM18143M",
+    "description": {
+      "it": "Kit di montaggio D143, con motorizzazione Lineamodel, varie numerazioni"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ade6ed3c-a65a-5264-a047-71c0b68d01a9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "D143 / Ne 120",
+        "locomotiveType": "DIESEL_LOCOMOTIVE"
+      }
+    ]
+  }
+}

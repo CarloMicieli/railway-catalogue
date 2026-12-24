@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:230105-D",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "230105-D",
+    "description": {
+      "it": "Carro tipo E FS marcatura UIC, con carico di pietrisco"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d27c3140-b310-5465-a018-587f7e064e17",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "42 83 501 9 048-7 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:hag",
+    "name": "Hag"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:hag:625-70047",
+    "manufacturerId": "trn:manufacturer:hag",
+    "productCode": "625-70047",
+    "description": {
+      "it": "Carro pianale FS tipo Rgs Telaio in metallo"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d69a0b05-fda2-5b63-8be8-ca03eacebe2d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 355 7 050-9 Rgs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

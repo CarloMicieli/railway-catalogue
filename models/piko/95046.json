@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95046",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95046",
+    "description": {
+      "it": "Carro Vekklo ex L grigio chiaro, raccolta scorie e rifiuti Squadra Rialzo Torino"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b80f3b47-2ced-5e14-8571-3a0749a875ab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "40 83 515 7 019-2",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

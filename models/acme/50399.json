@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50399",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50399",
+    "description": {
+      "it": "JZ Ferrovie Jugoslave, livrea verde scuro, servizio internazionale, ex Bz 31000."
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fa5764e1-e3e1-5070-b8e9-b00b0dcf1d63",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘31",
+        "roadNumber": "50 72 21-20 600-0 Babggns"
+      }
+    ]
+  }
+}

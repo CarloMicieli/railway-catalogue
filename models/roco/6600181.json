@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6600181",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6600181",
+    "description": {
+      "it": "Set 2 carri Shmmns FS, livrea verde XMPR, marcatura I-MIR, con 3 coils ciascuno"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:847dbd65-9815-5083-9410-cb78126c4dac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 478 9 282-6 Shmmns",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      },
+      {
+        "id": "trn:rolling-stock:c613b422-78e7-5894-9a2c-5b9e3234a363",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri ad apertura telescopica / trasporto coils",
+        "roadNumber": "31 83 478 9 315-4 Shmmns",
+        "freightCarType": "TELESCOPE_HOOD_WAGONS"
+      }
+    ]
+  }
+}

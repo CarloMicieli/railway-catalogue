@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4360",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4360",
+    "description": {
+      "it": "Set 2 carri ex VFcc FS, società Bonaventura, livrea gialla, telaio nero"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4706cb14-02c6-53ae-98f4-f5ba467da763",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "IT-RFI 172181-5",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:00680057-c939-5707-ad62-3cf599fff3fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "IT-RFI 172083-1",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

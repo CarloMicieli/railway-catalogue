@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:E1003",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "E1003",
+    "description": {
+      "it": "FCL, castano con telaio e tetto isabella, H0e/H0m"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4d785a6d-3af9-5b22-98de-ee60152f6826",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Automotrice Leggera Monodirezionale M1 “Emmina”",
+        "roadNumber": "M1 7"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1071",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1071",
+    "description": {
+      "it": "Grigio azzurro/beige pergamena/rosso, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5a472ca7-5759-5c94-ace0-57030b05bfcd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1501"
+      },
+      {
+        "id": "trn:rolling-stock:434c6d0b-864c-578c-85dc-f787c4412640",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1510"
+      }
+    ]
+  }
+}

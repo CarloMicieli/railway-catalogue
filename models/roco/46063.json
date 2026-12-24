@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46063",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46063",
+    "description": {
+      "it": "Carro Gs FS, vecchia produzione, senza portagancio NEM (ex 4351E)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1983",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:49b813f7-30a8-53c6-9ce8-3c555a7aa785",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri chiusi a 2 assi tipo G e H",
+        "roadNumber": "01 83 120 0 045-0 Gs",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

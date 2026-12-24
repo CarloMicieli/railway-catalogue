@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44773",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44773",
+    "description": {
+      "it": "Grigio ardesia, porte dorate, carrelli MD50"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1993",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:98d7c00c-d198-5a97-a8c0-e1f685e9437b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-80 020-2 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55146",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55146",
+    "description": {
+      "it": "Set InterCity Notte, 2 cuccette UIC-X T4 Treno Notte Comfort, porte scorrevoli blu, tetto cannellato, carrelli FIAT, una con comparto cuccettista + carrozza letti MU ’88 ristrutturata, livrea XMPR FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ee413b69-85a5-5d25-8568-4025fc10a038",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 59-90 022-1 Bc I-FS"
+      },
+      {
+        "id": "trn:rolling-stock:2968a62c-f1a2-5deb-86ca-5081485f5566",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 59-90 109-6"
+      },
+      {
+        "id": "trn:rolling-stock:a4f9b6ae-50d2-5c8c-8120-ee40e5317d1f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-90 027-3 I-FS WLABm"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55036",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55036",
+    "description": {
+      "it": "Set 2 carrozze X tipo ‘82/’79 2a classe ex 1a declassate, XMPR PAX Trenitalia, tetto cannellato + tetto liscio, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8bfe06c1-02ae-57e4-a74f-28af4b86bec8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 20-70 005-8 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:255735e7-5c8a-515d-a497-8edbbebfe0c4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 20-70 019-9 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

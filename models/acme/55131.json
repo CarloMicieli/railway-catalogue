@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55131",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55131",
+    "description": {
+      "it": "Set “Rome Express”, letti CIWL Tipo M + DEV U50 SNCF 2a classe livrea verde (REE Modeles) + Tipo 1957 ABz mista 1a/2a cl. FS livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f5e97ae9-7ce1-5187-ba7a-7a879d254bf5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4744",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:aa14b1e6-c240-5767-b054-e90c112ad104",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "B10 myfi 53085",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:5e30429a-a323-592e-bd4d-1d70f54ad89d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "ABz 64204",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

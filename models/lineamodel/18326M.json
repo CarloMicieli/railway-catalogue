@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel",
+    "name": "Lineamodel"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel:18326M",
+    "manufacturerId": "trn:manufacturer:lineamodel",
+    "productCode": "18326M",
+    "description": {
+      "it": "Kit in plastica e metallo, motorizzazione Faulhaber, 12 numerazioni (18326M.12 con vernici)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e0baaab5-d757-5e8c-9f1c-2ad3d509fb88",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E326",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

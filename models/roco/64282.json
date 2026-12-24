@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64282",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64282",
+    "description": {
+      "it": "Carrozza a 3 assi di 3a classe livrea verde senza garitta frenatore, ex DRG"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a8d745e3-682f-5594-8ad7-9d6cf09e28ff",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "Cycr 74.281"
+      }
+    ]
+  }
+}

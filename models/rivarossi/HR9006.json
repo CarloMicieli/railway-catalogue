@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR9006",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR9006",
+    "description": {
+      "it": "Draisina FIAT 500, gialla, griglia frontale esagonale, rimorchio 2 assi (D DCC, S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a496c430-66f7-540d-91c2-4654a27c9efc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DRAISINE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

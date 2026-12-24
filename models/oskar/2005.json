@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2005",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2005",
+    "description": {
+      "it": "FIAT senza fascia rossa, marmitta vecchio tipo, tromba lunga, anni ‘50"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5b8835e0-678f-5413-b653-d55a030d5632",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1023"
+      },
+      {
+        "id": "trn:rolling-stock:4f587f25-da67-59e5-9ab4-a32621e53bd7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1052"
+      }
+    ]
+  }
+}

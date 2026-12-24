@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:5007",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "5007",
+    "description": {
+      "it": "Automotrice panoramica, 2 pezzi nelle livree verde d’origine e grigio/celeste"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fc543956-6f1d-525c-8bab-f725c9bb46bc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALTn 444 3001"
+      },
+      {
+        "id": "trn:rolling-stock:f528ac8a-253c-5947-b7c3-ae23aa455a9a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALTn 444 3001"
+      }
+    ]
+  }
+}

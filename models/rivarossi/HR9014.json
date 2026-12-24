@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR9014",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR9014",
+    "description": {
+      "it": "Blu/argento, logo televisore, stato origine, pant. 52, “50 anni ETR 401” (S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:087a5a4a-ee99-5882-bb78-f3d5dc216fb7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 401",
+        "roadNumber": "ETR 401",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

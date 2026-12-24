@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L136119",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L136119",
+    "description": {
+      "it": "Rincalzatrice FS Plasser & Theurer, Residenza compartimentale Bologna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4b5131d2-98e8-52b1-8ea3-7a338d7f6a04",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RINCALZATRICI"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4255",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4255",
+    "description": {
+      "it": "Rosso fegato/grigio beige, servizio interno"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:858b3021-299e-5c44-a615-74349a6e6319",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "50 83 39-38 014-1 AB",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

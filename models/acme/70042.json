@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70042",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70042",
+    "description": {
+      "it": "Treno diagnostico “Archimede”, E402B.142 + 3 carrozze UIC-Z1 di servizio di cui una pilota, livrea giallo/blu; Set “Archimede” RFI, E402B + 3 carrozze Z1 diagnostiche, livrea giallo/blu (79042 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:823abda2-afd7-579f-baf5-be70926a869b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E402",
+        "roadNumber": "E402 142"
+      },
+      {
+        "id": "trn:rolling-stock:d885f09a-8128-5811-adfe-f93000f8bb32",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 99-90 031-4 I-TI Vmis"
+      },
+      {
+        "id": "trn:rolling-stock:f225322e-ad31-5cd4-8c46-69e1033cca12",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 99-90 032-2 I-TI Vmis"
+      },
+      {
+        "id": "trn:rolling-stock:53475af2-b629-550c-8333-0c8cd449ae6e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 99-90 049-6 I-TI Vmis"
+      }
+    ]
+  }
+}

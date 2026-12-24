@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40190",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40190",
+    "description": {
+      "it": "Carro cisterna Mbpz BUTANGAS, livrea gialla, telaio nero, carrelli ORE"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e50c6195-a36b-5bcf-9fd0-72378c54cdf7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "Mbpz 500 340",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

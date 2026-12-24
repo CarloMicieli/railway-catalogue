@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51140",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51140",
+    "description": {
+      "it": "Carrozza a tre assi Tipo 1904 di 1a e 2a classe, in livrea verde"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3e7818c4-dd78-5aae-a5b0-bb29ab5f82af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo 1904 a 3 assi ex Rete Adriatica",
+        "roadNumber": "ABy 58 621"
+      }
+    ]
+  }
+}

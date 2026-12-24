@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95994",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95994",
+    "description": {
+      "it": "Cisterna gas VTG Italia bianco fascia arancio, cisterna corta"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1c56aba0-6888-5213-8167-db1e91d1d141",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 780 9 015-7 Zagns",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

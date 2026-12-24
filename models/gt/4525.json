@@ -1,0 +1,50 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4525",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4525",
+    "description": {
+      "it": "ALe 790 / ALe 880 / ALe 400 / ALe 480 / ALe 781 e rimorchiate “Ocarine” ALe 790 054 + ALe 880 015 + ALe 880 046 + ALe 880 019"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:35fbb86f-98ef-5e50-8f77-56083159986b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "roadNumber": "ALe 790 054"
+      },
+      {
+        "id": "trn:rolling-stock:416ad715-fe14-5609-94bd-8e67f3eca422",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 015"
+      },
+      {
+        "id": "trn:rolling-stock:1b2b8439-bbf5-5406-bddf-6d1961f90577",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 046"
+      },
+      {
+        "id": "trn:rolling-stock:bd553deb-2110-5cc1-82b3-656cb3f7e09f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 019"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:esu",
+    "name": "ESU"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:esu:36248",
+    "manufacturerId": "trn:manufacturer:esu",
+    "productCode": "36248",
+    "description": {
+      "it": "Cisterna tipo Deutz FS “Olio Fiat” blu, telaio nero"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9293bd10-8363-5298-b81a-94a01b174d89",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "941 986",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

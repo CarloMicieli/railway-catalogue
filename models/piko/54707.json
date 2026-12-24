@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:54707",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "54707",
+    "description": {
+      "it": "DR (DDR) carro Ocpu(x)25 ex L FS"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:727c8369-e22f-5a8c-a556-bd17e62c14b6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "25-12-15 Ocpu(x)",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

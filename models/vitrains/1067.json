@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1067",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1067",
+    "description": {
+      "it": "OM, set motrice + rimorchiata, livrea isabella telaio rosso (1567 DCC)"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1009f7ac-d59a-5d04-9697-a5c83e320f83",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 990",
+        "roadNumber": "ALn 990 3032"
+      },
+      {
+        "id": "trn:rolling-stock:c3b02fad-752e-5566-8313-377d183a01d2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 990",
+        "roadNumber": "Ln 990 3005"
+      }
+    ]
+  }
+}

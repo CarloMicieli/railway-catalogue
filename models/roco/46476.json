@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46476",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46476",
+    "description": {
+      "it": "Carro silos gestione veicoli VTG epoca IV-V"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:75699a4d-a175-5ee3-8046-c58f292cdb86",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "23 83 900 7 048-6",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

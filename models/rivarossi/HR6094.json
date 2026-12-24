@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6094",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6094",
+    "description": {
+      "it": "Carro aperto Eaos FS senza logo con carico di carbone, sporcato"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:423ebd30-3ec5-5ffa-8f79-cf037b4f8d0c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 1 568-4 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

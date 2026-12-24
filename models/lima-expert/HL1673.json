@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL1673",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL1673",
+    "description": {
+      "it": "FS Trenitalia treno 03, livrea ex Cisalpino grigio fascia blu, set 4 elementi (carrozza 1 di testa 1a classe motorizzata + carrozze 4 e 5 2a classe con pantografi + carrozza 7 di coda 2a classe folle)"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8e595569-9a85-5a04-a193-dc34b45db0f9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 103-9"
+      },
+      {
+        "id": "trn:rolling-stock:d4b57179-c013-5525-ad14-9ec0e7311a53",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 403-3"
+      },
+      {
+        "id": "trn:rolling-stock:6b717df7-d4dd-572b-bc5c-519cb6eaed0d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 503-0"
+      },
+      {
+        "id": "trn:rolling-stock:28039818-3c83-5aa1-97bc-dc3a8f117a73",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 610",
+        "roadNumber": "93 85 5 610 703-6"
+      }
+    ]
+  }
+}

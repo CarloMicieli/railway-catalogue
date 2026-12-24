@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M9002",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M9002",
+    "description": {
+      "it": "FS carro cisterna a 2 assi VTG grigio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9e94f2ad-07a5-5e95-b8fe-f3da4f9db76f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 735 0 424-6 Zs",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

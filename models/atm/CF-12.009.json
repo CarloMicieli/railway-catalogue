@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-12.009",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-12.009",
+    "description": {
+      "it": "Set 2 carri tipo L 1959 senza garitta, marcatura FS Italia"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8cf31b12-a262-51b9-8f78-6f3ce2ed0d1f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L4 450 144",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:0c78a944-f74e-547e-af90-55e1d39e5740",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L4 450 100",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

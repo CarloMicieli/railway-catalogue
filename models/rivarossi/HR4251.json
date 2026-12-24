@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4251",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4251",
+    "description": {
+      "it": "Tipo ’75 grigio ardesia, tetto liscio senza aeratori sulle testate, porte dorate"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:24401782-6e4b-596b-8294-4b2e080898d0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 371-6 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

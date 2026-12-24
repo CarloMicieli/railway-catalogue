@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70078",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70078",
+    "description": {
+      "it": "Set “Rapido 905”, 2 carrozze UIC-X 1970 2a classe + UIC-X 1970 2a classe/ristoro, con carenature grandi, livrea grigio ardesia con filetto rosso “alta velocità”, 180 km/h"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8186e249-97b1-5def-b98c-30f69c30f728",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 462-9 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:ac2b5239-f354-5704-ba9e-46fb644a04d7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 467-8 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:94c9d1f2-5a06-5f29-9194-9594e369b124",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 85-70 012-6 BRz"
+      }
+    ]
+  }
+}

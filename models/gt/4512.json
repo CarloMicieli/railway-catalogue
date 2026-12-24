@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4512",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4512",
+    "description": {
+      "it": "Elettromotrice serie 312 delle JZ (Ferrovie Jugoslave)"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:87e6b1df-8ff4-5ae4-b68e-860c87f8bd6b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790 / ALe 880 / ALe 400 / ALe 480 / ALe 781 e rimorchiate “Ocarine”"
+      }
+    ]
+  }
+}

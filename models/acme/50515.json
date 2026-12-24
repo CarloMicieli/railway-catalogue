@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50515",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50515",
+    "description": {
+      "it": "EN Palatino Tipo ‘75 2a cl. ristrutturata livrea Artesia, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:224bcaf4-f29e-598a-99cd-dd5feddd4bc1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 868-0 Bc"
+      }
+    ]
+  }
+}

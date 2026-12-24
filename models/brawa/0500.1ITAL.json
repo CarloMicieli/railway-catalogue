@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:0500.1ITAL",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "0500.1ITAL",
+    "description": {
+      "it": "Draisina KLV 53 Braccini Elettroimpianti, livrea gialla, fascia bianca, telaio nero"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:279c6d36-ab17-58e0-8d17-2e4631287f13",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DRAISINE"
+      }
+    ]
+  }
+}

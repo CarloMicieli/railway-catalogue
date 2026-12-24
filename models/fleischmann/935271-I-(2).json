@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:935271-I-(2)",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "935271-I-(2)",
+    "description": {
+      "it": "Carro Saadkms a 8 assi senza traverse di testa, marrone, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c363f6ab-ab5d-5663-9bef-2db1c57c84ee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "82 83 498 2 815-6",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

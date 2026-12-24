@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6604",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6604",
+    "description": {
+      "it": "Set 2 carri Ifms ex Hgb con cassa a doghe in legno, portellone metallico, livrea alluminio con fascia rossa"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a6cb6465-f6aa-58ed-9611-117845871a4d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 804 5 427-0 Ifms",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:f5def3d2-33bb-5ba8-a63b-39cf51435174",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 804 5 240-7 Ifms",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

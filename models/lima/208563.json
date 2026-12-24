@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208563",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208563",
+    "description": {
+      "it": "RENFE ALn 668 0099 + 0100, ex FS livrea blu/beige, escl. Electrotren"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:887c6369-a536-56fb-976d-c350df8debc8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "668 001-1"
+      },
+      {
+        "id": "trn:rolling-stock:a462a127-7b5c-5908-b9d2-330ab2a7416b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "668 002-3"
+      }
+    ]
+  }
+}

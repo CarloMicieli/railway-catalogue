@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR9012",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR9012",
+    "description": {
+      "it": "MDVC beige/arancio/viola tetto grigio, rettangolo arancio frontale (HM DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7d16be63-8cb7-5bda-aa39-8941e3ab249a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

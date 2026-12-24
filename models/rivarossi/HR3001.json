@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR3001",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR3001",
+    "description": {
+      "it": "ETR 450 treno 4, set 3 carrozze intermedie, BAP con pantografo + rimorchiata R + BA, livrea di origine bianco/rosso, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:828e6ca5-2f43-5e44-8278-28e5ee45f31d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.304 BAP"
+      },
+      {
+        "id": "trn:rolling-stock:75432540-185a-5da5-8f32-ca3201b2a80a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.503 R"
+      },
+      {
+        "id": "trn:rolling-stock:5f3ecfcc-55e7-5acf-80d8-64a68f10b1b9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.101 BA"
+      }
+    ]
+  }
+}

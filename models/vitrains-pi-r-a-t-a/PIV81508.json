@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "name": "ViTrains/Pi.r.a.t.a."
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains-pi-r-a-t-a:PIV81508",
+    "manufacturerId": "trn:manufacturer:vitrains-pi-r-a-t-a",
+    "productCode": "PIV81508",
+    "description": {
+      "it": "Set pilota TE MDVC passante + MDVC 2a classe + MDVC 1a/2a classe, livrea pubblicitaria “Sparkasse” (PIV81508LD illuminazione interna, ganci con condotta elettrica)"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e924968-baa2-5923-97ee-58fbf8b7d933",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 487-9 nB"
+      },
+      {
+        "id": "trn:rolling-stock:77bb7dbd-b861-5398-a414-2a5c033d5b15",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-79 065-1 nAB"
+      },
+      {
+        "id": "trn:rolling-stock:96904c54-673a-5012-bfea-31ab378c2456",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-86 827-3 npBD"
+      }
+    ]
+  }
+}

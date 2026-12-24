@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4542",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4542",
+    "description": {
+      "it": "FIAT colorazione d’origine"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e7572f64-88df-5ccc-8017-5924f19c6fc7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1002"
+      },
+      {
+        "id": "trn:rolling-stock:1eff50b8-dc38-5224-bb15-83c188167b5c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 1005"
+      }
+    ]
+  }
+}

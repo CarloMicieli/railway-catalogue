@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4016",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4016",
+    "description": {
+      "it": "Set 3 MU, livrea TEN carenata logo FS televisore carrelli Y24 + livrea TEN carenata logo FS televisore carrelli MD + livrea TEN senza carenatura logo FS inclinato carrelli Y24"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4d408720-51ed-50e1-a456-10ab3a86ee81",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-81 322-9",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:3f05109b-9251-5505-a88e-3cb705336f91",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-80 631-2",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:b755083c-a186-55da-8cf2-a433aef2dd55",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-70 575-3",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

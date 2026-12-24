@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2092",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2092",
+    "description": {
+      "it": "Set ALe 724 + Le 724, livrea XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3b38500f-45fc-5bde-baf8-10536b9cc499",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 724 e rimorchiate"
+      }
+    ]
+  }
+}

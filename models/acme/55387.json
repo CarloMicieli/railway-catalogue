@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55387",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55387",
+    "description": {
+      "it": "Set “Treno Straordinario 33019” del 25/5/1976, 4 carrozze UIC-X 1a classe (3 tipo 1964, 1 tipo 1968), livrea grigio ardesia, “50 anni fine del trifase”"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ad5fc042-e689-5a85-85b8-20e69c08365e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X"
+      }
+    ]
+  }
+}

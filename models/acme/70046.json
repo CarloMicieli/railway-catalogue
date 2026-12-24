@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70046",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70046",
+    "description": {
+      "it": "Set “Treno Navetta FS”, 2 carrozze Corbellini Tipo ‘51R (mista + 2a classe) + bagagliaio a 2 assi nDI, livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1536ff50-de9d-506f-b9fe-f52d3cbe6640",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "nABz 69 188"
+      },
+      {
+        "id": "trn:rolling-stock:3a445799-1da1-5a04-bb06-7e4757635e71",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "nBz 38 271"
+      },
+      {
+        "id": "trn:rolling-stock:f8a4517c-6ea1-5bfa-8715-e95efd83f35d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Corbellini Tipo 1951R / 1957R",
+        "roadNumber": "nDI 90 200"
+      }
+    ]
+  }
+}

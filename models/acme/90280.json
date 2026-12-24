@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90280",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90280",
+    "description": {
+      "it": "ETR 104 4 elementi, livrea DPR grigio/blu fasce giallo/rosso/blu, “Europe loves Sicily”, escl. A-F-S (90280/s DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:34b422a3-4395-525e-bb7f-ef207afae15e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 104",
+        "roadNumber": "ETR 104 005",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

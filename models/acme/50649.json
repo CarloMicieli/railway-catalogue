@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50649",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50649",
+    "description": {
+      "it": "XMPR, due numeri di classe per fiancata, senza pittogrammi fumatori"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:81851c00-c7f5-5eb4-aed7-7cfc1a00aa5e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 061-4 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

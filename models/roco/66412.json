@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66412",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66412",
+    "description": {
+      "it": "Carro tipo E FS marcatura UIC con telone FS 15947"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:081d81fb-5c63-5af8-9b6c-5ff5a522b4fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 501 1 492-4 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

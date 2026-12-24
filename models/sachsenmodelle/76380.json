@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle",
+    "name": "Sachsenmodelle"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle:76380",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle",
+    "productCode": "76380",
+    "description": {
+      "it": "Carro Eanos FS XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fe64b5c1-8c61-5903-8932-bedb77dbbd96",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 537 7 027-0 Eanos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

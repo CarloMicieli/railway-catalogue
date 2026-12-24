@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2079",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2079",
+    "description": {
+      "it": "Castano/isabella, motorizzata + folle, DCC Sound"
+    },
+    "scale": "H0",
+    "epoch": "III/IVa",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d70c6eb8-c29d-506b-9f99-86abcc10d260",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1202",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:a3dd93e3-461a-5019-9132-8510f7653006",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 1216"
+      }
+    ]
+  }
+}

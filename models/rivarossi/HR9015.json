@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR9015",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR9015",
+    "description": {
+      "it": "ETR 450 set base 4 elementi, livrea bianco/rosso, logo inclinato, 1a/2a classe (S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1fd6b8e5-7d2a-501c-882a-b7ccbce628bb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 401 / ETR 450 Scala esatta 1:87",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

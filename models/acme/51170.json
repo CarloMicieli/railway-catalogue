@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51170",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51170",
+    "description": {
+      "it": "Livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:001d7b71-874f-5d23-b108-5ebe6f2212ee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozza cellulare Tipo 1953R",
+        "roadNumber": "Kz 48605"
+      }
+    ]
+  }
+}

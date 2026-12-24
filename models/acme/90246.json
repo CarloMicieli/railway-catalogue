@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90246",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90246",
+    "description": {
+      "it": "Centoporte 1949R 1a/2a cl. castano, museo Trieste C. M., escl. 25° Trenogheno"
+    },
+    "scale": "H0",
+    "epoch": "Vm",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:873ba997-85a2-5acf-a28e-f32b8e67290e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "ABz 67535"
+      }
+    ]
+  }
+}

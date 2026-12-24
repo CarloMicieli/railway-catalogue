@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46572-(1)",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46572-(1)",
+    "description": {
+      "it": "Carro Sdkmmss FS con semirimorchio Barilla"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2bce8ce4-4b91-51ac-bea2-b8f83e453080",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "85 83 458 9 847-3",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

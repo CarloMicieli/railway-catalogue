@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2155",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2155",
+    "description": {
+      "it": "Breda"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1995",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4ba45f80-3cc6-59fe-8911-2058c9fb6f7f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 883",
+        "roadNumber": "Le 883 001"
+      }
+    ]
+  }
+}

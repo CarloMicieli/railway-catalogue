@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95617",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95617",
+    "description": {
+      "it": "Carro pianale FS “Serfer” con container da 40’"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7f58ce5f-fa90-5842-97e8-3adee3a8beea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 032 0 393-7 Ks",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

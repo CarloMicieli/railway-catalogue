@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2278",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2278",
+    "description": {
+      "it": "Livrea di origine beige/blu/rosso, set motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bb5a8674-e3df-5490-9aff-cb94dd074eb4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1107"
+      },
+      {
+        "id": "trn:rolling-stock:6c6e11e8-b62c-5ebc-802c-a4db3a4c9275",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 663",
+        "roadNumber": "ALn 663 1136"
+      }
+    ]
+  }
+}

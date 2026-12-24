@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3576-(1)",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3576-(1)",
+    "description": {
+      "it": "Rosso fegato/grigio beige, carenature, porte dorate, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:56114650-d0b3-5a8d-9d79-6623f6375f72",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 358-3 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

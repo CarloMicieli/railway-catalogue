@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:E1501",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "E1501",
+    "description": {
+      "it": "Set locotender Winthertur + bagagliaio a 2 assi + 3 carrozze a 2 assi “Castellammare” di 1a e 2a classe castano/isabella, divisioni di Macomer e Cagliari"
+    },
+    "scale": "H0m",
+    "epoch": "II/III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d4b13860-cc4a-58b4-8675-62dfc63ba060",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SCARTAMENTO RIDOTTO",
+        "roadNumber": "37 “Tevere”",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

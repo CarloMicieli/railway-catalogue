@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR9008",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR9008",
+    "description": {
+      "it": "Draisina FIAT 500, grigia, griglie, mitragliatrice sul tetto (D DCC, S DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:567d4bbf-f058-56f7-9440-cc298aadb1c2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "DRAISINE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

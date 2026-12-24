@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RHR1004",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RHR1004",
+    "description": {
+      "it": "E402A rossa + 3 carrozze Z XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5563751a-5952-566e-8c8a-3f0155100424",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "art. HR2010"
+      },
+      {
+        "id": "trn:rolling-stock:f77488b0-7cbe-5ac7-9d72-074c88e07850",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "HR4006"
+      },
+      {
+        "id": "trn:rolling-stock:c6f21423-8090-561d-91c8-10d0f5d4a279",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "HR4007"
+      },
+      {
+        "id": "trn:rolling-stock:33930745-37bb-5138-be6d-1e195e5cc6c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "HR4008"
+      }
+    ]
+  }
+}

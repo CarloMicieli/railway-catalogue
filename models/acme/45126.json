@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45126",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45126",
+    "description": {
+      "it": "Set 2 carri FS tipo VKkklmm + VKkklmm-t con garitta ex P di servizio, grigio cenere"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f57afc79-b15e-5992-9d78-c0c6f0b931c5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "40 83 328 5 537-8 VKkklmm",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:9a950c29-f0f1-5790-8689-ab6865ce2c8b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "40 83 328 6 197-5 VKkklmm-t",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

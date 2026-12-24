@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45072",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45072",
+    "description": {
+      "it": "Set 3 carri refrigeranti FS, 2 MIGROS fiancate lisce con disegni di frutta + uno con logo blu/azzurro, portellone grande"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:abaa1780-a3f0-5245-bea6-9a52a1a12a29",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 824 3 000-7 Ibbehs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:6f701c89-4411-50d7-88b4-13bd5b3b003f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 824 3 002-3 Ibbehs",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:6863c8e4-524e-5a0c-addd-236c9018acb1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 823 6 426-3",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

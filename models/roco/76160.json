@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76160",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76160",
+    "description": {
+      "it": "Set 3 carri tipo Eaos, senza logo FS, fascia gialla su testate, sperimentali aggancio automatico"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:103e504e-48bc-5eac-bf18-5e664a3e8e34",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 596 7 971-5 Eaos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:d07e0d5f-bd7d-5f43-9647-79aab29072bf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 596 7 993-9 Eaos",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:b5c3a8f0-bb50-5ea8-a08c-a60c39d85424",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 596 7 999-6 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

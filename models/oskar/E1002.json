@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:E1002",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "E1002",
+    "description": {
+      "it": "MCL, isabella con telaio castano, carenatura frontale rossa, H0e/H0m"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3bc7bd87-1960-5971-8114-5971ae6ee150",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Automotrice Leggera Monodirezionale M1 “Emmina”",
+        "roadNumber": "M1 8"
+      }
+    ]
+  }
+}

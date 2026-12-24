@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2011-3011",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2011-3011",
+    "description": {
+      "it": "OM seconda serie"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:41ff71fe-0823-525c-81ab-82de16251547",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3349"
+      },
+      {
+        "id": "trn:rolling-stock:58f1d18e-7ce4-582b-ac82-a4f71098549d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3354"
+      }
+    ]
+  }
+}

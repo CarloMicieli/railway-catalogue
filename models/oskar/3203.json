@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:3203",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "3203",
+    "description": {
+      "it": "Grigio ardesia, 2a classe, marcatura UIC, carrelli tipo 27"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f11918b8-6f20-5d4a-bf5f-a75df0108556",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "50 83 20-48 393-8 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

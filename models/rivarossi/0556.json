@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:0556",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "0556",
+    "description": {
+      "it": "Start set con E321 + carro Eaos + carro Ibbehs, trasformatore, binari"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "STARTER_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "1986",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:525c11cd-505a-5333-b3b9-448be9565465",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E321",
+        "roadNumber": "E321 112",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

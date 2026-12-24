@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RHR1001",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RHR1001",
+    "description": {
+      "it": "E444 d’origine + 3 carrozze X grigio ardesia “alta velocità”"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e6c22803-0840-5392-a328-79093a78bf04",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "HR2009"
+      },
+      {
+        "id": "trn:rolling-stock:a091ce65-bc8f-5ff3-b0e8-df8dfdfa9fee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "HR4001"
+      }
+    ]
+  }
+}

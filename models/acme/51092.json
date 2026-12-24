@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51092",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51092",
+    "description": {
+      "it": "Bagagliaio/posta 1978R grigio ardesia, tubolari, carrelli 24D, per treni storici"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:13b7019b-8280-5fe8-8b75-b888c24c30e3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 91-39 001-2 nDU",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

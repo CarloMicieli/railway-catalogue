@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55008ab",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55008ab",
+    "description": {
+      "it": "Set Cz33000 carrelli tipo 27 + Cz32000 carrelli tipo 31, livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:81868fee-d33e-589a-87ab-ed0b02381933",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Cz 33815"
+      },
+      {
+        "id": "trn:rolling-stock:71575050-4fd9-5316-89a2-fb583c9cf12d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46",
+        "roadNumber": "Cz 32099"
+      }
+    ]
+  }
+}

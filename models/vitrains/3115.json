@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3115",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3115",
+    "description": {
+      "it": "Pilota 2a cl., livrea bianca fasce verde/blu, logo TI verde/rosso (3115L illum. interna)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c3a1fd97-8c3c-526e-8d7e-db5149b8702f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "50 83 86-78 101-9 I-TI npBH"
+      }
+    ]
+  }
+}

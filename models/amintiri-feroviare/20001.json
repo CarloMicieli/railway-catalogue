@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:amintiri-feroviare",
+    "name": "Amintiri Feroviare"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:amintiri-feroviare:20001",
+    "manufacturerId": "trn:manufacturer:amintiri-feroviare",
+    "productCode": "20001",
+    "description": {
+      "it": "CFR Ferrovie Rumene, carrozza misure ex FS livrea azzurra, carrelli MD"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:950ab275-5382-51ff-8b62-170972f2df5c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "80 53 97-10 501-8"
+      }
+    ]
+  }
+}

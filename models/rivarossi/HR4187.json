@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4187",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4187",
+    "description": {
+      "it": "Set 2 carrozze X 1a+2a classe tipo ’68, livrea grigio ardesia filetto rosso “alta velocità”, 180 km/h, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2316ade9-07dc-5fe3-910c-6547cbcb1500",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 141-3 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:ffe033f0-86e8-5950-9810-c997dc1ad127",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 326-6 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

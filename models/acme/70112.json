@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70112",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70112",
+    "description": {
+      "it": "Set Intercity Giorno, due E414 (motorizzata + folle) + Gran Confort ’70 ex salone 1a classe + Z1 2a classe ristrutturata, livrea bianca fascia rossa, fascia grigia su finestrini; Set “Intercity” due E414 (motorizzata + folle) + ex Gran Confort ’70 salone 1a classe + ex tipo Z1 2a classe, livrea bianca, fasce rosso/grigio, porte rosse"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:39b2d8ab-0404-507d-901a-32e00ddaeb84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "91 83 2414 133-0 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:6fe10952-1575-569f-ab46-c9054371d047",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 204-4 I-TI A"
+      },
+      {
+        "id": "trn:rolling-stock:07fad69a-db51-5c55-a2d4-b0de44065ee7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 272-9 I-TI B"
+      },
+      {
+        "id": "trn:rolling-stock:8c54486f-7114-55d7-8333-89da32934b25",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "91 83 2414 115-2 I-TI"
+      }
+    ]
+  }
+}

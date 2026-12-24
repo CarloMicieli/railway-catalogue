@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2425",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2425",
+    "description": {
+      "it": "Set E646 Navetta livrea MDVC tetto grigio scuro + E656 II serie livrea blu/grigio vomere rosso con condizionatori, entrambe motorizzate"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b81c88eb-3b66-5a43-8b60-af64e8622067",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E646",
+        "roadNumber": "E646 133"
+      },
+      {
+        "id": "trn:rolling-stock:1ce88a3d-5367-5e5d-8d51-69190e029047",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E656",
+        "roadNumber": "E656 246"
+      }
+    ]
+  }
+}

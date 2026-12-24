@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M8000",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M8000",
+    "description": {
+      "it": "Carro tipo Ltm con cassone in doghe di legno, con barra reggi telone"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9855150e-f4d0-5e22-9244-cfbe63b46d99",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "Ltm 478 512",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

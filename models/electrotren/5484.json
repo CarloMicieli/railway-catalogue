@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:electrotren",
+    "name": "Electrotren"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:electrotren:5484",
+    "manufacturerId": "trn:manufacturer:electrotren",
+    "productCode": "5484",
+    "description": {
+      "it": "Carro a carrelli “Ciments Calcia – Italcementi Group”, livrea grigia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7aaee269-7d60-52c0-a245-f5f1d34cfc90",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "33 83 930 5 109-3 Uacs",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

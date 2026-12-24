@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55397",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55397",
+    "description": {
+      "it": "Set Gran Confort 1985 a compartimenti livrea Bandiera + salone Tipo 1970 livrea TEE, utilizzate per treni storici"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2850cd44-d7e6-54bf-9dc4-1f072bd724aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort"
+      }
+    ]
+  }
+}

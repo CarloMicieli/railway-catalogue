@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-hornby",
+    "name": "Lima/Hornby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-hornby:HL6015",
+    "manufacturerId": "trn:manufacturer:lima-hornby",
+    "productCode": "HL6015",
+    "description": {
+      "it": "Cisterna FS a 2 assi COSFER con terrazzino, Hobby Line"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e9090ad9-3652-5a13-9058-eb06b418d493",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 711 5 029-9 Zg",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

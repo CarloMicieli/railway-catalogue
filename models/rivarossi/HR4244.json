@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4244",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4244",
+    "description": {
+      "it": "Set Tipo X ’75 mista 1a/2a classe + Tipo X ’75 2a classe, tetto con sfogatoio centrale, livrea rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f7c7637c-9293-56b1-9d4f-8b0c766f003b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-70 171-5 AB",
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:50704bc7-8fe7-569c-bd61-d3fd2875a157",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 734-1 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

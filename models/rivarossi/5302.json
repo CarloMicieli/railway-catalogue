@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:5302",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "5302",
+    "description": {
+      "it": "Castano/isabella anni ‘40, due motori"
+    },
+    "scale": "H0",
+    "epoch": "IIb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1998",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:68529134-31c9-5dbb-a305-1ef7d8814c17",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 209",
+        "roadNumber": "ETR 209"
+      }
+    ]
+  }
+}

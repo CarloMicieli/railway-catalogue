@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95583",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95583",
+    "description": {
+      "it": "Carro cisterna FS “Pibigas” a carrelli"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e6c0056e-30f0-5796-a589-7671d30becbe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "Mpz 620 435",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

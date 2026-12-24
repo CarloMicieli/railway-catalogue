@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2489",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2489",
+    "description": {
+      "it": "Livrea rossa pubblicitaria KIMBO, vetri curvi, dep. Sulmona"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4a88d578-a9d8-5734-8b04-1458a905bbcb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3312"
+      }
+    ]
+  }
+}

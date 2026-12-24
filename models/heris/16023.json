@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:heris",
+    "name": "Heris"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:heris:16023",
+    "manufacturerId": "trn:manufacturer:heris",
+    "productCode": "16023",
+    "description": {
+      "it": "Bigrigio con filetti gialli, scritte con caratteri in Times"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a0f5592c-9e7a-5f7f-ac1e-46ec5fad3390",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ristorante/Self Service",
+        "roadNumber": "61 83 88-90 113-3 WR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:euro-scale",
+    "name": "Euro-Scale"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:euro-scale:8315",
+    "manufacturerId": "trn:manufacturer:euro-scale",
+    "productCode": "8315",
+    "description": {
+      "it": "Bcz 33900 grigio ardesia marcatura UIC, su base Rivarossi"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1996",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:98bf814a-82c5-5e60-ad55-943d3fe8ce60",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 59-80 000-1 Bcz"
+      }
+    ]
+  }
+}

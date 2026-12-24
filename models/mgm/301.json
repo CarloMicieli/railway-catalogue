@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:mgm",
+    "name": "MGM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:mgm:301",
+    "manufacturerId": "trn:manufacturer:mgm",
+    "productCode": "301",
+    "description": {
+      "it": "Carro cisterna VZkk tipo M3 “Acqua non potabile” FS"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1f321cd6-897f-5cdf-9e0d-3248805426c7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "40 83 720 7 041-2 VZkk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

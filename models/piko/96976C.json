@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:96976C",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "96976C",
+    "description": {
+      "it": "Carro cisterna a 2 assi Shell livrea gialla"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:697aa2ea-f139-5de5-9f9a-73d4bebf1c9d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mbe 990 351",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

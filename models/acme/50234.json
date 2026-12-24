@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50234",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50234",
+    "description": {
+      "it": "Bagagliaio Dz 83000 grigio ardesia, logo FS inclinato, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:38caebc7-816e-5420-8742-ce4e87bf770b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 92-48 022-6 D",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

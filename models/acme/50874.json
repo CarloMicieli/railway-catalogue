@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50874",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50874",
+    "description": {
+      "it": "T4 ‘98R Intercity Notte Comfort blu fascia rossa, tetto liscio, porte scorrevoli"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a3eac594-e193-5387-9861-50335fabb17a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 59-90 056-9 I-TI Bc"
+      }
+    ]
+  }
+}

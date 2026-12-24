@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95538",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95538",
+    "description": {
+      "it": "Carro cisterna FS a carrelli “Shell” logo Shell a conchiglia"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:86304e37-7ffb-5d7c-920b-a531bd2c2332",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 755 1 046-2 Zaes",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

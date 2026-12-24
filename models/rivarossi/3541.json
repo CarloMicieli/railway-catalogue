@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3541",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3541",
+    "description": {
+      "it": "TEN blu fascia bianca logo inclinato, tetto grigio, porte bianche, carrelli MD M4"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fa341e67-85be-51e3-944d-67e8608176c8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-70 580-3 / 4809",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

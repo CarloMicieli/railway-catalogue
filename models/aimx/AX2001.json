@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:aimx",
+    "name": "AIMX"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:aimx:AX2001",
+    "manufacturerId": "trn:manufacturer:aimx",
+    "productCode": "AX2001",
+    "description": {
+      "it": "Cast./isa., porta in legno, cassa e fanali origine, tamponi in gomma, vomere, dep. Milano Sm. (S Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IIIb/IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:90c1e94f-e3eb-50e5-a738-4da685b67d43",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E428",
+        "roadNumber": "E428 078",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

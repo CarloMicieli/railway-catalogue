@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4353",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4353",
+    "description": {
+      "it": "Set 2 carri Fcc di RFI, livrea giallo segnali, per treni cantiere"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d81ac50c-c6f3-5feb-b98a-d5af5141dcf3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "-",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

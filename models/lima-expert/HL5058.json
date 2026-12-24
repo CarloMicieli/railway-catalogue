@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5058",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5058",
+    "description": {
+      "it": "Set “Vivalto” Trenitalia, pilota 2a classe + 2 intermedie 2a classe, livrea “Vivalto” bianca fasce verde/blu, nuovo logo Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1a9116bf-fa3c-5a97-ba3a-83917963516e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "npBH 50 83 26-78 912-2"
+      },
+      {
+        "id": "trn:rolling-stock:38efd6c0-fc39-59ba-be04-8fa6b09fb2a0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "nB 50 83 26-78 091-5"
+      },
+      {
+        "id": "trn:rolling-stock:dfeb5e22-a59a-51af-bf68-00bc37b564df",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "nB 50 83 26-78 094-9"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:3438-(1)",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "3438-(1)",
+    "description": {
+      "it": "Carro Ealos FS livrea blu XMPR"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:19a7c024-4dfb-5cef-a7d7-58a317e240ec",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 592 7 002-8 Ealos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

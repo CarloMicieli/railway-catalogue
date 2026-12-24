@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:49216",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "49216",
+    "description": {
+      "it": "Mop FS Italia AGIP Supercortemaggiore grigio, fascia nera, terrazzino"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1bfead6d-6ddc-545b-a1d4-ac1949e44fd5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mop 588 342",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

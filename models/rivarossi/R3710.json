@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3710",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3710",
+    "description": {
+      "it": "Convoglio n. 27 carrozze 4-5-6 (ristorante, intermedia 2a classe con reostati, intermedia 2a classe senza reostati), bianco/rosso, logo XMPR FS Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2002",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a7b27160-ced7-50f4-8e12-a5612c15e9a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.407 RB"
+      },
+      {
+        "id": "trn:rolling-stock:46b7f058-32bf-5ebb-a26d-46ccd6f62fa2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.264 BB"
+      },
+      {
+        "id": "trn:rolling-stock:405ff6cb-2036-5295-bbd6-d7f4031a4aa4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 460",
+        "roadNumber": "ETR 460.107 BA"
+      }
+    ]
+  }
+}

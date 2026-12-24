@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L136116",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L136116",
+    "description": {
+      "it": "Rincalzatrice Plasser & Theurer in concessione a “Valditerra”, gialla fascia bianca"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a7e33f8e-4dfd-54be-884b-2cce15b1a754",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RINCALZATRICI"
+      }
+    ]
+  }
+}

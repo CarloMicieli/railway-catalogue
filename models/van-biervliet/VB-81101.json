@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:van-biervliet",
+    "name": "Van Biervliet"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:van-biervliet:VB-81101",
+    "manufacturerId": "trn:manufacturer:van-biervliet",
+    "productCode": "VB-81101",
+    "description": {
+      "it": "Set 2 carri Zaes Shell Italia immatricolati FS, livrea alluminio"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:93aa5d45-7364-59ac-b4b8-a6d65eee10e1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 755 1 047-0 Zaes",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:96bc0331-a30e-575c-88bb-5d9e1aa1a067",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

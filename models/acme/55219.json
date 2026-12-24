@@ -1,0 +1,62 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55219",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55219",
+    "description": {
+      "it": "Set “EC Raffaello” Zurigo-Roma Termini, UIC-Z1 1a classe 1a serie + UIC-Z1 1a classe 2a serie + UIC-Z1 2a classe 1a serie + 2 UIC-Z1 2a classe 2a serie, livrea bigrigio fasce gialle"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3cebda5f-d8f0-52be-9f5a-1081fb81ce63",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 125-1 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:698ad0ea-1805-5526-9886-6506df567d3f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 173-1 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:6c5854e9-a369-5fa3-92d4-e89b3d000a45",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 357-6 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:921572ca-5fc9-5810-9370-3d7e55c0f8d0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 742-9 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:93e5e332-86da-53b3-8e5f-8a204dcd4a36",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 749-4 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

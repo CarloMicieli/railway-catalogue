@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:E1001",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "E1001",
+    "description": {
+      "it": "MCL, stato di origine, livrea alluminio, H0e/H0m"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cf6dc3b1-c980-57ff-b094-e7ffdf829178",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Automotrice Leggera Monodirezionale M1 “Emmina”",
+        "roadNumber": "M1 3"
+      }
+    ]
+  }
+}

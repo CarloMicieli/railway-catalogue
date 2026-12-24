@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RT600032",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RT600032",
+    "description": {
+      "it": "Set 1 MU XMPR FS Trenitalia carrelli FIAT + 2 carrozze T2 SNCF livrea blu fascia bianca ex TEN, tetto blu, logo casquette"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2003",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0dbf96c5-0cf1-566a-9d4e-bfdff02daa8e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 83 72-90 007-5",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:955a1b3e-e1d3-5d06-9872-af128270dc5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 87 75-71 181-5",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:cee2f5d5-12a3-5d72-bf8e-835b7905b5a4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "61 87 75-70 174-0",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:E1026",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "E1026",
+    "description": {
+      "it": "Set RALn 60 FS motorizzata + folle, costruzione FIAT, castano/isabella"
+    },
+    "scale": "H0m",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:37d70199-9778-5764-a5ac-122e74bc826f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RALn 60",
+        "roadNumber": "RALn 60.04"
+      },
+      {
+        "id": "trn:rolling-stock:10400525-8d24-5d0c-8bdd-77ca5784f3dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RALn 60",
+        "roadNumber": "RALn 60.15"
+      }
+    ]
+  }
+}

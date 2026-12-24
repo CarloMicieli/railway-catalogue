@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149717",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149717",
+    "description": {
+      "it": "Verde/grigio, 1a/2a classe, condizionatori “Stone”, pantografi Sommerfeldt"
+    },
+    "scale": "H0",
+    "epoch": "IVb/Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "1991",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:18a1a62c-f570-5275-83be-d0d3cdbed02b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 233",
+        "roadNumber": "ETR 233"
+      }
+    ]
+  }
+}

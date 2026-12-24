@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2091",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2091",
+    "description": {
+      "it": "ALe 540 / ALe 660 e rimorchiate ALe 660 010"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:95154be2-2936-5edf-8106-05fcf9101ec1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 660",
+        "roadNumber": "ALe 660 010"
+      }
+    ]
+  }
+}

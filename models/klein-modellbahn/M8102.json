@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M8102",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M8102",
+    "description": {
+      "it": "Carro Vsr FS trasporto scorie dep. Trieste"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:60a6434d-ade4-5384-912d-59a8dc4e80fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "30 83 537 1 768-6",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

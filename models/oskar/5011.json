@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:5011",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "5011",
+    "description": {
+      "it": "Livrea castano/isabella, tromba corta, carrelli 27"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4540da27-dc23-51f6-9602-4562c6732a38",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 640",
+        "roadNumber": "Le 640 032"
+      }
+    ]
+  }
+}

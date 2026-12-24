@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45071",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45071",
+    "description": {
+      "it": "Set 3 carri refrigeranti Interfrigo FS, uno con fiancate lisce, tetto alto, scritta in stampatello + 2 con fiancate cannellate, tetto basso e scritta vecchio tipo, uno con portellone alluminio"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:085a17b4-c464-54fc-8d3d-b532af0eb60a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 082 8 700-2 Ibbes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:c8365a4b-8eb6-5c8a-bd2a-fb2dff215302",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 3 662-7 Ibbces",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:91effbb1-b9cf-5837-86c0-9d2515dc8742",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 83 083 3 757-5 Ibbes",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

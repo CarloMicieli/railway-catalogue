@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:RT700010",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "RT700010",
+    "description": {
+      "it": "Set due carri silos Ucs Brambles"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e846f729-4e9f-549b-aa00-994540072b5d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "23 83 910 9 231-1 Ucs",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:a6065bd4-6c0b-50c8-8a30-e590690682ef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "23 83 910 9 144-6 Ucs",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

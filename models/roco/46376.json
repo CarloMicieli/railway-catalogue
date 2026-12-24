@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46376",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46376",
+    "description": {
+      "it": "Carro Sdkmmss FS con 2 casse mobili Arcese"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eaba09a0-dde9-55fa-af7e-36a31109eefa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "85 83 458 9 393-8",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

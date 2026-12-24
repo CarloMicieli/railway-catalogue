@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50570",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50570",
+    "description": {
+      "it": "Tipo M 1964 CIWL livrea blu fasce gialle, carrelli tipo L, carenature"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5006a04c-f380-5806-abde-94cf775eb351",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4741",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

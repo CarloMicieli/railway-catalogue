@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50798",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50798",
+    "description": {
+      "it": "XMPR ICN blu scuro/verde/bianco, 1996R porte scorrevoli, 160 km/h, tetto cannellato"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:82050baf-ff4a-5b98-af23-ed6c56bd8cfc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X ricostruite",
+        "roadNumber": "61 83 22-72 986-3 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

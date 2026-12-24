@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:PIR76913",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "PIR76913",
+    "description": {
+      "it": "Set 3 carri Saadkms “RoLa Okombi/FS”, livrea verde logo Trenitalia + livrea verde logo Okombi + livrea verde logo Cemat"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:40cd62f2-ad21-5db8-89f5-2633d02b359a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "85 83 498 2 913-6",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:a5445438-dc53-50f4-b825-b2221f826ad5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "83 81 498 4 224-0",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:0ed9560f-bc97-5522-b369-5e5d2fa5f895",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "83 81 498 4 242-2",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

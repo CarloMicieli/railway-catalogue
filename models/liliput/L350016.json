@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L350016",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L350016",
+    "description": {
+      "it": "Set tre carrozze FS a 2 assi livrea verde ex austriache (bottino di guerra)"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:08a017c1-18e9-5ced-970b-2555e42ae8c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "Be 72.878"
+      },
+      {
+        "id": "trn:rolling-stock:f88e08f1-e2a2-5eb5-9816-d482065af84b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "Ce 74.200"
+      },
+      {
+        "id": "trn:rolling-stock:ebf6a479-766a-57f2-8d77-4df53c3c0c7d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ex ferrovie estere",
+        "roadNumber": "Ce 74.295"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3433",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3433",
+    "description": {
+      "it": "Carrozza 2 piani intermedia 1a/2a classe livrea XMPR FS Trenitalia, illlum. interna"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:180086e7-529f-5969-94e0-428994c87e70",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Casaralta”",
+        "roadNumber": "50 83 36-39 060-6 nAB"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3669-(1)",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3669-(1)",
+    "description": {
+      "it": "Rosso fegato/grigio beige logo XMPR, carenature, tetto cannellato, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c5dac245-806e-5c0c-95de-e93e41542a3d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 487-0 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

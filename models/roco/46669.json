@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46669",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46669",
+    "description": {
+      "it": "Cisterna a 2 assi ‘VTG’ FS grigio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:562e5631-6087-51f4-9742-8f2ca6a96c86",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 735 0 451-9 Zs",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55086",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55086",
+    "description": {
+      "it": "Set Az 52000 1a classe + Bz 32000 2a classe livrea castano, logo FS televisore, marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1ba40af4-934a-56b7-84ec-7800f5ee4559",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "50 83 18-40 011-8 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:33d80a28-3be1-576a-af1d-752b819c87fb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "50 83 20-30 036-3 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

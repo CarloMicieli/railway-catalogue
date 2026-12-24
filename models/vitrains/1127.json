@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1127",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1127",
+    "description": {
+      "it": "SZ Ferrovie Slovene, serie 813 livrea rosso/beige, motorizzata + folle, DCC"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6ded756c-01f9-51c1-baeb-9b6daa23f0b8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668"
+      }
+    ]
+  }
+}

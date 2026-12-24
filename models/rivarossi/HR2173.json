@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2173",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2173",
+    "description": {
+      "it": "XMPR FS Trenitalia, condizionatori, vetri piani, motrice + folle"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7b751cf5-b0ef-5acb-9710-b18c4dbd3a77",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3211"
+      },
+      {
+        "id": "trn:rolling-stock:252b65ae-12c9-5793-bf1e-681f405e6db1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3214"
+      }
+    ]
+  }
+}

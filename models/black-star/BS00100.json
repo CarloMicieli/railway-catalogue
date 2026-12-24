@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star",
+    "name": "Black Star"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star:BS00100",
+    "manufacturerId": "trn:manufacturer:black-star",
+    "productCode": "BS00100",
+    "description": {
+      "it": "Set BUTANGAS, cisterna Zagkk + camion Fiat 650N livrea gialla"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:51f35a9d-08e0-5bfa-9f32-0a698f92bad1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 153-8 Zagkk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

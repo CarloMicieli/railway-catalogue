@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:225800",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "225800",
+    "description": {
+      "it": "Cisterna a carrelli ‘AGIP’ FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b8648424-c0c6-56af-b0b8-7530c0246bd3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 755 0 034-9",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

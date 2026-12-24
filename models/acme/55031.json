@@ -1,0 +1,55 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55031",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55031",
+    "description": {
+      "it": "Set “Espresso del Levante\", letti P inox con mantici a soffietto + cuccetta AcBcz 64300 + mista ABz61100 + Bz32000 castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:83a1dce2-732d-59aa-858c-7fe2a2eb0065",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "FS 4558",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:3e855549-020e-5aa7-853b-a3bdb8121f8c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "AcBcz 64300",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:10c4f62c-d78c-5c79-9dab-ad5a84ac659e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "ABz 61202",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:2e823e11-fc0e-5270-ab70-0c031b0ff41d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "Bz 32717",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

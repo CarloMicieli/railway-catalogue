@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2022",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2022",
+    "description": {
+      "it": "OM livrea rosso/bianco/grigio, trombe lunghe"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a77d86d9-caf2-592f-9f02-6665e4122655",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3529"
+      },
+      {
+        "id": "trn:rolling-stock:6b8b5b7c-dbc7-5a1a-b3e7-1975ad5fa2ee",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3562"
+      }
+    ]
+  }
+}

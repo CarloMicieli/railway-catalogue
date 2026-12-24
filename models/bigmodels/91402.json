@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:bigmodels",
+    "name": "BigModels"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:bigmodels:91402",
+    "manufacturerId": "trn:manufacturer:bigmodels",
+    "productCode": "91402",
+    "description": {
+      "it": "Prima serie, livrea XMPR, fascia rossa tra i fanali, respingenti tradizionali, vetri Triplex, striscianti piatti, motrice + intermedia + rimorchiata pilota"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6d21618c-4063-5800-ae55-a7e6cb398aa5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 803",
+        "roadNumber": "ALe 803 007"
+      },
+      {
+        "id": "trn:rolling-stock:56711e62-0087-5404-b8ab-4281301a3cf9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "roadNumber": "Le 803 112"
+      },
+      {
+        "id": "trn:rolling-stock:3d7025ba-7cb7-53fc-ad6b-c0e3905f03c3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 803",
+        "roadNumber": "Le 803 005"
+      }
+    ]
+  }
+}

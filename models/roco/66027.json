@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:66027",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "66027",
+    "description": {
+      "it": "Confezione con 2 carri tipo E marcatura UIC, con carico di carbone"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fcc6462d-c07c-538b-a67e-e6da02b4eff5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 501 7 606-3 E",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:e0c48af8-abb1-5bb7-aa17-0d6f34303a2f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 502 0 428-3 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58256",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58256",
+    "description": {
+      "it": "Set 2 carri Shimmns Mercitalia Rail, livrea verde XMPR, logo grande, marcatura CH-MIR"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:687a53bb-25b1-5ddf-aa2e-1561cb090fc2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri telonati",
+        "roadNumber": "33 85 466 8 012-9",
+        "freightCarType": "SLIDE_TARPAULIN_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:81335c2e-84f4-520e-9b97-4353f1e5f94b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri telonati",
+        "roadNumber": "33 85 466 8 062-4",
+        "freightCarType": "SLIDE_TARPAULIN_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70043",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70043",
+    "description": {
+      "it": "Set treno merci, Gr. 851 fanali elettrici anteriori, carboniera rialzata, vomere a scudo, vetro posteriore cieco (ex LE Models) + 3 carri P a 2 assi (uno con garitta) + bagagliaio Dm 98 livrea castano; Set treno merci, Gr. 851 fanali elettrici anteriori, carboniera rialzata, vomere a scudo, vetro posteriore cieco + 3 carri P a 2 assi + bagagliaio Dm 98"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ebbf1da4-b53f-5edf-aa6d-429218551dfd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "851 152"
+      },
+      {
+        "id": "trn:rolling-stock:f081b8eb-b030-50dd-9b10-7165644b7197",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "Dm 98 995"
+      },
+      {
+        "id": "trn:rolling-stock:d87a4a51-ee87-56fd-a955-fd85995846c5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "P 661 701"
+      },
+      {
+        "id": "trn:rolling-stock:e38e8a55-47e1-51bc-858f-d306902f7e15",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "P 660 513"
+      },
+      {
+        "id": "trn:rolling-stock:3ef9d4fd-4c78-579c-a2bb-11b34bd3d6fe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "P 661 619"
+      }
+    ]
+  }
+}

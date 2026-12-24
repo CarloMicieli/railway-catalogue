@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5054",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5054",
+    "description": {
+      "it": "Set 2 intermedie 2a classe Trenitalia, nuova livrea DTR grigio/blu/arancio, porte verdi, nuovo logo Vivalto"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9be6c843-8864-5190-8411-938a184bfaad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "nB 50 83 26-78 036-0 I-TI"
+      },
+      {
+        "id": "trn:rolling-stock:a3feb75f-fcc9-5946-ae96-7b036b462c93",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "nB 50 83 26-78 074-1 I-TI"
+      }
+    ]
+  }
+}

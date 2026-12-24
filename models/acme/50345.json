@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50345",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50345",
+    "description": {
+      "it": "XMPR logo Trenitalia, prese d’aria sul tetto, 2a serie"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:05f8b3d9-5dd9-5258-9b47-b3c386ad5ebc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 19-90 185-5 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

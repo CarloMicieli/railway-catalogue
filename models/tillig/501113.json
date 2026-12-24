@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:501113",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "501113",
+    "description": {
+      "it": "Carro FS Italia tipo Hg bianco tetto curvo, Birra Metzger Torino"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:296b19c9-6f55-5114-8fff-ce5e121b0415",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "Hg 933 301",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

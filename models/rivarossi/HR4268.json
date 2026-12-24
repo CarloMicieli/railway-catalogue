@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4268",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4268",
+    "description": {
+      "it": "Set 2 carrozze X 2a classe Tipo ’79 tetto liscio + Tipo ’82 tetto cannellato, livrea XMPR trasporto metropolitano e regionale bianca, telaio verde, fascia e porte blu"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:90534ff7-b6f5-51c2-8118-091403836ec3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 063-4 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:338e9bb0-4fe2-5659-8c8f-a61062231dea",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 340-6 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

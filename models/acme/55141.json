@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55141",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55141",
+    "description": {
+      "it": "Set 2 carrozze 2a cl. (ex Gran Confort scomparti + ex UIC-Z1 2a cl.) ristrutturate, XMPR fascia bianca obliqua, logo Trenitalia verde/rosso, con pannello a LED"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cad32b80-12e1-5670-a4f0-c904f9314ae7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 458-4 I-TI B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:e277f1b8-e3a5-5c65-9ee8-61f6b4df714a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 146-5 I-FS B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

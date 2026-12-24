@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF12.002B",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF12.002B",
+    "description": {
+      "it": "Set di 2 carri a tramoggia tipo Faccs, livrea grigio cenere, travi di rinforzo rosso vagone"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:23628c94-168b-567b-988e-b68039af7b6e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "82 83 699 9 376-5 Faccs",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:c1817c73-c8b5-5c5a-b97e-913950c486a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "82 83 699 9 224-7 Faccs",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

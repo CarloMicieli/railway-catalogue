@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44709",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44709",
+    "description": {
+      "it": "Castano/isabella, prima classe"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1988",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dcbaa6a5-4e92-5821-b769-adf6e789d9cf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘21",
+        "roadNumber": "Az 10.004"
+      }
+    ]
+  }
+}

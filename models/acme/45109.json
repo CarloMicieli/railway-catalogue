@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45109",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45109",
+    "description": {
+      "it": "Set 2 carri pianale a carrelli Rlmmp-t, con carri armati Leopard della Brigata Corazzata Ariete"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cbbdc9e6-bdeb-5abf-b7d2-f0c96abb9c76",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 389 0 322-6 Rlmmp-t",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:9a162a55-3c7a-5461-a33a-fed41ea3c61b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 389 0 422-7 Rlmmp-t",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

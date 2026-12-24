@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2024",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2024",
+    "description": {
+      "it": "XMPR con fascia rossa frontale, vetri piani, motrice + folle"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5e7927c3-8595-5b7a-a62e-a8664229aea8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3301"
+      },
+      {
+        "id": "trn:rolling-stock:f75b2e0a-9e7c-53e3-b332-151ec491611a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 3306"
+      }
+    ]
+  }
+}

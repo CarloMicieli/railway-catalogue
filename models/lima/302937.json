@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:302937",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "302937",
+    "description": {
+      "it": "Carro tramoggia tipo Fals"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b58de070-bda3-5293-a82d-49a63e9bed98",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "31 83 665 0 150-6",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

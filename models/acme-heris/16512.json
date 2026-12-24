@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme-heris",
+    "name": "ACME/Heris"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme-heris:16512",
+    "manufacturerId": "trn:manufacturer:acme-heris",
+    "productCode": "16512",
+    "description": {
+      "it": "Uais trasporto vetro “St. Gobain” Fabbrica Pisana vetri blu"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0ed31ac6-31cd-54ee-a67b-17783011d402",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "33 83 992 2 818-2 Uais",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

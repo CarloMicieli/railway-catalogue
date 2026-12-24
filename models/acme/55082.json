@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55082",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55082",
+    "description": {
+      "it": "Set EN Thellò Parigi-Venezia, 1 cuccetta Tipo X ’70 ristrutturata, carrelli MD + 2 carrozze letti MU 1981 ristrutturate, livrea XMPR con fasce bianco/verde o bianco/rosso"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eccc85f8-9a5e-549c-a490-e10a2d79a14d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 819-3 I-FS Bc"
+      },
+      {
+        "id": "trn:rolling-stock:8472e281-a6f9-534d-92e9-b7965a2e0501",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-71 822-0 I-FS WLABm"
+      },
+      {
+        "id": "trn:rolling-stock:d26dd606-57d5-54c7-8d7e-1adcb8665e47",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 72-71 787-5 I-FS WLABm"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3243",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3243",
+    "description": {
+      "it": "XMPR FS Trenitalia logo verde/rosso, 1a cl., tetto grigio, griglia condiz., illum. int."
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:865e2cec-053f-5c12-8694-c8cb8f116aa2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 11-86 004-5 nA"
+      }
+    ]
+  }
+}

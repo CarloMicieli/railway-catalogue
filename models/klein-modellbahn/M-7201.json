@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M-7201",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M-7201",
+    "description": {
+      "it": "2 assi a sponde alte ex US-ATC interno color grigio"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ca78cac0-ef7b-5d0c-8641-10a88cb3fad5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "L 437 725",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

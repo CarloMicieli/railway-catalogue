@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:atm",
+    "name": "ATM"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:atm:CF-05.00A1",
+    "manufacturerId": "trn:manufacturer:atm",
+    "productCode": "CF-05.00A1",
+    "description": {
+      "it": "Set postale per servizio messaggeri Tipo 1911 + postale a cassa in legno Tipo 1923, livrea verde vagone, Regie Poste, esclusiva Essemme"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:db31fe73-ab28-5551-a39a-4c3eb693e897",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "UCR 49.297"
+      },
+      {
+        "id": "trn:rolling-stock:4a93b9f0-2a59-516c-bc77-9587145b15f0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "UM 6 223"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:303221",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "303221",
+    "description": {
+      "it": "Carro silos a 2 assi Ucs VTG"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:032a0c5e-0e1d-578f-9351-49f4925bc2e3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "23 83 900 7 048-6",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

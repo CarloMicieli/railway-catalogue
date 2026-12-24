@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:R3675",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "R3675",
+    "description": {
+      "it": "Set carrozza X 1a classe + carrozza X 2a classe tipo ’82 tetto cannellato, carenature, carrelli FIAT + bagagliaio Tipo ’70 senza carenature, carrelli MDfd, livrea rosso fegato/grigio beige"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6833d212-6b82-5fd4-b8b4-2e94fc106319",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 10-70 490-4 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:b6f0f6d9-01a4-580c-b5c6-61ea8aca1c5a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 378-6 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:0942025e-254a-5d15-9b13-2b74c8f0e756",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 95-70 044-7 D"
+      }
+    ]
+  }
+}

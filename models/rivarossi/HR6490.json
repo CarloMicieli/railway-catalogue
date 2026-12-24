@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6490",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6490",
+    "description": {
+      "it": "Set 3 carri cisterna da 27m3 a 2 assi VZkk/VZekk ex tipo Mbe / M3 per trasrporto petrolio/benzina, uno con garitta"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f0784ef0-7a5f-545f-b5cf-35e523066bde",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "40 83 724 0 391-0 Vzkk",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:1942a056-1789-5f27-a400-345a5f644812",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "40 83 724 3 345-3 Vzkk",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:855880b8-388d-57f5-807b-9b423d1b9964",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "40 83 724 3 303-2 V.Zekk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

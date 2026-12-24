@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55364",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55364",
+    "description": {
+      "it": "Set 2 cuccette UIC-X 1982 2a classe, tetto cannellato + letti T2s seconda serie, carrelli FIAT, livrea XMPR con logo Trenitalia"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:38973029-3e0b-5f79-b92e-305c80d37f8c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 478-8 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:a5b447e0-05cc-51a0-afec-2ca71d91d310",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 50-70 499-4 Bc"
+      },
+      {
+        "id": "trn:rolling-stock:9693b14c-7dc4-5f46-80f9-f094c45f2bc6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 75-71 481-2 WLABm"
+      }
+    ]
+  }
+}

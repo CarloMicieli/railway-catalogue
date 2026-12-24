@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2050-3050",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2050-3050",
+    "description": {
+      "it": "Livrea azzurro/crema prima serie"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8574998e-375b-52af-8988-7c5e00acdec3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3510"
+      },
+      {
+        "id": "trn:rolling-stock:cb3aefff-490e-5d59-a373-c4cf61011493",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 773",
+        "roadNumber": "ALn 773 3516"
+      }
+    ]
+  }
+}

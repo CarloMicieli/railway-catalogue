@@ -1,0 +1,55 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55012",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55012",
+    "description": {
+      "it": "Set EuroCityItalia \"Progetto IC 901\" livrea sperimentale “XMPR 3”, 2 carrozze GC 1a classe (1 ex salone, 1 ex scompartimenti) tetto liscio + 2 tipo Z 2a classe ristrutturate"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e1b546e7-a44a-5163-9826-b7e9171160d0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 351-3 I-FS A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:4a40f050-fdf9-5b11-8dc9-686ebfeb974d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 201-0 I-FS A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:9c38bd4d-83e5-5952-bcd9-ef89838db038",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 119-2 I-FS B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:87eb458b-e3fa-5e29-8ade-482b5a20775e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 113-5 I-FS B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

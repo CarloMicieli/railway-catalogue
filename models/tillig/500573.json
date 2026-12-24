@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:500573",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "500573",
+    "description": {
+      "it": "Carro cisterna FS Italia \"Mauro Vini S.r.l.\" con terrazzino"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ca358c76-b7d5-5297-a0e3-e2fe02f748aa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mv 586 598",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

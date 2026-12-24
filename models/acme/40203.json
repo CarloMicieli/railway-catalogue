@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40203",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40203",
+    "description": {
+      "it": "Carro Sggmrss-x CEMAT verde, 2 container 40’ Freightliner + Tomaso Borghi"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2013",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f9708eb0-d204-5127-b15e-3ea66e0883ef",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "33 83 496 1 904-3 Sggmrss-x",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

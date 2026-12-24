@@ -1,0 +1,46 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70034",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70034",
+    "description": {
+      "it": "Superrapido R 556/557 Milano-Roma, 2 ALe 601 1a serie AV (motorizzata + folle) + Le 480 ristorante, vetri frontali grandi, livrea verde/grigio (79034 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:211c65e3-86de-5748-93e6-c4d633df9671",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 013",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:b372f22a-4d50-572c-bfa3-90546e0e11d9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 480",
+        "roadNumber": "Le 480 002"
+      },
+      {
+        "id": "trn:rolling-stock:f96e1dc5-af3e-5eb3-af1c-9e4000a4fc84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 601",
+        "roadNumber": "ALe 601 016"
+      }
+    ]
+  }
+}

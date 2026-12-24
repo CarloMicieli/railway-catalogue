@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star-tillig",
+    "name": "Black Star/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star-tillig:BS00077",
+    "manufacturerId": "trn:manufacturer:black-star-tillig",
+    "productCode": "BS00077",
+    "description": {
+      "it": "Cisterna VZkk traspoto acque reflue, garitta Ansaldo, livrea alluminio"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:753cf125-3d85-5188-950c-c32bdfa40886",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "40 83 720 4 095-1 VZkk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

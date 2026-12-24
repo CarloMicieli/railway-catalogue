@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48310",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48310",
+    "description": {
+      "it": "Set 3 carri FS INTERFRIGO epoca IV, Ibces con scritta nera + 2 Ibes con scritta azzurra fascia rossa"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:626c1644-59f6-5b58-b2f2-50325055d4d9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "03 83 801 7 643-9",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:d4a19eda-44cf-5495-89d4-6984bcd27520",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "04 83 804 1 524-5",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:fec1ac28-bcba-5fb4-a37a-a6bc7fd93d73",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "04 83 804 1 528-9",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

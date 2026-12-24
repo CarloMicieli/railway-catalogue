@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1136",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1136",
+    "description": {
+      "it": "Set 2 carrozze MDVC livrea DTR Friuli Venezia Giulia, grigio/bianco/blu porte arancio, per trasporto bici, finestrini fissi"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:324da7bd-54d6-5671-ab60-f8afdfbfb89d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 89-86 551-2 I-TI nd"
+      },
+      {
+        "id": "trn:rolling-stock:fd785e53-6187-5b42-ae92-c18f698bc64d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 89-86 704-7 I-TI nd"
+      }
+    ]
+  }
+}

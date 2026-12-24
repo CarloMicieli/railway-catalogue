@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:1788",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "1788",
+    "description": {
+      "it": "Castano/isabella, respingenti"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1987",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:933427e3-5004-5158-9737-73ae1a1261fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 556",
+        "roadNumber": "ALn 556 2244"
+      }
+    ]
+  }
+}

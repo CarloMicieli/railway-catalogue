@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2036-3036",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2036-3036",
+    "description": {
+      "it": "Savigliano"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9d90e5c6-5f76-5a83-8f0d-6d3980ea67bb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 029"
+      },
+      {
+        "id": "trn:rolling-stock:cca1af6e-b884-5bd7-a4c8-cec1d983f26a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 680",
+        "roadNumber": "Le 680 011"
+      }
+    ]
+  }
+}

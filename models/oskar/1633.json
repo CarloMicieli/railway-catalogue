@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:1633",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "1633",
+    "description": {
+      "it": "Fanali elettrici, ruotino a vela piena, tender 3 assi"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a2aa7a07-c172-5130-8f9b-5f0aff698cf7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gr 623",
+        "roadNumber": "623 044",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

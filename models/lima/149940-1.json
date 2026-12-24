@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149940-1",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149940-1",
+    "description": {
+      "it": "Convoglio n. 3 carrozze 3-5-6 (rimorchiata 1a cl. con pantografi DB e SBB, intermedia 2a cl. con reostati, intermedia 2a cl. senza reostati comparto disabili), livrea bianco/blu"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2001",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:777463ac-c753-52fe-bb9c-53698f3b5c49",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.503 RA"
+      },
+      {
+        "id": "trn:rolling-stock:8093306a-8e9c-5727-a4a4-656bd7782eda",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.255 BB"
+      },
+      {
+        "id": "trn:rolling-stock:bf145842-0722-55fd-8d30-95d109fbb674",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 470",
+        "roadNumber": "ETR 470.103 BAH"
+      }
+    ]
+  }
+}

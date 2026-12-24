@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6519",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6519",
+    "description": {
+      "it": "Set 2 carri cisterna da 27m3 2 assi tipo Md, senza garitta, Montecatini"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6b0e25a4-607d-5c38-be81-ed0bda320a12",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Md 941 394",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:b8a8c248-a316-5e0b-b1a2-9353c8cbfff2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Md 941 396",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

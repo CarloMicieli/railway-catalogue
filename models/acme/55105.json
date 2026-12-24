@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55105",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55105",
+    "description": {
+      "it": "Set “TAC Belgio/Italia”, 2 carrozze Tipo Z1 2a classe livrea XMPR1, una con 2 numeri classe per fiancata"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:819b7653-c189-5588-b0b3-8d5ff233eea7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 341-0 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:1fd2617d-ffe2-51aa-8762-843846811afd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 21-90 155-4 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:303204",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "303204",
+    "description": {
+      "it": "Carro refrigerante tipo Ibblps-V “Zuegg”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0beee97c-4c84-5d05-8224-32cff10254fc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "21 83 802 6 833-0",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

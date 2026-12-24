@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5003",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5003",
+    "description": {
+      "it": "GC 88 livrea XMPR, logo FS Trenitalia, tetto cannellato"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce81673f-a6a0-59c4-b029-03cab18642b8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 198-4 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

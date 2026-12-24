@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:black-star-tillig",
+    "name": "Black Star/Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:black-star-tillig:BS00059",
+    "manufacturerId": "trn:manufacturer:black-star-tillig",
+    "productCode": "BS00059",
+    "description": {
+      "it": "Carro Mnd, garitta tipo FS, Società Chimica dell’Aniene, grigio chiaro"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f346e575-1f1d-529e-b1f6-4af927b15540",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "Mnd 538 654",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

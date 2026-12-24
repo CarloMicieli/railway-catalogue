@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L240015",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L240015",
+    "description": {
+      "it": "Set 2 carri a carrelli con cassoni ribaltabili, livrea gialla, telaio grigio, impresa CLF – Costruzioni Linee Ferroviarie, res. comp.le Bologna"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0def6fbe-791c-56eb-9bca-0bd1b81793bd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "7402",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:7aa90ddb-1aa8-5ba6-80a2-52f3d60d42af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "7405",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:sachsenmodelle",
+    "name": "Sachsenmodelle"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:sachsenmodelle:500442",
+    "manufacturerId": "trn:manufacturer:sachsenmodelle",
+    "productCode": "500442",
+    "description": {
+      "it": "Carro P grigio sponde basse con garitta per servizio in linea FS"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:357659df-e0a4-5f9c-b516-856e5d4918d8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "VP 823 000",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

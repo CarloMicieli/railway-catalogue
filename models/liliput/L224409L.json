@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L224409L",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L224409L",
+    "description": {
+      "it": "Carro Eaos logo FS Trenitalia, con carico di legname"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:42efad4f-7801-5f97-9a8d-a074a26ee927",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a carrelli",
+        "roadNumber": "31 83 530 0 470-4 Eaos",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70093",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70093",
+    "description": {
+      "it": "Set “Frecciabianca”, 1a classe ex Gran Confort 1985 scomparti + 2a classe ex tipo Z1, livrea bianca fasce rosse, telaio grigio scuro, porte rosse"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:91a519cc-d9b1-5c8c-b94b-a7d992f804f3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 19-90 309-1 I-TI A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:a666cdee-7168-512a-b5d0-8d4e248ad542",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 273-7 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48103",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48103",
+    "description": {
+      "it": "FS Trenitalia verde XMPR, con 2 container 40’ Lloyd Triestino e Hyundai"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:78100fab-634c-5191-b7d3-36de4a3ca929",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 490 9 817-4 Sffggmrrss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

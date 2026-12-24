@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3415",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3415",
+    "description": {
+      "it": "XMPR FS Trenitalia nuovo logo, fasce gialle/nere, 2a cl., finestrini fissi, illum. int."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:4c02d649-e551-55fc-96ed-1cbaa5189a84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-86 350-0 I-TI nB"
+      }
+    ]
+  }
+}

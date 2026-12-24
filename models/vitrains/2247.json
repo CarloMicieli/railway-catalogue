@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:2247",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "2247",
+    "description": {
+      "it": "Livrea XMPR “Full Repowering”, dep. Firenze (2747 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3f514c7f-2aea-5b2c-bcf4-8e70e4a4c3cb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1548",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

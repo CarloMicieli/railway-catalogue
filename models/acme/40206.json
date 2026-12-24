@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40206",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40206",
+    "description": {
+      "it": "Carro Sggmrss rosso vagone, con container + cassa mobile 40’ Nothegger"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:67a528d4-8071-5488-9a53-c96a4ccaeec8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "31 83 496 1 118-2 Sggmrss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:PIR76911",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "PIR76911",
+    "description": {
+      "it": "Set 3 carri Saadkms a 8 assi di testa FS / Bertani, marroni, logo FS inclinato, intermedi senza traverse di testa"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1edb3c15-37a7-5d3f-bfd3-e7f17c562d6c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "85 83 498 2 822-9",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:5a27e8a6-6f1b-5b3b-9d31-2aa4dd2d2309",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "85 83 498 2 839-3",
+        "freightCarType": "CONTAINER_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:010a6350-e362-583b-a7fb-0e2a8322f59e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "85 83 498 2 840-1",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

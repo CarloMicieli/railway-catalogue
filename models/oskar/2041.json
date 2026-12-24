@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2041",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2041",
+    "description": {
+      "it": "OM, livrea isabella telaio rosso, dep. Pisa, set motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2a137596-26d1-5da9-a476-a8d111bfef0b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 990",
+        "roadNumber": "ALn 990 3010"
+      },
+      {
+        "id": "trn:rolling-stock:c09e9b1e-9627-5380-aaa0-79fe05b0cc28",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 990",
+        "roadNumber": "ALn 990 3012"
+      }
+    ]
+  }
+}

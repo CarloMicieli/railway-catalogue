@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3249",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3249",
+    "description": {
+      "it": "Pilota TE nuova livrea DPR grigio/blu/giallo, logo bici, finestrini fissi, illum. int."
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2021",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:246ea287-2eaf-5cdc-9060-dc15378ad450",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-87 059-2 I-TI npBDH"
+      }
+    ]
+  }
+}

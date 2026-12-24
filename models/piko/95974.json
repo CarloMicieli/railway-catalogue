@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95974",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95974",
+    "description": {
+      "it": "Carro silos “Ausiliare Milano” livrea blu, telaio nero"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:dbd419c9-e114-5e21-b505-84066bf962a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri silos",
+        "roadNumber": "23 83 900 3 006-8 Uckk",
+        "freightCarType": "SILO_CONTAINER_CARS"
+      }
+    ]
+  }
+}

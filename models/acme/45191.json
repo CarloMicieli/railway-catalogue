@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:45191",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "45191",
+    "description": {
+      "it": "Set 2 carri Uai grigio cenere, caricati con siviere"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:57eb1db3-b8a3-5462-bb67-ed4222ccf9c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 991 5 049-5 Uai",
+        "freightCarType": "FLAT_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:57f34f72-29b0-567b-af08-4894d57bf7c2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 991 5 051-1 Uai",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

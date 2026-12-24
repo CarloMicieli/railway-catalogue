@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6566",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6566",
+    "description": {
+      "it": "Set 2 carri cisterna Uh “Api”, livrea giallo/nero"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:14204ff7-937f-50ba-ae1c-98ae0ee22a4a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "21 83 070 8 510-6 Uh",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:26ffee44-17e8-5c1d-a6d9-8c5d8d4ebe08",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "21 83 070 8 501-7 Uh",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1085",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1085",
+    "description": {
+      "it": "Livrea XMPR FS Trenitalia, fascia rossa frontale, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1d0cc4a5-d9d0-5cb1-870d-b2d24f043d2e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1554"
+      },
+      {
+        "id": "trn:rolling-stock:b7c7d4f9-ab93-5851-ae06-6ca55504695f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1541"
+      }
+    ]
+  }
+}

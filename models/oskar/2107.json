@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2107",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2107",
+    "description": {
+      "it": "ALe 781, castano/isabella, fanali d’origine, tromba lunga, deposito Bologna"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d1cf15b8-9f17-5045-9dce-f78a4209b142",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 781",
+        "roadNumber": "ALe 781 007"
+      }
+    ]
+  }
+}

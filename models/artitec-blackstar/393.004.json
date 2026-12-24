@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:artitec-blackstar",
+    "name": "Artitec/Blackstar"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:artitec-blackstar:393.004",
+    "manufacturerId": "trn:manufacturer:artitec-blackstar",
+    "productCode": "393.004",
+    "description": {
+      "it": "Carro a pianale a 6 assi tipo Salmmp FS, con freno a mano"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:26012357-4b77-51db-a661-cdee8d38c6e7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 482 3 006-5 Salmmp",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

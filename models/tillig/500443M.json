@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:tillig",
+    "name": "Tillig"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:tillig:500443M",
+    "manufacturerId": "trn:manufacturer:tillig",
+    "productCode": "500443M",
+    "description": {
+      "it": "Carro P con terrazzino rosso vagone marcatura FS ITALIA, carico di granito"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a7a240c6-6173-516e-95da-6c779cb4904c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "P 657 200",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

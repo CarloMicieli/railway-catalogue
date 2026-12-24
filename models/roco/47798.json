@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:47798",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "47798",
+    "description": {
+      "it": "Confezione con 2 carri tipo E invecchiati con carico di cemento"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2006",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ab071258-d098-5d43-9d68-7280890b39fd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 0 512-2 E",
+        "freightCarType": "GONDOLA"
+      },
+      {
+        "id": "trn:rolling-stock:7ed3b15c-aad5-5465-a5d6-48c54293df84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 500 3 861-0 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:ls-models",
+    "name": "LS Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:ls-models:47455",
+    "manufacturerId": "trn:manufacturer:ls-models",
+    "productCode": "47455",
+    "description": {
+      "it": "Arancio fascia grigia, logo inclinato, smorzatori"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d2caf0ee-c5c6-5f0e-a288-0651ef64ef84",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 064-8 Bz",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

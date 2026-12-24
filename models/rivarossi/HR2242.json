@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2242",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2242",
+    "description": {
+      "it": "Livrea castano/isabella, dep. Alessandria"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:76aabee3-21fc-57de-b21c-980edaf37e6b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E431",
+        "roadNumber": "E431 027",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE"
+      }
+    ]
+  }
+}

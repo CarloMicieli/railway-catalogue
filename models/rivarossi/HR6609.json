@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6609",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6609",
+    "description": {
+      "it": "ÖBB, carro cisterna a 2 assi 27m3 ex FS, livrea grigio scuro, “ÖROP”"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce022c3a-baf8-5d8f-920e-d711fdc3a9c5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "ÖBB 6542 233 [P]",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima-expert",
+    "name": "Lima Expert"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima-expert:HL5004",
+    "manufacturerId": "trn:manufacturer:lima-expert",
+    "productCode": "HL5004",
+    "description": {
+      "it": "Set due carrozze Gran Confort 1988 livrea Bandiera, logo FS inclinato, tetto cannellato, 2 portatabella"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f129e83e-9109-50ec-af62-092d280553b6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 172-9 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:9eda748f-e085-5c04-92f0-91132a4cdd4a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "50 83 18-98 190-1 A",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

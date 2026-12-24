@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90094",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90094",
+    "description": {
+      "it": "Set “Diretto Roma-Calalzo”, letti P inox con mantici + cuccetta ’59 2a classe livrea castano, carrelli 27 + Cz 32000 Tipo ’37 3a classe livrea castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:42122e61-1d23-5de5-a8cc-98c6c3fc0550",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "4578",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:cef8b9f2-f261-5b9f-ab54-5874447d58c1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "Bcz 33958",
+        "passengerCarType": "SLEEPING_CAR"
+      },
+      {
+        "id": "trn:rolling-stock:4634b963-8090-5591-a764-b77221f6962b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "Cz 32042",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

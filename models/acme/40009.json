@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40009",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40009",
+    "description": {
+      "it": "Set di due carri cisterna Zagkk ULTRAGAS, cisterna allungata alluminio fascia arancio, telaio nero, carrelli ORE"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1baaab55-6fca-5640-8c94-bf10fe39fb73",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 140-5 Zagkk",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:75949a70-a777-51a8-b0ab-9b1be358f3da",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 83 771 6 103-5 Zagk",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

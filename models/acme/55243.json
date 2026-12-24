@@ -1,0 +1,59 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55243",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55243",
+    "description": {
+      "it": "Set “Italia Express”, bagagliaio DB Dms 905 livrea verde + letti MU ’68 livrea CIWL senza emblema + cuccetta UIC-X 1968 2a classe carrelli 24Au, livrea grigio ardesia + UIC-X 1964 mista 1a/2a classe livrea grigio ardesia + Tipo Y DSB 2a classe livrea rossa (Heljan)"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2022",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:98fbbda5-5e18-5a5c-88d9-eb967824d00b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 80 95-40 055-3"
+      },
+      {
+        "id": "trn:rolling-stock:771b00bc-7856-5bea-aade-5528002d477b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "71 83 72-80 581-9"
+      },
+      {
+        "id": "trn:rolling-stock:ca0fd39f-e9de-5064-8b8b-a9f48ccd8b19",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 50-80 082-0 Bcz"
+      },
+      {
+        "id": "trn:rolling-stock:646853a4-1306-539a-8707-030f0a39a295",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-80 011-8 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:016cd112-e94c-576f-9509-30d87b4a43ac",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 86 20-80 309-9 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

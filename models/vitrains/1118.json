@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1118",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1118",
+    "description": {
+      "it": "Set pilota MDVC passante senza tubolare, vetri grandi centrali + 2 carrozze MDVC 2a classe, nuova livrea DPR grigio fasce blu/arancio, illuminazione interna"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cd78d602-182b-5092-bd09-6812b04a102b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-86 902-8 I-TI nB"
+      },
+      {
+        "id": "trn:rolling-stock:67120654-ab3b-5d4b-b52f-54113d338c92",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 21-86 062-1 I-TI nB"
+      },
+      {
+        "id": "trn:rolling-stock:7d9c169a-755d-5727-a007-526e5687f217",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "MDVC / MDVE",
+        "roadNumber": "50 83 82-86 844-8 I-TI npBDH"
+      }
+    ]
+  }
+}

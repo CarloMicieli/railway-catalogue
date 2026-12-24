@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:76954",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "76954",
+    "description": {
+      "it": "Carro Salmmp FS, con cingolato MARS/MLRS 270"
+    },
+    "scale": "H0",
+    "epoch": "V/VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2018",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:08bd3454-0070-5d7a-8723-c7a58a9cf6ec",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "82 83 482 3 003-2 Salmmp",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

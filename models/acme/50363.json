@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50363",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50363",
+    "description": {
+      "it": "Bagagliaio postale DUz 95000 Regie Poste verde vagone, carrelli 31"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6e156407-8c1f-56bc-9759-12a684528dc2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DUz 95000",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2097",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2097",
+    "description": {
+      "it": "Set ALe 880 motorizzata, testate piatte + rimorchiata Le 640, castano/isabella, fanali di origine, trombe corte, pittogrammi fumatori, pantografi 42LR"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:95d8413b-f24c-5a50-93a3-c83e0e3a318c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 026"
+      },
+      {
+        "id": "trn:rolling-stock:f870b3ea-6647-518d-8871-0cf315b6c991",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 640",
+        "roadNumber": "Le 640 027"
+      }
+    ]
+  }
+}

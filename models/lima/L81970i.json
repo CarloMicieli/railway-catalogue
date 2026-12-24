@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:L81970i",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "L81970i",
+    "description": {
+      "it": "Convoglio n. 35 carrozze 1-2-8-9 (pilota 1a classe, intermedia 1a classe con reostati, intermedia 2a classe con reostati, pilota 2a classe), bianco/rosso, logo XMPR, edizione speciale FS “Formula Treno”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:024e7be6-ebb7-57d7-93ff-25838793c95d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.005 BAC"
+      },
+      {
+        "id": "trn:rolling-stock:41be8d5a-cbd2-55f2-b64f-ac92902873ba",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.205 BB"
+      },
+      {
+        "id": "trn:rolling-stock:2601273e-66a3-5f45-9cd5-c243fd4335e9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.605 BB"
+      },
+      {
+        "id": "trn:rolling-stock:0917c7ea-6c50-5d68-9e0c-3cc25e4fc410",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.055 BAC"
+      }
+    ]
+  }
+}

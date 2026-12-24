@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50133",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50133",
+    "description": {
+      "it": "Grigio ardesia, servizio internazionale, carrelli 24"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:861ee70b-33c1-564e-8058-f8a68f5e05f6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’55 / ‘57",
+        "roadNumber": "50 83 39-40 213-4 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

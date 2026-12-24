@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L136119CL",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L136119CL",
+    "description": {
+      "it": "Rincalzatrice FS \"Matisa\" Coop. Lavori Ferroviari Bologna"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2d64a247-e08f-5241-9217-d3f839ed9742",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "RINCALZATRICI"
+      }
+    ]
+  }
+}

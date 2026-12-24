@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55106",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55106",
+    "description": {
+      "it": "Set “Rapido Aurora”, Eurofima 1a classe livrea arancio logo televisore + Eurofima 2a classe livrea arancio logo televisore + UIC-X BRz tipo ’70 2a classe/ristoro con carenature grandi grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:ce75966e-f189-5b81-b6e5-c172860c1707",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 19-90 019-6 Az",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:bed83a98-d532-5470-835e-31a8d592489f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 21-90 036-6 Bz",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:01ff203e-2930-513b-bacc-c14627520fad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "50 83 85-78 048-3 BRz"
+      }
+    ]
+  }
+}

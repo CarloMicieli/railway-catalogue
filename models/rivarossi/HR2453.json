@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2453",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2453",
+    "description": {
+      "it": "Serie 1000, beige/grigio azzurro, porta cabina beige, pittogrammi fumatori, vetri curvi, motorizzata + folle, DCC Sound (HR2453/I tetto invecchiato)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c698d3f7-a85f-54e1-86ac-94181f7b0541",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1112",
+        "control": "DCC_SOUND"
+      },
+      {
+        "id": "trn:rolling-stock:7024b705-e6a5-5d0d-a400-bf2a60e52f7e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1100"
+      }
+    ]
+  }
+}

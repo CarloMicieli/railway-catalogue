@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58755",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58755",
+    "description": {
+      "it": "Carro pianale FS con container da 20’ “Lloyd Triestino”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a657d94c-dbc1-5332-a5a1-41bf9bf30c76",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 032 0 304-4 Ks",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

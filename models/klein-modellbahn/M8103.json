@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:klein-modellbahn",
+    "name": "Klein Modellbahn"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:klein-modellbahn:M8103",
+    "manufacturerId": "trn:manufacturer:klein-modellbahn",
+    "productCode": "M8103",
+    "description": {
+      "it": "Carro tipo L marcatura UIC"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:36f1f5f7-5fbb-5a4a-bbd8-1138124f55ab",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "20 83 537 3 104-4 Elmo",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

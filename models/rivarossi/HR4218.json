@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4218",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4218",
+    "description": {
+      "it": "Set 2 carrozze X 2a classe, tipo ’68 con predellini ribaltabili + tipo ’70 senza carenature, porte frontali di origine, livrea rosso fegato/grigio beige, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1c9aea8c-532a-5517-97a4-2253c2ac2ec7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 305-0 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:6f182bc1-df0f-53ef-99f3-8d2b479af1bf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-70 380-3 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

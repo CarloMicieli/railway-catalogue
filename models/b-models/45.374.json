@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:b-models",
+    "name": "B-Models"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:b-models:45.374",
+    "manufacturerId": "trn:manufacturer:b-models",
+    "productCode": "45.374",
+    "description": {
+      "it": "Set 2 carri Uagpps MONFER FRANCE livrea rosso vagone/nero, marcaura I-ERSA"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e4be95d-0413-5434-ae9a-c9aa46928883",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "33 83 933 8 051-8 Uagpps",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:692c985d-c635-5241-bdc3-2a0a76077881",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

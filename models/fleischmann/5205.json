@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:fleischmann",
+    "name": "Fleischmann"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:fleischmann:5205",
+    "manufacturerId": "trn:manufacturer:fleischmann",
+    "productCode": "5205",
+    "description": {
+      "it": "Carro merci a 2 assi sponde alte versione FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:00d3ea6a-2713-52aa-b1b0-a6f3df187282",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "21 83 185 5 863-5",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

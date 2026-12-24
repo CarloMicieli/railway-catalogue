@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:4031.4",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "4031.4",
+    "description": {
+      "it": "Carro pianale FS Rgmms con 2 container da 20’ “LLOYD TRIESTINO”"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6537f9d7-0fb4-5c66-9b3a-e8c617e9c261",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a carrelli",
+        "roadNumber": "31 83 396 8 754-9",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

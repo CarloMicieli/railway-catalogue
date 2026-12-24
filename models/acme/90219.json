@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90219",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90219",
+    "description": {
+      "it": "Palinuro Express livrea blu con arcobaleno, esclusiva Model Center"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c0ef29a9-d59c-5269-84d5-5504c46a5baf",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort"
+      }
+    ]
+  }
+}

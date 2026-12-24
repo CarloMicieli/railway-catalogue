@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:3606",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "3606",
+    "description": {
+      "it": "TEN blu fascia bianca logo a televisore, carenata, tetto blu, carrelli Y24 (L)"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b58e787c-f456-521e-819c-07ea3e070af6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-70 574-6 / 4764",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

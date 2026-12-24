@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55018",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55018",
+    "description": {
+      "it": "Set UTMR Carrozza Z Diagnostica Segnalamento blu/bianco ex 2a classe + 2 bagagliai Z xmpr con fascia rossa UTMR"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5e98b329-1bbf-51f4-b520-23577e0a0ecc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 99-90 030-6 Vmis"
+      },
+      {
+        "id": "trn:rolling-stock:9097a8f1-df33-507e-baab-dc799813dc2e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 95-90 110-0 D"
+      },
+      {
+        "id": "trn:rolling-stock:bcf51a29-8448-5974-8eb4-031b939a0bb0",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z1",
+        "roadNumber": "61 83 95-90 115-9 D"
+      }
+    ]
+  }
+}

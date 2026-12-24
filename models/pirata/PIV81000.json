@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:pirata",
+    "name": "Pirata"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:pirata:PIV81000",
+    "manufacturerId": "trn:manufacturer:pirata",
+    "productCode": "PIV81000",
+    "description": {
+      "it": "Set Diretto Mantova-Ferrara FSF, ALn668 livrea azzurro/alluminio motorizzata + ALn668 livrea verde lichene/giallo coloniale folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5b85b58c-9781-5c85-b81f-6da8aab268ff",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 08"
+      },
+      {
+        "id": "trn:rolling-stock:65743826-ebb9-5475-9939-8859f4d4919a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 09"
+      }
+    ]
+  }
+}

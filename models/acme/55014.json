@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55014",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55014",
+    "description": {
+      "it": "Set 3 carrozze Terrazzini CT 46000 Castano/isabella"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c1dc196a-c541-5c59-b732-79278fabb0fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "CT 46005"
+      },
+      {
+        "id": "trn:rolling-stock:a2ffc2bd-78cd-51d8-b368-9df5e505daad",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "CT 46008"
+      },
+      {
+        "id": "trn:rolling-stock:3664d0b6-d76e-569b-8359-14ae631f1e25",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 “Terrazzini” / Tipo ’36 “Due Assi”",
+        "roadNumber": "CT 46001"
+      }
+    ]
+  }
+}

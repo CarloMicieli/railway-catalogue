@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lineamodel-safer",
+    "name": "Lineamodel/Safer"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lineamodel-safer:LM-18582-XMPR",
+    "manufacturerId": "trn:manufacturer:lineamodel-safer",
+    "productCode": "LM-18582-XMPR",
+    "description": {
+      "it": "Kit ALe 582 + Le 562 livrea XMPR, senza motorizzazione"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:95507084-01fe-54d3-9b7b-d2946c5ef18a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 582 / ALe 642 e rimorchiate"
+      }
+    ]
+  }
+}

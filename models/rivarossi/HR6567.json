@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6567",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6567",
+    "description": {
+      "it": "Set 2 carri cisterna Uh “BP”, livrea verde/nero"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5e3353af-3275-5e98-91ed-69db986afa5b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "21 83 070 8 514-0 Uh",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:5ecb9677-0239-5add-996f-81c8eec57365",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "21 83 070 8 518-9 Uh",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

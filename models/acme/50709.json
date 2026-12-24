@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50709",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50709",
+    "description": {
+      "it": "XMPR PAX, logo “Servizio Ristoro”, carenature ridotte, carrelli MDfd"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b1a9cf80-6971-5ce6-b267-bb4ef0fd705e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 85-70 018-3 BR"
+      }
+    ]
+  }
+}

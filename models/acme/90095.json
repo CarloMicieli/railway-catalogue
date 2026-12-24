@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90095",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90095",
+    "description": {
+      "it": "Set “Accelerato Padova-Calalzo”, ABz “centoporte” 1a/2a cl. castano/isabella + Corbellini ‘51R 2a cl. castano/isabella + DI 9000 a 2 assi livrea castano"
+    },
+    "scale": "H0",
+    "epoch": "IIIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6886279f-9787-59c6-9dfe-fe45453c0159",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "ABz 62 147"
+      },
+      {
+        "id": "trn:rolling-stock:5962f1c0-5a06-5304-8363-c27d5ff5d9af",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "Bz 38 377"
+      },
+      {
+        "id": "trn:rolling-stock:fbd523cc-ba43-56b6-94ca-a1458f3abd40",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa in legno",
+        "roadNumber": "DI 90142"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40330",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40330",
+    "description": {
+      "it": "Carro tipo Kgps FS, livrea marrone, sponde anteriori alluminio"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:3a5ab7ff-2b07-50bc-bcc9-f3d06d8aa103",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 335 8 139-3 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

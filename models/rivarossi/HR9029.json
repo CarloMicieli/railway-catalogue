@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR9029",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR9029",
+    "description": {
+      "it": "Prima serie, con modanature, senza baffo rosso (S DCC Sound, pantografi motorizzati)"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f6fb265e-7c0a-5e15-b4de-77686f04580c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E444",
+        "locomotiveType": "ELECTRIC_LOCOMOTIVE",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

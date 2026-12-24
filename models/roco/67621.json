@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:67621",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "67621",
+    "description": {
+      "it": "Carro tramoggia a carrelli tipo Tadgns delle FS, logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:30c620dc-9475-5e3b-9e8a-d534841181f6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "31 83 082 5 079-0 Tadgns",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

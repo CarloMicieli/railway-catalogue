@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46566",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46566",
+    "description": {
+      "it": "Carro doppio a bascula Wippenwagen con semirimorchi Arcese e Bianchi"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1f14898b-6cdb-57b9-a793-e1542c8a8bd4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri intermodali",
+        "roadNumber": "81 83 499 2 102-8 Saadss",
+        "freightCarType": "CONTAINER_CARS"
+      }
+    ]
+  }
+}

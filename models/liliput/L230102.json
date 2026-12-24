@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:liliput",
+    "name": "Liliput"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:liliput:L230102",
+    "manufacturerId": "trn:manufacturer:liliput",
+    "productCode": "L230102",
+    "description": {
+      "it": "Set 2 carri cisterna GRP bianco fascia arancio, telaio nero"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:14d1e0e5-6911-5b92-b082-1130fe189619",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "21 83 071 5 719-6 Uh",
+        "freightCarType": "TANK_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:9dcb1403-955d-580e-97eb-856fac629bed",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "21 83 071 5 722-0 Uh",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:58777",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "58777",
+    "description": {
+      "it": "Carro cisterna FS a 2 assi “Wascosa”, livrea alluminio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2019",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:103f78f8-de37-55db-b572-3af6c883e22b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 718 0 148-7 Ze",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

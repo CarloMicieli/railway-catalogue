@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2090",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2090",
+    "description": {
+      "it": "Set ALe 724 + Le 724, stato di origine, livrea MDVC beige fasce arancio/viola"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:cd51be24-e43b-5367-88a5-5c924fd941f9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 724 e rimorchiate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2032-3032",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2032-3032",
+    "description": {
+      "it": "OM CGE"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8110c1e4-833d-5e50-b58a-aaaa80ffc101",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790",
+        "roadNumber": "ALe 790.051"
+      },
+      {
+        "id": "trn:rolling-stock:0050c810-4b0f-53f3-ae53-8db48b8f08c6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 680",
+        "roadNumber": "Le 680 012"
+      },
+      {
+        "id": "trn:rolling-stock:7d69c3a0-2491-5a99-bd56-8c3d74fe0072",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 880",
+        "roadNumber": "ALe 880 055"
+      }
+    ]
+  }
+}

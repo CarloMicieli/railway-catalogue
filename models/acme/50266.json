@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50266",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50266",
+    "description": {
+      "it": "Cz 32000, 3a classe, castano/isabella, numeri classe in caratteri romani"
+    },
+    "scale": "H0",
+    "epoch": "IIb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:56af0ccf-33f0-5986-b7bf-e2484878e0a6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "Cz 32042"
+      }
+    ]
+  }
+}

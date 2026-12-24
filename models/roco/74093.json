@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:74093",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "74093",
+    "description": {
+      "it": "Set “Treno Ospedale”, 4 carrozze Centoporte 1928R castano/isabella, tetto rosso con croce rossa"
+    },
+    "scale": "H0",
+    "epoch": "IIIa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c82df1ec-807d-5bab-889e-9991c068ede8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Cz 37 193"
+      },
+      {
+        "id": "trn:rolling-stock:42e8e5e8-725d-5483-8b76-0b44e4b268dc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Cz 36 726"
+      },
+      {
+        "id": "trn:rolling-stock:cb7eeb6d-8c5e-5354-a4ce-cad5c3e59cc2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Cz 36 555"
+      },
+      {
+        "id": "trn:rolling-stock:42c6932e-9ba6-54e3-ba97-8777f66386dd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Centoporte a cassa metallica",
+        "roadNumber": "Cz 36 480"
+      }
+    ]
+  }
+}

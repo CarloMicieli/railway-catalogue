@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6463",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6463",
+    "description": {
+      "it": "Carro pianale FS Kgps senza sponde laterali, con 2 container 20’ Messina"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:965bc697-7bcb-5a1a-98ac-b299fb489bc4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 345 8 519-5 Kgps",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149762",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149762",
+    "description": {
+      "it": "Convoglio n. 41 carrozze 4-5-6 (ristorante, intermedia 2a classe con reostati, intermedia 2a classe senza reostati), bianco/rosso, logo XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2000",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d0778512-282c-5307-b0a3-d94fe7c06154",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.411 RB"
+      },
+      {
+        "id": "trn:rolling-stock:e44724b6-71af-54cf-8498-c903ec7b754d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.626 BB"
+      },
+      {
+        "id": "trn:rolling-stock:5826e8a9-44d0-52f9-acf8-4a55e8d8b14c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 480",
+        "roadNumber": "ETR 480.111 BA"
+      }
+    ]
+  }
+}

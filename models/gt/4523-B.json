@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:4523-B",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "4523-B",
+    "description": {
+      "it": "ALn 56 / ALn 556 Breda ALDn 32 2060"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:637d5f40-f630-560b-953c-1de530bf5695",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALDn 32",
+        "roadNumber": "ALDn 32 2060"
+      }
+    ]
+  }
+}

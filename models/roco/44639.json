@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:44639",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "44639",
+    "description": {
+      "it": "Arancio fascia grigia, logo a televisore, carrelli FIAT"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1991",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:c90fba7a-d240-5807-97a7-ba6a51c3a61b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-Z Eurofima",
+        "roadNumber": "61 83 30-90 002-7 ABz",
+        "serviceLevel": "FIRST_SECOND"
+      }
+    ]
+  }
+}

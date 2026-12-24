@@ -1,0 +1,31 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trenogheno-hobby",
+    "name": "Trenogheno Hobby"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trenogheno-hobby:TGK-33003",
+    "manufacturerId": "trn:manufacturer:trenogheno-hobby",
+    "productCode": "TGK-33003",
+    "description": {
+      "it": "Kit carrozza Bz 33000 grigio ardesia, varie numerazioni, carrelli 27 o ABM"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:91fc7dd5-57f6-57ed-a84e-be16f31e15bc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘46"
+      }
+    ]
+  }
+}

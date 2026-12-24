@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95977",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95977",
+    "description": {
+      "it": "Carro FS tipo E di servizio RFI- DCI- FIRENZE, livrea gialla"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:38b0b21c-04ca-5371-9c03-2e338d8944e7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "E A CRR FI 0297 0",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50230",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50230",
+    "description": {
+      "it": "Bagagliaio Dz 83000 castano/isabella, carrelli ABM"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2004",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1a73a1fe-7b9f-5049-829f-a2a9f0d87655",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "Dz 83006",
+        "passengerCarType": "BAGGAGE_CAR"
+      }
+    ]
+  }
+}

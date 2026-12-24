@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:95557",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "95557",
+    "description": {
+      "it": "Cisterna ‘Agip’ a 2 assi FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:7e71a8d2-23a9-5f74-9a6c-6e07d74ddb35",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a 2 / 3 assi",
+        "roadNumber": "23 83 715 1 075-7 Z",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

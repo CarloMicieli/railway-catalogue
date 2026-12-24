@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70098",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70098",
+    "description": {
+      "it": "Z1 2a classe ristrutturata, livrea IC bianca fascia rossa, fascia grigia su finestrini"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:aa60a9ec-259a-522a-b0fd-19b780fb3dc1",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 831-2 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

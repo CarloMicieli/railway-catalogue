@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:2093",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "2093",
+    "description": {
+      "it": "Le 884 rimorchiata, livrea XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9688802c-6f9a-57b8-ab3e-8956e2106ed3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 724 e rimorchiate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55057",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55057",
+    "description": {
+      "it": "Set “Celerone”, Dz 83000 grigio ardesia, carrelli ABM + FDIz “Carnera” livrea rosso vagone, carrelli ABM + 2 carri FI rosso vagone con intercomunicante e pareti a doghe (passo corto + passo lungo)"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e366b9b5-07bc-51e1-ac06-b8cdfb68cc8a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "50 83 92-18 029-7 Dz"
+      },
+      {
+        "id": "trn:rolling-stock:9918345e-3f37-5bff-a521-87cae563a77e",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "20 83 228 9 166-3 Hackrr-y"
+      },
+      {
+        "id": "trn:rolling-stock:0af73f86-7ae0-58af-addd-a9e365fafaeb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "21 83 218 0 709-9 Hcks-y"
+      },
+      {
+        "id": "trn:rolling-stock:8e24b277-4a61-58ea-9b80-f27272651126",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "20 83 218 1 556-4 Hckrs-uy"
+      }
+    ]
+  }
+}

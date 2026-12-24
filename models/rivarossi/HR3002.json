@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR3002",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR3002",
+    "description": {
+      "it": "ETR 450 treno 14, set 2 carrozze intermedie BBc 1a + 2a classe (carrozze 2 + 8), livrea bianco/rosso, logo FS Trenitalia verde/rosso"
+    },
+    "scale": "H0",
+    "epoch": "Vb/VI",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "deliveryDate": "2015",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:6597271f-3cbc-5f8d-97c1-5827bc6e028f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.268 BB"
+      },
+      {
+        "id": "trn:rolling-stock:dbd955d3-4d7c-51a0-af75-41f34003035d",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.267 BB"
+      }
+    ]
+  }
+}

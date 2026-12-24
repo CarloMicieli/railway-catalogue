@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70120",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70120",
+    "description": {
+      "it": "Z1 2a cl. ristrutturata ex 1a cl., livrea IC grigio chiaro/azzurro/bianco/grigio scuro; “Frecciarossa” nuova livrea, set 2 E404 (motorizzata + folle) + intermedia Executive (carrozza 1) + intermedia Standard (carrozza 9) (79120 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "TRAIN_SETS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:308355ec-f995-54e9-9654-2c92ba6cec83",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "“Progetto 901 / IC270” Frecciabianca, EuroStar City Italia, UIC-Z / Gran confort ristrutturate",
+        "roadNumber": "61 83 29-90 530-0 I-TI B"
+      },
+      {
+        "id": "trn:rolling-stock:453b6e95-e1f7-5ea3-a118-0a9e8970c597",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 500",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

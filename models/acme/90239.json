@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90239",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90239",
+    "description": {
+      "it": "Set IC “Lemano”, furgone generatore GC TEE rosso/beige, logo FS televisore + 2 carrozze Eurofima 2a classe FS livrea C1 arancio fascia grigia, logo FS televisore"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:82ba1135-3e67-53fc-9da4-5757d776167a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 95-90 904-6 D"
+      },
+      {
+        "id": "trn:rolling-stock:d12ab660-389c-5673-a5f9-ddfa3fffc8e8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 21-90 012-7 B",
+        "serviceLevel": "SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:ecda6993-5e58-5236-a839-232574ed697c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Gran Confort",
+        "roadNumber": "61 83 21-90 035-8 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

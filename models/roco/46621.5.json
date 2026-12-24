@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:46621.5",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "46621.5",
+    "description": {
+      "it": "Carro merci a 2 assi sponde alte"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1e608e8a-a47b-5ce2-b10e-50b61f38bafe",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri aperti a sponde alte a 2 assi",
+        "roadNumber": "01 83 501 4 732-0 E",
+        "freightCarType": "GONDOLA"
+      }
+    ]
+  }
+}

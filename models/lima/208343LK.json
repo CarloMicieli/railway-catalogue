@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:208343LK",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "208343LK",
+    "description": {
+      "it": "Ferrovia “Alifana” Napoli-S.M. Capua Vetere, livrea bianco/blu"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "1992",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:e8ac7625-22bb-5e8f-bd2b-60fb83e8719c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 1.9"
+      }
+    ]
+  }
+}

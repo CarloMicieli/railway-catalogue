@@ -1,0 +1,53 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:lima",
+    "name": "Lima"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:lima:149712K",
+    "manufacturerId": "trn:manufacturer:lima",
+    "productCode": "149712K",
+    "description": {
+      "it": "Set ETR450 4 elementi, motore G"
+    },
+    "scale": "H0",
+    "epoch": "Va",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "details": {
+      "it": "Modello in scala 1:100"
+    },
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:eb72f04c-c8c3-5cfb-be48-8977d0aaf6fc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.010 BAC"
+      },
+      {
+        "id": "trn:rolling-stock:3901e0a9-f644-55aa-82f7-51c846742ddc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.405 BBP"
+      },
+      {
+        "id": "trn:rolling-stock:37420655-f1a1-56d2-b919-313fa8ab542a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.318 BBP"
+      },
+      {
+        "id": "trn:rolling-stock:31b0c40a-3689-516d-a7c5-718f72a56036",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ETR 450",
+        "roadNumber": "ETR 450.020 BAC"
+      }
+    ]
+  }
+}

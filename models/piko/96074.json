@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:96074",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "96074",
+    "description": {
+      "it": "Carro pianale FS con 2 container da 20’ “Fiat” e “Messina”, da set 57182"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bff10b9e-575a-543d-b2cb-fbc1a8063026",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "21 83 032 0 301-0 Ks",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

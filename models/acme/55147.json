@@ -1,0 +1,40 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55147",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55147",
+    "description": {
+      "it": "Set IC Notte, cuccetta UIC-X T4 Comfort, porte scorrevoli, tetto cannellato + UIC-X Giubileo 1996R porte scorrevoli, tetto liscio, XMPR fascia blu scura"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:0a6548ae-0c5f-58ce-ba4d-5e72b4482f47",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 59-90 004-9 I-TI Bc"
+      },
+      {
+        "id": "trn:rolling-stock:624c637a-dbc2-50dd-9722-58fe7f145734",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "61 83 22-72 946-7 I-TI B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

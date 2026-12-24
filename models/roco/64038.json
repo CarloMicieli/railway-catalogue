@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:64038",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "64038",
+    "description": {
+      "it": "Set 3 carrozze X Tipo ’64 rosso fegato/grigio beige, 1a cl. + mista 1a/2a cl. + 2a cl., carrelli MD50"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2010",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9ebd9b56-27f3-5d57-a32a-090450842f57",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-80 003-3 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:bc0d0a63-0e3b-5279-8e26-3a91893b151b",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 31-70 998-1 AB",
+        "serviceLevel": "FIRST_SECOND"
+      },
+      {
+        "id": "trn:rolling-stock:270cdb2e-8062-5a8b-a8dc-aab5f81aad61",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "UIC-X",
+        "roadNumber": "51 83 22-71 965-0 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

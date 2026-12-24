@@ -1,0 +1,47 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:brawa",
+    "name": "BRAWA"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:brawa:48301",
+    "manufacturerId": "trn:manufacturer:brawa",
+    "productCode": "48301",
+    "description": {
+      "it": "Set tre carri a 2 assi tipo Ibes ‘INTERFRIGO’ FS + DB + B"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:446ef46d-fb0a-5692-b696-3f2c477ab651",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "14 83 083 2 436-4",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:3fbc9151-c8eb-52df-a68d-eb2bf93f218c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 80 082 5 092-0",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:ba5ca339-7936-5387-bb5a-18747b498c02",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "11 88 083 0 077-6",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

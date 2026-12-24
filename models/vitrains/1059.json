@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1059",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1059",
+    "description": {
+      "it": "FS Trenitalia livrea XMPR, set 4 elementi (1059L illuminaz. interna, 1759 DCC Sound)"
+    },
+    "scale": "H0",
+    "epoch": "Vb",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:48fb8bbb-461a-5bd9-b554-e13933088bb5",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 426/506 “TAF” FS, Trenord",
+        "control": "DCC_SOUND"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:3147",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "3147",
+    "description": {
+      "it": "Pilota 2a cl., DTR grigio/blu/arancio, porte verdi, nuovo logo Vivalto (3147L illum.)"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2017",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9ede503d-edc6-51fb-8702-b91e03378feb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Due Piani “Vivalto”",
+        "roadNumber": "npBH 50 83 26-78 931-2 I-TI"
+      }
+    ]
+  }
+}

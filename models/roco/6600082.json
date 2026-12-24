@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:roco",
+    "name": "Roco"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:roco:6600082",
+    "manufacturerId": "trn:manufacturer:roco",
+    "productCode": "6600082",
+    "description": {
+      "it": "Set due carri Tms con copertura scorrevole FS"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:63d3b01c-7cfc-5cf3-b4a0-a9a461544d81",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "01 83 575 6 042-6 Tms"
+      },
+      {
+        "id": "trn:rolling-stock:bc5bdb52-9f60-5c2b-9e39-f7927e3d0fd8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri a sponde alte con copertura scorrevole",
+        "roadNumber": "01 83 575 6 411-3 Tms"
+      }
+    ]
+  }
+}

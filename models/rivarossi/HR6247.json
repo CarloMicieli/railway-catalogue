@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6247",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6247",
+    "description": {
+      "it": "Set di due carri Interfrigo a carrelli immatricolati FS"
+    },
+    "scale": "H0",
+    "epoch": "IV/V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1a346b68-0b06-544c-b701-a944fe0d4dcb",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "13 83 865 4 015-5",
+        "freightCarType": "REFRIGERATOR_CARS"
+      },
+      {
+        "id": "trn:rolling-stock:1b42b8b4-fc79-583f-8e6d-2e6df669fec6",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri refrigeranti",
+        "roadNumber": "13 83 865 4 002-3 Iahlps",
+        "freightCarType": "REFRIGERATOR_CARS"
+      }
+    ]
+  }
+}

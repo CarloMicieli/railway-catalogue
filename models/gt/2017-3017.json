@@ -1,0 +1,38 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:gt",
+    "name": "GT"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:gt:2017-3017",
+    "manufacturerId": "trn:manufacturer:gt",
+    "productCode": "2017-3017",
+    "description": {
+      "it": "OM colorazione d'origine"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2976e053-cf2a-53dc-9ee5-e357b106512f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3201"
+      },
+      {
+        "id": "trn:rolling-stock:f95687a2-7fc2-57a3-bc52-663e885c5287",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 772",
+        "roadNumber": "ALn 772 3202"
+      }
+    ]
+  }
+}

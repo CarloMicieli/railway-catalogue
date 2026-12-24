@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:vitrains",
+    "name": "VITrains"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:vitrains:1066",
+    "manufacturerId": "trn:manufacturer:vitrains",
+    "productCode": "1066",
+    "description": {
+      "it": "FIAT, set motrice + rimorchiata, livrea isabella telaio castano (1566 DCC)"
+    },
+    "scale": "H0",
+    "epoch": "III/IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2011",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:1882bed8-6dac-5f76-8a76-35df588fb935",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 990",
+        "roadNumber": "ALn 990 1004"
+      },
+      {
+        "id": "trn:rolling-stock:c25aeeb9-9d3e-5ecb-b8c6-4eddbaad44cd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Ln 990",
+        "roadNumber": "Ln 990 1002"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR2562",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR2562",
+    "description": {
+      "it": "FSF “Freccia Orobica” verde lichene/giallo coloniale, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "RAILCARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2014",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:f2ea3bd6-1575-5968-a2df-048be896564c",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 014"
+      },
+      {
+        "id": "trn:rolling-stock:e62f8b02-5f30-5cad-be78-3ad39508c5f7",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALn 668",
+        "roadNumber": "ALn 668 016"
+      }
+    ]
+  }
+}

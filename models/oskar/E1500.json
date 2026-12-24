@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:oskar",
+    "name": "OSKAR"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:oskar:E1500",
+    "manufacturerId": "trn:manufacturer:oskar",
+    "productCode": "E1500",
+    "description": {
+      "it": "Set locotender Winthertur + bagagliaio a 2 assi + 3 carrozze a 2 assi “Castellammare” di 1a e 2a classe verde vagone, ferrovie Sassari-Alghero e Monti-Tempio"
+    },
+    "scale": "H0m",
+    "epoch": "II/III",
+    "category": "LOCOMOTIVES",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d53d581e-3e79-50ce-948e-0aeedd26b818",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "SCARTAMENTO RIDOTTO",
+        "roadNumber": "2 “Sardegna”",
+        "locomotiveType": "STEAM_LOCOMOTIVE"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR4246",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR4246",
+    "description": {
+      "it": "Set Az 1a classe + Bz 2a classe servizio interno, livrea grigio ardesia, marcatura UIC, carrelli 24Au"
+    },
+    "scale": "H0",
+    "epoch": "IVb",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2016",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:25c13cf8-64b4-5492-963a-42cbe18b52b3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "51 83 19-40 221-1 A",
+        "serviceLevel": "FIRST"
+      },
+      {
+        "id": "trn:rolling-stock:81046ee5-0b35-5f36-b87e-3a8414013312",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘59",
+        "roadNumber": "50 83 29-48 156-0 B",
+        "serviceLevel": "SECOND"
+      }
+    ]
+  }
+}

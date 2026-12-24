@@ -1,0 +1,39 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70088",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70088",
+    "description": {
+      "it": "Set 2 intermedie piano ribassato, livrea MDVC beige/arancio/viola, logo televisore + logo inclinato"
+    },
+    "scale": "H0",
+    "epoch": "IVb/V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2024",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:d850e0bd-2e6f-5a9b-ba6d-105fbfb68642",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 313-5 nB"
+      },
+      {
+        "id": "trn:rolling-stock:8e1a43dd-2d3a-507e-97e1-02f5fc41c520",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 015-6 nB"
+      }
+    ]
+  }
+}

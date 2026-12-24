@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:norma87",
+    "name": "Norma87"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:norma87:90001",
+    "manufacturerId": "trn:manufacturer:norma87",
+    "productCode": "90001",
+    "description": {
+      "it": "Rimorchiata 2a cl. verde/grigio, finestrini lunghi, fregio FS in rilievo, base Lima"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a0643e75-3c59-517f-aa62-84f0a53d3bf3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Le 780",
+        "roadNumber": "Le 780 005"
+      }
+    ]
+  }
+}

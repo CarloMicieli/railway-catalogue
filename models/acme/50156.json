@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50156",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50156",
+    "description": {
+      "it": "Az20500 1a cl. livrea castano/isabella, finestrini di origine, carrelli ABM boccole a rulli"
+    },
+    "scale": "H0",
+    "epoch": "III",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2012",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:586aa055-fe94-5185-a45e-5d452d21a6f4",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ‘55R / Tipo ‘56R / Tipo ‘60R",
+        "roadNumber": "Az 20525"
+      }
+    ]
+  }
+}

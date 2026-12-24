@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:40040",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "40040",
+    "description": {
+      "it": "Carro E FS Italia, livrea verde vagone, passo corto, con garitta"
+    },
+    "scale": "H0",
+    "epoch": "II",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2009",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:b9789d67-555d-5f45-9ab1-926e8894447f",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "E189",
+        "roadNumber": "E 189 899",
+        "freightCarType": "COVERED_FREIGHT_CARS"
+      }
+    ]
+  }
+}

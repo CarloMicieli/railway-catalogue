@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:90223",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "90223",
+    "description": {
+      "it": "Carro VKkklm ex P di servizio, grigio cenere, con sollevatrice e traversine, escl. 2T"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2023",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:5931ca48-c737-5b7d-9203-c847ea5901b3",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "40 83 328 5 586-0 VKkklm",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

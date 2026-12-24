@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50052",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50052",
+    "description": {
+      "it": "Set 3 intermedie + pilota, livrea XMPR"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2005",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:8ee534d4-f09a-530a-ac26-29b9bef15681",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 005-5 nB"
+      },
+      {
+        "id": "trn:rolling-stock:c162a5ff-d036-5c72-88e1-abc8efed6e86",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 283-0 nB"
+      },
+      {
+        "id": "trn:rolling-stock:f58cf0ee-0626-526f-9236-835b87adfdb2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 22-39 698-9 nB"
+      },
+      {
+        "id": "trn:rolling-stock:83b05e2e-299f-5312-bde3-e2a1e27dc803",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Piano Ribassato",
+        "roadNumber": "50 83 82-39 010-4 npBD"
+      }
+    ]
+  }
+}

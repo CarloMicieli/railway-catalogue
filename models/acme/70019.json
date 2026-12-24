@@ -1,0 +1,32 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:70019",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "70019",
+    "description": {
+      "it": "Set ALe 880 FIAT con coprigiunti, castano/isabella, motorizzata + folle"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "ELECTRIC_MULTIPLE_UNITS",
+    "powerMethod": "DC",
+    "availabilityStatus": "ANNOUNCED",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:073a461a-633a-54fa-82a3-ec343669685a",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "ALe 790 / ALe 880 / ALe 400 / ALe 480 / ALe 781 e rimorchiate “Ocarine”"
+      }
+    ]
+  }
+}

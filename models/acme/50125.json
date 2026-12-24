@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50125",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50125",
+    "description": {
+      "it": "AcBcz 64300 mista 1a/2a classe grigio ardesia marcatura UIC carrelli 24"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2007",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:2bc4ff13-e1dd-5615-a9f9-bf2c05580322",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Cuccette",
+        "roadNumber": "51 83 44-80 006-6 AcBcz"
+      }
+    ]
+  }
+}

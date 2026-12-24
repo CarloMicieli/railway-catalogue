@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:51061",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "51061",
+    "description": {
+      "it": "MU 1968 livrea TEN blu fascia bianca, logo FS televisore, tetto alluminio"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2025",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:fe501e58-b22b-5316-8990-5ad2db6c3ae8",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carrozze Letti FS",
+        "roadNumber": "71 83 72-80 584-3 / 4813",
+        "passengerCarType": "SLEEPING_CAR"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:trix",
+    "name": "Trix"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:trix:24523",
+    "manufacturerId": "trn:manufacturer:trix",
+    "productCode": "24523",
+    "description": {
+      "it": "Set di 3 carri a tramoggia Tdns a 2 assi, logo FS inclinato"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2008",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:faaf3cd5-4328-505f-a392-d6f2c3d14c93",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "21 83 013 0 005-7 Tdns",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:d89c1d88-cc0b-5f0c-b409-8701a8848e39",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "21 83 013 0 120-4 Tdns",
+        "freightCarType": "HOPPER_WAGON"
+      },
+      {
+        "id": "trn:rolling-stock:8c50ce11-8388-559d-a4a9-aea8b9745ef9",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri tramoggia",
+        "roadNumber": "21 83 013 0 111-3 Tdns",
+        "freightCarType": "HOPPER_WAGON"
+      }
+    ]
+  }
+}

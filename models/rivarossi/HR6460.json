@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:rivarossi",
+    "name": "Rivarossi"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:rivarossi:HR6460",
+    "manufacturerId": "trn:manufacturer:rivarossi",
+    "productCode": "HR6460",
+    "description": {
+      "it": "Carro cisterna Zaes FS Cargo Chemical, grigio scuro, immatricolato PKP"
+    },
+    "scale": "H0",
+    "epoch": "VI",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2020",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:44134fe3-b824-5bbc-bbd0-32486cfb78b2",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri cisterna a carrelli",
+        "roadNumber": "33 51 788 0 839-0 Zaes",
+        "freightCarType": "TANK_CARS"
+      }
+    ]
+  }
+}

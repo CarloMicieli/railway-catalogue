@@ -1,0 +1,34 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:piko",
+    "name": "PIKO"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:piko:27751",
+    "manufacturerId": "trn:manufacturer:piko",
+    "productCode": "27751",
+    "description": {
+      "it": "Carro pianale FS con container da 40’ “MSC”"
+    },
+    "scale": "H0",
+    "epoch": "V",
+    "category": "FREIGHT_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:a06b0dc6-3278-545c-ac7f-f7aeb61951fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Carri pianale a 2 assi",
+        "roadNumber": "23 83 441 2 456-1 Lbgs",
+        "freightCarType": "FLAT_WAGON"
+      }
+    ]
+  }
+}

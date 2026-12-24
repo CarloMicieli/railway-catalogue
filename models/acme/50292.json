@@ -1,0 +1,33 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:50292",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "50292",
+    "description": {
+      "it": "Az52000 servizio internazionale, grigio ardesia, carrelli tipo 31"
+    },
+    "scale": "H0",
+    "epoch": "IVa",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:bcfac968-70b7-5192-838f-0044353536dc",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "Tipo ’33 / Tipo ‘37",
+        "roadNumber": "50 83 18-10 003-1 Az",
+        "serviceLevel": "FIRST"
+      }
+    ]
+  }
+}

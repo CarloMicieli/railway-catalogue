@@ -1,0 +1,51 @@
+{
+  "manufacturer": {
+    "id": "trn:manufacturer:acme",
+    "name": "ACME"
+  },
+  "railwayCompanies": [
+    {
+      "id": "trn:railway-company:fs",
+      "name": "Ferrovie dello Stato Italiane"
+    }
+  ],
+  "railwayModel": {
+    "id": "trn:railway-model:acme:55363",
+    "manufacturerId": "trn:manufacturer:acme",
+    "productCode": "55363",
+    "description": {
+      "it": "Set “Celerone”, bagagliaio/posta DUz 95.000 + bagagliaio Dz 80.000 + bagagliaio/posta a 2 assi DUI 97000 + bagagliaio a 2 assi DI 92.000, livrea grigio ardesia"
+    },
+    "scale": "H0",
+    "epoch": "IV",
+    "category": "PASSENGER_CARS",
+    "powerMethod": "DC",
+    "deliveryDate": "2026",
+    "rollingStocks": [
+      {
+        "id": "trn:rolling-stock:9f3f907e-e508-5424-97bc-add409dcad18",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DUz 95004"
+      },
+      {
+        "id": "trn:rolling-stock:0cf9b1af-25d2-5a82-a584-6fdfe23e49fa",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "Dz 80007"
+      },
+      {
+        "id": "trn:rolling-stock:e3501060-358b-599f-a7d0-f676a305d269",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DUI 97010"
+      },
+      {
+        "id": "trn:rolling-stock:15879947-17b4-5bf5-9a98-4ae9cbdf47bd",
+        "railwayCompanyId": "trn:railway-company:fs",
+        "seriesCode": "BAGAGLIAI/POSTALI",
+        "roadNumber": "DI 92087"
+      }
+    ]
+  }
+}
